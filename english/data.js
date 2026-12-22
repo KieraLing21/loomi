@@ -3413,6 +3413,712 @@ window.DATA = {
    ]
   }
  ],
+ "demoKit": {
+  "phrases": [
+   {
+    "sit": "Kiểm tra màn hình trước khi bắt đầu",
+    "en": "Can everyone see my screen clearly?",
+    "vi": "Mọi người có thấy rõ màn hình của tôi không?"
+   },
+   {
+    "sit": "Chuyển sang màn hình / tính năng tiếp theo",
+    "en": "Now, let's move to the next feature: [tên tính năng].",
+    "vi": "Bây giờ, hãy chuyển sang tính năng tiếp theo: [...]."
+   },
+   {
+    "sit": "Hướng sự chú ý của khách vào 1 điểm trên màn hình",
+    "en": "Please look at the top right / bottom of this card.",
+    "vi": "Vui lòng nhìn vào góc trên bên phải / dưới đáy thẻ này."
+   },
+   {
+    "sit": "Khi đang bấm/nhập dữ liệu trên màn hình",
+    "en": "Give me one second, let me type a quick example here.",
+    "vi": "Đợi tôi 1 giây, để tôi gõ nhanh một ví dụ vào đây."
+   },
+   {
+    "sit": "Hỏi xác nhận lại ý khách (Re-confirm)",
+    "en": "Just to re-confirm with you: do you want to keep it this way?",
+    "vi": "Để xác nhận lại với bạn: bạn có muốn giữ theo cách này không?"
+   },
+   {
+    "sit": "Ghi nhận yêu cầu mới phát sinh",
+    "en": "Got it. I will note this down and update it for you.",
+    "vi": "Đã rõ. Tôi sẽ ghi chú lại điểm này và cập nhật cho bạn."
+   }
+  ],
+  "rescue": [
+   {
+    "en": "Give me one second, let me open this screen.",
+    "vi": "Đợi tôi 1 giây để tôi mở màn hình này."
+   },
+   {
+    "en": "Sorry, could you say that again, please?",
+    "vi": "Xin lỗi, bạn có thể nói lại câu đó được không?"
+   },
+   {
+    "en": "Just to be sure, do you mean [từ khóa]?",
+    "vi": "Để chắc chắn, ý bạn là [...] phải không?"
+   },
+   {
+    "en": "That's a good point. Let me note this down and check with our dev team right after the meeting.",
+    "vi": "Điểm này rất hay. Để tôi ghi chú lại và kiểm tra với team Dev ngay sau buổi họp nhé."
+   },
+   {
+    "en": "That covers all the main updates today. Do you have any questions or feedback on these flows?",
+    "vi": "Đó là toàn bộ các cập nhật chính hôm nay. Bạn có câu hỏi hay phản hồi nào về các luồng này không?"
+   }
+  ],
+  "chang": {
+   "1": {
+    "words": [
+     {
+      "en": "Schedule",
+      "qr": "SKE-dju-ồ",
+      "ipa": "",
+      "vi": "Lịch hẹn"
+     },
+     {
+      "en": "Reschedule",
+      "qr": "ri-SKE-dju-ồ",
+      "ipa": "",
+      "vi": "Dời lịch hẹn"
+     },
+     {
+      "en": "Status",
+      "qr": "STAY-tờs",
+      "ipa": "",
+      "vi": "Trạng thái"
+     },
+     {
+      "en": "Arrived",
+      "qr": "ờ-RAIVD",
+      "ipa": "",
+      "vi": "Đã đến"
+     },
+     {
+      "en": "Roster",
+      "qr": "ROS-tờ",
+      "ipa": "",
+      "vi": "Lịch phân ca trực"
+     },
+     {
+      "en": "Vitals",
+      "qr": "VAI-tồlz",
+      "ipa": "",
+      "vi": "Chỉ số sinh hiệu"
+     },
+     {
+      "en": "Prescription",
+      "qr": "pri-SKRIP-shần",
+      "ipa": "",
+      "vi": "Đơn thuốc"
+     },
+     {
+      "en": "Prescribe",
+      "qr": "pri-SKRAIB",
+      "ipa": "",
+      "vi": "Kê đơn thuốc"
+     },
+     {
+      "en": "Reminder",
+      "qr": "ri-MAIN-đờ",
+      "ipa": "",
+      "vi": "Lời nhắc / Nhắc hẹn"
+     },
+     {
+      "en": "Summary",
+      "qr": "SUM-ờ-ri",
+      "ipa": "",
+      "vi": "Bản tóm tắt"
+     },
+     {
+      "en": "Procedure",
+      "qr": "prờ-SI-dờ",
+      "ipa": "",
+      "vi": "Thủ thuật"
+     },
+     {
+      "en": "Estimate",
+      "qr": "ES-ti-mệt",
+      "ipa": "",
+      "vi": "Bảng báo giá / Dự toán"
+     },
+     {
+      "en": "Deposit",
+      "qr": "đì-PO-zịt",
+      "ipa": "",
+      "vi": "Tiền đặt cọc"
+     },
+     {
+      "en": "Prepayment",
+      "qr": "pri-PAY-mần",
+      "ipa": "",
+      "vi": "Khoản trả trước"
+     },
+     {
+      "en": "Signature",
+      "qr": "SIG-nơ-chờ",
+      "ipa": "",
+      "vi": "Chữ ký"
+     }
+    ],
+    "qa": [
+     {
+      "q": "How do Move and drag-and-drop work together now?",
+      "en": "Drag-and-drop works within the current view. And as we confirmed with you, we keep Move so staff can switch from this month to another month and drop the appointment easily.",
+      "qr": "",
+      "vi": "Kéo-thả dùng trong màn hình đang xem. Và như đã chốt với bạn, chúng tôi giữ tính năng Move để nhân viên chuyển từ tháng này sang tháng khác và thả lịch hẹn dễ dàng."
+     },
+     {
+      "q": "Can staff still book a vet on their day off, or is it blocked completely?",
+      "en": "Right now, it shows a warning and requires a reason to save. Do you prefer this warning with a reason, or should we block it 100%?",
+      "qr": "",
+      "vi": "Hiện tại hệ thống hiện cảnh báo và bắt buộc nhập lý do mới lưu được. Bạn thích cảnh báo kèm lý do như thế này, hay chặn cứng 100%?"
+     },
+     {
+      "q": "Why does the Problems card still show when the pet has no active problems?",
+      "en": "Labs, Rx, and Reminders hide when empty. We keep Problems visible so the vet can click it to add a new problem quickly. Would you like to keep it visible or hide it too?",
+      "qr": "",
+      "vi": "Các thẻ Labs, Rx, Reminders sẽ tự ẩn khi trống. Chúng tôi giữ thẻ Problems để bác sĩ có thể bấm vào thêm nhanh vấn đề mới. Bạn muốn giữ nguyên hay ẩn luôn?"
+     },
+     {
+      "q": "When I click Prescribe, does it notify the client or ask for confirmation?",
+      "en": "Right now, one click adds the drug straight to Draft charges with no popup and no client message. Do you want a confirmation popup, or is one-click good?",
+      "qr": "",
+      "vi": "Hiện tại bấm 1 lần là thêm thuốc thẳng vào Draft charges, không có popup và không nhắn cho khách. Bạn có muốn thêm hộp xác nhận hay 1-click như vậy là tốt rồi?"
+     },
+     {
+      "q": "If the vet doesn't sign the note today, what happens?",
+      "en": "The client can still pay normally. The unsigned note stays in the vet's Needs you task list on the Dashboard, and turns red (overdue) after 24 hours.",
+      "qr": "",
+      "vi": "Khách vẫn thanh toán bình thường. Bệnh án chưa ký sẽ nằm trong danh sách việc Needs you trên Dashboard của bác sĩ và chuyển màu đỏ (quá hạn) sau 24 giờ."
+     },
+     {
+      "q": "When I click Collect payment on the top bar, which patient does it open?",
+      "en": "Currently, it opens the unpaid invoices list so reception can search or pick the patient. If you are inside a visit or estimate, it collects for that patient directly.",
+      "qr": "",
+      "vi": "Hiện tại trên topbar nó mở danh sách hóa đơn chưa thanh toán để lễ tân chọn bệnh nhân. Còn nếu bấm bên trong ca khám hoặc báo giá thì nó thu đúng bệnh nhân đó."
+     },
+     {
+      "q": "When we collect the deposit on the Estimate, does it create an invoice immediately?",
+      "en": "No. It saves as a Prepayment on the Estimate first. Later, at discharge, the system automatically deducts that deposit from the final invoice.",
+      "qr": "",
+      "vi": "Không. Nó được lưu thành Prepayment (Khoản trả trước) gắn với Báo giá trước. Sau đó lúc xuất viện, hệ thống tự động trừ tiền cọc đó vào hóa đơn cuối."
+     }
+    ]
+   },
+   "2": {
+    "words": [
+     {
+      "en": "Invoice",
+      "qr": "IN-voiz",
+      "ipa": "",
+      "vi": "Hóa đơn (khoản khách phải trả)"
+     },
+     {
+      "en": "Payment",
+      "qr": "PAY-mần",
+      "ipa": "",
+      "vi": "Khoản thanh toán (lần thu tiền)"
+     },
+     {
+      "en": "Balance / Balance due",
+      "qr": "BA-lầnz đju",
+      "ipa": "",
+      "vi": "Số dư / Số tiền còn nợ"
+     },
+     {
+      "en": "Overpayment",
+      "qr": "âu-vờ-PAY-mần",
+      "ipa": "",
+      "vi": "Tiền khách trả dư"
+     },
+     {
+      "en": "Cash tendered",
+      "qr": "kash TEN-đờđ",
+      "ipa": "",
+      "vi": "Tiền mặt khách đưa"
+     },
+     {
+      "en": "Change",
+      "qr": "CHEINDJ",
+      "ipa": "",
+      "vi": "Tiền thối lại"
+     },
+     {
+      "en": "Account credit",
+      "qr": "ờ-KAUNT KRE-địt",
+      "ipa": "",
+      "vi": "Tiền dư / Tiền cọc giữ trong tài khoản khách"
+     },
+     {
+      "en": "Prepayment / Deposit",
+      "qr": "pri-PAY-mần / đì-PO-zịt",
+      "ipa": "",
+      "vi": "Khoản trả trước / Tiền đặt cọc"
+     },
+     {
+      "en": "Reverse (a payment)",
+      "qr": "rì-VỚS",
+      "ipa": "",
+      "vi": "Đảo giao dịch thanh toán (khi thu nhầm)"
+     },
+     {
+      "en": "Refund (credit)",
+      "qr": "RI-făn / rì-FĂN",
+      "ipa": "",
+      "vi": "Hoàn trả lại tiền credit cho khách"
+     },
+     {
+      "en": "Adjust balance",
+      "qr": "ờ-DJỚST BA-lầnz",
+      "ipa": "",
+      "vi": "Điều chỉnh số dư (thiện chí, xóa nợ, số dư đầu kỳ)"
+     },
+     {
+      "en": "Statement",
+      "qr": "STEIT-mần",
+      "ipa": "",
+      "vi": "Bản sao kê tài khoản gửi khách"
+     },
+     {
+      "en": "Walk-in / Counter sale",
+      "qr": "WÓK-in / KAUN-tờ seil",
+      "ipa": "",
+      "vi": "Khách vãng lai / Bán lẻ tại quầy"
+     },
+     {
+      "en": "Unmatched payment",
+      "qr": "ăn-MÁTCHT PAY-mần",
+      "ipa": "",
+      "vi": "Giao dịch chuyển khoản chưa khớp hóa đơn"
+     },
+     {
+      "en": "Revenue",
+      "qr": "RE-vơ-nju",
+      "ipa": "",
+      "vi": "Doanh thu"
+     },
+     {
+      "en": "Audit log",
+      "qr": "O-địt log",
+      "ipa": "",
+      "vi": "Nhật ký kiểm toán (lịch sử hủy, đảo, hoàn)"
+     }
+    ],
+    "qa": [
+     {
+      "q": "Can staff edit or delete a payment if they make a mistake?",
+      "en": "No. For accounting safety, we never delete or edit recorded payments. Instead, staff must reverse the payment with a reason, and the system logs everything.",
+      "qr": "accounting safety [ờ-KAUN-ting SEIF-ti] · delete [đì-LIT] · recorded [rì-KO-địđ] · instead [in-STEĐ] · reverse [rì-VỚS] · reason [RI-zần]",
+      "vi": "Không. Để an toàn sổ sách, chúng tôi không bao giờ xóa hay sửa khoản thu đã ghi. Thay vào đó, nhân viên phải đảo (reverse) khoản thu kèm lý do, và hệ thống ghi nhật ký toàn bộ."
+     },
+     {
+      "q": "What happens if a client pays more cash than the invoice total?",
+      "en": "The invoice only records the exact amount due. For the extra cash, staff can either give change back (by default) or keep it as account credit for the client.",
+      "qr": "invoice [IN-voiz] · exact amount due [ig-ZÁKT ờ-MAUNT đju] · either [AI-đờ] · change [CHEINDJ] · default [đì-PHÔN] · account credit [ờ-KAUNT KRE-địt]",
+      "vi": "Hóa đơn chỉ ghi nhận đúng số tiền còn nợ. Với phần tiền dư, nhân viên có thể thối lại tiền thừa (mặc định) hoặc giữ làm credit cho khách."
+     },
+     {
+      "q": "Does a prepayment or deposit count towards daily revenue?",
+      "en": "No. A deposit is only client credit, not revenue. It goes into the Daily cash report as cash in, but Revenue only counts real service and retail invoices.",
+      "qr": "deposit [đì-PO-zịt] · client credit [KLAI-ần KRE-địt] · revenue [RE-vơ-nju] · report [rì-PO:T] · service [SƠ-vịs] · retail [RI-teil]",
+      "vi": "Không. Tiền cọc chỉ là credit của khách, không phải doanh thu. Nó vẫn vào Báo cáo thu chi là tiền thực thu, nhưng Doanh thu chỉ tính các hóa đơn dịch vụ và bán lẻ thật."
+     },
+     {
+      "q": "Can receptionists reverse a payment or adjust a client's balance?",
+      "en": "No, receptionists cannot see those buttons. Only Hospital Admins can reverse payments or adjust balances up to 500,000 VND. Anything above 500k requires a Business Owner.",
+      "qr": "receptionists [rì-SÉP-shần-ists] · reverse [rì-VỚS] · adjust balances [ờ-DJỚST BA-lần-sịz] · above [ờ-BỚV] · requires [rì-QUAI-ờz] · owner [ÂU-nờ]",
+      "vi": "Không, lễ tân không thấy các nút đó. Chỉ Hospital Admin mới được đảo thanh toán hoặc điều chỉnh số dư tối đa 500.000đ. Trên 500k bắt buộc cần Business Owner (Chủ doanh nghiệp)."
+     },
+     {
+      "q": "Can staff reverse an online gateway payment back to cash?",
+      "en": "No, because the money already went into the bank account. Staff can only transfer that payment to another invoice or keep it as client credit.",
+      "qr": "already [ô-RE-đi] · bank account [băngk ờ-KAUNT] · transfer [tranz-PHƠ] · another invoice [ờ-NA-đờ IN-voiz]",
+      "vi": "Không, vì tiền đã thực sự vào tài khoản ngân hàng. Nhân viên chỉ có thể chuyển khoản thanh toán đó sang hóa đơn khác hoặc giữ làm credit cho khách."
+     },
+     {
+      "q": "What if a client scans a QR code to pay after the invoice was already paid in cash?",
+      "en": "The money is never lost. For a registered client, the extra payment automatically becomes account credit. For a walk-in client, it goes to Unmatched payments for staff to review.",
+      "qr": "registered [RE-djis-tờđ] · automatically [o-tơ-MA-ti-cờ-li] · walk-in [WÓK-in] · unmatched [ăn-MÁTCHT] · review [rì-VJU]",
+      "vi": "Tiền không bao giờ bị mất dấu. Với khách có hồ sơ, khoản trả dư tự động thành account credit. Với khách vãng lai, nó vào tab Giao dịch chưa khớp (Unmatched) để nhân viên xử lý."
+     },
+     {
+      "q": "When a client pays multiple invoices at once, how does it show in Financial Activity?",
+      "en": "Just like IDEXX Neo, it groups them into one single Payment row showing Payment on INV-A, INV-B with the breakdown details.",
+      "qr": "groups [grups] · single [SING-gồ] · row [râu] · breakdown details [BREIK-đaun ĐI-teilz]",
+      "vi": "Giống hệt IDEXX Neo, hệ thống gộp thành 1 dòng Thanh toán duy nhất hiển thị Payment on INV-A, INV-B kèm chi tiết phân bổ cho từng hóa đơn."
+     }
+    ]
+   },
+   "3": {
+    "words": [
+     {
+      "en": "Boarding",
+      "qr": "BO-đing",
+      "ipa": "/ˈbɔːrdɪŋ/",
+      "vi": "Lưu trú (gửi thú)"
+     },
+     {
+      "en": "Booking",
+      "qr": "BÚ-king",
+      "ipa": "/ˈbʊkɪŋ/",
+      "vi": "Lượt đặt lịch"
+     },
+     {
+      "en": "Sidebar",
+      "qr": "SAIĐ-ba",
+      "ipa": "/ˈsaɪdbɑːr/",
+      "vi": "Thanh menu bên trái"
+     },
+     {
+      "en": "Overdue",
+      "qr": "âu-vờ-ĐJU",
+      "ipa": "/ˌoʊvərˈduː/",
+      "vi": "Quá hạn"
+     },
+     {
+      "en": "Banner",
+      "qr": "BA-nờ",
+      "ipa": "/ˈbænər/",
+      "vi": "Thanh thông báo"
+     },
+     {
+      "en": "Extend",
+      "qr": "ík-STENĐ",
+      "ipa": "/ɪkˈstɛnd/",
+      "vi": "Gia hạn"
+     },
+     {
+      "en": "Check out",
+      "qr": "chek AO",
+      "ipa": "/ˌtʃɛk ˈaʊt/",
+      "vi": "Trả thú, kết thúc lưu trú"
+     },
+     {
+      "en": "Stay",
+      "qr": "STÂY",
+      "ipa": "/steɪ/",
+      "vi": "Đợt lưu trú"
+     },
+     {
+      "en": "Horizontal",
+      "qr": "ho-rì-ZON-tồ",
+      "ipa": "/ˌhɔːrəˈzɑːntl/",
+      "vi": "Nằm ngang"
+     },
+     {
+      "en": "Weight",
+      "qr": "UẾT",
+      "ipa": "/weɪt/",
+      "vi": "Cân nặng"
+     },
+     {
+      "en": "Behavior",
+      "qr": "bì-HÂY-vi-ờ",
+      "ipa": "/bɪˈheɪvjər/",
+      "vi": "Tính cách, hành vi"
+     },
+     {
+      "en": "Belongings",
+      "qr": "bì-LONG-ingz",
+      "ipa": "/bɪˈlɔːŋɪŋz/",
+      "vi": "Đồ chủ mang theo"
+     },
+     {
+      "en": "Daily update",
+      "qr": "ĐÂY-li ẮP-đêyt",
+      "ipa": "/ˈdeɪli ˈʌpdeɪt/",
+      "vi": "Tin cập nhật hằng ngày"
+     },
+     {
+      "en": "Deposit",
+      "qr": "đì-PO-zịt",
+      "ipa": "/dɪˈpɑːzɪt/",
+      "vi": "Tiền cọc"
+     },
+     {
+      "en": "Consistent",
+      "qr": "cần-SÍS-tần",
+      "ipa": "/kənˈsɪstənt/",
+      "vi": "Giống nhau, đồng nhất"
+     }
+    ],
+    "qa": [
+     {
+      "q": "Where can I see pets that stay too long?",
+      "en": "On the Bookings screen. The overdue banner shows them in one line, with Extend and Check-out buttons.",
+      "qr": "overdue [âu-vờ-ĐJU] /ˌoʊvərˈduː/ · banner [BA-nờ] /ˈbænər/",
+      "vi": "Ở màn Bookings. Thanh cảnh báo quá hạn hiện trên một dòng, kèm nút Gia hạn và Check-out."
+     },
+     {
+      "q": "Can staff send photos to the owner?",
+      "en": "Yes. In Stay Management, click Send to owner. Staff send daily updates with photos by Zalo, WhatsApp, SMS or email.",
+      "qr": "daily updates [ĐÂY-li ẮP-đêyts] /ˈdeɪli ˈʌpdeɪts/",
+      "vi": "Có. Ở Quản lý lưu trú, bấm Send to owner. Nhân viên gửi tin hằng ngày kèm ảnh qua Zalo, WhatsApp, SMS hoặc email."
+     },
+     {
+      "q": "How do I message only one owner?",
+      "en": "Click More, then Message owner.",
+      "qr": "message [MÉ-sịdj] /ˈmɛsɪdʒ/ · owner [ÂU-nờ] /ˈoʊnər/",
+      "vi": "Bấm More, rồi Message owner."
+     },
+     {
+      "q": "Where do staff see the cage and check-out time?",
+      "en": "Click a pet on the top bar. The header shows weight, behavior, cage and check-out time.",
+      "qr": "header [HE-đờ] /ˈhɛdər/ · cage [kêydj] /keɪdʒ/",
+      "vi": "Bấm một bé trên dải ngang phía trên. Đầu trang hiện cân nặng, tính cách, chuồng và giờ check-out."
+     },
+     {
+      "q": "Is check-out payment the same as in Billing?",
+      "en": "Yes. Boarding uses the same Collect Payment form as Billing, so cash change and deposits work the same way.",
+      "qr": "same [xêym] /seɪm/ · deposits [đì-PO-zịts] /dɪˈpɑːzɪts/",
+      "vi": "Có. Boarding dùng chung form Thu tiền với Billing, nên tiền thối và tiền cọc hoạt động như nhau."
+     }
+    ]
+   },
+   "4": {
+    "words": [
+     {
+      "en": "Inventory",
+      "qr": "IN-vần-to-ri",
+      "ipa": "/ˈɪnvənˌtɔːri/",
+      "vi": "Kho"
+     },
+     {
+      "en": "Stock",
+      "qr": "STÓK",
+      "ipa": "/stɑːk/",
+      "vi": "Hàng tồn"
+     },
+     {
+      "en": "Purchasing",
+      "qr": "PƠ-chơ-sing",
+      "ipa": "/ˈpɝːtʃəsɪŋ/",
+      "vi": "Mua hàng"
+     },
+     {
+      "en": "Column",
+      "qr": "KO-lầm",
+      "ipa": "/ˈkɑːləm/",
+      "vi": "Cột"
+     },
+     {
+      "en": "On hand",
+      "qr": "on HEND",
+      "ipa": "/ɑːn ˈhænd/",
+      "vi": "Đang có trong kho"
+     },
+     {
+      "en": "Usable",
+      "qr": "JU-zơ-bồ",
+      "ipa": "/ˈjuːzəbəl/",
+      "vi": "Dùng được"
+     },
+     {
+      "en": "Expired",
+      "qr": "ík-SPAI-ờđ",
+      "ipa": "/ɪkˈspaɪərd/",
+      "vi": "Hết hạn"
+     },
+     {
+      "en": "Suggested order",
+      "qr": "sờ-DJÉS-tịđ O-đờ",
+      "ipa": "/səˈdʒɛstɪd ˈɔːrdər/",
+      "vi": "Đề xuất đặt hàng"
+     },
+     {
+      "en": "Purchase order (PO)",
+      "qr": "PƠ-chợs O-đờ",
+      "ipa": "/ˈpɝːtʃəs ˈɔːrdər/",
+      "vi": "Đơn mua hàng"
+     },
+     {
+      "en": "Approval",
+      "qr": "ờ-PRU-vồ",
+      "ipa": "/əˈpruːvəl/",
+      "vi": "Duyệt"
+     },
+     {
+      "en": "Notification",
+      "qr": "nâu-ti-phi-KÂY-shần",
+      "ipa": "/ˌnoʊtəfəˈkeɪʃən/",
+      "vi": "Thông báo"
+     },
+     {
+      "en": "Lot number",
+      "qr": "lot NĂM-bờ",
+      "ipa": "/lɑːt ˈnʌmbər/",
+      "vi": "Số lô"
+     },
+     {
+      "en": "Expiry date",
+      "qr": "ík-SPAI-ờ-ri đêyt",
+      "ipa": "/ɪkˈspaɪəri deɪt/",
+      "vi": "Hạn dùng"
+     },
+     {
+      "en": "Unit cost",
+      "qr": "JU-nịt kost",
+      "ipa": "/ˈjuːnɪt kɔːst/",
+      "vi": "Giá vốn một đơn vị"
+     },
+     {
+      "en": "Deduct",
+      "qr": "đì-ĐẮKT",
+      "ipa": "/dɪˈdʌkt/",
+      "vi": "Trừ (kho)"
+     },
+     {
+      "en": "Movement",
+      "qr": "MUV-mần",
+      "ipa": "/ˈmuːvmənt/",
+      "vi": "Biến động kho"
+     }
+    ],
+    "qa": [
+     {
+      "q": "Why can't I see the Usable column?",
+      "en": "It is hidden at first. Click the three dots and add it. Usable stock excludes expired lots.",
+      "qr": "hidden [HÍ-đần] /ˈhɪdn/ · excludes [ík-SKLUĐZ] /ɪkˈskluːdz/",
+      "vi": "Cột này ẩn lúc đầu. Bấm dấu ba chấm để thêm. Tồn dùng được đã trừ lô hết hạn."
+     },
+     {
+      "q": "Why is this item not in Suggested orders?",
+      "en": "It shows only when stock is below the minimum. If stock equals the minimum, tick Show planning.",
+      "qr": "below [bì-LÂU] /bɪˈloʊ/ · minimum [MI-ni-mầm] /ˈmɪnɪməm/",
+      "vi": "Món chỉ hiện khi tồn dưới mức tối thiểu. Nếu tồn bằng mức tối thiểu, tick Show planning."
+     },
+     {
+      "q": "Who approves a purchase order?",
+      "en": "The manager. The system sends a task and a notification. Clicking the notification opens that PO.",
+      "qr": "approves [ờ-PRUVZ] /əˈpruːvz/ · notification [nâu-ti-phi-KÂY-shần] /ˌnoʊtəfəˈkeɪʃən/",
+      "vi": "Quản lý. Hệ thống gửi công việc và thông báo. Bấm vào thông báo là mở đúng đơn đó."
+     },
+     {
+      "q": "What if the new cost is higher?",
+      "en": "The system shows a red warning and creates a task to review the selling price.",
+      "qr": "warning [UO-ning] /ˈwɔːrnɪŋ/ · selling price [SÉ-ling prais] /ˈsɛlɪŋ praɪs/",
+      "vi": "Hệ thống hiện cảnh báo đỏ và tạo việc nhắc xem lại giá bán."
+     },
+     {
+      "q": "What if an invoice can't deduct stock?",
+      "en": "It goes to the Not deducted list with the reason. Staff fix it and mark it done.",
+      "qr": "deducted [đì-ĐẮK-tịđ] /dɪˈdʌktɪd/ · reason [RI-zần] /ˈriːzən/",
+      "vi": "Lần bán đó vào danh sách Chưa trừ kho kèm lý do. Nhân viên xử lý rồi đánh dấu xong."
+     }
+    ]
+   },
+   "5": {
+    "words": [
+     {
+      "en": "Task",
+      "qr": "TÁSK",
+      "ipa": "",
+      "vi": "Việc cần làm của nhân viên"
+     },
+     {
+      "en": "Reminder",
+      "qr": "rì-MAIN-đờ",
+      "ipa": "",
+      "vi": "Nhắc lịch gửi chủ nuôi"
+     },
+     {
+      "en": "Revisit",
+      "qr": "ri-VÍ-zịt",
+      "ipa": "",
+      "vi": "Tái khám"
+     },
+     {
+      "en": "Suggested day",
+      "qr": "sờ-DJÉS-tịđ đây",
+      "ipa": "",
+      "vi": "Ngày đề xuất (tái khám)"
+     },
+     {
+      "en": "Assign / Assignee",
+      "qr": "ờ-SAIN / ờ-sai-NI",
+      "ipa": "",
+      "vi": "Giao việc / Người được giao"
+     },
+     {
+      "en": "Due / Overdue",
+      "qr": "đju / âu-vờ-ĐJU",
+      "ipa": "",
+      "vi": "Đến hạn / Quá hạn"
+     },
+     {
+      "en": "Urgent",
+      "qr": "Ơ-djần",
+      "ipa": "",
+      "vi": "Khẩn"
+     },
+     {
+      "en": "Stage",
+      "qr": "STÂYDJ",
+      "ipa": "",
+      "vi": "Giai đoạn (Backlog, Đang làm, Xong…)"
+     },
+     {
+      "en": "Message template",
+      "qr": "MÉ-sịdj TÉM-plịt",
+      "ipa": "",
+      "vi": "Mẫu tin nhắn"
+     },
+     {
+      "en": "Send plan",
+      "qr": "send plen",
+      "ipa": "",
+      "vi": "Lịch gửi tin của một loại nhắc"
+     },
+     {
+      "en": "Reopen",
+      "qr": "ri-ÂU-pần",
+      "ipa": "",
+      "vi": "Mở lại (việc đã xong / đã hủy)"
+     },
+     {
+      "en": "Follow up",
+      "qr": "PHO-lâu ắp",
+      "ipa": "",
+      "vi": "Theo dõi, gọi lại cho khách"
+     }
+    ],
+    "qa": [
+     {
+      "q": "Can staff delete a task by mistake?",
+      "en": "No. A task is never deleted, only cancelled. A done or cancelled task is locked until someone reopens it.",
+      "qr": "never deleted [NE-vờ đì-LI-tịđ] · cancelled [KAN-sồđ] · locked [lókt] · reopens [ri-ÂU-pầnz]",
+      "vi": "Không. Task không bao giờ bị xóa, chỉ bị hủy. Task đã xong hoặc đã hủy bị khóa cho tới khi có người mở lại."
+     },
+     {
+      "q": "Who gets the revisit reminder if the vet forgets to set a day?",
+      "en": "Reception gets a task to ask the owner to book. When the owner books, the task closes by itself.",
+      "qr": "reception [rì-SÉP-shần] · book [búk] · closes by itself [KLÂU-zịz bai ịt-SELF]",
+      "vi": "Lễ tân nhận việc hỏi chủ nuôi đặt lịch. Khi chủ nuôi đặt lịch xong, việc đó tự đóng."
+     },
+     {
+      "q": "Which channels can a reminder use?",
+      "en": "Every channel the owner uses with the clinic, like Zalo, WhatsApp, SMS or email.",
+      "qr": "channel [CHA-nồ] · clinic [KLI-nik]",
+      "vi": "Mọi kênh mà khách đang dùng với phòng khám, như Zalo, WhatsApp, SMS hoặc email."
+     },
+     {
+      "q": "Can a nurse manage client reminders?",
+      "en": "Yes. Nurses can now add, edit, close and delete client reminders.",
+      "qr": "nurses [NƠ-sịz] · edit [É-địt] · delete [đì-LIT]",
+      "vi": "Có. Điều dưỡng giờ thêm, sửa, đóng và xóa được nhắc khách."
+     },
+     {
+      "q": "What if the CS team does not exist in a branch?",
+      "en": "Then the reminder goes back to the vet. Please create a CS team in Settings for each clinic.",
+      "qr": "goes back [gâuz bák] · create [kri-ÂYT] · Settings [SÉ-tingz]",
+      "vi": "Khi đó nhắc lịch quay về bác sĩ. Vui lòng tạo team CS trong Cài đặt cho từng phòng khám."
+     }
+    ]
+   }
+  }
+ },
  "kho": [
   [
    "s:c0:0",

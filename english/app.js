@@ -56,7 +56,7 @@
     const t = today();
     if (g === 0) { it.b = 0; it.due = addDays(t, 1); it.bad++; }
     else if (g === 1) { it.due = addDays(t, INT[Math.max(0, it.b - 1)] || 1); if (!it.b) it.b = 1; }
-    else { it.due = addDays(t, INT[Math.min(it.b, 4)]); it.b = Math.min(it.b + 1, 5); }
+    else if (it.up !== t) { it.due = addDays(t, INT[Math.min(it.b, 4)]); it.b = Math.min(it.b + 1, 5); it.up = t; } // mỗi ngày lên tối đa 1 nấc (đề xuất ghi-am-o-hoc-them, câu 3)
     it.n++; it.last = t; it.g = g;
     if (!it.first) { it.first = t; it.firstL = Math.floor(luotCount()) + 1; } // lần đầu học (lượt #N), chỉ thêm trường
     S.srs[key] = it; logEvent("r", key, g); save();
@@ -412,7 +412,14 @@
       if (v.ai) v.ai.sentences.filter((x) => x.why && x.fixed !== x.mine).forEach((x) => logEvent("f", "viet", L.num || 0, de, cut(x.mine), cut(x.fixed), cut(x.why), "", ""));
     }
   }
-  const ansOf = (u) => (S.cur.ans[u] = S.cur.ans[u] || {});
+  /* Ngữ cảnh ghi âm/chấm: trong lượt là S.cur; ngoài lượt (Học thêm, đề xuất ghi-am-o-hoc-them) là S.free của hôm nay.
+     S.free = { day, ans, i, num: 0, free: true }: chỉ thêm, đổi ngày thì làm mới. Log "p"/"g" ngoài lượt có tiền tố "ht-". */
+  function ctx() {
+    if (route.tab === "luot" && S.cur) return S.cur;
+    if (!S.free || S.free.day !== today()) S.free = { day: today(), ans: {}, i: 0, num: 0, free: true };
+    return S.free;
+  }
+  const ansOf = (u) => { const c = ctx(); return (c.ans[u] = c.ans[u] || {}); };
 
   /* ---------- Ghi âm + máy nghe (duyệt 2026-12-22, hoc-english/lo-trinh/de-xuat-thay-doi/2026-12-22-ghi-am-va-phien-am.md)
      iPhone vừa ghi âm (MediaRecorder) vừa nhận chữ en-US (SpeechRecognition, nếu Safari cho).
@@ -530,8 +537,8 @@
   const openShort = (t) => String(t).replace(/[’]/g, "'").replace(/\b(I)'m\b/gi, "$1 am").replace(/n't\b/gi, " not").replace(/'re\b/gi, " are").replace(/'ll\b/gi, " will").replace(/'ve\b/gi, " have").replace(/'d\b/gi, " would").replace(/\bca not\b/gi, "can not").replace(/\bwo not\b/gi, "will not");
   // Từ máy không nghe ra (hoặc Claude thấy có vẻ đọc chưa rõ): log "p"; từ đã có trong sổ lỗi thì tăng Sai trong app (một lần mỗi lượt).
   function pmNote(step, id, total, miss) {
-    const L = S.cur;
-    logEvent("p", step || "", String(id || ""), total, miss.slice(0, 10));
+    const L = ctx();
+    logEvent("p", (L.free ? "ht-" : "") + (step || ""), String(id || ""), total, miss.slice(0, 10));
     L.pmVap = L.pmVap || [];
     miss.forEach((w) => {
       const hit = WORDS.find((x) => x.term.toLowerCase() === String(w).toLowerCase());
@@ -548,8 +555,8 @@
     pmNote(opt.step, opt.id, res.total, miss);
     scoreNote(key, opt.step || "noi", opt.id || "", sc10(res.ok, res.total));
   }
-  const pmOf = (key) => (((S.cur.ans.pm || {}).list || {})[key]); // chỉ lần nói trong lượt này (để gợi ý chấm)
-  const sugOf = (key) => { const s = ((S.cur && S.cur.ans.sc) || {})[key]; return s ? (s.last >= 8 ? 2 : s.last >= 5 ? 1 : 0) : null; };
+  const pmOf = (key) => (((ctx().ans.pm || {}).list || {})[key]); // chỉ lần nói trong lượt này (để gợi ý chấm)
+  const sugOf = (key) => { const s = (ctx().ans.sc || {})[key]; return s ? (s.last >= 8 ? 2 : s.last >= 5 ? 1 : 0) : null; };
   function recLive(key) { const el = $("#reclive"), r = REC[key]; if (el && r) el.innerHTML = `${esc(r.text)} <span class="muted">${esc(r.interim)}</span>`; }
   const recWhen = (r) => { if (!r.old || !r.at) return ""; const d = r.at.slice(0, 10); return d === today() ? " (lần trước, hôm nay)" : ` (lần trước, ${fmtDay(d).slice(0, 5)})`; };
   // Nút ghi âm dùng chung. Khóa cố định theo câu/từ/mục để giữ lần cuối.
@@ -579,25 +586,31 @@
     if (!on) h += scoreHtml(key);
     return h;
   }
-  const sugLine = (key, names) => { const g = sugOf(key), s = ((S.cur && S.cur.ans.sc) || {})[key]; return g == null ? "" : `<div class="small muted">Loomi gợi ý: <b>${names[g]}</b> (điểm ${s.last}/10). Bạn vẫn là người chọn.</div>`; };
+  function sugMany(prefix, names) {
+    const xs = Object.entries(ctx().ans.sc || {}).filter(([k]) => k.startsWith(prefix)).map(([, x]) => x.last);
+    if (!xs.length) return "";
+    const avg = Math.round(xs.reduce((n, x) => n + x, 0) / xs.length), g = avg >= 8 ? 2 : avg >= 5 ? 1 : 0;
+    return `<div class="small muted">Loomi gợi ý: <b>${names[g]}</b> (${xs.length} câu đã nói, điểm trung bình ${avg}/10). Bạn vẫn là người chọn.</div>`;
+  }
+  const sugLine = (key, names) => { const g = sugOf(key), s = (ctx().ans.sc || {})[key]; return g == null ? "" : `<div class="small muted">Loomi gợi ý: <b>${names[g]}</b> (điểm ${s.last}/10). Bạn vẫn là người chọn.</div>`; };
   /* ---------- Điểm 1–10 cho mỗi chỗ học (hoc-english/lo-trinh/de-xuat-thay-doi/2026-12-22-diem-theo-khung-va-mau-cau.md,
      duyệt 2026-12-22: thang 1–10, ĐẠT = 8/10 cho từng chỗ và cả lượt, KHÔNG chặn sang lượt/bài khác).
      Tự trả lời (nói): Nhanh 4 · Rõ 3 · Đúng 3. Nói theo câu mẫu, thẻ từ, mục Nạp: % từ máy nghe đúng → 1–10.
      Lưu: S.cur.ans.sc[khóa] = { first, best, last, n, i (màn), kind, id }; log "g" [chỗ, mã, điểm, nhanh, rõ, đúng, lượt #]. */
   const PASS = 8;
   const f10 = (x) => String(x).replace(".", ",");
-  const KLAB = { "tu-tra-loi": "Tự trả lời", "noi-lai-cau-sua": "Nói lại câu đúng", "mau-ngan": "Mẫu Ngắn", "mau-dai": "Mẫu Mở rộng", "noi-lai": "Nói theo nấc", "the-tu": "Thẻ từ", "muc-nap": "Mục Nạp" };
-  const scOf = (key) => ((S.cur && S.cur.ans.sc) || {})[key];
+  const KLAB = { "buoc-demo": "Bước demo", "cau-sua": "Câu cần sửa", "tu-tra-loi": "Tự trả lời", "noi-lai-cau-sua": "Nói lại câu đúng", "mau-ngan": "Mẫu Ngắn", "mau-dai": "Mẫu Mở rộng", "noi-lai": "Nói theo nấc", "the-tu": "Thẻ từ", "muc-nap": "Mục Nạp" };
+  const scOf = (key) => (ctx().ans.sc || {})[key];
   function scoreNote(key, kind, id, score, parts) {
-    const L = S.cur, all = ansOf("sc");
+    const L = ctx(), all = ansOf("sc");
     const it = all[key] || { first: score, best: 0, n: 0, i: L.i, kind, id: String(id) };
     it.n++; it.last = score; it.best = Math.max(it.best, score); if (parts) it.parts = parts;
     all[key] = it;
-    logEvent("g", kind, String(id), score, parts ? parts.nhanh : "", parts ? parts.ro : "", parts ? parts.dung : "", L.num || 0);
+    logEvent("g", (L.free ? "ht-" : "") + kind, String(id), score, parts ? parts.nhanh : "", parts ? parts.ro : "", parts ? parts.dung : "", L.num || 0);
   }
   // Lần nói đầu chưa đạt 8 → xếp ôn sớm hơn: Trôi chảy ghi vào lịch ôn như Tạm ổn (đề xuất A3)
   function capByScore(prefix, g) {
-    const low = Object.entries((S.cur && S.cur.ans.sc) || {}).some(([k, x]) => (k === prefix || k.startsWith(prefix + ":")) && x.first < PASS);
+    const low = Object.entries(ctx().ans.sc || {}).some(([k, x]) => (k === prefix || k.startsWith(prefix + ":")) && x.first < PASS);
     return low && g === 2 ? 1 : g;
   }
   const sc10 = (ok, total) => (total ? Math.max(1, Math.round((10 * ok) / total)) : 1);
@@ -1220,13 +1233,14 @@
         <div class="row" style="margin-top:8px"><button class="play lg" data-act="sayword" data-t="${esc(w.term)}" aria-label="Nghe">${ic("play", 22, 1)}</button>${speedSeg()}</div></div>
       <div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">CÂU MẪU</div><div class="row" style="align-items:flex-start"><button class="mplay" data-act="saytxt" data-txt="${esc(plain(w.example))}" aria-label="Nghe">${ic("vol", 17)}</button><div style="font-weight:600">${md(w.example)}</div></div>
         <div class="small muted">Lưu ý: ${md(w.tip)}${w.stress ? ` · Nhấn: ${esc(w.stress)}` : ""}</div></div>
-      <div class="h3">Nói to từ này, bạn thấy sao?</div>` + gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Sau vài ngày", "hoc", 1], ["Trôi chảy", "Giãn lịch", "on", 2]], "wcard", `data-t="${esc(w.term)}"`);
+      ${recUI("hw:" + w.term, { target: `${w.term}. ${plain(w.example)}`, step: "the-tu", id: w.term, label: "Bấm rồi đọc từ, sau đó đọc câu mẫu", hint: "Máy so với từ và câu mẫu, tô đỏ chỗ chưa nghe rõ" })}
+      <div class="h3">Nói to từ này, bạn thấy sao?</div>${sugLine("hw:" + w.term, ["Vấp", "Tạm ổn", "Trôi chảy"])}` + gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Sau vài ngày", "hoc", 1], ["Trôi chảy", "Giãn lịch", "on", 2]], "wcard", `data-t="${esc(w.term)}"`);
   }
   function viewFixes() {
     return subHead("Từ của tôi", "them/tu", "Câu cần sửa", "Câu đã nói sai trong các buổi trước") + FIXES.map((f, fi) => `<div class="card col" style="gap:8px">
         <div class="xs muted" style="font-weight:700">${esc(f.code)} · ${esc(fmtDay(f.session))}</div><b>${esc(f.title)}</b>
         <div class="small"><span class="pill vap">Đã nói</span> ${md(f.said)}</div>
-        ${f.better.map((b, bi) => `<div class="row" style="align-items:flex-start"><button class="mplay" data-act="sayfix" data-f="${fi}" data-b="${bi}" aria-label="Nghe">${ic("vol", 17)}</button><div style="font-weight:600">${md(b)}</div></div>`).join("")}
+        ${f.better.map((b, bi) => `<div class="row" style="align-items:flex-start"><button class="mplay" data-act="sayfix" data-f="${fi}" data-b="${bi}" aria-label="Nghe">${ic("vol", 17)}</button><div style="font-weight:600">${md(b)}</div></div>${recUI(`hf:${fi}:${bi}`, { target: plain(b), step: "cau-sua", id: f.code, label: "Bấm rồi nói câu đúng", hint: "Máy so với câu đúng, tô đỏ chỗ chưa nghe rõ" })}`).join("")}
         ${f.alt.map((a) => `<div class="small muted">Hoặc: ${md(a)}</div>`).join("")}
         ${f.why.length ? `<ul class="small muted" style="margin:0;padding-left:18px">${f.why.map((x) => `<li>${md(x)}</li>`).join("")}</ul>` : ""}</div>`).join("") +
       (PHRASES.length ? `<div class="lab">Câu ngắn dùng lại được</div><div class="card list">${PHRASES.map((p, pi) => `<div class="li"><button class="mplay" data-act="sayphrase" data-k="${pi}" aria-label="Nghe">${ic("vol", 17)}</button><span class="grow"><b style="display:block">${md(p.en)}</b><span class="small muted">${esc(p.vi)}</span></span></div>`).join("")}</div>` : "");
@@ -1267,11 +1281,13 @@
       `<div><div class="lab">Bước ${i + 1}/${c.steps.length}</div><h1 class="h2" style="margin-top:4px">${md(shortTitle(st.title))}</h1></div>
       ${st.action ? `<div class="card tight row" style="align-items:flex-start"><span class="iconbox t2">${ic("screen", 19)}</span><div><div class="xs muted" style="font-weight:700">THAO TÁC TRÊN MÀN HÌNH</div><div class="small">${md(st.action)}</div></div></div>` : ""}
       <div class="row" style="flex-wrap:wrap;gap:8px">${speedSeg()}<button class="sbtn" data-act="saystepv" data-cid="${cid}" data-i="${i}">${ic("play", 14, 1)} Nghe cả bước</button><button class="sbtn" data-act="dry" data-cid="${cid}" data-i="${i}">${ic("repeat", 15)} Chạy thử</button></div>
-      <div class="card" style="padding:4px 16px">${st.en.map((t, k) => `<div class="sline" data-li="${k}"><button class="play" data-act="saylinev" data-cid="${cid}" data-i="${i}" data-k="${k}" aria-label="Nghe">${ic("play", 15, 1)}</button><div class="en">${md(t)}</div></div>`).join("")}
+      <div class="card" style="padding:4px 16px 12px">${st.en.map((t, k) => `<div class="sline" data-li="${k}"><button class="play" data-act="saylinev" data-cid="${cid}" data-i="${i}" data-k="${k}" aria-label="Nghe">${ic("play", 15, 1)}</button><div class="en">${md(t)}</div></div>${recUI(`hs:${cid}:${i}:${k}`, { target: plain(t), step: "buoc-demo", id: `${cid}.${i}.${k}`, label: `Bấm rồi nói câu ${st.en.length > 1 ? k + 1 : "này"}`, hint: "Máy so với câu mẫu, tô đỏ chỗ chưa nghe rõ" })}`).join("")}
         ${st.quickRead ? `<div class="small muted" style="padding:10px 0;border-top:1px solid var(--line)">Đọc nhanh: ${md(st.quickRead)}</div>` : ""}</div>
       ${st.vi && st.vi.length ? `<button class="link" data-act="vi">${S.settings.vi ? "Ẩn" : "Hiện"} nghĩa tiếng Việt</button>${S.settings.vi ? `<div class="card tight small muted">${st.vi.map((p) => md(p)).join("<br>")}</div>` : ""}` : ""}
-      <div class="row" style="gap:8px"><button class="btn soft" style="width:56px;flex-shrink:0" data-go="them/demo/${cid}/${i - 1}" ${i === 0 ? "disabled" : ""} aria-label="Bước trước">${ic("back", 20, 2.4)}</button>
-        <button class="btn ${done ? "soft" : "primary"}" data-act="donestep" data-cid="${cid}" data-i="${i}">${done ? "Đã luyện" : "Đã nói xong"}${last ? "" : " · Tiếp"} ${ic(done ? "check" : "arrow", 18, 2.4)}</button></div>`;
+      <div class="h3">Bước này bạn nói thế nào?${done ? ` <span class="small muted" style="font-weight:500">· đã luyện</span>` : ""}</div>${sugMany(`hs:${cid}:${i}:`, ["Vấp", "Tạm ổn", "Trôi chảy"])}` +
+      gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Sau vài ngày", "hoc", 1], ["Trôi chảy", last ? "Giãn lịch" : "Sang bước sau", "on", 2]], "stepgrade", `data-cid="${cid}" data-i="${i}"`) +
+      `<div class="row" style="gap:8px"><button class="btn soft" style="width:56px;flex-shrink:0" data-go="them/demo/${cid}/${i - 1}" ${i === 0 ? "disabled" : ""} aria-label="Bước trước">${ic("back", 20, 2.4)}</button>
+        ${last ? "" : `<button class="btn ghost" data-go="them/demo/${cid}/${i + 1}">Bước sau, chưa chấm ${ic("arrow", 18, 2.4)}</button>`}</div>`;
   }
 
   /* ---------- Dry-run: chạy thử cả chặng ---------- */
@@ -2417,7 +2433,7 @@
       }
       case "wgrade": { ansOf("w:" + t.dataset.t).g = +t.dataset.g; save(); render(); break; }
       case "wcard": {
-        const g = +t.dataset.g; gradeWord(t.dataset.t, g); save();
+        const g = capByScore("hw:" + t.dataset.t, +t.dataset.g); gradeWord(t.dataset.t, g); save();
         toast(g === 2 ? "Giãn lịch gặp lại" : g === 1 ? "Gặp lại sau vài ngày" : "Gặp lại ngày mai"); go("them/tu");
         break;
       }
@@ -2463,6 +2479,15 @@
       case "docseg": docSeg = t.dataset.k; render(); break;
       case "sayfix": speak(FIXES[+t.dataset.f].better[+t.dataset.b]); break;
       case "sayphrase": speak(PHRASES[+t.dataset.k].en); break;
+      case "stepgrade": {
+        const c = DEMOS.find((x) => x.id === t.dataset.cid), i = +t.dataset.i, g = capByScore(`hs:${c.id}:${i}`, +t.dataset.g);
+        S.steps[stepKey(c.id, i)] = S.steps[stepKey(c.id, i)] || today(); logEvent("s", c.id, i);
+        grade(`s:${c.id}:${i}`, g); S.last = { cid: c.id, i }; save();
+        if (g === 0) { toast("Gặp lại bước này ngày mai. Nói lại thêm lần nữa nhé"); render(); break; }
+        if (i < c.steps.length - 1) go(`them/demo/${c.id}/${i + 1}`);
+        else { const nx = DEMOS[DEMOS.indexOf(c) + 1]; toast(nx ? `Xong ${c.title}! Sang chặng tiếp theo` : "Xong toàn bộ kịch bản"); go(c.id === "c0" ? "them/demo" : `them/demo/${c.id}`); }
+        break;
+      }
       case "donestep": {
         const c = DEMOS.find((x) => x.id === t.dataset.cid), i = +t.dataset.i;
         S.steps[stepKey(c.id, i)] = today(); logEvent("s", c.id, i);
