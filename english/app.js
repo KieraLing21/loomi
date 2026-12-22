@@ -802,8 +802,8 @@
       <div class="streak"><span class="n">${st}</span><span class="t">ngày học<br>liền nhau</span></div></div>
       <div class="days">${days}</div>
       <div class="card ach" style="padding:4px 16px"><div class="lab" style="padding-top:10px">${first ? "Bắt đầu từ đây" : "Những buổi trước bạn đã"}</div>${ach.map((x) => `<div class="it">${ic("check", 18, 2.6)}<span>${esc(x)}</span></div>`).join("")}</div>`;
-    if (!S.seenNew && !S.log.length) { S.seenNew = WHATS_NEW[0].id; save(); }
-    if (S.seenNew !== WHATS_NEW[0].id) h += `<button class="banner" data-go="tiendo/moi">${ic("bell", 18)}<span class="grow small">Loomi có bản mới: ${WHATS_NEW[0].items.length} thay đổi</span><b class="small">Xem</b></button>`;
+    if (!S.seenNew && !S.log.length) { S.seenNew = newKey(); save(); }
+    if (S.seenNew !== newKey()) h += `<button class="banner" data-go="tiendo/moi">${ic("bell", 18)}<span class="grow small">Loomi có bản mới (${verText(newKey()).replace("Phiên bản ", "")}): ${WHATS_NEW[0].items.length} thay đổi</span><b class="small">Xem</b></button>`;
     if (newDone) h += `<button class="banner" data-act="seedone">${ic("bell", 18)}<span class="grow small">${newDone} mục bạn nạp đã thành bài</span><b class="small">Học ngay</b></button>`;
     const unsent = hasGH() ? [] : [...new Set(S.log.map((e) => e[0]))].filter((d) => d < today() && !S.sumSent[d] && !claudeWrote(d) && S.log.some((e) => e[0] === d && e[2] === "l"));
     if (unsent.length) h += `<button class="banner" data-go="tiendo/ngay/${unsent[unsent.length - 1]}">${ic("chat", 18)}<span class="grow small">${unsent.length > 1 ? `${unsent.length} ngày chưa gửi tóm tắt` : `Ngày ${fmtDay(unsent[0]).slice(0, 5)} chưa gửi tóm tắt`} cho Claude</span><b class="small">Gửi</b></button>`;
@@ -1749,35 +1749,40 @@
       <input type="file" id="importfile" accept=".json,application/json" hidden>
       <div class="xs muted">${hasGH() ? "Đã kết nối GitHub: sao lưu tự vào repo riêng. Xuất file vẫn dùng được khi cần." : "Xuất file rồi gửi sang máy tính cho Claude cất vào bản sao lưu riêng."} File sao lưu không chứa API key hay token.</div>`;
   }
-  /* Có gì mới: mỗi lần deploy có đổi app thì THÊM một mục lên đầu (id không trùng, mới nhất đứng đầu).
+  /* Có gì mới: mỗi lần đổi app thì THÊM một mục lên đầu, KHÔNG ghi v (app hiện số của bản đang chạy),
+     và điền v cho mục đứng đầu cũ = số nó đã được deploy (xem ?v= của english/index.html trên mạng).
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
-    { id: "2026-12-22-3", ngay: "22/12/2026", items: [
+    { items: [
+      ["Có gì mới ghi theo số phiên bản", "tiendo/moi"],
+    ] },
+    { v: "2026122204", items: [
+      ["Màn Có gì mới: bấm một dòng để mở đúng chỗ", "tiendo/moi"],
+    ] },
+    { v: "2026122203", items: [
       ["Nạp bằng ảnh: chọn ảnh ngay trong app", "nap/new/anh"],
       ["Lọc mục nạp theo trạng thái, xóa mục chưa xử lý", "nap"],
       ["Bấm vào một mục nạp để xem lại từng bước", "{lastnap}"],
       ["Mục nạp đã thành bài: xem đã học tới đâu", "nap"],
       ["Tóm tắt giữ bài viết, câu đã sửa, thẻ ôn; tự gửi", "tiendo/ngay/{today}"],
     ] },
-    { id: "2026-12-22-2", ngay: "22/12/2026", items: [
+    { v: "2026122202", items: [
       ["Mục nạp đã duyệt tự thành thẻ học", "them/danap"],
       ["Số phiên bản theo ngày, cuối Cài đặt", "tiendo/caidat"],
     ] },
   ];
+  const newKey = () => WHATS_NEW[0].v || appVer() || "moi";
   const newRoute = (g) => g.replace("{today}", today()).replace("{lastnap}", S.nap.length ? "nap/xem/" + S.nap[S.nap.length - 1].id : "nap");
   function viewWhatsNew() {
-    if (S.seenNew !== WHATS_NEW[0].id) { S.seenNew = WHATS_NEW[0].id; save(); }
+    if (S.seenNew !== newKey()) { S.seenNew = newKey(); save(); }
     return subHead("Cài đặt", "tiendo/caidat", "Có gì mới", "Bấm một dòng để mở đúng chỗ đó.") +
-      WHATS_NEW.slice(0, 3).map((w, i) => `<div class="lab">${i ? "Trước đó" : "Bản mới nhất"} · ${w.ngay}</div><div class="card list">${w.items.map(([t, g]) =>
+      WHATS_NEW.slice(0, 5).map((w, i) => `<div class="lab">${verText(w.v || appVer())}${i ? "" : " · đang dùng"}</div><div class="card list">${w.items.map(([t, g]) =>
         `<button class="li" data-go="${esc(newRoute(g))}"><span class="grow" style="font-weight:600">${esc(t)}</span>${ic("chev", 18)}</button>`).join("")}</div>`).join("");
   }
   // Số phiên bản dạng YYYYMMDDNN (deploy.py tự đặt) → "Phiên bản 22/12/2026 · bản 1"
-  function verLabel() {
-    const m = ((document.querySelector('script[src*="app.js"]') || {}).src || "").match(/[?&]v=(\d+)/);
-    if (!m) return "";
-    const v = m[1];
-    return v.length === 10 ? `Phiên bản ${v.slice(6, 8)}/${v.slice(4, 6)}/${v.slice(0, 4)} · bản ${+v.slice(8)}` : `Phiên bản ${v}`;
-  }
+  const appVer = () => ((((document.querySelector('script[src*="app.js"]') || {}).src || "").match(/[?&]v=(\d+)/)) || [])[1] || "";
+  const verText = (v) => !v ? "" : v.length === 10 ? `Phiên bản ${v.slice(6, 8)}/${v.slice(4, 6)}/${v.slice(0, 4)} · bản ${+v.slice(8)}` : `Phiên bản ${v}`;
+  function verLabel() { return verText(appVer()); }
   let aiTest = "";
   function viewClaude() {
     const cfg = aiCfg();
