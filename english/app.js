@@ -545,7 +545,7 @@
     const r = REC[key] || {}, on = recCur === key && r.on, p = opt.target ? r.pm : null;
     const btns = [];
     if (!on && r.url) btns.push(`<button class="sbtn" data-act="recplay" data-k="${esc(key)}">${ic("play", 14, 1)}Giọng mình${recWhen(r)}</button>`);
-    if (!on && opt.target) btns.push(`<button class="sbtn" data-act="saytxt" data-txt="${esc(opt.target)}" data-r="1">${ic("vol", 14)}Mẫu</button>`);
+    // Không thêm nút nghe mẫu ở đây: màn nào cũng đã có nút nghe ngay phía trên (góp ý 2026-12-22)
     let h = `<div class="recbox"><button class="recbtn ${on ? "on" : ""}" data-act="rec" data-k="${esc(key)}" aria-label="${on ? "Dừng ghi âm" : "Ghi âm"}">${on ? '<i class="stopsq"></i>' : ic("mic", 26, 2.2)}</button>
       <div class="grow"><b class="small" style="display:block">${on ? "Đang nghe… bấm để dừng" : r.url ? (opt.again || "Bấm để nói lại") : opt.label || "Bấm để nói"}</b>
       ${on ? `<div class="small" id="reclive">${esc(r.text || "")}</div>` : btns.length ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap">${btns.join("")}</div>` : `<span class="xs muted">${opt.hint || "Loomi giữ lần ghi âm cuối trên máy để bạn nghe lại"}</span>`}</div></div>`;
