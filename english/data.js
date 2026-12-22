@@ -2999,62 +2999,62 @@ window.DATA = {
    {
     "what": "2 Câu khách hỏi",
     "target": "60",
-    "have": "~52 (phụ lục ~32 + đợt 3: 20)",
-    "need": "~40 ngoài kịch bản (đợt 4)"
+    "have": "~92 (phụ lục ~32 + đợt 3: 20 + đợt 4: 40 ngoài kịch bản)",
+    "need": "0"
    },
    {
     "what": "3 Thẻ câu hỏi 3 mức (xã giao)",
     "target": "120",
-    "have": "~47",
-    "need": "~75"
+    "have": "~81 (+34 Đề 2, 4 chọn lọc, đợt 4)",
+    "need": "~40 (chọn từ Đề 3, 5, mục G)"
    },
    {
     "what": "4 Bài giải thích tính năng",
     "target": "20",
-    "have": "0",
-    "need": "20"
+    "have": "20 (đợt 5)",
+    "need": "0"
    },
    {
     "what": "4 Cặp Bad vs Clear",
     "target": "30",
-    "have": "0",
-    "need": "30"
+    "have": "30 (đợt 5)",
+    "need": "0"
    },
    {
     "what": "5 Tình huống họp",
     "target": "12",
-    "have": "0",
-    "need": "12"
+    "have": "12 (đợt 6)",
+    "need": "0"
    },
    {
     "what": "Mẫu cụm câu nhóm 1–8",
     "target": "8 nhóm",
-    "have": "nhóm 1–4 (đợt 1)",
-    "need": "4 nhóm"
+    "have": "8 nhóm (đợt 1, 4, 5)",
+    "need": "0"
    },
    {
     "what": "6 Mẫu tin nhắn",
     "target": "30",
-    "have": "10 (đợt 1)",
-    "need": "20"
+    "have": "30 (đợt 1, 5)",
+    "need": "0"
    },
    {
     "what": "Hội thoại nghe",
     "target": "40",
-    "have": "15 (đợt 2)",
-    "need": "25"
+    "have": "40 (đợt 2, 4, 6)",
+    "need": "0"
    },
    {
     "what": "Bài đọc ngắn A2",
     "target": "15",
-    "have": "1",
-    "need": "14"
+    "have": "15 (1 có sẵn + 14 đợt 5)",
+    "need": "0"
    },
    {
     "what": "7 Danh sách từ cốt lõi",
     "target": "800 (≈300 công việc · 300 đời thường · 200 từ chức năng)",
-    "have": "253 (bản đầu, đợt 1; 228 đã gặp trong kho)",
-    "need": "~550"
+    "have": "819 (đợt 1: 253 · đợt 4: 204 · đợt 5: 166 · đợt 6: 196)",
+    "need": "0"
    }
   ],
   "groups": [

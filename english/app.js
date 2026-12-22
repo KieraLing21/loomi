@@ -1286,7 +1286,8 @@
       <div class="card" style="padding:12px 16px 16px"><div class="row" style="justify-content:space-between"><span style="font-size:16px;font-weight:800">Mục bạn đã nạp</span>${list.length > 5 ? `<button class="link" data-act="napall">${napAll ? "Thu gọn" : "Xem tất cả"}</button>` : ""}</div>
         <div>${shown.map((n) => { const ty = napType(n.type), [k, l] = napSt(n), ev = S.napEval[n.id];
           const busy = evalJob && evalJob.state === "busy" && evalJob.id === n.id, err = evalJob && evalJob.state === "err" && evalJob.id === n.id;
-          const canEval = hasAI() && !n.sent && !(ev && ev.result) && !busy && !NAPDONE.has(n.id);
+          // Mục đã bấm Gửi (chờ Claude Code) mà chưa thành bài vẫn cho đánh giá ngay trong app
+          const canEval = hasAI() && !(ev && ev.result) && !busy && !NAPDONE.has(n.id);
           return `<div class="nitem"><div class="row" style="justify-content:space-between;gap:8px"><span class="xs muted" style="font-weight:500">${esc(ty.short)} · ${fmtTime(n.t)}</span><span class="row" style="gap:6px">${pill(k, l)}${!n.sent && !(ev && ev.result) && !busy ? `<button class="link" data-act="napdel" data-id="${n.id}" aria-label="Xóa mục này">${ic("x", 15, 2.4)}</button>` : ""}</span></div>
             <div class="small" style="font-weight:500">${esc(n.topic || (n.text || "").slice(0, 90))}</div>
             ${err ? `<div class="xs" style="color:var(--vap)">${esc(evalJob.msg)} · mục vẫn được giữ</div>` : ""}
