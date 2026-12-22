@@ -640,7 +640,7 @@
 
   function napText(items) {
     const out = [`# Loomi English · Nạp · ${fmtDay(today())} · ${items.length} mục`,
-      "> Claude: lưu nguyên văn vào rieng-tu/hoc-english/nap/inbox/, rồi làm bản nháp chờ duyệt."];
+      "> Claude: xử lý theo quy trình Nạp."];
     items.forEach((n, k) => {
       const ty = napType(n.type);
       out.push("", `## ${k + 1}. ${ty.i} ${ty.t}${n.topic ? ` — ${n.topic}` : ""}`, `- Lúc: ${fmtTime(n.t)}`);

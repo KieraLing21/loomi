@@ -1,5 +1,5 @@
 // Ưu tiên bản mới trên mạng; mất mạng thì dùng bản đã lưu.
-const CACHE = "loomi-english-v4";
+const CACHE = "loomi-english-v5";
 const FILES = ["./", "index.html", "app.css", "app.js", "data.js", "manifest.webmanifest", "icon-180.png", "icon-192.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener("activate", (e) => { e.waitUntil(self.clients.claim()); });
