@@ -323,9 +323,12 @@
       if (!L.steps.length) L.steps = [{ cid: "c1", i: 0, review: true }];
       L.words = tryWordsFor(2).map((w) => w.term);
       add("intro");
+      const kc = L.steps[0].cid, kit = kitOf(kc);
+      if (kit) { L.kit = kc; L.prep = { ph: kitPick(kc, "ph", 3), kw: kitPick(kc, "kw", 5) }; add("prep", { u: 0 }); }
       L.steps.forEach((s, u) => { add("learn", { u }); add("dnac", { u }); if (u === 1) L.words.forEach((w) => add("word", { w, u })); });
       if (L.steps.length < 2) L.words.forEach((w) => add("word", { w, u: 0 }));
       add("run", { u: L.steps.length });
+      if (kit && kit.qa.length) { L.kq = kitPick(kc, "qa", 1)[0]; add("dqa", { u: L.steps.length }); }
       L.units = L.steps.length + 1;
     } else if (type === "nghe") {
       const seen = QA.filter((q) => S.srs["q:" + q.id]);
@@ -346,6 +349,10 @@
       L.words = tryWordsFor(3).map((w) => w.term);
       add("intro"); add("write", { u: 0 }); add("vfix", { u: 1 }); add("read", { u: 2 });
       L.units = 3;
+    }
+    if (type !== "q1") { // Phần E3: từ máy chưa nghe rõ ở lần trước → đọc lại đầu lượt (thôi khi đã Trôi chảy 3 ngày)
+      const pr = dueKeys("m:").filter((k) => (S.srs[k].b || 0) < 3).slice(0, 3);
+      if (pr.length) { L.pron = pr.map((k) => k.slice(2)); L.screens.splice(1, 0, ...L.pron.map((w) => ({ k: "pron", w, u: 0 }))); }
     }
     if (type !== "q1") {
       const nc = napCardsFor(2);
@@ -543,6 +550,7 @@
     miss.forEach((w) => {
       const hit = WORDS.find((x) => x.term.toLowerCase() === String(w).toLowerCase());
       if (hit && !L.pmVap.includes(hit.term)) { L.pmVap.push(hit.term); gradeWord(hit.term, 0); }
+      else if (!hit && pronOk(w)) { const k = "m:" + String(w).toLowerCase(); if (!L.pmVap.includes(k) && L.pmVap.filter((x) => x.startsWith("m:")).length < 8) { L.pmVap.push(k); grade(k, 0); } }
     });
   }
   function pmCheck(key, opt) {
@@ -599,7 +607,8 @@
      Lưu: S.cur.ans.sc[khóa] = { first, best, last, n, i (màn), kind, id }; log "g" [chỗ, mã, điểm, nhanh, rõ, đúng, lượt #]. */
   const PASS = 8;
   const f10 = (x) => String(x).replace(".", ",");
-  const KLAB = { "buoc-demo": "Bước demo", "cau-sua": "Câu cần sửa", "tu-tra-loi": "Tự trả lời", "noi-lai-cau-sua": "Nói lại câu đúng", "mau-ngan": "Mẫu Ngắn", "mau-dai": "Mẫu Mở rộng", "noi-lai": "Nói theo nấc", "the-tu": "Thẻ từ", "muc-nap": "Mục Nạp" };
+  const KLAB = { "buoc-demo": "Bước demo", "cau-sua": "Câu cần sửa", "tu-khoa": "Từ khóa", "cau-dan-dat": "Câu dẫn dắt", "cuu-canh": "Câu cứu cánh", "khach-hoi": "Khách hỏi",
+    "phat-am": "Đọc lại từ", "noi-theo-nac-demo": "Bước demo", "chay-thu": "Chạy thử", "noi-duoi": "Nói đuổi", "doc-to": "Đọc to", "chuan-bi": "Chuẩn bị", "tu-tra-loi": "Tự trả lời", "noi-lai-cau-sua": "Nói lại câu đúng", "mau-ngan": "Mẫu Ngắn", "mau-dai": "Mẫu Mở rộng", "noi-lai": "Nói theo nấc", "the-tu": "Thẻ từ", "muc-nap": "Mục Nạp" };
   const scOf = (key) => (ctx().ans.sc || {})[key];
   function scoreNote(key, kind, id, score, parts) {
     const L = ctx(), all = ansOf("sc");
@@ -752,6 +761,9 @@
         rows = [["puzzle", `Thẻ từ: ${L.words.map((w) => `<b>${esc(w)}</b>`).join(", ")}`], ["mic", `${L.qs.length} câu phản xạ nhanh, chỉ bản ngắn`], ["clock", "Khoảng 10 phút"]];
         btn = "Bắt đầu";
       }
+      if (L.kit) rows.splice(1, 0, ["bulb", "Chuẩn bị 1 phút: câu dẫn dắt và từ khóa của chặng"]);
+      if (L.kq != null) rows.splice(rows.length - 1, 0, ["chat", "Cuối lượt: 1 câu khách hay hỏi, tự trả lời trước"]);
+      if (L.pron && L.pron.length) rows.splice(1, 0, ["mic", `Đọc lại ${L.pron.length} từ lần trước máy chưa nghe rõ: ${L.pron.map((w) => `<b>${esc(w)}</b>`).join(", ")}`]);
       if (L.napc && L.napc.length) rows.splice(1, 0, ["inbox", `Có ${L.napc.length} mục bạn đã nạp và duyệt, học ngay đầu lượt`]);
       const rr = rows.map(([i, t], k) => `<div class="row"><span class="iconbox t${k % 3}">${ic(i, 19)}</span><span>${t}</span></div>`).join("");
       return lframe(`Lượt #${L.num}`, `<div class="col" style="gap:6px;margin-top:10px"><div class="kind">Lượt ${esc(T.name)}</div><div class="h1">${title}</div><div class="sub">${hello}</div></div>
@@ -918,7 +930,8 @@
       const lv = a.lv || 0;
       const kws = st.en.flatMap(bolds).slice(0, 6);
       return lframe(`Bước ${sc.u + 1}/${L.steps.length}`, nacBlock(lv, st.en.map(plain).join(" "), kws.length ? kws : plain(st.en[0]).split(" ").slice(0, 4), "Nói theo nấc · như đang demo cho khách") +
-        `<div class="h3">${isDark() ? "Bạn nói thế nào?" : "Bạn thấy mình nói thế nào?"}</div>` +
+        recUI(`ds:${s.cid}:${s.i}`, { target: st.en.map(plain).join(" "), step: "noi-theo-nac-demo", id: `bước ${stepNo(st.title) || s.i + 1}`, label: "Bấm rồi nói cả bước", hint: "Máy so với câu mẫu của bước, tô đỏ chỗ chưa nghe rõ" }) +
+        `<div class="h3">${isDark() ? "Bạn nói thế nào?" : "Bạn thấy mình nói thế nào?"}</div>${sugLine(`ds:${s.cid}:${s.i}`, ["Vấp", "Tạm ổn", "Trôi chảy"])}` +
         gradesHtml([["Vấp", "Nói lại nấc này", "vap", 0], ["Tạm ổn", lv < 2 ? "Sang nấc sau" : "Gặp lại vài ngày", "hoc", 1], ["Trôi chảy", lv < 2 ? "Sang nấc sau" : "Giãn lịch", "on", 2]], "dnacgrade", `data-u="${sc.u}"`), "");
     },
     run(L, sc) {
@@ -932,8 +945,9 @@
           <div class="small muted">${a.full ? st.en.map((t) => md(t)).join(" ") : esc(st.en.flatMap(bolds).slice(0, 4).join(" · "))}</div></div></div>`; }).join("");
       const goal = Math.max(1, L.steps.length) * 45;
       return lframe("Chạy thử", `<div class="col" style="gap:6px;margin-top:6px"><div class="lab">Chạy thử liền mạch</div><div class="h3" style="font-size:22px;line-height:1.25">Nói liền ${L.steps.length} bước như đang demo thật, chỉ nhìn gợi ý</div></div>
-        <div><div class="timer" id="runt">${fm(secs)}</div><div class="small muted center">mục tiêu dưới ${fm(goal)}</div></div>${cues}
-        ${a.stop != null ? `<div class="h3">Chạy thử thế nào?</div>` + gradesHtml([["Vấp", "Chạy lại lượt sau", "vap", 0], ["Tạm ổn", "Còn ngập ngừng", "hoc", 1], ["Trôi chảy", "Liền mạch", "on", 2]], "rungrade") : ""}`,
+        <div><div class="timer" id="runt">${fm(secs)}</div><div class="small muted center">mục tiêu dưới ${fm(goal)}</div></div>
+        ${recUI(`drun:${L.num}`, { target: L.steps.map((s) => findStep(s.cid, s.i).en.map(plain).join(" ")).join(" "), step: "chay-thu", id: `lượt #${L.num}`, label: "Bấm rồi chạy thử, nói xong bấm dừng", hint: "Loomi ghi cả lần chạy để bạn nghe lại, máy chỉ ra chỗ sót" })}${cues}
+        ${a.stop != null ? `<div class="h3">Chạy thử thế nào?</div>${sugLine(`drun:${L.num}`, ["Vấp", "Tạm ổn", "Trôi chảy"])}` + gradesHtml([["Vấp", "Chạy lại lượt sau", "vap", 0], ["Tạm ổn", "Còn ngập ngừng", "hoc", 1], ["Trôi chảy", "Liền mạch", "on", 2]], "rungrade") : ""}`,
         a.stop != null ? "" : `<button class="btn primary big" data-act="runstop">Xong, tự chấm ${ic("check", 19, 2.4)}</button><button class="btn ghost" data-act="runfull">${a.full ? "Ẩn câu đầy đủ" : "Quên câu? Xem câu đầy đủ"}</button>`);
     },
     nlisten(L, sc) {
@@ -969,7 +983,8 @@
       return lframe(`Chép ${sc.d + 1}/${L.dict.length}`, `<div class="row" style="justify-content:space-between;margin-top:6px"><div class="lab">Kết quả</div><span style="font-size:28px;font-weight:800">${r.ok}/${r.total} <span class="small muted" style="font-weight:600">từ đúng</span></span></div>
         <div class="card"><div style="font-size:19px;line-height:1.75">${line}</div><div style="height:1px;background:var(--line);margin:12px 0"></div><div class="small muted">Bạn gõ: ${esc(a.text || "(bỏ trống)")}</div></div>
         ${missed.length ? `<div class="card tight"><div class="small muted" style="font-weight:700;margin-bottom:6px">Hay lỡ ở đây</div><div class="wrap">${missed.slice(0, 6).map((w) => pill("vap", w)).join("")}</div>
-          ${missed.some((w) => /ed$/i.test(w)) ? `<div class="small" style="margin-top:8px">Âm cuối <b>-ed</b> nghe nhẹ, dễ mất.</div>` : ""}</div>` : `<div class="card tight small">Chép đúng hết, giỏi lắm.</div>`}`,
+          ${missed.some((w) => /ed$/i.test(w)) ? `<div class="small" style="margin-top:8px">Âm cuối <b>-ed</b> nghe nhẹ, dễ mất.</div>` : ""}</div>` : `<div class="card tight small">Chép đúng hết, giỏi lắm.</div>`}
+        <div class="lab">Nói lại câu vừa nghe</div>${recUI(`nd:${L.num}:${sc.d}`, { target, step: "noi-duoi", id: `câu chép ${sc.d + 1}`, label: "Bấm rồi nói lại câu này", hint: "Nghe mẫu rồi nói đuổi theo, máy chỉ ra chỗ chưa rõ" })}`,
         `<button class="btn primary big" data-act="lnext">${sc.d + 1 < L.dict.length ? "Câu tiếp" : "Xem tổng kết"} ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="saydict" data-d="${sc.d}">Nghe lại câu này</button>`);
     },
     write(L) {
@@ -1010,8 +1025,33 @@
         <div class="row" style="justify-content:center;gap:12px"><button class="mplay" style="width:48px;height:48px;border-radius:50%" data-act="rprev" aria-label="Câu trước">${ic("back", 20, 2.4)}</button>
           <button class="play lg" data-act="rplay" aria-label="Nghe câu này">${ic("play", 24, 1)}</button>
           <button class="mplay" style="width:48px;height:48px;border-radius:50%;transform:scaleX(-1)" data-act="rnext" aria-label="Câu sau">${ic("back", 20, 2.4)}</button></div>
-        <div class="small muted center">Câu ${Math.min(cur + 1, sents.length)}/${sents.length}</div>`,
+        <div class="small muted center">Câu ${Math.min(cur + 1, sents.length)}/${sents.length}</div>
+        ${sents[cur] ? recUI(`vr:${L.num}:${cur}`, { target: sents[cur], step: "doc-to", id: `câu ${cur + 1}`, label: "Bấm rồi đọc to câu này", hint: "Máy so với câu đã sửa, tô đỏ chỗ chưa nghe rõ" }) : ""}`,
         `<button class="btn primary big" data-act="lnext">Xong đọc ${ic("check", 19, 2.4)}</button>`);
+    },
+    pron(L, sc) {
+      const rk = "m:" + sc.w;
+      return lframe("Đọc lại từ lần trước", `<div class="col center" style="align-items:center;gap:8px;margin-top:10px"><div class="lab">Lần trước máy chưa nghe rõ từ này</div>
+          <div class="bigword" style="font-size:38px">${esc(sc.w)}</div>
+          <div class="row"><button class="play lg" data-act="sayword" data-t="${esc(sc.w)}" aria-label="Nghe">${ic("play", 22, 1)}</button><button class="sbtn" data-act="saytxt" data-txt="${esc(sc.w)}" data-r="0.7">Nghe chậm</button></div></div>
+        ${recUI(rk, { target: sc.w, step: "phat-am", id: sc.w, label: "Bấm rồi đọc từ này" })}
+        <div class="h3">Lần này đọc thế nào?</div>${sugLine(rk, ["Vấp", "Tạm ổn", "Trôi chảy"])}` +
+        gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Sau vài ngày", "hoc", 1], ["Trôi chảy", "Giãn lịch", "on", 2]], "prongrade", `data-w="${esc(sc.w)}"`), "");
+    },
+    prep(L) {
+      const k = kitOf(L.kit), ph = L.prep.ph.map((i) => KIT.phrases[i]).filter(Boolean), kw = L.prep.kw.map((i) => k.words[i]).filter(Boolean);
+      const tgt = [...ph.map((x) => x.en), ...kw.map((w) => w.en)].join(". ");
+      return lframe("Chuẩn bị 1 phút", `<div class="col" style="gap:4px;margin-top:6px"><div class="lab">Chuẩn bị 1 phút</div><div class="h3" style="font-size:22px;line-height:1.25">Câu dẫn dắt và từ khóa của chặng sắp nói</div><div class="small muted">Nghe từng dòng, rồi bấm micro đọc liền cả danh sách.</div></div>
+        <div class="card list">${ph.map((x) => kitRow(L.kit, "ph", x, KIT.phrases.indexOf(x))).join("")}</div>
+        <div class="card list">${kw.map((w) => kitRow(L.kit, "kw", w, k.words.indexOf(w))).join("")}</div>
+        ${recUI(`prep:${L.kit}`, { target: tgt, step: "chuan-bi", id: DEMOS.find((x) => x.id === L.kit).title, label: "Bấm rồi đọc liền cả danh sách" })}`,
+        `<button class="btn primary big" data-act="lnext">Bắt đầu bước 1 ${ic("arrow", 19, 2.4)}</button>`);
+    },
+    dqa(L) {
+      const rk = `dq:${L.kit}:${L.kq}`, it = kitItems(L.kit, "qa")[L.kq], show = ansOf("kshow:" + rk).on;
+      return lframe("Khách hỏi", `<div class="col" style="gap:4px;margin-top:6px"><div class="lab">Cuối lượt · 1 câu khách hay hỏi</div><div class="small muted">Tự trả lời trước bằng vốn của bạn, rồi mới xem mẫu.</div></div>${qaBody(L.kit, L.kq, rk)}` +
+        (show ? `<div class="h3">Bạn trả lời thế nào?</div>${sugLine(rk, ["Vấp", "Tạm ổn", "Trôi chảy"])}` + gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Sau vài ngày", "hoc", 1], ["Trôi chảy", "Giãn lịch", "on", 2]], "dqagrade", `data-k="${esc(kitKey(L.kit, "qa", it))}" data-rk="${esc(rk)}"`) : ""),
+        show ? "" : `<button class="btn ghost" data-act="lnext">Bỏ qua câu này</button>`);
     },
     sum(L) {
       const dark = isDark();
@@ -1056,6 +1096,7 @@
       return lframe("Hoàn thành", `<div class="center"><div class="done-ic">${ic("check", 40, 3)}</div><div class="h1" style="font-size:28px;margin-top:6px">${head}</div><div class="sub">${esc(sub)}</div></div>
         <div class="g3">${stats.map(([n, l], k) => `<div class="stat t${k}"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("")}</div>
         ${scoreCard}
+        ${dukKet([""], "Đúc kết lượt này", L)}
         ${review.length ? `<div class="card"><div class="small muted" style="font-weight:700;margin-bottom:8px">Lượt sau sẽ ôn lại</div><div class="wrap">${review.slice(0, 6).map(([k, t]) => pill(k, t)).join("")}</div></div>` : ""}${extra}`,
         `<button class="btn primary big" data-act="lmore">Học thêm 1 lượt ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="lend" data-to="today">Về Hôm nay</button>`);
     },
@@ -1222,7 +1263,7 @@
     return subHead("Học thêm", "them", "Từ của tôi", "Từ vấp lên đầu. Chạm vào từ để luyện.") +
       `<div class="seg">${[["all", `Tất cả ${WORDS.length}`], ["vap", `Vấp ${cnt.vap}`], ["hoc", `Học ${cnt.hoc}`], ["on", `Ổn ${cnt.on}`]].map(([k, t]) => `<button class="${wordFilter === k ? "on" : ""}" data-act="wfilter" data-k="${k}">${t}</button>`).join("")}</div>
       <div class="card list">${ws.map((w) => { const s = wordSt(w); return `<div class="li"><button class="grow" style="border:0;background:transparent;text-align:left;padding:0" data-go="them/tu/${encodeURIComponent(w.term)}"><div style="font-size:17px;font-weight:800">${esc(w.term)}</div><div class="small muted">${esc(w.easy)}${w.ipa ? ` · ${esc(w.ipa)}` : ""}</div></button>${pill(s, s === "vap" ? `Vấp · sai ${errCount(w)}` : ST_LABEL[s])}<button class="mplay" data-act="sayword" data-t="${esc(w.term)}" aria-label="Nghe">${ic("vol", 17)}</button></div>`; }).join("") || `<div class="li small muted">Chưa có từ nào ở mục này.</div>`}</div>
-      ${FIXES.length ? `<button class="card tight row" style="width:100%;text-align:left" data-go="them/cau"><span class="iconbox t1">${ic("repeat", 19)}</span><span class="grow"><b>Câu cần sửa</b><span class="small muted" style="display:block">${FIXES.length} câu đã nói sai · ${PHRASES.length} câu ngắn dùng lại được</span></span>${ic("chev", 18)}</button>` : ""}`;
+      ${FIXES.length ? `<button class="card tight row" style="width:100%;text-align:left" data-go="them/cau"><span class="iconbox t1">${ic("repeat", 19)}</span><span class="grow"><b>Câu cần sửa</b><span class="small muted" style="display:block">${FIXES.length} câu đã nói sai · ${PHRASES.length} câu ngắn dùng lại được</span></span>${ic("chev", 18)}</button>` : ""}` + dukKet(["hw:", "hf:"], "Đúc kết hôm nay · Từ của tôi");
   }
   function viewWord(term) {
     const w = WORDS.find((x) => x.term === term);
@@ -1246,6 +1287,105 @@
       (PHRASES.length ? `<div class="lab">Câu ngắn dùng lại được</div><div class="card list">${PHRASES.map((p, pi) => `<div class="li"><button class="mplay" data-act="sayphrase" data-k="${pi}" aria-label="Nghe">${ic("vol", 17)}</button><span class="grow"><b style="display:block">${md(p.en)}</b><span class="small muted">${esc(p.vi)}</span></span></div>`).join("")}</div>` : "");
   }
 
+  /* ---------- Nói gì ở chặng này (đề xuất ghi-am-o-hoc-them, Phần D) ----------
+     Chức năng chung: chặng nào có mục "## … Chặng X (…)" trong một file phụ lục là tự có thẻ (build.py → D.demoKit).
+     Lịch ôn (chỉ thêm khóa): từ khóa k:<chặng>:<từ> (từ đã có trong sổ lỗi thì dùng w:<từ>) · câu khách hỏi kq:<chặng>:<câu> · câu dẫn dắt kp:<câu> · cứu cánh kr:<câu>.
+     Ghi âm: hk:<chặng>:<loại>:<số> (+ ":tl" tự trả lời, ":dai" bản Mở rộng). */
+  const KIT = D.demoKit || { phrases: [], rescue: [], chang: {} };
+  const KIND_KIT = { ph: "Câu dẫn dắt", kw: "Từ khóa", qa: "Khách hay hỏi", rs: "Câu cứu cánh" };
+  const kitOf = (cid) => { const c = DEMOS.find((x) => x.id === cid); return c && c.order ? KIT.chang[String(c.order)] || null : null; };
+  function kitItems(cid, kind) { const k = kitOf(cid) || { words: [], qa: [] }; return kind === "ph" ? KIT.phrases : kind === "rs" ? KIT.rescue : kind === "kw" ? k.words : k.qa; }
+  function kitKey(cid, kind, it) {
+    if (kind === "kw") { const w = WORDS.find((x) => x.term.toLowerCase() === it.en.toLowerCase()); return w ? "w:" + w.term : `k:${cid}:${it.en}`; }
+    return kind === "qa" ? `kq:${cid}:${it.q}` : kind === "ph" ? `kp:${it.en}` : `kr:${it.en}`;
+  }
+  const ST_ORDER = { vap: 0, cho: 1, hoc: 2, on: 3 };
+  const kitTodo = (cid, kind) => { const xs = kitItems(cid, kind); const i = xs.findIndex((it) => stOf(kitKey(cid, kind, it)) !== "on"); return Math.max(0, i); };
+  const kitPick = (cid, kind, n) => kitItems(cid, kind).map((it, i) => [i, ST_ORDER[stOf(kitKey(cid, kind, it))]]).sort((a, b) => a[1] - b[1] || a[0] - b[0]).slice(0, n).map(([i]) => i);
+  const kitPill = (cid, kind, it) => { const st = stOf(kitKey(cid, kind, it)); return st === "cho" ? "" : pill(st, ST_LABEL[st]); };
+  function kitRow(cid, kind, it, n) {
+    if (kind === "kw") return `<div class="li"><button class="mplay" data-act="sayword" data-t="${esc(it.en)}" aria-label="Nghe">${ic("vol", 17)}</button><button class="grow nlink" style="padding:0" data-go="them/demo/${cid}/kit/kw/${n}"><span><b style="display:block;font-size:16px">${esc(it.en)}</b><span class="xs muted">${esc(it.qr)}${it.ipa ? " · " + esc(it.ipa) : ""} · ${esc(it.vi)}</span></span></button>${kitPill(cid, kind, it)}</div>`;
+    if (kind === "qa") return `<div class="li"><button class="mplay" data-act="saytxt" data-txt="${esc(it.q)}" aria-label="Nghe câu hỏi">${ic("vol", 17)}</button><button class="grow nlink" style="padding:0" data-go="them/demo/${cid}/kit/qa/${n}"><span><b style="display:block;font-weight:600">${esc(it.q)}</b>${it.qvi ? `<span class="xs muted">${esc(it.qvi)}</span>` : ""}${it.warn ? `<span class="xs" style="display:block;color:var(--vap)">⚠️ ${esc(it.warn)}</span>` : ""}</span></button>${kitPill(cid, kind, it)}</div>`;
+    return `<div class="li"><button class="mplay" data-act="saytxt" data-txt="${esc(it.en)}" aria-label="Nghe">${ic("vol", 17)}</button><button class="grow nlink" style="padding:0" data-go="them/demo/${cid}/kit/${kind}/${n}"><span><b style="display:block;font-weight:600">${esc(it.en)}</b><span class="xs muted">${it.sit ? esc(it.sit) + " · " : ""}${esc(it.vi)}</span></span></button>${kitPill(cid, kind, it)}</div>`;
+  }
+  function viewKit(cid) {
+    const c = DEMOS.find((x) => x.id === cid), k = kitOf(cid);
+    if (!c) return viewDemoHome();
+    const head = subHead(`Chặng ${c.order}`, `them/demo/${cid}`, "Nói gì ở chặng này", `${esc(c.title)} · nghe, rồi bấm Luyện nói để đọc từng mục có ghi âm`);
+    if (!k) return head + `<div class="card small muted">Chặng này chưa có phụ lục từ khóa và câu khách hỏi. Khi phụ lục được duyệt và thêm vào, thẻ sẽ tự hiện.</div>`;
+    const sec = (kind, items) => items.length ? `<div class="row" style="justify-content:space-between;align-items:center;margin-top:4px"><div class="lab">${KIND_KIT[kind]} · ${items.length}</div><button class="sbtn" data-go="them/demo/${cid}/kit/${kind}/${kitTodo(cid, kind)}">${ic("mic", 14)} Luyện nói</button></div>
+      <div class="card list">${items.map((it, n) => kitRow(cid, kind, it, n)).join("")}</div>` : "";
+    return head + sec("ph", KIT.phrases) + sec("kw", k.words) + sec("qa", k.qa) + sec("rs", KIT.rescue) + dukKet([`hk:${cid}:`], "Đúc kết hôm nay · Nói gì ở chặng này");
+  }
+  // Câu khách hỏi: tự trả lời trước (ghi âm, không chấm), rồi mới xem mẫu ⚡ / 🌱 / 🛟 và nói theo mẫu (có chấm)
+  function qaBody(cid, n, rk) {
+    const it = kitItems(cid, "qa")[n], show = ansOf("kshow:" + rk).on;
+    let h = `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">KHÁCH HỎI</div>
+      <div class="row" style="align-items:flex-start"><button class="play" data-act="saytxt" data-txt="${esc(it.q)}" aria-label="Nghe câu hỏi">${ic("play", 15, 1)}</button><div><div style="font-size:19px;font-weight:700;line-height:1.35">${esc(it.q)}</div>${it.qvi ? `<div class="small muted">${esc(it.qvi)}</div>` : ""}</div></div></div>
+      ${recUI(rk + ":tl", { label: "Bấm rồi tự trả lời trước", hint: "Nói bằng vốn của bạn, chưa cần đúng. Loomi giữ lần cuối để bạn nghe lại" })}`;
+    if (!show) return h + `<button class="btn soft" data-act="kshow" data-k="${esc(rk)}">${ic("eye", 18)} Xem câu trả lời mẫu</button>`;
+    const say = (t) => `<button class="mplay" data-act="saytxt" data-txt="${esc(t)}" aria-label="Nghe">${ic("vol", 16)}</button>`;
+    h += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">⚡ TRẢ LỜI NGẮN</div><div class="row" style="align-items:flex-start">${say(it.en)}<div style="font-weight:600">${esc(it.en)}</div></div>
+      ${it.long ? `<div class="xs muted" style="font-weight:700;margin-top:4px">🌱 MỞ RỘNG</div><div class="row" style="align-items:flex-start">${say(it.long)}<div>${esc(it.long)}</div></div>` : ""}
+      ${it.rescue ? `<div class="xs muted" style="font-weight:700;margin-top:4px">🛟 CỨU CÁNH</div><div class="row" style="align-items:flex-start">${say(it.rescue)}<div>${esc(it.rescue)}</div></div>` : ""}
+      ${it.qr ? qrHtml(it.qr) : ""}${it.vi ? `<div class="small muted">${esc(it.vi)}</div>` : ""}
+      ${it.warn ? `<div class="small" style="color:var(--vap)">⚠️ ${esc(it.warn)}</div>` : ""}</div>
+      ${recUI(rk, { target: it.en, step: "khach-hoi", id: it.q.slice(0, 48), label: "Bấm rồi nói bản Ngắn" })}
+      ${it.long ? recUI(rk + ":dai", { target: it.long, step: "khach-hoi", id: it.q.slice(0, 48) + " (mở rộng)", label: "Bấm rồi nói bản Mở rộng" }) : ""}`;
+    return h;
+  }
+  function viewKitItem(cid, kind, n) {
+    const items = kitItems(cid, kind);
+    if (!items.length || !KIND_KIT[kind]) return viewKit(cid);
+    n = Math.max(0, Math.min(items.length - 1, n | 0));
+    const it = items[n], rk = `hk:${cid}:${kind}:${n}`, NM = ["Vấp", "Tạm ổn", "Trôi chảy"];
+    let body = "";
+    if (kind === "kw") body = `<div class="card col center" style="align-items:center;gap:6px;padding:20px 16px">${kitPill(cid, kind, it)}<div class="bigword" style="font-size:34px">${esc(it.en)}</div>
+        <div class="muted">${esc(it.qr)}${it.ipa ? ` · ${ipaHtml(it.ipa)}` : ""}</div><div class="small">${esc(it.vi)}</div>
+        <div class="row" style="margin-top:8px"><button class="play lg" data-act="sayword" data-t="${esc(it.en)}" aria-label="Nghe">${ic("play", 22, 1)}</button>${speedSeg()}</div></div>
+      ${recUI(rk, { target: it.en, step: "tu-khoa", id: it.en, label: "Bấm rồi đọc từ này" })}`;
+    else if (kind === "qa") body = qaBody(cid, n, rk);
+    else body = `<div class="card col" style="gap:8px">${it.sit ? `<div class="xs muted" style="font-weight:700">${esc(it.sit).toUpperCase()}</div>` : ""}
+        <div class="row" style="align-items:flex-start"><button class="play" data-act="saytxt" data-txt="${esc(it.en)}" aria-label="Nghe">${ic("play", 15, 1)}</button><div style="font-size:19px;font-weight:700;line-height:1.35">${esc(it.en)}</div></div>
+        <div class="small muted">${esc(it.vi)}</div><div class="row" style="gap:8px">${speedSeg()}</div></div>
+      ${recUI(rk, { target: it.en, step: kind === "ph" ? "cau-dan-dat" : "cuu-canh", id: it.en.slice(0, 48), label: "Bấm rồi nói câu này" })}`;
+    const canGrade = kind !== "qa" || ansOf("kshow:" + rk).on;
+    return subHead("Nói gì ở chặng này", `them/demo/${cid}/kit`, `${KIND_KIT[kind]} ${n + 1}/${items.length}`, "") + body +
+      (canGrade ? `<div class="h3">Bạn nói thế nào?</div>${sugLine(rk, NM)}` + gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Sau vài ngày", "hoc", 1], ["Trôi chảy", "Giãn lịch", "on", 2]], "kitgrade", `data-cid="${cid}" data-kind="${kind}" data-n="${n}"`) : "") +
+      `<div class="row" style="gap:8px"><button class="btn soft" style="width:56px;flex-shrink:0" data-go="them/demo/${cid}/kit/${kind}/${n - 1}" ${n === 0 ? "disabled" : ""} aria-label="Mục trước">${ic("back", 20, 2.4)}</button>
+        <button class="btn ghost" data-go="them/demo/${cid}/kit/${kind}/${n + 1 < items.length ? n + 1 : "xong"}">${n + 1 < items.length ? "Mục sau, chưa chấm" : "Xem đúc kết"} ${ic("arrow", 18, 2.4)}</button></div>`;
+  }
+  function viewKitDone(cid, kind) {
+    const dk = dukKet([`hk:${cid}:${kind}:`], `Đúc kết · ${KIND_KIT[kind] || ""}`);
+    return subHead("Nói gì ở chặng này", `them/demo/${cid}/kit`, `Xong ${KIND_KIT[kind] || ""}`, "") + (dk || `<div class="card small muted">Hôm nay chưa ghi âm mục nào ở phần này. Bấm micro ở từng mục để Loomi nghe và đúc kết.</div>`) +
+      `<div style="display:grid;gap:8px"><button class="btn primary" data-go="them/demo/${cid}/kit">Về Nói gì ở chặng này</button><button class="btn soft" data-go="them/demo/${cid}/kit/${kind}/0">Luyện lại từ đầu</button></div>`;
+  }
+
+  /* ---------- Đúc kết nhỏ (Phần E2): Đã làm · Cần sửa · Lượt sau Loomi sẽ. Tính từ điểm (ans.sc) và từ lệch (ans.pm) ---------- */
+  const STOPW = new Set("a an the to of and or is are am be in on at for it its we you i me my our your this that with so can do does did not no yes as by from then there here they he she his her them us".split(" "));
+  const pronOk = (w) => w.length >= 3 && !STOPW.has(w.toLowerCase()) && /^[a-z][a-z'-]*$/i.test(w);
+  function dukKet(prefixes, title, L) {
+    const c = L || ctx(), all = c.ans.sc || {}, pml = (c.ans.pm || {}).list || {};
+    const es = Object.entries(all).filter(([k]) => prefixes.some((p) => k.startsWith(p)));
+    if (!es.length) return "";
+    const n = es.reduce((a, [, x]) => a + x.n, 0), avg = Math.round((es.reduce((a, [, x]) => a + x.last, 0) / es.length) * 10) / 10;
+    const up = es.filter(([, x]) => x.n > 1 && x.last > x.first).length;
+    const low = es.filter(([, x]) => x.last < PASS).sort((a, b) => a[1].last - b[1].last).slice(0, 3);
+    const miss = [...new Set(es.flatMap(([k]) => (pml[k] || {}).miss || []).map((w) => w.toLowerCase()))].slice(0, 6);
+    const inBook = (w) => WORDS.some((x) => x.term.toLowerCase() === w);
+    const nm = (x) => `${KLAB[x.kind] || x.kind}${x.id ? ` · ${x.id}` : ""}`;
+    const next = [], known = miss.filter(inBook).slice(0, 3), pron = miss.filter((w) => !inBook(w) && pronOk(w)).slice(0, 3);
+    if (known.length) next.push(`Ôn ${known.map((w) => `<b>${esc(w)}</b>`).join(", ")} từ ngày mai (từ trong sổ lỗi)`);
+    if (pron.length) next.push(`Cho bạn đọc lại ${pron.map((w) => `<b>${esc(w)}</b>`).join(", ")} ở đầu lượt sau`);
+    low.forEach(([, x]) => next.push(`${esc(nm(x))}: gặp lại ${x.last < 5 ? "ngày mai" : "sau vài ngày"}`));
+    if (!next.length) next.push("Các chỗ này đã đạt: Loomi giãn lịch, gặp lại sau vài ngày");
+    return `<div class="card col" style="gap:10px"><div class="xs muted" style="font-weight:700">${esc(title).toUpperCase()}</div>
+      <div class="small"><b>Đã làm:</b> nói ${n} lần ở ${es.length} chỗ · điểm trung bình ${f10(avg)}/10${up ? ` · ${up} chỗ khá hơn lần đầu` : ""}</div>
+      <div class="small"><b>Cần sửa:</b> ${low.length ? low.map(([, x]) => `${esc(nm(x))} (${x.last}/10)`).join(" · ") : miss.length ? "vài từ máy chưa nghe rõ" : "không có, máy nghe ra hết"}
+        ${miss.length ? `<div class="wrap" style="margin-top:6px">${miss.map((w) => `<button class="pill vap" data-act="pmword" data-w="${esc(w)}">${esc(w)}</button>`).join("")}</div>` : ""}</div>
+      <div class="small"><b>Lượt sau Loomi sẽ:</b><ul style="margin:4px 0 0;padding-left:18px">${next.slice(0, 4).map((x) => `<li>${x}</li>`).join("")}</ul></div></div>`;
+  }
+
   /* ---------- Kịch bản demo (Q24) ---------- */
   function viewDemoHome() {
     const op = DEMOS[0];
@@ -1264,10 +1404,11 @@
     c.steps.forEach((_, i) => { cnt[stepSt(cid, i)]++; });
     const nextI = c.steps.findIndex((_, i) => !S.steps[stepKey(cid, i)]);
     return subHead("Kịch bản demo", "them/demo", `${c.order ? `Chặng ${c.order} · ` : ""}${esc(c.title)}`, `${c.steps.length} bước · chạm một bước để xem câu nói`) +
+      (kitOf(cid) ? `<button class="card tight row" style="width:100%;text-align:left" data-go="them/demo/${cid}/kit"><span class="iconbox t1">${ic("bulb", 19)}</span><span class="grow"><b style="display:block">Nói gì ở chặng này</b><span class="small muted">${KIT.phrases.length} câu dẫn dắt · ${kitOf(cid).words.length} từ khóa · ${kitOf(cid).qa.length} câu khách hỏi · ${KIT.rescue.length} câu cứu cánh</span></span>${ic("chev", 18)}</button>` : "") +
       `<div class="wrap">${cnt.on ? pill("on", `${cnt.on} đã ổn`) : ""}${cnt.hoc ? pill("hoc", `${cnt.hoc} đang học`) : ""}${cnt.vap ? pill("vap", `${cnt.vap} vấp`) : ""}${cnt.cho ? pill("cho", `${cnt.cho} chưa học`) : ""}</div>
       <div class="card list">${c.steps.map((st, i) => { const s = stepSt(cid, i); return `<button class="li" data-go="them/demo/${cid}/${i}"><span class="small muted" style="min-width:36px;font-weight:800">${esc(stepNo(st.title) || i + 1)}</span><span class="grow" style="font-weight:600">${md(shortTitle(st.title))}</span>${pill(s, ST_LABEL[s])}</button>`; }).join("")}</div>
       <div style="display:grid;gap:8px"><button class="btn primary" data-go="them/demo/${cid}/${Math.max(0, nextI)}">${nextI < 0 ? "Luyện lại từ đầu" : `Luyện tiếp từ bước ${esc(stepNo(c.steps[nextI].title) || nextI + 1)}`} ${ic("arrow", 19, 2.4)}</button>
-      <button class="btn soft" data-act="dry" data-cid="${cid}" data-i="0">${ic("repeat", 18)} Chạy thử cả chặng</button></div>`;
+      <button class="btn soft" data-act="dry" data-cid="${cid}" data-i="0">${ic("repeat", 18)} Chạy thử cả chặng</button></div>` + dukKet([`hs:${cid}:`, `hk:${cid}:`], "Đúc kết hôm nay ở chặng này");
   }
   function viewStep(cid, i) {
     const c = DEMOS.find((x) => x.id === cid);
@@ -1281,7 +1422,7 @@
       `<div><div class="lab">Bước ${i + 1}/${c.steps.length}</div><h1 class="h2" style="margin-top:4px">${md(shortTitle(st.title))}</h1></div>
       ${st.action ? `<div class="card tight row" style="align-items:flex-start"><span class="iconbox t2">${ic("screen", 19)}</span><div><div class="xs muted" style="font-weight:700">THAO TÁC TRÊN MÀN HÌNH</div><div class="small">${md(st.action)}</div></div></div>` : ""}
       <div class="row" style="flex-wrap:wrap;gap:8px">${speedSeg()}<button class="sbtn" data-act="saystepv" data-cid="${cid}" data-i="${i}">${ic("play", 14, 1)} Nghe cả bước</button><button class="sbtn" data-act="dry" data-cid="${cid}" data-i="${i}">${ic("repeat", 15)} Chạy thử</button></div>
-      <div class="card" style="padding:4px 16px 12px">${st.en.map((t, k) => `<div class="sline" data-li="${k}"><button class="play" data-act="saylinev" data-cid="${cid}" data-i="${i}" data-k="${k}" aria-label="Nghe">${ic("play", 15, 1)}</button><div class="en">${md(t)}</div></div>${recUI(`hs:${cid}:${i}:${k}`, { target: plain(t), step: "buoc-demo", id: `${cid}.${i}.${k}`, label: `Bấm rồi nói câu ${st.en.length > 1 ? k + 1 : "này"}`, hint: "Máy so với câu mẫu, tô đỏ chỗ chưa nghe rõ" })}`).join("")}
+      <div class="card" style="padding:4px 16px 12px">${st.en.map((t, k) => `<div class="sline" data-li="${k}"><button class="play" data-act="saylinev" data-cid="${cid}" data-i="${i}" data-k="${k}" aria-label="Nghe">${ic("play", 15, 1)}</button><div class="en">${md(t)}</div></div>${recUI(`hs:${cid}:${i}:${k}`, { target: plain(t), step: "buoc-demo", id: `bước ${stepNo(st.title) || i + 1}${st.en.length > 1 ? ` câu ${k + 1}` : ""}`, label: `Bấm rồi nói câu ${st.en.length > 1 ? k + 1 : "này"}`, hint: "Máy so với câu mẫu, tô đỏ chỗ chưa nghe rõ" })}`).join("")}
         ${st.quickRead ? `<div class="small muted" style="padding:10px 0;border-top:1px solid var(--line)">Đọc nhanh: ${md(st.quickRead)}</div>` : ""}</div>
       ${st.vi && st.vi.length ? `<button class="link" data-act="vi">${S.settings.vi ? "Ẩn" : "Hiện"} nghĩa tiếng Việt</button>${S.settings.vi ? `<div class="card tight small muted">${st.vi.map((p) => md(p)).join("<br>")}</div>` : ""}` : ""}
       <div class="h3">Bước này bạn nói thế nào?${done ? ` <span class="small muted" style="font-weight:500">· đã luyện</span>` : ""}</div>${sugMany(`hs:${cid}:${i}:`, ["Vấp", "Tạm ổn", "Trôi chảy"])}` +
@@ -2031,6 +2172,8 @@
     if (pm.length) {
       const tot = pm.reduce((n, e) => n + (+e[5] || 0), 0), missN = pm.reduce((n, e) => n + (Array.isArray(e[6]) ? e[6].length : 0), 0);
       out.push(`- Ghi âm: ${pm.length} lần · máy nghe ra ${tot - missN}/${tot} từ`);
+      const ht = pm.filter((e) => String(e[3]).startsWith("ht-"));
+      if (ht.length) out.push(`- Trong đó ở Học thêm: ${ht.length} lần (${[...new Set(ht.map((e) => KLAB[String(e[3]).slice(3)] || String(e[3]).slice(3)))].join(", ")})`);
       const ws = [...new Set(pm.flatMap((e) => (Array.isArray(e[6]) ? e[6] : [])).map((w) => w.toLowerCase()))];
       if (ws.length) {
         out.push("", "## Từ máy không nghe ra");
@@ -2053,7 +2196,7 @@
     if (top.length) { out.push("", "## Còn vấp nhiều nhất"); top.forEach((w) => out.push(`- ${w.term} — sai ${errCount(w)} lần`)); }
     const rv = d.ev.filter((e) => e[2] === "r");
     if (rv.length) {
-      const KIND = { w: "từ", q: "câu hỏi", n: "mục nạp", s: "bước demo", p: "câu ngắn" }, by = {};
+      const KIND = { w: "từ", q: "câu hỏi", n: "mục nạp", s: "bước demo", p: "câu ngắn", m: "đọc lại từ", k: "từ khóa chặng", kq: "câu khách hỏi", kp: "câu dẫn dắt", kr: "câu cứu cánh" }, by = {};
       rv.forEach((e) => { const k = KIND[String(e[3]).split(":")[0]] || "khác"; by[k] = (by[k] || 0) + 1; });
       const nm = (key) => { const [p, ...r] = String(key).split(":"); const x = r.join(":"); if (p === "s") { const [cid, i] = r; const c = DEMOS.find((y) => y.id === cid); return `${c ? c.title : cid} bước ${+i + 1}`; } return x; };
       const other = rv.filter((e) => !/^[wq]:/.test(e[3]));
@@ -2132,6 +2275,15 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122216", items: [
+      ["Từ của tôi: bấm micro đọc từ và câu mẫu, Loomi gợi ý chấm", "them/tu"],
+      ["Bước demo: micro dưới từng câu, chấm Vấp / Tạm ổn / Trôi chảy", "them/demo"],
+      ["Nói gì ở chặng này: câu dẫn dắt, từ khóa, câu khách hỏi, cứu cánh", "them/demo/c3/kit"],
+      ["Lượt Demo: Chuẩn bị 1 phút đầu lượt, 1 câu khách hỏi cuối lượt", "today"],
+      ["Đúc kết nhỏ: đã làm, cần sửa, lượt sau Loomi sẽ làm gì", "them/tu"],
+      ["Từ máy chưa nghe rõ được đọc lại ở đầu lượt sau", "today"],
+      ["Mỗi ngày một từ lên tối đa 1 nấc; Đã ổn cần 3 ngày Trôi chảy", "them/tu"],
+    ] },
     { v: "2026122214", items: [
       ["Điểm 1–10 cho mỗi lần nói và cả lượt; đạt là 8/10, chưa đạt vẫn học tiếp", "tiendo"],
       ["Tự trả lời chấm Nhanh · Rõ · Đúng; nút Luyện lại khi chưa đạt", "them/hoi"],
@@ -2334,6 +2486,7 @@
     else if (route.tab === "them") {
       if (p[0] === "tu") html = p[1] ? viewWord(decodeURIComponent(p[1])) : viewWords();
       else if (p[0] === "cau") html = viewFixes();
+      else if (p[0] === "demo" && p[2] === "kit") html = p[3] ? (p[4] === "xong" ? viewKitDone(p[1], p[3]) : viewKitItem(p[1], p[3], parseInt(p[4] || "0", 10))) : viewKit(p[1]);
       else if (p[0] === "demo") html = p[1] ? (p[2] != null ? viewStep(p[1], parseInt(p[2], 10)) : (p[1] === "c0" ? viewStep("c0", 0) : viewChapter(p[1]))) : viewDemoHome();
       else if (p[0] === "hoi") html = p[1] ? (p[1][0] === "t" ? viewTopic(p[1].slice(1)) : viewQuestion(p[1])) : viewQA();
       else if (p[0] === "doc") html = p[1] ? viewReader(p[1], p[2]) : viewDocs();
@@ -2447,7 +2600,7 @@
         if ((x.lv || 0) < 2) { x.lv = (x.lv || 0) + 1; save(); render(); break; }
         const s = L.steps[u];
         S.steps[stepKey(s.cid, s.i)] = S.steps[stepKey(s.cid, s.i)] || today(); logEvent("s", s.cid, s.i);
-        grade(`s:${s.cid}:${s.i}`, x.vap && g === 1 ? 1 : g); S.last = { cid: s.cid, i: s.i }; save(); lgo(1); break;
+        grade(`s:${s.cid}:${s.i}`, capByScore(`ds:${s.cid}:${s.i}`, x.vap && g === 1 ? 1 : g)); S.last = { cid: s.cid, i: s.i }; save(); lgo(1); break;
       }
       case "runstop": { const x = ansOf("run"); x.stop = Math.floor((Date.now() - x.t0) / 1000); stopTimers(); save(); render(); break; }
       case "runfull": { const x = ansOf("run"); x.full = !x.full; save(); render(); break; }
@@ -2479,6 +2632,16 @@
       case "docseg": docSeg = t.dataset.k; render(); break;
       case "sayfix": speak(FIXES[+t.dataset.f].better[+t.dataset.b]); break;
       case "sayphrase": speak(PHRASES[+t.dataset.k].en); break;
+      case "kshow": { const x = ansOf("kshow:" + t.dataset.k); x.on = true; save(); render(); break; }
+      case "kitgrade": {
+        const cid = t.dataset.cid, kind = t.dataset.kind, n = +t.dataset.n, items = kitItems(cid, kind), it = items[n], rk = `hk:${cid}:${kind}:${n}`;
+        const g = capByScore(rk, +t.dataset.g), key = kitKey(cid, kind, it);
+        if (key.startsWith("w:")) gradeWord(key.slice(2), g); else grade(key, g);
+        save(); toast(g === 2 ? "Giãn lịch gặp lại" : g === 1 ? "Gặp lại sau vài ngày" : "Gặp lại ngày mai");
+        go(`them/demo/${cid}/kit/${kind}/${n + 1 < items.length ? n + 1 : "xong"}`); break;
+      }
+      case "prongrade": { const k = "m:" + t.dataset.w; grade(k, capByScore(k, +t.dataset.g)); save(); lgo(1); break; }
+      case "dqagrade": { const k = t.dataset.k, g = capByScore(t.dataset.rk, +t.dataset.g); if (k.startsWith("w:")) gradeWord(k.slice(2), g); else grade(k, g); save(); lgo(1); break; }
       case "stepgrade": {
         const c = DEMOS.find((x) => x.id === t.dataset.cid), i = +t.dataset.i, g = capByScore(`hs:${c.id}:${i}`, +t.dataset.g);
         S.steps[stepKey(c.id, i)] = S.steps[stepKey(c.id, i)] || today(); logEvent("s", c.id, i);
