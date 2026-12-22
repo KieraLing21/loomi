@@ -251,7 +251,7 @@
     return { tab: parts[0] || "today", parts: parts.slice(1) };
   }
   const go = (h) => { if (location.hash === "#" + h) render(); else location.hash = h; window.scrollTo(0, 0); };
-  window.addEventListener("hashchange", () => { stopSpeak(); closeDry(); stopTimers(); render(); window.scrollTo(0, 0); });
+  window.addEventListener("hashchange", () => { if (recCur) recStop(); stopSpeak(); closeDry(); stopTimers(); render(); window.scrollTo(0, 0); });
   let timers = [];
   const stopTimers = () => { timers.forEach(clearInterval); timers = []; };
 
@@ -481,7 +481,9 @@
   // Máy nghe được gì so với câu mẫu: từ lệch thì tô, ghi log "p"; từ đã có trong sổ lỗi thì tăng Sai trong app (một lần mỗi lượt).
   function pmCheck(key, opt) {
     const L = S.cur, r = REC[key];
-    const res = diffWords(opt.target, r.said);
+    // "I'm" và "I am" là một: mở dạng viết tắt ở cả hai bên trước khi so ('s bỏ qua vì có thể là sở hữu)
+    const open = (t) => String(t).replace(/[’]/g, "'").replace(/\b(I)'m\b/gi, "$1 am").replace(/n't\b/gi, " not").replace(/'re\b/gi, " are").replace(/'ll\b/gi, " will").replace(/'ve\b/gi, " have").replace(/'d\b/gi, " would").replace(/\bca not\b/gi, "can not").replace(/\bwo not\b/gi, "will not");
+    const res = diffWords(open(opt.target), open(r.said));
     const miss = [...new Set(res.marks.filter((m) => !m.ok).map((m) => m.w.replace(/[^\w'-]/g, "")).filter(Boolean))];
     const pm = (ansOf("pm").list = ansOf("pm").list || {});
     pm[key] = { said: r.said.slice(0, 200), miss, total: res.total, marks: res.marks.map((m) => [m.w, m.ok ? 1 : 0]) };
@@ -517,6 +519,13 @@
   }
   const sugLine = (key, names) => { const g = sugOf(key), p = pmOf(key); return g == null ? "" : `<div class="small muted">Loomi gợi ý: <b>${names[g]}</b>${p.miss.length ? ` (máy không nghe ra ${p.miss.length} từ)` : " (máy nghe ra hết)"}. Bạn vẫn là người chọn.</div>`; };
   // IPA: chạm để xem cách đọc ký hiệu thuộc 5 nhóm lỗi trong sổ lỗi phát âm (quyết định 4 của đề xuất).
+  // Đọc nhanh "cụm [kiểu Việt] /IPA/ · cụm [..] /../": mỗi cụm một dòng. Chuỗi không theo mẫu thì hiện nguyên.
+  function qrHtml(qr, ipa) {
+    const items = String(qr || "").split(/\s+·\s+/).map((x) => x.match(/^(.*?)\s*\[([^\]]+)\]\s*(\/[^/]+\/)?$/));
+    if (qr && items.length > 1 && items.every(Boolean))
+      return `<div class="qrlist">${items.map((m) => `<div><b>${esc(m[1])}</b> <span class="muted">${esc(m[2])}</span>${m[3] ? ` ${ipaHtml(m[3])}` : ""}</div>`).join("")}</div>`;
+    return `<div class="small muted">Đọc nhanh: ${esc(qr || "")}${ipa ? ` · ${ipaHtml(ipa)}` : ""}</div>`;
+  }
   const ipaHtml = (ipa) => (ipa ? `<span class="ipa" data-act="ipahelp" data-ipa="${esc(ipa)}">${esc(ipa)}</span>` : "");
   function ipaHelp(ipa) {
     const b = String(ipa).replace(/^\/|\/$/g, ""), out = [];
@@ -626,7 +635,7 @@
           ${c.q ? `<div class="small muted">Khách hỏi:</div><div style="font-weight:600">${esc(c.q)}</div><button class="sbtn" data-act="saytxt" data-txt="${esc(c.q)}" data-r="1">${ic("vol", 16)}Nghe câu hỏi</button><div class="small muted" style="margin-top:6px">Bạn trả lời:</div>` : ""}
           <div class="bigword" style="font-size:${c.en.length > 24 ? 24 : 34}px;line-height:1.25">${esc(c.en)}</div>
           <div class="muted">${esc(c.vi)}</div>
-          ${c.qr || c.ipa ? `<div class="small muted">Đọc nhanh: ${esc(c.qr || "")}${c.ipa ? ` · ${ipaHtml(c.ipa)}` : ""}</div>` : ""}
+          ${c.qr || c.ipa ? qrHtml(c.qr, c.ipa) : ""}
           <div class="row" style="gap:8px"><button class="sbtn" data-act="saytxt" data-txt="${esc(c.en)}" data-r="1">${ic("vol", 16)}Nghe 1.0</button><button class="sbtn" data-act="saytxt" data-txt="${esc(c.en)}" data-r="0.75">0.75</button></div>
           ${c.ex ? `<div style="margin-top:6px">${c.q ? "Nói dài hơn:" : "Nói to câu mẫu:"}<br><b>${esc(c.ex)}</b></div>` : `<div style="margin-top:6px">Nói to, rồi tự đặt một câu có mục này.</div>`}</div>
         ${recUI("c:" + c.key, { target: c.ex && !c.q ? c.ex : c.en, step: "muc-nap", id: c.en, label: "Bấm để nói to", hint: "Máy so với câu mẫu, chỉ ra từ chưa rõ" })}
@@ -1018,7 +1027,7 @@
     const ws = wordsByNeed().filter(f);
     return subHead("Học thêm", "them", "Từ của tôi", "Từ vấp lên đầu. Chạm vào từ để luyện.") +
       `<div class="seg">${[["all", `Tất cả ${WORDS.length}`], ["vap", `Vấp ${cnt.vap}`], ["hoc", `Học ${cnt.hoc}`], ["on", `Ổn ${cnt.on}`]].map(([k, t]) => `<button class="${wordFilter === k ? "on" : ""}" data-act="wfilter" data-k="${k}">${t}</button>`).join("")}</div>
-      <div class="card list">${ws.map((w) => { const s = wordSt(w); return `<div class="li"><button class="grow" style="border:0;background:transparent;text-align:left;padding:0" data-go="them/tu/${encodeURIComponent(w.term)}"><div style="font-size:17px;font-weight:800">${esc(w.term)}</div><div class="small muted">${esc(w.easy)}</div></button>${pill(s, s === "vap" ? `Vấp · sai ${errCount(w)}` : ST_LABEL[s])}<button class="mplay" data-act="sayword" data-t="${esc(w.term)}" aria-label="Nghe">${ic("vol", 17)}</button></div>`; }).join("") || `<div class="li small muted">Chưa có từ nào ở mục này.</div>`}</div>
+      <div class="card list">${ws.map((w) => { const s = wordSt(w); return `<div class="li"><button class="grow" style="border:0;background:transparent;text-align:left;padding:0" data-go="them/tu/${encodeURIComponent(w.term)}"><div style="font-size:17px;font-weight:800">${esc(w.term)}</div><div class="small muted">${esc(w.easy)}${w.ipa ? ` · ${esc(w.ipa)}` : ""}</div></button>${pill(s, s === "vap" ? `Vấp · sai ${errCount(w)}` : ST_LABEL[s])}<button class="mplay" data-act="sayword" data-t="${esc(w.term)}" aria-label="Nghe">${ic("vol", 17)}</button></div>`; }).join("") || `<div class="li small muted">Chưa có từ nào ở mục này.</div>`}</div>
       ${FIXES.length ? `<button class="card tight row" style="width:100%;text-align:left" data-go="them/cau"><span class="iconbox t1">${ic("repeat", 19)}</span><span class="grow"><b>Câu cần sửa</b><span class="small muted" style="display:block">${FIXES.length} câu đã nói sai · ${PHRASES.length} câu ngắn dùng lại được</span></span>${ic("chev", 18)}</button>` : ""}`;
   }
   function viewWord(term) {
@@ -1026,7 +1035,7 @@
     if (!w) return viewWords();
     const s = wordSt(w);
     return subHead("Từ của tôi", "them/tu") + `<div class="card col center" style="align-items:center;gap:6px;padding:20px 16px">${pill(s, s === "vap" ? `Vấp · sai ${errCount(w)} lần` : ST_LABEL[s])}
-        <div class="bigword" style="font-size:38px;margin-top:4px">${esc(w.term)}</div><div class="muted">${esc(w.easy)} · ${esc(w.ipa)}</div>
+        <div class="bigword" style="font-size:38px;margin-top:4px">${esc(w.term)}</div><div class="muted">${esc(w.easy)}${w.ipa ? ` · ${ipaHtml(w.ipa)}` : ""}</div>${w.ipa ? `<div class="xs muted">Chạm phiên âm để xem cách đọc âm khó</div>` : ""}
         <div class="row" style="margin-top:8px"><button class="play lg" data-act="sayword" data-t="${esc(w.term)}" aria-label="Nghe">${ic("play", 22, 1)}</button>${speedSeg()}</div></div>
       <div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">CÂU MẪU</div><div class="row" style="align-items:flex-start"><button class="mplay" data-act="saytxt" data-txt="${esc(plain(w.example))}" aria-label="Nghe">${ic("vol", 17)}</button><div style="font-weight:600">${md(w.example)}</div></div>
         <div class="small muted">Lưu ý: ${md(w.tip)}${w.stress ? ` · Nhấn: ${esc(w.stress)}` : ""}</div></div>
@@ -1389,7 +1398,7 @@
     const out = [], c = luotCount() + 1, seen = new Set();
     // Mục đã vào kho (da-nap/, build.py) trước; mục duyệt trong app cùng chữ thì không lặp
     (D.napLessons || []).forEach((m) => { const key = "n:" + m.en; if (seen.has(key)) return; seen.add(key);
-      out.push({ key, en: m.en, vi: m.vi, qr: m.qr, ex: m.ex, q: m.q, official: true, ready: c >= (m.from || 0), xep: { kieu: "ngay" } }); });
+      out.push({ key, en: m.en, vi: m.vi, qr: m.qr, ipa: m.ipa || "", ex: m.ex, q: m.q, official: true, ready: c >= (m.from || 0), xep: { kieu: "ngay" } }); });
     Object.entries(S.napEval).forEach(([id, ev]) => {
       if (!ev.result) return;
       ev.result.muc.forEach((m, k) => {
@@ -1408,7 +1417,7 @@
     const all = napTemp().filter((x) => x.ready);
     const fresh = all.filter((x) => !S.srs[x.key]);
     const due = all.filter((x) => S.srs[x.key] && S.srs[x.key].due <= today());
-    return [...fresh, ...due].slice(0, n).map(({ key, en, vi, qr, ex, q, official }) => ({ key, en, vi, qr, ex, q, official }));
+    return [...fresh, ...due].slice(0, n).map(({ key, en, vi, qr, ipa, ex, q, official }) => ({ key, en, vi, qr, ipa, ex, q, official }));
   }
   function napDoneText(ids) {
     const out = [`# Loomi English · Nạp đã duyệt · ${fmtDay(today())} · ${ids.length} mục nạp`,
@@ -1809,6 +1818,16 @@
     last.forEach((isOk, term) => { if (!isOk) bad.push(`${term}${wrongCount.get(term) > 1 ? ` (sai ${wrongCount.get(term)} lần hôm nay)` : ""}`); else good.push(term); });
     if (good.length) out.push(`- Đọc đúng: ${good.join(", ")}`);
     if (bad.length) out.push(`- Vẫn sai: ${bad.join(", ")}`);
+    const pm = d.ev.filter((e) => e[2] === "p");
+    if (pm.length) {
+      const tot = pm.reduce((n, e) => n + (+e[5] || 0), 0), missN = pm.reduce((n, e) => n + (Array.isArray(e[6]) ? e[6].length : 0), 0);
+      out.push(`- Ghi âm: ${pm.length} lần · máy nghe ra ${tot - missN}/${tot} từ`);
+      const ws = [...new Set(pm.flatMap((e) => (Array.isArray(e[6]) ? e[6] : [])).map((w) => w.toLowerCase()))];
+      if (ws.length) {
+        out.push("", "## Từ máy không nghe ra");
+        ws.forEach((w) => { const n = pm.filter((e) => Array.isArray(e[6]) && e[6].some((x) => x.toLowerCase() === w)).length; out.push(`- ${w}${n > 1 ? ` (${n} lần)` : ""}${WORDS.some((x) => x.term.toLowerCase() === w) ? " · đã có trong sổ lỗi, app đã đếm" : ""}`); });
+      }
+    }
     const top = WORDS.filter((w) => wordSt(w) === "vap").sort((a, b) => errCount(b) - errCount(a)).slice(0, 5);
     if (top.length) { out.push("", "## Còn vấp nhiều nhất"); top.forEach((w) => out.push(`- ${w.term} — sai ${errCount(w)} lần`)); }
     const rv = d.ev.filter((e) => e[2] === "r");
@@ -1891,6 +1910,13 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { id: "2026-12-22-4", ngay: "22/12/2026", items: [
+      ["Ghi âm câu trả lời ngay trong app, nghe lại giọng mình", "them/hoi"],
+      ["Nói lại theo mẫu: máy chỉ ra từ chưa nghe rõ, gợi ý mức chấm", "them/hoi"],
+      ["Chưa trả lời thì hiện gợi ý trả lời theo mẫu, không phải bản sửa", "them/hoi"],
+      ["Thẻ học: chọn Nhớ / Quên rồi bấm Học tiếp; nút ‹ để quay lại thẻ trước", ""],
+      ["Phiên âm chuẩn (IPA) cạnh cách đọc; chạm để xem cách đọc âm khó", "them/tu"],
+    ] },
     { v: "2026122206", items: [
       ["Có gì mới ghi theo số phiên bản", "tiendo/moi"],
     ] },
