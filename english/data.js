@@ -1341,5 +1341,2707 @@ window.DATA = {
     }
    ]
   }
+ ],
+ "qa": [
+  {
+   "id": 1,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "How are you today?",
+   "vi": "Hôm nay bạn thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Rất ổn / Vui vẻ",
+     "en": "I'm **great**, thank you!",
+     "vi": "Tôi rất ổn, cảm ơn bạn!"
+    },
+    {
+     "k": "y",
+     "label": "Bình thường / Hơi bận",
+     "en": "I'm **doing pretty well**, just a bit **busy** with work today.",
+     "vi": "Tôi vẫn ổn, hôm nay chỉ hơi bận việc một chút thôi."
+    },
+    {
+     "k": "b",
+     "label": "Hơi mệt vì thức khuya",
+     "en": "To be **honest**, I'm a little **tired** because I **worked late** last night, **but** I'm **feeling good** after my morning coffee.",
+     "vi": "Thật ra tôi hơi mệt chút vì tối qua làm muộn, nhưng uống ly cà phê sáng xong là thấy tỉnh táo hẳn."
+    }
+   ],
+   "follow": "How about you? How is your day **going so far**?",
+   "followVi": "Còn bạn thì sao? Ngày hôm nay của bạn thế nào rồi?",
+   "quickRead": "`great` [greit] · `pretty well` [PRÍT-ti weo] · `busy` [BI-zi] · `honest` [O-nịst] · `tired` [TAI-ờđ] · `going so far` [GÂU-ing sâu pha]"
+  },
+  {
+   "id": 2,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "Did you sleep well last night?",
+   "vi": "Tối qua bạn ngủ có ngon không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngủ ngon",
+     "en": "Yes, I **slept** really well, thanks!",
+     "vi": "Có, tối qua tôi ngủ rất ngon, cảm ơn!"
+    },
+    {
+     "k": "y",
+     "label": "Thức khuya làm việc",
+     "en": "Not really. I **stayed up** **past midnight** to **finish** some tasks, so I only **got** about 6 hours of sleep.",
+     "vi": "Không hẳn. Tôi thức quá nửa đêm để làm nốt vài việc nên chỉ ngủ được tầm 6 tiếng."
+    },
+    {
+     "k": "b",
+     "label": "Ngủ sâu sau ngày mệt",
+     "en": "Yes, I **slept like a baby**! I was quite **exhausted** after work, so I **fell asleep** right away and woke up feeling **refreshed**.",
+     "vi": "Có, tôi ngủ say như chết! Sau giờ làm tôi khá đuối nên đặt lưng xuống là ngủ luôn, sáng dậy thấy rất tỉnh táo."
+    }
+   ],
+   "follow": "What about you? Did you **get enough sleep**?",
+   "followVi": "Còn bạn thì sao? Bạn có ngủ đủ giấc không?",
+   "quickRead": "`slept` [slept] · `stayed up` [steiđ ắp] · `past midnight` [past MÍĐ-nait] · `exhausted` [ig-ZÓS-tịđ] · `refreshed` [rì-FRÉSHT] · `enough` [ì-NẮF]"
+  },
+  {
+   "id": 3,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "What are your plans for today?",
+   "vi": "Hôm nay bạn có kế hoạch gì không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngày làm việc bình thường",
+     "en": "Nothing **special**, just **working** as usual.",
+     "vi": "Không có gì đặc biệt, vẫn đi làm như mọi ngày thôi."
+    },
+    {
+     "k": "y",
+     "label": "Ngày làm Hybrid",
+     "en": "I'm working **from home** this morning, and then I'll **head to the office** around noon to **meet my team**.",
+     "vi": "Sáng nay tôi làm ở nhà, tầm trưa thì lên văn phòng họp với team."
+    },
+    {
+     "k": "b",
+     "label": "Ngày Demo / Check task & Chạy bộ",
+     "en": "I have a **full day** today. I need to **review some features** and **join a meeting** with our **client** in the afternoon. After work, I hope to **go for a jog** at the park.",
+     "vi": "Hôm nay lịch tôi khá kín. Tôi cần kiểm tra vài tính năng và họp với khách hàng vào buổi chiều. Tan làm thì tôi hy vọng ra công viên chạy bộ chút."
+    }
+   ],
+   "follow": "Do you have a **busy schedule** today?",
+   "followVi": "Hôm nay lịch của bạn có bận lắm không?",
+   "quickRead": "`special` [SPÉ-shồ] · `usual` [JU-dju-ồ] · `head to` [heđ tu] · `features` [PHI-chờz] · `client` [KLAI-ần] · `schedule` [SKE-dju-ồ]"
+  },
+  {
+   "id": 4,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "What do you have for breakfast?",
+   "vi": "Bạn thường ăn sáng món gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ăn nhẹ đơn giản",
+     "en": "I usually have **bread** and **eggs**, or **noodles**.",
+     "vi": "Tôi thường ăn bánh mì với trứng, hoặc ăn bún/phở."
+    },
+    {
+     "k": "y",
+     "label": "Dậy trễ / Gộp bữa trưa",
+     "en": "Actually, when I **wake up** late around 10 AM, I just **grab** a coffee and have an **early lunch** instead.",
+     "vi": "Thật ra hôm nào dậy muộn tầm 10h thì tôi chỉ uống cà phê rồi ăn trưa sớm luôn."
+    },
+    {
+     "k": "b",
+     "label": "Món Việt quen thuộc",
+     "en": "I **normally** eat something **quick and warm** like *phở* or *bánh mì* near my house before **starting work**. It gives me enough **energy** for the morning.",
+     "vi": "Tôi thường ăn món gì nhanh và nóng hổi như phở hay bánh mì gần nhà trước khi bắt đầu làm việc. Nó giúp tôi đủ năng lượng cho cả buổi sáng."
+    }
+   ],
+   "follow": "What's your **go-to breakfast**?",
+   "followVi": "Món ăn sáng quen thuộc của bạn là gì?",
+   "quickRead": "`bread` [bređ] · `noodles` [NU-đồz] · `grab` [gráp] · `normally` [NO-mờ-li] · `energy` [E-nơ-dji] · `go-to` [GÂU-tu]"
+  },
+  {
+   "id": 5,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "Did you have a good weekend?",
+   "vi": "Cuối tuần vừa rồi của bạn có vui không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nghỉ ngơi nhẹ nhàng",
+     "en": "Yes, it was very **relaxing**, thanks!",
+     "vi": "Có, cuối tuần vừa rồi rất thư giãn, cảm ơn!"
+    },
+    {
+     "k": "y",
+     "label": "Gặp bạn bè / đồng nghiệp cũ",
+     "en": "Yes, I did! I **met up with** some **friends** and **former colleagues** for **coffee** and **caught up** on life.",
+     "vi": "Vui lắm! Tôi hẹn gặp vài người bạn và đồng nghiệp cũ đi cà phê để cập nhật tình hình cuộc sống."
+    },
+    {
+     "k": "b",
+     "label": "Ăn trưa & làm việc cùng team",
+     "en": "It was **great**, though a bit **busy**. On Saturday, my **project team** **had lunch together** and then worked at a **nearby café** until the evening. On Sunday, I just **stayed home** to rest.",
+     "vi": "Rất tuyệt, dù hơi bận một chút. Thứ Bảy team dự án tôi ăn trưa cùng nhau rồi ngồi làm ở quán cà phê gần đó tới tối. Chủ Nhật thì tôi ở nhà nghỉ ngơi thôi."
+    }
+   ],
+   "follow": "How about yours? Did you **do anything fun** over the weekend?",
+   "followVi": "Còn cuối tuần của bạn thì sao? Bạn có làm gì vui không?",
+   "quickRead": "`relaxing` [rì-LÁK-sing] · `former colleagues` [PHO-mờ KO-ligz] · `caught up` [ko:t ắp] · `nearby café` [NIA-bai cà-PHÊ]"
+  },
+  {
+   "id": 6,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "How's the weather outside?",
+   "vi": "Thời tiết bên ngoài thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Trời nắng",
+     "en": "It's **sunny** and **quite hot** right now.",
+     "vi": "Ngoài trời đang nắng và khá nóng."
+    },
+    {
+     "k": "y",
+     "label": "Trời mát dễ chịu",
+     "en": "It's **pretty nice** today — **cool** with a **light breeze**, very **comfortable**.",
+     "vi": "Hôm nay trời khá đẹp — mát mẻ có gió nhẹ, rất dễ chịu."
+    },
+    {
+     "k": "b",
+     "label": "Nắng gắt giữa trưa / Sắp mưa",
+     "en": "It's **really sunny** around noon, so you might want to **wear a jacket** or **sunglasses** if you **go out**. Looks like it might **rain** later in the afternoon, though.",
+     "vi": "Tầm trưa nắng khá gắt đấy, nên nếu ra ngoài bạn nhớ mặc áo khoác hoặc đeo kính râm. Nhưng nhìn trời có vẻ chiều muộn sẽ mưa."
+    }
+   ],
+   "follow": "Is it **different** from where you are? / Are you **planning to go out** soon?",
+   "followVi": "Chỗ bạn có khác không? / Bạn sắp ra ngoài à?",
+   "quickRead": "`sunny` [SĂN-ni] · `light breeze` [lait bri:z] · `comfortable` [KĂM-phơ-tơ-bồ] · `sunglasses` [SĂN-gla-sịz] · `different` [ĐÍF-rần]"
+  },
+  {
+   "id": 7,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "Do you need any help with that?",
+   "vi": "Bạn có cần tôi giúp việc đó không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Tự làm được",
+     "en": "No, I'm good, **thank you**! I can **handle** it.",
+     "vi": "Không sao đâu, cảm ơn bạn! Tôi tự xử lý được."
+    },
+    {
+     "k": "y",
+     "label": "Nhờ giúp việc nhỏ",
+     "en": "Yes, please! Could you **help me check** this **file** for a **second**?",
+     "vi": "Có, phiền bạn nhé! Bạn giúp tôi xem qua file này một giây được không?"
+    },
+    {
+     "k": "b",
+     "label": "Cùng rà soát spec / checklist",
+     "en": "That would be **awesome**, thanks! I'm trying to **double-check** these **requirements** before the meeting. Could you **take a quick look** at this part with me?",
+     "vi": "Được thế thì tuyệt quá, cảm ơn bạn! Tôi đang rà lại mấy yêu cầu này trước cuộc họp. Bạn ngó nhanh phần này cùng tôi nhé?"
+    }
+   ],
+   "follow": "Are you **free** for 5 minutes right now?",
+   "followVi": "Bây giờ bạn có rảnh 5 phút không?",
+   "quickRead": "`handle` [HAN-đồ] · `second` [SÉ-cần] · `awesome` [O-sầm] · `double-check` [ĐẮP-bồ chek] · `requirements` [rì-QUAI-ờ-mầnz]"
+  },
+  {
+   "id": 8,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "What time is it?",
+   "vi": "Mấy giờ rồi?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Báo giờ ngắn",
+     "en": "It's **10:30 AM**.",
+     "vi": "Bây giờ là 10 giờ rưỡi sáng."
+    },
+    {
+     "k": "y",
+     "label": "Sắp tới giờ ăn trưa",
+     "en": "It's **almost noon** — about **11:50**. Almost time for lunch!",
+     "vi": "Gần 12 giờ trưa rồi — khoảng 11:50. Sắp đến giờ ăn trưa rồi đấy!"
+    },
+    {
+     "k": "b",
+     "label": "Nhắc khéo sắp tới giờ họp",
+     "en": "It's **quarter past two** (2:15 PM) right now. By the way, our **meeting** starts in **15 minutes**, right?",
+     "vi": "Bây giờ là 2 giờ 15 chiều. À nhân tiện, cuộc họp của mình bắt đầu sau 15 phút nữa đúng không?"
+    }
+   ],
+   "follow": "Do you have a **call** or **appointment** coming up?",
+   "followVi": "Bạn sắp có cuộc gọi hay lịch hẹn nào à?",
+   "quickRead": "`almost` [Ô-mâust] · `noon` [nun] · `quarter past two` [QUO-tờ past tu] · `appointment` [ờ-POIN-mần]"
+  },
+  {
+   "id": 9,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "Are you feeling okay?",
+   "vi": "Bạn thấy trong người ổn không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Khỏe bình thường",
+     "en": "Yes, I'm **totally fine**, thanks for **asking**!",
+     "vi": "Ừ, tôi hoàn toàn ổn, cảm ơn đã hỏi thăm!"
+    },
+    {
+     "k": "y",
+     "label": "Hơi choáng / mệt nhẹ",
+     "en": "I'm a bit **dizzy** and **tired** today, maybe I just need some **water** and **rest**.",
+     "vi": "Hôm nay tôi hơi choáng và mệt chút, chắc chỉ cần uống nước rồi nghỉ ngơi là đỡ."
+    },
+    {
+     "k": "b",
+     "label": "Đang hồi phục sau khi trúng gió",
+     "en": "I'm **much better** now, thank you. Last Friday my body was **weak** and I **caught a chill**, so I had to **rest in bed**, but I'm **recovering well** now.",
+     "vi": "Giờ tôi đỡ nhiều rồi, cảm ơn bạn. Thứ Sáu vừa rồi người hơi yếu nên tôi bị trúng gió phải nằm nghỉ, nhưng giờ đang hồi phục tốt rồi."
+    }
+   ],
+   "follow": "Why do you ask — do I look **tired**? How are you feeling today?",
+   "followVi": "Sao bạn hỏi thế — trông tôi mệt lắm à? Hôm nay bạn thấy thế nào?",
+   "quickRead": "`totally fine` [TÂU-tờ-li fain] · `dizzy` [ĐI-zi] · `caught a chill` [ko:t ờ chiu] · `recovering` [rì-KĂ-vơ-ring]"
+  },
+  {
+   "id": 10,
+   "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
+   "en": "What did you do yesterday?",
+   "vi": "Hôm qua bạn đã làm gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đi làm bình thường",
+     "en": "Yesterday, I **worked** at the office and **went home** around 5 PM.",
+     "vi": "Hôm qua tôi làm việc ở văn phòng và về nhà lúc 5 giờ chiều."
+    },
+    {
+     "k": "y",
+     "label": "Làm việc + Tiệc nhỏ cùng team",
+     "en": "It was a **productive** day. I **discussed** work **in person** with my team, and in the afternoon we **ordered** fried chicken and beer to **wrap up** the day.",
+     "vi": "Hôm qua là một ngày rất năng suất. Tôi trao đổi công việc trực tiếp với team, chiều tụi tôi gọi gà rán với bia để khép lại ngày làm việc."
+    },
+    {
+     "k": "b",
+     "label": "Dậy muộn, cà phê & thư giãn",
+     "en": "Yesterday was quite **chill**. I **started** my day at 10 AM because I **worked late** the night before. Then I **caught up** with a friend at a coffee shop and **relaxed** at home in the evening.",
+     "vi": "Hôm qua khá nhẹ nhàng. Tôi bắt đầu ngày mới lúc 10h sáng vì hôm trước làm muộn. Sau đó tôi gặp bạn ở quán cà phê rồi tối về nhà thư giãn."
+    }
+   ],
+   "follow": "How about you? Did you have a **productive** day yesterday?",
+   "followVi": "Còn bạn thì sao? Hôm qua bạn có một ngày năng suất chứ?",
+   "quickRead": "`went home` [went hâum] · `productive` [prờ-ĐẮC-tiv] · `discussed` [đì-SKỚST] · `ordered` [O-đờđ] · `wrap up` [ráp ắp]"
+  },
+  {
+   "id": 11,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "Have you finished your homework / tasks?",
+   "vi": "Bạn đã làm xong bài tập / công việc chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đã xong hết",
+     "en": "Yes, I **already** **finished** them!",
+     "vi": "Rồi, tôi làm xong hết rồi!"
+    },
+    {
+     "k": "y",
+     "label": "Gần xong",
+     "en": "Not yet, I'm **almost done**. I just need **one more hour** to **complete** the last part.",
+     "vi": "Chưa hẳn, tôi gần xong rồi. Chỉ cần thêm 1 tiếng nữa để hoàn thành phần cuối."
+    },
+    {
+     "k": "b",
+     "label": "Đang cập nhật checklist dự án",
+     "en": "Most of them are **done**, yes. I finished **testing** the main **flows** this morning, and now I'm just **updating** the **checklist** to **send** to the team.",
+     "vi": "Phần lớn đã xong rồi. Sáng nay tôi test xong các luồng chính, giờ chỉ đang cập nhật lại checklist để gửi cho team thôi."
+    }
+   ],
+   "follow": "What about your tasks — are you **done** for today?",
+   "followVi": "Còn việc của bạn thì sao — hôm nay xong hết chưa?",
+   "quickRead": "`already` [ô-RE-đi] · `almost done` [Ô-mâust đăn] · `complete` [cầm-PLIT] · `flows` [flâuz] · `updating` [ắp-ĐÂY-ting]"
+  },
+  {
+   "id": 12,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "Have you read any good books recently?",
+   "vi": "Gần đây bạn có đọc cuốn sách nào hay không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chưa đọc vì bận",
+     "en": "Not **recently**. I've been too **busy** with work.",
+     "vi": "Gần đây thì chưa. Tôi bận việc quá."
+    },
+    {
+     "k": "y",
+     "label": "Đang đọc sách kỹ năng",
+     "en": "Yes, I'm **reading** a book about **product management**. It's quite **interesting**.",
+     "vi": "Có, tôi đang đọc một cuốn về quản lý sản phẩm. Khá thú vị đấy."
+    },
+    {
+     "k": "b",
+     "label": "Chủ yếu đọc tài liệu công việc",
+     "en": "Honestly, I **haven't had much time** for books lately because of my **heavy workload**. Most of my reading right now is **work documents** and **articles**, though I'd love to read more.",
+     "vi": "Thú thật dạo này tôi không có nhiều thời gian đọc sách vì khối lượng công việc lớn. Hiện tại tôi chủ yếu đọc tài liệu công việc và bài báo, dù rất muốn đọc sách nhiều hơn."
+    }
+   ],
+   "follow": "Do you have any good **recommendations** for me?",
+   "followVi": "Bạn có cuốn nào hay giới thiệu cho tôi không?",
+   "quickRead": "`recently` [RI-sần-li] · `interesting` [IN-trờ-sting] · `heavy workload` [HE-vi WỚK-lâuđ] · `documents` [ĐÓK-kju-mầnz] · `recommendations` [re-cờ-men-ĐÂY-shầnz]"
+  },
+  {
+   "id": 13,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "What's your favorite TV show?",
+   "vi": "Chương trình TV yêu thích của bạn là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Xem YouTube / Netflix",
+     "en": "I don't **watch TV** much. I usually watch **YouTube** or **Netflix**.",
+     "vi": "Tôi không xem TV nhiều. Tôi hay xem YouTube hoặc Netflix."
+    },
+    {
+     "k": "y",
+     "label": "Show hài & du lịch",
+     "en": "I really like **comedy shows** and **travel shows**. They help me **relax** after work.",
+     "vi": "Tôi rất thích mấy show hài và du lịch. Xem giúp thư giãn sau giờ làm."
+    },
+    {
+     "k": "b",
+     "label": "Series ngắn & Show nấu ăn",
+     "en": "I don't really watch **traditional TV**, but on Netflix I love **short series** or **cooking shows**—especially *Culinary Class Wars* or *MasterChef*. They're **super entertaining**.",
+     "vi": "Tôi không hay xem TV truyền thống, nhưng trên Netflix tôi thích các series ngắn hoặc show nấu ăn. Xem giải trí cực kỳ luôn."
+    }
+   ],
+   "follow": "What kind of **shows** do you like to **watch**?",
+   "followVi": "Bạn thích xem thể loại chương trình gì?",
+   "quickRead": "`comedy` [KO-mơ-đi] · `traditional` [trờ-ĐI-shơ-nồ] · `series` [SIA-ri:z] · `super entertaining` [SU-pờ en-tờ-TÂY-ning]"
+  },
+  {
+   "id": 14,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "What are you having for lunch?",
+   "vi": "Trưa nay bạn ăn gì thế?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Cơm sườn / Cơm tấm",
+     "en": "I'm having **rice** with **grilled pork** (*Cơm tấm*).",
+     "vi": "Tôi ăn cơm sườn nướng (Cơm tấm)."
+    },
+    {
+     "k": "y",
+     "label": "Đặt cơm online với team",
+     "en": "My team and I are **ordering** food **online** today—maybe **noodles** or **chicken rice**.",
+     "vi": "Hôm nay tôi với team đặt đồ ăn online — chắc ăn bún hoặc cơm gà."
+    },
+    {
+     "k": "b",
+     "label": "Chưa chọn, rủ đi ăn cùng",
+     "en": "I haven't **decided** yet! I'm thinking about **getting** something **light** like *bún chả* or a **salad** near the office. Do you want to **join me**?",
+     "vi": "Tôi vẫn chưa quyết định! Đang tính ăn gì nhẹ nhẹ như bún chả hoặc salad gần văn phòng. Bạn có muốn đi ăn cùng không?"
+    }
+   ],
+   "follow": "Have you **ordered** lunch yet? / What are you **in the mood for**?",
+   "followVi": "Bạn đặt cơm trưa chưa? / Nay bạn thèm món gì?",
+   "quickRead": "`grilled pork` [griuđ po:k] · `decided` [đì-SAI-địđ] · `light` [lait] · `join me` [djoin mi] · `in the mood for` [in đờ mu:đ pho]"
+  },
+  {
+   "id": 15,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "How was work / school today?",
+   "vi": "Hôm nay công việc / việc học thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Suôn sẻ",
+     "en": "It was **good**! Everything went **smoothly**.",
+     "vi": "Ổn lắm! Mọi thứ đều trôi chảy."
+    },
+    {
+     "k": "y",
+     "label": "Bận nhưng năng suất",
+     "en": "It was **busy**, but **very productive**. I **finished** a lot of **tasks** with my team.",
+     "vi": "Khá bận nhưng rất năng suất. Tôi hoàn thành được nhiều việc cùng team."
+    },
+    {
+     "k": "b",
+     "label": "Họp nhiều về luồng nghiệp vụ",
+     "en": "Quite **intense** today! We had **several discussions** about **billing and inventory flows**, so my brain feels a bit **full**, but we **solved** most of the **issues**.",
+     "vi": "Hôm nay khá căng! Tụi tôi thảo luận mấy buổi về luồng thanh toán và kho nên đầu óc hơi quá tải chút, nhưng cũng giải quyết được hầu hết vấn đề rồi."
+    }
+   ],
+   "follow": "How about your day? Was it **busy**?",
+   "followVi": "Còn ngày của bạn thế nào? Có bận lắm không?",
+   "quickRead": "`smoothly` [SMU:TH-li] · `intense` [in-TENS] · `several` [SE-vơ-rồ] · `inventory` [IN-vần-tơ-ri] · `solved` [solvđ]"
+  },
+  {
+   "id": 16,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "Do you have any hobbies?",
+   "vi": "Bạn có sở thích gì không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "Yes, I like **jogging**, **drinking coffee**, and **watching movies**.",
+     "vi": "Có, tôi thích chạy bộ, uống cà phê và xem phim."
+    },
+    {
+     "k": "y",
+     "label": "Chạy bộ & Cà phê",
+     "en": "I enjoy **going jogging** in the park near my house and **hanging out** with friends at **cozy cafés**.",
+     "vi": "Tôi thích chạy bộ ở công viên gần nhà và đi tụ tập với bạn bè ở các quán cà phê ấm cúng."
+    },
+    {
+     "k": "b",
+     "label": "Dạo này bận nên cố cân bằng lại",
+     "en": "When I have **free time**, I love **jogging** to **stay healthy** and **catching up** with friends. **Recently**, I haven't had much time for hobbies because of work, but I'm trying to **balance my time** better.",
+     "vi": "Khi có thời gian rảnh, tôi thích chạy bộ để giữ sức khỏe và gặp gỡ bạn bè. Gần đây hơi bận việc nên không có nhiều thời gian cho sở thích, nhưng tôi đang cố cân bằng lại."
+    }
+   ],
+   "follow": "What do you like to do in your **free time**?",
+   "followVi": "Bạn thích làm gì vào thời gian rảnh?",
+   "quickRead": "`hobbies` [HO-biz] · `hanging out` [HANG-ing aut] · `cozy` [KÂU-zi] · `stay healthy` [stây HEO-thi] · `balance` [BA-lầnz]"
+  },
+  {
+   "id": 17,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "What's your favorite food?",
+   "vi": "Món ăn yêu thích của bạn là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đồ ăn Việt & Gà rán",
+     "en": "I really love **Vietnamese food**, especially **phở** and **fried chicken**!",
+     "vi": "Tôi rất thích đồ ăn Việt, đặc biệt là phở và gà rán!"
+    },
+    {
+     "k": "y",
+     "label": "Đồ nướng & Lẩu cùng bạn",
+     "en": "I love **BBQ** and **hotpot** because they are **great** for **sharing** with friends and my team.",
+     "vi": "Tôi thích đồ nướng và lẩu vì rất hợp để ăn chung với bạn bè và team."
+    },
+    {
+     "k": "b",
+     "label": "Món tủ theo tâm trạng",
+     "en": "That's a **hard question** because I love food! If I have to **pick one**, I'd say **crispy fried chicken** with a cold beer after a **productive** week, or a hot bowl of **beef noodles** on a rainy day.",
+     "vi": "Câu này khó chọn ghê vì tôi thích ăn ngon! Nếu phải chọn 1 thì chắc là gà rán giòn với bia lạnh sau một tuần làm việc năng suất, hoặc một tô phở bò nóng hổi vào ngày mưa."
+    }
+   ],
+   "follow": "How about you? Do you **like Vietnamese food**?",
+   "followVi": "Còn bạn thì sao? Bạn có thích đồ ăn Việt Nam không?",
+   "quickRead": "`especially` [ì-SPÉ-shờ-li] · `hotpot` [HÓT-pot] · `crispy` [KRÍS-pi] · `beef noodles` [bif NU-đồz]"
+  },
+  {
+   "id": 18,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "Are you going out tonight?",
+   "vi": "Tối nay bạn có đi chơi đâu không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ở nhà nghỉ ngơi",
+     "en": "No, I'm **staying home** tonight to **rest**.",
+     "vi": "Không, tối nay tôi ở nhà nghỉ ngơi thôi."
+    },
+    {
+     "k": "y",
+     "label": "Đi ăn với bạn",
+     "en": "Yes! I'm **meeting** some friends for **dinner** and a **quick chat**.",
+     "vi": "Có chứ! Tôi hẹn mấy người bạn đi ăn tối và tám chuyện một chút."
+    },
+    {
+     "k": "b",
+     "label": "Làm nốt việc & Ngủ sớm",
+     "en": "Probably not tonight. I still have a few **tasks** to **wrap up** and I want to **sleep early** tonight. I'll save my **energy** for the weekend!",
+     "vi": "Tối nay chắc là không rồi. Tôi vẫn còn vài việc cần làm cho xong và muốn ngủ sớm tối nay. Để dành sức cho cuối tuần thôi!"
+    }
+   ],
+   "follow": "What about you? Any **fun plans** for tonight?",
+   "followVi": "Còn bạn thì sao? Tối nay có kế hoạch gì vui không?",
+   "quickRead": "`staying home` [STÂY-ing hâum] · `probably` [PRO-bơ-bli] · `wrap up` [ráp ắp] · `save my energy` [seiv mai E-nơ-dji]"
+  },
+  {
+   "id": 19,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "Do you have any plans for the weekend?",
+   "vi": "Cuối tuần này bạn có dự định gì chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngủ nướng & Thư giãn",
+     "en": "Not yet! I'll probably just **sleep in** and **relax**.",
+     "vi": "Chưa có gì cả! Chắc tôi sẽ ngủ nướng và thư giãn thôi."
+    },
+    {
+     "k": "y",
+     "label": "Gặp đồng nghiệp cũ",
+     "en": "Yes, I plan to **meet up** with some **former colleagues** for lunch and **catch up**.",
+     "vi": "Có, tôi tính hẹn mấy anh chị đồng nghiệp cũ đi ăn trưa và hỏi thăm nhau."
+    },
+    {
+     "k": "b",
+     "label": "Chạy bộ + Cà phê chuẩn bị tuần mới",
+     "en": "On Saturday morning, I want to **go jogging** in the park if the weather is nice. In the afternoon, I might **sit at a coffee shop** to read or **prepare** for next week.",
+     "vi": "Sáng thứ Bảy nếu trời đẹp tôi muốn ra công viên chạy bộ. Buổi chiều chắc ra quán cà phê ngồi đọc sách hoặc chuẩn bị cho tuần sau."
+    }
+   ],
+   "follow": "How about you? Are you **going anywhere** this weekend?",
+   "followVi": "Còn bạn thì sao? Cuối tuần này bạn có đi đâu chơi không?",
+   "quickRead": "`sleep in` [slip in] · `former colleagues` [PHO-mờ KO-ligz] · `prepare` [prì-PE] · `anywhere` [E-ni-we]"
+  },
+  {
+   "id": 20,
+   "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
+   "en": "What time do you usually go to bed?",
+   "vi": "Bạn thường đi ngủ lúc mấy giờ?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngủ đúng giờ",
+     "en": "I usually **go to bed** around **11 PM**.",
+     "vi": "Tôi thường đi ngủ tầm 11 giờ đêm."
+    },
+    {
+     "k": "y",
+     "label": "Thức khuya làm việc",
+     "en": "Usually quite late, around **midnight** or **1 AM**, because I often **work** at night.",
+     "vi": "Thường khá muộn, tầm 12 giờ hoặc 1 giờ sáng, vì tôi hay làm việc buổi tối."
+    },
+    {
+     "k": "b",
+     "label": "Đang cố ngủ sớm hơn",
+     "en": "Recently, I often **stay up past midnight** when the **workload** is heavy. **However**, after feeling tired lately, I'm trying to **go to bed earlier**—before **11:30 PM**.",
+     "vi": "Gần đây lúc nhiều việc tôi hay thức quá nửa đêm. Nhưng sau đợt thấy hơi mệt gần đây, tôi đang cố đi ngủ sớm hơn — trước 11 rưỡi đêm."
+    }
+   ],
+   "follow": "What about you? Do you **sleep early**?",
+   "followVi": "Còn bạn thì sao? Bạn có ngủ sớm không?",
+   "quickRead": "`midnight` [MÍĐ-nait] · `workload` [WỚK-lâuđ] · `earlier` [Ơ-li-ờ]"
+  },
+  {
+   "id": 21,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "Do you prefer tea or coffee?",
+   "vi": "Bạn thích trà hay cà phê hơn?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chọn cà phê",
+     "en": "I **prefer** **coffee**, definitely!",
+     "vi": "Tôi thích cà phê hơn, chắc chắn rồi!"
+    },
+    {
+     "k": "y",
+     "label": "Sáng cà phê, chiều trà",
+     "en": "I **love** **iced milk coffee** in the morning to **wake up**, and sometimes **tea** in the afternoon.",
+     "vi": "Tôi thích cà phê sữa đá buổi sáng cho tỉnh táo, còn buổi chiều thỉnh thoảng uống trà."
+    },
+    {
+     "k": "b",
+     "label": "Gu cà phê sữa đá Việt Nam",
+     "en": "I'm a **coffee person**! I love **Vietnamese iced coffee**—it keeps me **focused** while working. But if it's late in the afternoon, I'll **switch to** **peach tea** or water so I can sleep at night.",
+     "vi": "Tôi là dân ghiền cà phê! Tôi rất thích cà phê sữa đá Việt Nam vì giúp tập trung khi làm việc. Nhưng nếu chiều muộn rồi thì tôi đổi sang trà đào hoặc nước lọc để tối còn ngủ được."
+    }
+   ],
+   "follow": "Which one do you **drink** more often?",
+   "followVi": "Bạn hay uống loại nào hơn?",
+   "quickRead": "`prefer` [prì-PHƠ] · `definitely` [ĐÉ-phi-nịt-li] · `focused` [PHÂU-cờst] · `switch to` [swítch tu]"
+  },
+  {
+   "id": 22,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "Did you exercise today?",
+   "vi": "Hôm nay bạn có tập thể dục chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chưa tập",
+     "en": "Not yet! Maybe **later** this evening.",
+     "vi": "Chưa! Chắc để chiều tối nay."
+    },
+    {
+     "k": "y",
+     "label": "Đi bộ / Chạy bộ sáng",
+     "en": "Yes, I **went for a quick walk** *(hoặc **jog**)* in the morning for about 20 minutes.",
+     "vi": "Có, sáng nay tôi đi bộ / chạy bộ nhanh tầm 20 phút."
+    },
+    {
+     "k": "b",
+     "label": "Ngồi làm cả ngày, tối sẽ giãn cơ",
+     "en": "Unfortunately, no—I **started** work right away and have been **sitting at my desk** all day. I'll try to **stretch** or **go jogging** after work if I'm not too tired.",
+     "vi": "Tiếc là chưa — tôi vào làm luôn nên ngồi bàn làm việc cả ngày. Tan làm nếu không mệt quá tôi sẽ giãn cơ hoặc chạy bộ chút."
+    }
+   ],
+   "follow": "Did you **work out** today? What kind of **exercise** do you do?",
+   "followVi": "Hôm nay bạn tập chưa? Bạn hay tập môn gì thế?",
+   "quickRead": "`unfortunately` [ăn-PHO-chơ-nịt-li] · `stretch` [strétch] · `work out` [wớk aut] · `exercise` [ÉK-sơ-saiz]"
+  },
+  {
+   "id": 23,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "What's your favorite movie?",
+   "vi": "Bộ phim yêu thích của bạn là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thể loại yêu thích",
+     "en": "I really like **action movies** and **comedies**.",
+     "vi": "Tôi rất thích phim hành động và phim hài."
+    },
+    {
+     "k": "y",
+     "label": "Phim truyền cảm hứng",
+     "en": "My favorite is **Forrest Gump**. It's very **meaningful** and **easy to watch**.",
+     "vi": "Phim tôi thích nhất là Forrest Gump. Nó rất ý nghĩa và dễ xem."
+    },
+    {
+     "k": "b",
+     "label": "Phim nhẹ nhàng / Viễn tưởng cuối tuần",
+     "en": "I don't have just one **favorite**, but I love **feel-good movies** or **sci-fi** on **weekends**. Watching a good film at the **cinema** is a great way for me to **recharge**.",
+     "vi": "Tôi không chỉ thích 1 phim cố định đâu, nhưng cuối tuần tôi hay xem phim nhẹ nhàng hoặc khoa học viễn tưởng. Ra rạp xem một bộ phim hay là cách sạc pin rất tốt đối với tôi."
+    }
+   ],
+   "follow": "Have you **watched** any good **movies** lately?",
+   "followVi": "Dạo này bạn có xem phim nào hay không?",
+   "quickRead": "`action` [ÁC-shần] · `comedies` [KO-mơ-điz] · `meaningful` [MI-ning-phu] · `sci-fi` [SAI-phai] · `cinema` [SI-nơ-mờ] · `recharge` [ri-CHA:DJ]"
+  },
+  {
+   "id": 24,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "Have you seen the latest news?",
+   "vi": "Bạn có xem tin tức mới nhất chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chưa xem",
+     "en": "No, I haven't. **What happened**?",
+     "vi": "Chưa nữa. Có chuyện gì thế?"
+    },
+    {
+     "k": "y",
+     "label": "Mới lướt tiêu đề",
+     "en": "I only saw the **headlines** this morning, not the **full story**.",
+     "vi": "Sáng nay tôi mới lướt qua tiêu đề thôi, chưa đọc kỹ hết."
+    },
+    {
+     "k": "b",
+     "label": "Có thấy trên mạng xã hội",
+     "en": "Yes, I saw a bit on **social media** earlier! **Everyone** is **talking about** it right now. What do you **think** about it?",
+     "vi": "Có, lúc nãy tôi có thấy trên mạng xã hội! Mọi người đang bàn tán xôn xao vụ đó. Bạn nghĩ sao về chuyện này?"
+    }
+   ],
+   "follow": "Is there any **big news** today?",
+   "followVi": "Hôm nay có tin gì lớn à?",
+   "quickRead": "`happened` [HA-pầnđ] · `headlines` [HEĐ-lainz] · `social media` [SÂU-shồ MI-đi-ờ] · `talking about` [TÓK-ing ờ-baut]"
+  },
+  {
+   "id": 25,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "Do you like to cook?",
+   "vi": "Bạn có thích nấu ăn không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thích ăn ngoài / Đặt đồ",
+     "en": "Not really, I usually **eat out** or **order food**.",
+     "vi": "Không hẳn, tôi thường ăn ngoài hoặc đặt đồ ăn."
+    },
+    {
+     "k": "y",
+     "label": "Nấu mấy món đơn giản",
+     "en": "A little bit! I can **cook** **simple meals** at home, like **eggs**, **soup**, or **fried rice**.",
+     "vi": "Một chút thôi! Tôi nấu được mấy món đơn giản ở nhà như trứng, canh hay cơm chiên."
+    },
+    {
+     "k": "b",
+     "label": "Cuối tuần mới nấu, ngày thường đặt cho tiện",
+     "en": "I actually **enjoy** cooking when I have **free time**, especially on weekends. **However**, on **busy workdays**, **ordering food** is much **faster** and more **convenient**.",
+     "vi": "Thật ra tôi cũng thích nấu ăn lúc rảnh, nhất là cuối tuần. Nhưng những ngày đi làm bận rộn thì gọi đồ ăn nhanh và tiện hơn nhiều."
+    }
+   ],
+   "follow": "How about you? Are you a **good cook**?",
+   "followVi": "Còn bạn thì sao? Bạn nấu ăn ngon không?",
+   "quickRead": "`eat out` [it aut] · `simple meals` [SIM-pồ miuz] · `convenient` [cần-VI-ni-ần] · `cook` [kuk]"
+  },
+  {
+   "id": 26,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "How do you usually spend your evenings?",
+   "vi": "Buổi tối bạn thường làm gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nghỉ ngơi cơ bản",
+     "en": "I usually **have dinner**, **watch videos**, and **rest**.",
+     "vi": "Tôi thường ăn tối, xem video rồi nghỉ ngơi."
+    },
+    {
+     "k": "y",
+     "label": "Nốt việc + Luyện tiếng Anh",
+     "en": "After dinner, I sometimes **finish** a few work tasks, **practice English**, and **listen to music**.",
+     "vi": "Sau bữa tối, thỉnh thoảng tôi làm nốt vài việc công ty, luyện tiếng Anh và nghe nhạc."
+    },
+    {
+     "k": "b",
+     "label": "Phân biệt ngày thường vs ngày bận",
+     "en": "On **normal days**, I **head home** around 5 or 6 PM, eat dinner, and **chill** by watching YouTube or **scrolling** my phone. Sometimes I **hang out** with friends or **work late** if there's an **urgent** task.",
+     "vi": "Ngày bình thường thì tầm 5–6h tôi về nhà, ăn tối rồi thư giãn bằng cách xem YouTube hoặc lướt điện thoại. Thỉnh thoảng tôi đi chơi với bạn hoặc làm muộn nếu có việc gấp."
+    }
+   ],
+   "follow": "What's your **evening routine** like?",
+   "followVi": "Buổi tối của bạn thường diễn ra thế nào?",
+   "quickRead": "`practice` [PRÁK-ti-s] · `scrolling` [SKRÂU-ling] · `urgent` [Ơ-djần] · `routine` [ru-TIN]"
+  },
+  {
+   "id": 27,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "Are you a morning person or a night owl?",
+   "vi": "Bạn là người thích dậy sớm hay cú đêm?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Cú đêm",
+     "en": "Definitely a **night owl**!",
+     "vi": "Chắc chắn là cú đêm rồi!"
+    },
+    {
+     "k": "y",
+     "label": "Tập trung vào ban đêm",
+     "en": "I'm more of a **night owl**. I feel more **focused** at night and often **work** until **midnight**.",
+     "vi": "Tôi nghiêng về cú đêm hơn. Ban đêm tôi thấy tập trung hơn và hay làm việc tới nửa đêm."
+    },
+    {
+     "k": "b",
+     "label": "Muốn đổi thói quen ngủ sớm hơn",
+     "en": "I've always been a **night owl** because it's **quiet** at night, so I **get a lot done**. **However**, I'm trying to **change my habit** and **wake up earlier** for better **health**.",
+     "vi": "Tôi luôn là cú đêm vì ban đêm yên tĩnh nên làm được nhiều việc. Tuy nhiên, tôi đang cố đổi thói quen và dậy sớm hơn để tốt cho sức khỏe."
+    }
+   ],
+   "follow": "How about you? Can you **wake up early** easily?",
+   "followVi": "Còn bạn thì sao? Bạn dậy sớm có dễ không?",
+   "quickRead": "`morning person` [MO-ning PƠ-sần] · `night owl` [nait au-ồ] · `quiet` [QUAI-ợt] · `habit` [HA-bịt] · `health` [heoth]"
+  },
+  {
+   "id": 28,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "What's your favorite season?",
+   "vi": "Bạn thích mùa nào nhất trong năm?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Mùa thu mát mẻ",
+     "en": "I like **autumn** *(hoặc **fall**)* because it's **cool**.",
+     "vi": "Tôi thích mùa thu vì trời mát."
+    },
+    {
+     "k": "y",
+     "label": "Mùa xuân / Tết",
+     "en": "My favorite is **spring** because the weather is **nice** and we have the **Tết holiday**.",
+     "vi": "Tôi thích nhất mùa xuân vì thời tiết đẹp và có kỳ nghỉ Tết."
+    },
+    {
+     "k": "b",
+     "label": "Thời tiết mát để chạy bộ & cà phê",
+     "en": "I love **cool weather** like **autumn** or **early winter**. In Saigon it's **sunny** almost all year, so whenever it's **breezy** and cool, it's **perfect** for **jogging** or **sitting outside** at a café.",
+     "vi": "Tôi thích thời tiết mát mẻ như mùa thu hay đầu đông. Ở Sài Gòn gần như nắng quanh năm, nên hôm nào có gió mát là quá lý tưởng để chạy bộ hoặc ngồi ngoài trời quán cà phê."
+    }
+   ],
+   "follow": "Which **season** do you **enjoy** the most?",
+   "followVi": "Bạn thích mùa nào nhất?",
+   "quickRead": "`autumn` [O-tầm] · `spring` [spring] · `breezy` [BRI-zi] · `perfect` [PƠ-phịkt] · `enjoy` [in-DJOI]"
+  },
+  {
+   "id": 29,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "Do you have any pets?",
+   "vi": "Bạn có nuôi thú cưng nào không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không nuôi",
+     "en": "No, I don't have any **pets** right now.",
+     "vi": "Không, hiện tại tôi không nuôi thú cưng nào."
+    },
+    {
+     "k": "y",
+     "label": "Thích nhưng bận",
+     "en": "Not yet, because I'm **busy** with work, **but** I really **love dogs and cats**.",
+     "vi": "Chưa, vì tôi bận đi làm quá, nhưng tôi rất thích chó và mèo."
+    },
+    {
+     "k": "b",
+     "label": "Gắn với công việc phần mềm thú y",
+     "en": "Actually, I don't have a pet at home yet, **but** I **work on** a **veterinary clinic software** every day, so I see **cute pet photos** all the time! Maybe I'll **adopt** a dog or a cat in the **future**.",
+     "vi": "Thật ra nhà tôi chưa nuôi bé nào, nhưng ngày nào tôi cũng làm việc trên phần mềm phòng khám thú y nên thấy ảnh thú cưng dễ thương suốt! Có lẽ tương lai tôi sẽ nhận nuôi một bé chó hoặc mèo."
+    }
+   ],
+   "follow": "Do you have a **dog** or a **cat** at home?",
+   "followVi": "Nhà bạn có nuôi chó hay mèo không?",
+   "quickRead": "`pets` [pets] · `veterinary` [VE-tơ-rơ-ne-ri] · `software` [SÓP-we] · `adopt` [ờ-ĐÓPT] · `future` [PHJU-chờ]"
+  },
+  {
+   "id": 30,
+   "part": "Thói quen, Sở thích & Giải trí",
+   "en": "What's your favorite sport?",
+   "vi": "Môn thể thao yêu thích của bạn là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chạy bộ & Cầu lông",
+     "en": "I like **jogging** and **badminton**.",
+     "vi": "Tôi thích chạy bộ và cầu lông."
+    },
+    {
+     "k": "y",
+     "label": "Chạy bộ vì đơn giản dễ tập",
+     "en": "My favorite is **jogging** because I just need a pair of **shoes** and a **park** nearby.",
+     "vi": "Tôi thích nhất chạy bộ vì chỉ cần một đôi giày với công viên gần nhà là tập được rồi."
+    },
+    {
+     "k": "b",
+     "label": "Tập chạy bộ + Xem bóng đá",
+     "en": "For **playing**, I enjoy **jogging** to **clear my mind** after work. For **watching**, I love **football** *(soccer)*—especially when watching big **matches** with friends.",
+     "vi": "Nếu để tự tập thì tôi thích chạy bộ để đầu óc thư thái sau giờ làm. Còn để xem thì tôi mê bóng đá — nhất là lúc xem các trận lớn cùng bạn bè."
+    }
+   ],
+   "follow": "Do you **play** any **sports** regularly?",
+   "followVi": "Bạn có chơi môn thể thao nào thường xuyên không?",
+   "quickRead": "`badminton` [BÁĐ-min-tần] · `shoes` [shu:z] · `clear my mind` [klia mai mainđ] · `matches` [MÁTCH-ịz] · `regularly` [RE-gju-lơ-li]"
+  },
+  {
+   "id": 31,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "Did you call your family recently?",
+   "vi": "Gần đây bạn có gọi điện về cho gia đình không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Mới gọi hôm qua",
+     "en": "Yes, I **called** my parents **yesterday**.",
+     "vi": "Có, hôm qua tôi mới gọi cho ba mẹ."
+    },
+    {
+     "k": "y",
+     "label": "Gọi video mỗi cuối tuần",
+     "en": "Yes, I usually **video call** my family every **weekend** to **say hi** and **check on** them.",
+     "vi": "Có, tôi hay gọi video cho gia đình mỗi cuối tuần để hỏi thăm sức khỏe."
+    },
+    {
+     "k": "b",
+     "label": "Dù bận vẫn nhắn tin / gọi hỏi thăm",
+     "en": "Yes, I **talked to** my family a few days ago. Even when I'm **busy**, I try to **call** or **text** them **often** just to **make sure** everyone is **doing well**.",
+     "vi": "Có, vài hôm trước tôi vừa nói chuyện với gia đình. Dù bận thì tôi vẫn cố gọi hoặc nhắn tin thường xuyên để chắc chắn mọi người ở nhà đều khỏe."
+    }
+   ],
+   "follow": "How often do you **talk to** your **family**?",
+   "followVi": "Bạn có hay gọi nói chuyện với gia đình không?",
+   "quickRead": "`parents` [PE-rầns] · `check on` [chek on] · `text` [tekst] · `make sure` [meik shua]"
+  },
+  {
+   "id": 32,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "What's your favorite song?",
+   "vi": "Bài hát yêu thích của bạn là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nhạc Pop & Ballad",
+     "en": "I don't have one favorite song, I just like **pop** and **ballads**.",
+     "vi": "Tôi không cố định một bài nào, chỉ thích nhạc pop và ballad nhẹ nhàng."
+    },
+    {
+     "k": "y",
+     "label": "Nhạc Acoustic / Lo-fi lúc làm việc",
+     "en": "I like **soft acoustic songs** or **lo-fi music**—they help me **focus** while working.",
+     "vi": "Tôi thích nhạc acoustic nhẹ nhàng hoặc nhạc lo-fi — nghe giúp tập trung lúc làm việc."
+    },
+    {
+     "k": "b",
+     "label": "Nghe tùy tâm trạng",
+     "en": "It **depends on** my **mood**! When I'm working, I listen to **chill English or Vietnamese songs**. When I go **jogging**, I prefer something **upbeat** to give me more **energy**.",
+     "vi": "Còn tùy tâm trạng của tôi nữa! Lúc làm việc thì tôi nghe nhạc Việt hoặc nhạc Anh nhẹ nhàng. Lúc đi chạy bộ thì thích nhạc sôi động để có thêm năng lượng."
+    }
+   ],
+   "follow": "What **kind of music** do you **listen to**?",
+   "followVi": "Bạn hay nghe thể loại nhạc gì?",
+   "quickRead": "`ballads` [BA-lờđz] · `acoustic` [ờ-KU-stịk] · `depends on` [đì-PENZ on] · `mood` [mu:đ] · `upbeat` [ắp-BIT]"
+  },
+  {
+   "id": 33,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "Are you reading any interesting articles?",
+   "vi": "Bạn có đang đọc bài báo nào thú vị không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đọc về AI & Công nghệ",
+     "en": "Yes, I'm reading some **articles** about **AI** and **technology**.",
+     "vi": "Có, tôi đang đọc vài bài về AI và công nghệ."
+    },
+    {
+     "k": "y",
+     "label": "Đọc về thiết kế User Flow",
+     "en": "Yes, I just read a **great article** about **how to design better user flows** for work.",
+     "vi": "Có, tôi vừa đọc một bài rất hay về cách thiết kế luồng người dùng tốt hơn cho công việc."
+    },
+    {
+     "k": "b",
+     "label": "Đọc về cân bằng cuộc sống & giấc ngủ",
+     "en": "Actually, I read an **interesting** one yesterday about **work-life balance** and **sleep habits**. It reminded me not to **work too late** at night!",
+     "vi": "Thật ra hôm qua tôi có đọc một bài khá hay về cân bằng cuộc sống và thói quen ngủ. Đọc xong nhắc mình không nên thức làm quá khuya nữa!"
+    }
+   ],
+   "follow": "Have you **come across** anything **interesting** today?",
+   "followVi": "Hôm nay bạn có đọc được gì hay ho không?",
+   "quickRead": "`articles` [A-ti-kồz] · `technology` [ték-NO-lơ-dji] · `user flows` [JU-zờ flâuz] · `reminded` [rì-MAIN-địđ] · `come across` [kăm ờ-KROS]"
+  },
+  {
+   "id": 34,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "How do you commute to work / school?",
+   "vi": "Bạn đi làm / đi học bằng phương tiện gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đi xe máy",
+     "en": "I go to work by **motorbike**.",
+     "vi": "Tôi đi làm bằng xe máy."
+    },
+    {
+     "k": "y",
+     "label": "Nhà gần văn phòng, đi 10–15 phút",
+     "en": "I **ride my motorbike** to the office. It's **not far** from my house, so it only **takes** about **10–15 minutes**.",
+     "vi": "Tôi chạy xe máy lên văn phòng. Nhà tôi không xa nên chỉ mất tầm 10–15 phút thôi."
+    },
+    {
+     "k": "b",
+     "label": "Làm Hybrid, di chuyển dễ kể cả buổi trưa",
+     "en": "I work in a **hybrid model**, so on days I go to the office, I **ride my motorbike**. Since my house is **quite close**, the **commute** is **easy**—even at **noon** when it's **sunny**.",
+     "vi": "Tôi làm việc dạng hybrid, nên những hôm lên văn phòng tôi đi xe máy. Vì nhà khá gần nên đi lại rất khỏe — kể cả lúc giữa trưa nắng."
+    }
+   ],
+   "follow": "How long does your **commute** take?",
+   "followVi": "Bạn đi làm mất bao lâu?",
+   "quickRead": "`commute` [cờ-MJU:T] · `motorbike` [MÂU-tơ-baik] · `hybrid model` [HAI-brịđ MO-đồ] · `quite close` [quai-t klâuz]"
+  },
+  {
+   "id": 35,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "Do you have any travel plans?",
+   "vi": "Bạn có kế hoạch đi du lịch nào chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chưa có, đang tập trung làm",
+     "en": "Not yet! I'm **focusing** on work right now.",
+     "vi": "Chưa đâu! Hiện tại tôi đang tập trung vào công việc."
+    },
+    {
+     "k": "y",
+     "label": "Tính đi biển hoặc Đà Lạt kỳ nghỉ tới",
+     "en": "I'm thinking about a **short trip** to the **beach** or **Đà Lạt** on the next **holiday**.",
+     "vi": "Tôi đang tính làm một chuyến đi ngắn ra biển hoặc lên Đà Lạt vào kỳ nghỉ tới."
+    },
+    {
+     "k": "b",
+     "label": "Đợi xong giai đoạn lớn của dự án",
+     "en": "Nothing **booked** yet, **but** after my current **project** **finishes** a big phase, I'd love to **take a few days off** and travel somewhere **peaceful** to **recharge**.",
+     "vi": "Chưa đặt vé gì cả, nhưng sau khi dự án hiện tại xong một giai đoạn lớn, tôi rất muốn xin nghỉ vài ngày đi đâu đó yên bình để nạp lại năng lượng."
+    }
+   ],
+   "follow": "Are you **planning** a trip anytime **soon**?",
+   "followVi": "Bạn có sắp đi du lịch đâu không?",
+   "quickRead": "`focusing` [PHÂU-cơ-sing] · `short trip` [sho:t trip] · `booked` [bukt] · `phase` [pheiz] · `peaceful` [PIS-phu]"
+  },
+  {
+   "id": 36,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "How do you relax after a long day?",
+   "vi": "Bạn thư giãn thế nào sau một ngày dài làm việc?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Tắm, nghe nhạc, nằm nghỉ",
+     "en": "I just **take a hot shower**, **listen to music**, and **lie down**.",
+     "vi": "Tôi tắm nước ấm, nghe nhạc rồi nằm nghỉ thôi."
+    },
+    {
+     "k": "y",
+     "label": "Chạy bộ hoặc ăn nhẹ với team",
+     "en": "I like **going for a jog** at the park, or **grabbing food** with my team to **unwind**.",
+     "vi": "Tôi thích chạy bộ ở công viên, hoặc đi ăn nhẹ cùng team để xả hơi."
+    },
+    {
+     "k": "b",
+     "label": "Rời laptop, xem video hài / cà phê yên tĩnh",
+     "en": "After a **long workday**, I try to **step away from** my laptop, **order** something tasty, and watch a **funny video**—or sometimes **meet a friend** at a quiet **coffee shop**.",
+     "vi": "Sau một ngày làm việc dài, tôi cố gắng rời khỏi laptop, gọi món gì ngon ngon rồi xem video hài — hoặc thỉnh thoảng hẹn bạn ra quán cà phê yên tĩnh."
+    }
+   ],
+   "follow": "What's your favorite way to **unwind**?",
+   "followVi": "Cách xả hơi yêu thích của bạn là gì?",
+   "quickRead": "`shower` [SHAU-ờ] · `unwind` [ăn-WAIND] · `step away` [step ờ-WÂY] · `tasty` [TÂY-sti]"
+  },
+  {
+   "id": 37,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "What's your favorite holiday destination?",
+   "vi": "Điểm đến du lịch yêu thích của bạn là đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đà Lạt / Đà Nẵng / Phú Quốc",
+     "en": "I really love **Đà Lạt** *(hoặc **Đà Nẵng / Phú Quốc**)*!",
+     "vi": "Tôi rất thích Đà Lạt (hoặc Đà Nẵng / Phú Quốc)!"
+    },
+    {
+     "k": "y",
+     "label": "Thích nơi mát mẻ, nhiều quán cà phê",
+     "en": "My favorite place is **Đà Lạt** because the **weather** is **cool** and there are many **nice cafés**.",
+     "vi": "Chỗ tôi thích nhất là Đà Lạt vì thời tiết mát mẻ và có nhiều quán cà phê đẹp."
+    },
+    {
+     "k": "b",
+     "label": "Thành phố biển có hải sản tươi",
+     "en": "I love **coastal cities** like **Nha Trang** or **Đà Nẵng** because the **seafood** is **fresh** and the **beaches** are **beautiful**. It's the best place to **escape** from the busy city.",
+     "vi": "Tôi thích các thành phố biển như Nha Trang hay Đà Nẵng vì hải sản tươi ngon và biển đẹp. Đó là nơi tuyệt nhất để trốn khỏi thành phố bận rộn."
+    }
+   ],
+   "follow": "Where is your **dream destination**? / Have you **been** to Vietnam's beaches?",
+   "followVi": "Điểm đến mơ ước của bạn là đâu? / Bạn đi biển ở Việt Nam bao giờ chưa?",
+   "quickRead": "`destination` [đes-ti-NÂY-shần] · `coastal` [KÂU-stồ] · `seafood` [SI-phu:đ] · `escape` [ì-SKEIP]"
+  },
+  {
+   "id": 38,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "Are you learning anything new?",
+   "vi": "Bạn có đang học thêm kỹ năng/kiến thức mới nào không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Luyện nói tiếng Anh",
+     "en": "Yes, I'm **practicing** my **English speaking**!",
+     "vi": "Có, tôi đang luyện nói tiếng Anh!"
+    },
+    {
+     "k": "y",
+     "label": "Tiếng Anh thực chiến cho công việc",
+     "en": "Yes! I'm learning **practical English** so I can **present** and **talk** more **confidently** at work.",
+     "vi": "Có chứ! Tôi đang học tiếng Anh thực chiến để thuyết trình và giao tiếp tự tin hơn trong công việc."
+    },
+    {
+     "k": "b",
+     "label": "Tiếng Anh giao tiếp + Dùng AI cho công việc BA",
+     "en": "Right now, I'm focusing on two things: **improving** my **daily English communication** and learning how to use **AI tools** to **work faster** and **write better specs**.",
+     "vi": "Hiện tại tôi tập trung vào hai thứ: cải thiện giao tiếp tiếng Anh hàng ngày và học cách dùng công cụ AI để làm việc nhanh hơn, viết tài liệu chuẩn hơn."
+    }
+   ],
+   "follow": "How about you? Are you **picking up** any new **skills** lately?",
+   "followVi": "Còn bạn thì sao? Dạo này bạn có học kỹ năng mới nào không?",
+   "quickRead": "`practicing` [PRÁK-ti-sing] · `practical` [PRÁK-ti-kồ] · `confidently` [KON-phi-đần-li] · `improving` [im-PRU-ving]"
+  },
+  {
+   "id": 39,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "How often do you exercise?",
+   "vi": "Bạn có hay tập thể dục không / Bao lâu tập 1 lần?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "2–3 lần/tuần",
+     "en": "About **two or three times** a week.",
+     "vi": "Khoảng 2 hoặc 3 lần một tuần."
+    },
+    {
+     "k": "y",
+     "label": "Khi không bận thì chạy bộ",
+     "en": "Usually **2–3 times a week** when I'm **not busy**, mostly **jogging** in the park.",
+     "vi": "Thường 2–3 lần một tuần lúc không bận, chủ yếu là chạy bộ ở công viên."
+    },
+    {
+     "k": "b",
+     "label": "Đang cố quay lại nhịp tập đều đặn",
+     "en": "Honestly, lately I've been **too busy**, so I only **exercise** **once a week**—or sometimes **skip** it. **However**, I want to **get back on track** and jog **at least** 3 times a week.",
+     "vi": "Thật ra dạo này bận quá nên tôi chỉ tập tầm 1 lần/tuần — có khi bỏ luôn. Nhưng tôi muốn quay lại nhịp tập và chạy ít nhất 3 buổi một tuần."
+    }
+   ],
+   "follow": "How about you? Do you have a **workout routine**?",
+   "followVi": "Còn bạn thì sao? Bạn có lịch tập đều đặn không?",
+   "quickRead": "`mostly` [MÂUST-li] · `once a week` [wăns ờ wik] · `skip` [skip] · `get back on track` [gét bắk on trắc] · `at least` [ắt list]"
+  },
+  {
+   "id": 40,
+   "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
+   "en": "What's your favorite way to spend a day off?",
+   "vi": "Cách yêu thích của bạn để tận hưởng một ngày nghỉ là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngủ nướng, ăn ngon, nghỉ việc",
+     "en": "Sleeping in, eating good food, and **not checking work**!",
+     "vi": "Ngủ nướng, ăn ngon và không đụng tới việc công ty!"
+    },
+    {
+     "k": "y",
+     "label": "Cà phê + Gặp bạn thân",
+     "en": "I love **waking up slowly**, grabbing a **good coffee**, and **catching up** with close friends.",
+     "vi": "Tôi thích dậy thong thả, uống một ly cà phê ngon và gặp gỡ trò chuyện với bạn thân."
+    },
+    {
+     "k": "b",
+     "label": "Ngày nghỉ lý tưởng cân bằng sức khỏe & thư giãn",
+     "en": "My **ideal** day off starts **without an alarm**! I'd **take care of myself**—maybe go for a **morning jog**, have a **nice lunch** with friends, and spend the evening **relaxing** at home to **balance my life**.",
+     "vi": "Một ngày nghỉ lý tưởng của tôi bắt đầu không cần chuông báo thức! Tôi sẽ chăm sóc bản thân — có thể chạy bộ buổi sáng, ăn trưa ngon miệng với bạn bè, rồi tối về nhà thư giãn để cân bằng lại cuộc sống."
+    }
+   ],
+   "follow": "What does your **perfect day off** look like?",
+   "followVi": "Một ngày nghỉ hoàn hảo của bạn trông như thế nào?",
+   "quickRead": "`waking up slowly` [WÂY-king ắp SLÂU-li] · `ideal` [ai-ĐI-ồ] · `alarm` [ờ-LA:M] · `balance` [BA-lầnz]"
+  }
+ ],
+ "topics": [
+  {
+   "id": 1,
+   "title": "Introducing Yourself",
+   "questions": [
+    "What is your name?",
+    "How old are you?",
+    "Where are you from?",
+    "What do you do (for work/for a living)?",
+    "What are your hobbies?",
+    "What languages do you speak?",
+    "Do you have any pets?",
+    "What is your favorite color?",
+    "What is your favorite food?"
+   ],
+   "hints": [
+    {
+     "en": "My name is...",
+     "vi": "Tên tôi là..."
+    },
+    {
+     "en": "I am ... years old.",
+     "vi": "Tôi ... tuổi."
+    },
+    {
+     "en": "I am from...",
+     "vi": "Tôi đến từ..."
+    },
+    {
+     "en": "I work as a... / I am a student.",
+     "vi": "Tôi làm nghề ... / Tôi là sinh viên."
+    },
+    {
+     "en": "In my free time, I like...",
+     "vi": "Trong thời gian rảnh, tôi thích..."
+    },
+    {
+     "en": "I can speak...",
+     "vi": "Tôi có thể nói ..."
+    }
+   ],
+   "example": "My name is Anna. I am 20 years old. I am from Vietnam. I am a student. In my free time, I like reading books and listening to music."
+  },
+  {
+   "id": 2,
+   "title": "Family",
+   "questions": [
+    "Do you have a big or small family?",
+    "How many people are there in your family?",
+    "Do you have any brothers or sisters?",
+    "What do your parents do for work?",
+    "Do you live with your family?",
+    "How often do you visit your family/ relatives?",
+    "Who is the funniest person in your family?",
+    "What do you usually do with your family?"
+   ],
+   "hints": [
+    {
+     "en": "There are ... people in my family.",
+     "vi": "Gia đình tôi có ... người."
+    },
+    {
+     "en": "I have ... brothers and ... sisters.",
+     "vi": "Tôi có ... anh/em trai và ... chị/em gái."
+    },
+    {
+     "en": "My father/mother is a ...",
+     "vi": "Bố/mẹ tôi là..."
+    },
+    {
+     "en": "I live with my family / I live alone.",
+     "vi": "Tôi sống cùng gia đình / Tôi sống một mình."
+    },
+    {
+     "en": "We usually...",
+     "vi": "Chúng tôi thường..."
+    }
+   ],
+   "example": "There are five people in my family: my parents, my two sisters, and me. My father is a doctor, and my mother is a teacher. We usually have dinner together in the evening."
+  },
+  {
+   "id": 3,
+   "title": "Friends",
+   "questions": [
+    "Do you have many friends?",
+    "Who is your best friend?",
+    "What do you and your friends like to do together?",
+    "How often do you meet your friends?",
+    "Do you prefer having a few close friends or many friends?",
+    "What do you like most about your best friend?"
+   ],
+   "hints": [
+    {
+     "en": "I have many/few friends.",
+     "vi": "Tôi có nhiều/ít bạn."
+    },
+    {
+     "en": "My best friend is...",
+     "vi": "Bạn thân của tôi là..."
+    },
+    {
+     "en": "We like to...",
+     "vi": "Chúng tôi thích..."
+    },
+    {
+     "en": "We often meet on... (weekends/evenings).",
+     "vi": "Chúng tôi thường gặp nhau vào..."
+    },
+    {
+     "en": "I like my best friend because...",
+     "vi": "Tôi thích bạn thân của mình vì..."
+    }
+   ],
+   "example": "My best friend is Mai. She is very kind and funny. We like to go shopping and watch movies together. We often meet on the weekends."
+  },
+  {
+   "id": 4,
+   "title": "Weather",
+   "questions": [
+    "What is the weather like today? *(câu đầu bị cắt nhẹ phần mép trên ảnh)*",
+    "What is your favorite season? Why?",
+    "Do you like hot or cold weather?",
+    "What do you like to do on rainy days?",
+    "How is the weather in your country?",
+    "What do you wear in the winter?"
+   ],
+   "hints": [
+    {
+     "en": "Today, the weather is...",
+     "vi": "Hôm nay thời tiết ..."
+    },
+    {
+     "en": "I like (summer/winter/spring/autumn/fall) because...",
+     "vi": "Tôi thích ... vì..."
+    },
+    {
+     "en": "In my country, it is usually...",
+     "vi": "Ở nước tôi, thời tiết thường..."
+    },
+    {
+     "en": "When it rains, I ...",
+     "vi": "Khi trời mưa, tôi..."
+    }
+   ],
+   "example": "Today, the weather is sunny and warm. I like summer because I can go to the beach. In my country, it is usually hot in summer and cold in winter."
+  },
+  {
+   "id": 5,
+   "title": "Shopping",
+   "questions": [
+    "Do you like shopping?",
+    "How often do you go shopping?",
+    "Where do you usually buy clothes?",
+    "What is your favorite shop?",
+    "Do you prefer shopping online or in a store?",
+    "What was the last thing you bought?",
+    "What do you usually buy when you go shopping?"
+   ],
+   "hints": [
+    {
+     "en": "I like/don't like shopping because...",
+     "vi": "Tôi thích/không thích mua sắm vì..."
+    },
+    {
+     "en": "I usually go shopping on...",
+     "vi": "Tôi thường đi mua sắm vào..."
+    },
+    {
+     "en": "My favorite shop is...",
+     "vi": "Cửa hàng yêu thích của tôi là..."
+    },
+    {
+     "en": "I bought ... last time.",
+     "vi": "Lần trước, tôi đã mua..."
+    }
+   ],
+   "example": "I like shopping because I can buy nice clothes. I usually go shopping on the weekends. My favorite shop is H&M. Last time, I bought a new T-shirt."
+  },
+  {
+   "id": 6,
+   "title": "Hobbies",
+   "questions": [
+    "What are your hobbies?",
+    "Do you like reading? What is your favorite book?",
+    "Do you like listening to music? What kind of music do you like?",
+    "Do you prefer watching TV or playing games?",
+    "What do you usually do in your free time?",
+    "Do you like playing sports? Which sport do you like the most?"
+   ],
+   "hints": [
+    {
+     "en": "My hobby is...",
+     "vi": "Sở thích của tôi là..."
+    },
+    {
+     "en": "I like ... because...",
+     "vi": "Tôi thích ... vì..."
+    },
+    {
+     "en": "I usually ... in my free time.",
+     "vi": "Tôi thường ... vào thời gian rảnh."
+    },
+    {
+     "en": "I started this hobby ... years ago.",
+     "vi": "Tôi bắt đầu sở thích này ... năm trước."
+    }
+   ],
+   "example": "My hobby is playing football. I like it because it is fun and healthy. I usually play football with my friends every weekend."
+  },
+  {
+   "id": 7,
+   "title": "Food & Drinks",
+   "questions": [
+    "What is your favorite food?",
+    "Can you cook? What can you cook?",
+    "Do you like eating out or eating at home?",
+    "What is your favorite restaurant?",
+    "What do you usually eat for breakfast?",
+    "Do you like fast food? Why or why not?",
+    "What is a popular food in your country?"
+   ],
+   "hints": [
+    {
+     "en": "My favorite food is...",
+     "vi": "Món ăn yêu thích của tôi là..."
+    },
+    {
+     "en": "I can/can't cook.",
+     "vi": "Tôi có thể/không thể nấu ăn."
+    },
+    {
+     "en": "I like eating at home / at restaurants.",
+     "vi": "Tôi thích ăn ở nhà / nhà hàng."
+    },
+    {
+     "en": "I usually eat ... for breakfast.",
+     "vi": "Tôi thường ăn ... vào bữa sáng."
+    }
+   ],
+   "example": "My favorite food is pizza. I can cook simple food, but I love eating at restaurants. For breakfast, I usually eat bread and eggs."
+  }
+ ],
+ "journal": [
+  {
+   "id": "2026-11-10-entry-01",
+   "n": 1,
+   "date": "10/11/2026",
+   "title": "Tuần làm việc năng suất & Cân bằng cuộc sống",
+   "source": "co-san",
+   "vi": [
+    "Tuần trước, tôi đã xin nghỉ học một tuần để tập trung xử lý khối lượng công việc lớn ở công ty. Đó là một tuần làm việc rất năng suất khi tôi dành nhiều thời gian và năng lượng cho các nghiệp vụ, phát triển tính năng mới và các công việc hàng ngày với team. Cuối tuần vừa rồi, team dự án của chúng tôi đã hẹn gặp trực tiếp để cùng ăn trưa, sau đó cùng nhau làm việc tại một quán cà phê gần đó đến hết ngày. Dạo này tôi không có nhiều thời gian cho bản thân để vận động thể thao như chạy bộ. Khi rảnh rỗi, tôi thường chạy bộ ở công viên gần nhà. Tôi hy vọng sẽ sớm cân bằng lại thời gian cho bản thân!"
+   ],
+   "paras": [
+    {
+     "en": "Last week, I **took a one-week break** from my English class to **focus on** a **heavy workload** at work. It was a very **productive** week. I **spent** a lot of time and **energy** on **business flows**, **new features**, and **daily tasks** with my team.",
+     "quickRead": "`break` [BREIK] · `focus on` [PHÂU-cờs on] · `workload` [WỚK-lâuđ] · `productive` [prờ-ĐẮC-tiv] · `energy` [E-nơ-dji] · `features` [PHI-chờz]"
+    },
+    {
+     "en": "Last weekend, our **project team** **met in person** for **lunch**. After that, we worked **together** at a **nearby coffee shop** **until** the end of the day.",
+     "quickRead": "`project` [PRO-djekt] · `met in person` [met in PƠ-sần] · `lunch` [lănch] · `together` [tờ-GE-đờ] · `nearby` [NIA-bai] · `until` [ăn-TIl]"
+    },
+    {
+     "en": "**Recently**, I don't have much time for **myself** to **exercise**, like **jogging**. When I have free time, I **usually** **go jogging** in the park near my house. I hope I can **balance my time** **again soon**!",
+     "quickRead": "`recently` [RI-sần-li] · `exercise` [ÉK-sơ-saiz] · `jogging` [DJÓC-ging] · `usually` [JU-dju-ờ-li] · `balance` [BA-lầnz]"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17-entry-02",
+   "n": 2,
+   "date": "17/11/2026",
+   "title": "Một ngày làm việc Hybrid năng suất & Tiệc nhỏ cùng Team",
+   "source": "co-san",
+   "vi": [
+    "Cũng như mọi ngày, một ngày của tôi không có gì quá mới mẻ và chủ yếu xoay quanh công việc. Hôm qua, tôi bắt đầu ngày mới lúc 10 giờ sáng vì đêm hôm trước tôi đã làm việc khá muộn, đến hơn 12 giờ đêm. Sau đó, tôi ăn sáng và chuẩn bị lên công ty vào lúc 12 giờ trưa. Thời tiết lúc giữa trưa khá nắng, nhưng vì nhà tôi không quá xa văn phòng nên việc di chuyển vẫn rất ổn. Tôi rất thích hình thức làm việc kết hợp (*hybrid* — vừa online vừa lên văn phòng) vì sự linh hoạt và không bị gò bó.",
+    "Buổi chiều, tôi làm việc tại văn phòng cùng với team. Khi có vấn đề cần thảo luận, mọi người có thể trao đổi trực tiếp với nhau. Nhờ vậy, cả nhóm hiểu ý nhau nhanh hơn và làm việc hiệu quả hơn rất nhiều. Hôm qua thực sự là một ngày làm việc rất năng suất đối với tôi. Đến cuối buổi chiều, cả team đã đặt gà rán và bia về cùng thưởng thức để khép lại ngày làm việc. Khoảng 5 giờ chiều, tôi rời văn phòng và trở về nhà."
+   ],
+   "paras": [
+    {
+     "en": "Just like every day, my day is **quite simple** and **mostly about work**. **Yesterday**, I **started** my day at 10 AM **because** I **worked late** the night before, **until past midnight**. After that, I had **breakfast** and **got ready** to go to the **office** at 12 PM. It was **quite sunny** at **noon**. **However**, my house is not far from the office, so **the commute** was fine. I really like **hybrid working** (working both online and at the office) because it is **flexible** and **comfortable**.",
+     "quickRead": "`quite simple` [quai-t SIM-pồ] · `mostly` [MÂUST-li] · `past midnight` [past MÍĐ-nait] · `breakfast` [BREK-phờst] · `office` [ÓP-phịs] · `noon` [nun] · `however` [hau-E-vờ] · `commute` [cờ-MJU:T] · `hybrid` [HAI-brịđ] · `flexible` [FLÉK-sơ-bồ] · `comfortable` [KĂM-phơ-tơ-bồ]"
+    },
+    {
+     "en": "In the **afternoon**, I worked at the office with my team. When we had **issues** to **discuss**, we **talked in person**. This helped us **understand each other** **easily** and **work more effectively**. Yesterday was a very **productive** day for me. Late in the afternoon, our team **ordered** **fried chicken** and **beer** to **enjoy together** and **wrap up** the **workday**. **Around** 5 PM, I **left** the office and **went home**.",
+     "quickRead": "`afternoon` [áp-tơ-NUN] · `issues` [Í-shuz] · `discuss` [đì-SKỚS] · `talked in person` [tókt in PƠ-sần] · `effectively` [ì-PHÉK-tiv-li] · `productive` [prờ-ĐẮC-tiv] · `ordered` [O-đờđ] · `fried chicken` [fraiđ CHÍK-kần] · `wrap up` [ráp ắp] · `left` [lép]"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-entry-04",
+   "n": 4,
+   "date": "02/12/2026",
+   "title": "Rà soát nghiệp vụ dự án & Chuyện hay quên lịch gần đây",
+   "source": "co-san",
+   "vi": [
+    "Tuần này, tôi tập trung kiểm thử và rà soát nhiều luồng nghiệp vụ quan trọng của dự án, như thanh toán hóa đơn, lưu trú nội trú và quản lý kho hàng. Vì có quá nhiều chi tiết nhỏ cần kiểm tra nên đầu óc tôi đôi khi bị quá tải.",
+    "Gần đây, tôi cảm thấy mình hơi hay quên trước quên sau. Tôi thậm chí đã vô tình bỏ lỡ một vài lịch hẹn và buổi họp quan trọng. Điều này làm tôi thấy hơi áy náy và lo lắng. Từ tuần này, tôi sẽ tập thói quen ghi chú mọi thứ vào lịch, đặt thông báo nhắc trước và sắp xếp lại thứ tự ưu tiên để không bị sót việc hay trễ lịch nữa."
+   ],
+   "paras": [
+    {
+     "en": "This week, I am **focusing on** **testing** and **checking** many **important flows** in our **project**, like **billing**, **boarding**, and **inventory**. There are so many **small details** to **review**, so my **mind** feels a bit **overloaded** sometimes.",
+     "quickRead": "`focusing on` [PHÂU-cơ-sing on] · `important flows` [im-PO-tần flâuz] · `billing` [BI-ling] · `boarding` [BO-đing] · `inventory` [IN-vần-tơ-ri] · `details` [ĐI-teilz] · `overloaded` [âu-vờ-LÂU-địđ]"
+    },
+    {
+     "en": "**Recently**, I feel a little **forgetful**. I even **missed** some **schedules** and **meetings** by **mistake**. This made me feel a bit **bad** and **worried**. Starting this week, I will **write everything down** on my **calendar**, **set reminders**, and **manage my tasks** better so I won't **miss** anything again.",
+     "quickRead": "`recently` [RI-sần-li] · `forgetful` [phờ-GÉT-phu] · `missed` [míst] · `schedules` [SKE-dju-ồz] · `by mistake` [bai mì-STEIK] · `calendar` [KA-lần-đờ] · `reminders` [rì-MAIN-đờz]"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "id": "adlc-phases",
+   "title": "ADLC: Build with agents. Lead with intent.",
+   "sections": [
+    {
+     "title": "1) Intent — Dẫn dắt bằng mục tiêu",
+     "en": "Instead of writing very long technical steps, we define **what outcome we want** and **why it matters**.",
+     "quickRead": "`instead of` [in-STÉĐ ờv] · `define` [đì-FAIN] · `outcome` [AUT-kăm]",
+     "vi": "Thay vì viết từng bước kỹ thuật quá dài, ta xác định **kết quả mong muốn là gì** và **tại sao nó quan trọng**."
+    },
+    {
+     "title": "2) Generate — Xây dựng cùng AI agents",
+     "en": "**AI agents** read the codebase, write code, create tests, and update docs **in parallel** instead of one by one.",
+     "quickRead": "`agents` [ÂY-djầnts] · `codebase` [KÂUĐ-beis] · `in parallel` [in PA-rơ-leo]",
+     "vi": "**AI agents** đọc mã nguồn, viết code, tạo test và cập nhật tài liệu **song song** thay vì làm tuần tự từng việc."
+    },
+    {
+     "title": "3) Validate — Kiểm chứng liên tục",
+     "en": "We don't wait until the end for QA. Tests, evals, and security checks **run right away** with generation.",
+     "quickRead": "`validate` [VA-li-đeit] · `security` [sì-KJU-rơ-ti] · `generation` [dje-nơ-RÂY-shần]",
+     "vi": "Ta không chờ tới cuối mới QA. Kiểm thử, đánh giá và bảo mật **chạy ngay song song** khi tạo code."
+    },
+    {
+     "title": "4) Govern — Con người kiểm soát",
+     "en": "Humans **review the intent and risk**, not just every single line of code. We check if it fits the business goal.",
+     "quickRead": "`govern` [GĂ-vờn] · `review` [rì-VJU] · `business goal` [BÍZ-nịs gâul]",
+     "vi": "Con người **rà soát mục tiêu và rủi ro**, không chỉ soi từng dòng code. Ta kiểm tra xem kết quả có đúng mục tiêu kinh doanh không."
+    },
+    {
+     "title": "5) Deploy — Triển khai tự động",
+     "en": "Release steps are **automated**, while humans keep **clear safety rules** and approval gates.",
+     "quickRead": "`deploy` [đì-PLOI] · `automated` [O-tơ-mei-tịđ] · `approval gates` [ờ-PRU-vồ geits]",
+     "vi": "Các bước phát hành được **tự động hóa**, còn con người giữ **quy tắc an toàn** và cổng phê duyệt rõ ràng."
+    },
+    {
+     "title": "6) Observe — Theo dõi & khép vòng lặp",
+     "en": "We **monitor real usage** in production. **Signals and feedback** go straight back to **Intent** for the next loop.",
+     "quickRead": "`observe` [ờb-ZỚV] · `monitor` [MO-ni-tờ] · `production` [prờ-ĐẮK-shần] · `signals` [SÍG-nồz]",
+     "vi": "Ta **theo dõi dữ liệu sử dụng thực tế** trên môi trường thật. **Tín hiệu và phản hồi** quay thẳng về **Intent** cho vòng tiếp theo."
+    }
+   ]
+  }
+ ],
+ "napDone": [],
+ "khung": {
+  "outputs": [
+   {
+    "n": "1",
+    "name": "Demo 5 module (~41')",
+    "measure": "Thời gian phải nhìn kịch bản",
+    "m235": "≤ 40%",
+    "m470": "≤ 10% (chỉ liếc từ khóa)"
+   },
+   {
+    "n": "2",
+    "name": "Trả lời câu hỏi bất ngờ của khách",
+    "measure": "Số câu trả lời được trong 5 giây (trên 10 câu ngẫu nhiên)",
+    "m235": "6/10",
+    "m470": "9/10"
+   },
+   {
+    "n": "3",
+    "name": "Xã giao",
+    "measure": "Số phút nói không chuyển sang tiếng Việt",
+    "m235": "3'",
+    "m470": "10'"
+   },
+   {
+    "n": "4",
+    "name": "Giải thích tính năng mới, không kịch bản",
+    "measure": "Nói liền mạch",
+    "m235": "1'",
+    "m470": "3'"
+   },
+   {
+    "n": "5",
+    "name": "Họp",
+    "measure": "Tự đặt câu hỏi, xác nhận lại, nêu ý kiến trong cuộc họp",
+    "m235": "—",
+    "m470": "Ít nhất 3 lần/cuộc họp"
+   },
+   {
+    "n": "6",
+    "name": "Viết Slack/email ngắn",
+    "measure": "Số tin nhắn/tuần không cần dịch máy",
+    "m235": "3",
+    "m470": "10"
+   },
+   {
+    "n": "7",
+    "name": "Vốn từ dùng được",
+    "measure": "Từ & cụm câu \"đã thuộc\"",
+    "m235": "350",
+    "m470": "800"
+   }
+  ],
+  "plan": [
+   {
+    "out": "1 Demo",
+    "gd": [
+     "D01–D05 theo nấc, có nhìn kịch bản",
+     "Chỉ nhìn từ khóa",
+     "Demo release mới (bạn nạp)",
+     "Chạy thử, tổng duyệt 41'"
+    ],
+    "groups": "1, 2"
+   },
+   {
+    "out": "2 Khách hỏi bất ngờ",
+    "gd": [
+     "Câu khách hỏi quanh demo (giọng nam)",
+     "Trọng tâm: câu hỏi ngoài kịch bản",
+     "Hỏi vặn về logic tính năng",
+     "Câu hỏi ngẫu nhiên, 5 giây"
+    ],
+    "groups": "3, 5"
+   },
+   {
+    "out": "3 Xã giao",
+    "gd": [
+     "Set-01, Topics 1–3",
+     "Topics 4–7, Đề đã chọn lọc",
+     "Duy trì (xen ôn)",
+     "Xã giao 10' liên tục"
+    ],
+    "groups": "4"
+   },
+   {
+    "out": "4 Giải thích tính năng",
+    "gd": [
+     "—",
+     "Câu because / after that",
+     "Trọng tâm: khung giải thích, Bad vs Clear",
+     "Giải thích không kịch bản 3'"
+    ],
+    "groups": "7"
+   },
+   {
+    "out": "5 Họp",
+    "gd": [
+     "Câu cứu cánh",
+     "Hỏi & xác nhận lại",
+     "Báo tiến độ, nêu ý kiến",
+     "Họp giả lập"
+    ],
+    "groups": "5, 6, 8"
+   },
+   {
+    "out": "6 Slack/email",
+    "gd": [
+     "Tin nhắn báo tiến độ (từ lượt 37)",
+     "Hỏi lại, xin dời lịch",
+     "Báo lỗi, xác nhận yêu cầu",
+     "Tự viết, không mẫu"
+    ],
+    "groups": "6"
+   },
+   {
+    "out": "7 Vốn từ",
+    "gd": [
+     "~250 từ",
+     "~450",
+     "~620",
+     "~800"
+    ],
+    "groups": "—"
+   }
+  ],
+  "quota": [
+   {
+    "what": "1 Demo: phụ lục từ & câu hỏi chặng 3, 4",
+    "target": "5/5 chặng",
+    "have": "5/5 (đợt 2)",
+    "need": "0"
+   },
+   {
+    "what": "1 Demo: kịch bản D03–D05 đầy đủ",
+    "target": "—",
+    "have": "mỏng",
+    "need": "—"
+   },
+   {
+    "what": "2 Câu khách hỏi",
+    "target": "60",
+    "have": "~52 (phụ lục ~32 + đợt 3: 20)",
+    "need": "~40 ngoài kịch bản (đợt 4)"
+   },
+   {
+    "what": "3 Thẻ câu hỏi 3 mức (xã giao)",
+    "target": "120",
+    "have": "~47",
+    "need": "~75"
+   },
+   {
+    "what": "4 Bài giải thích tính năng",
+    "target": "20",
+    "have": "0",
+    "need": "20"
+   },
+   {
+    "what": "4 Cặp Bad vs Clear",
+    "target": "30",
+    "have": "0",
+    "need": "30"
+   },
+   {
+    "what": "5 Tình huống họp",
+    "target": "12",
+    "have": "0",
+    "need": "12"
+   },
+   {
+    "what": "Mẫu cụm câu nhóm 1–8",
+    "target": "8 nhóm",
+    "have": "nhóm 1–4 (đợt 1)",
+    "need": "4 nhóm"
+   },
+   {
+    "what": "6 Mẫu tin nhắn",
+    "target": "30",
+    "have": "10 (đợt 1)",
+    "need": "20"
+   },
+   {
+    "what": "Hội thoại nghe",
+    "target": "40",
+    "have": "15 (đợt 2)",
+    "need": "25"
+   },
+   {
+    "what": "Bài đọc ngắn A2",
+    "target": "15",
+    "have": "1",
+    "need": "14"
+   },
+   {
+    "what": "7 Danh sách từ cốt lõi",
+    "target": "800 (≈300 công việc · 300 đời thường · 200 từ chức năng)",
+    "have": "253 (bản đầu, đợt 1; 228 đã gặp trong kho)",
+    "need": "~550"
+   }
+  ],
+  "groups": [
+   "Câu đơn & 3 thì: Before, we… / Now, you can… / Next week, we will…",
+   "Dẫn dắt khi demo: Look here. / When I click…",
+   "Cứu cánh: Could you say that again? / Let me check and get back to you.",
+   "Xã giao & hỏi lại: How about you? / How are things on your side?",
+   "Hỏi & xác nhận lại: Do you mean…? / So, you want… right?",
+   "Báo tiến độ: I have finished… / I'm working on… / It will be ready by Friday.",
+   "Giải thích logic: If…, the system will… / because / after that",
+   "Ý kiến trong họp: I think… / I suggest we… / What do you think?"
+  ],
+  "stages": [
+   {
+    "gd": 1,
+    "from": 1,
+    "to": 144
+   },
+   {
+    "gd": 2,
+    "from": 145,
+    "to": 290
+   },
+   {
+    "gd": 3,
+    "from": 291,
+    "to": 380
+   },
+   {
+    "gd": 4,
+    "from": 381,
+    "to": 470
+   }
+  ]
+ },
+ "kho": [
+  [
+   "s:c0:0",
+   "Mở đầu buổi Demo",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:0",
+   "1. Mở đầu buổi Demo (Opening — 30 giây)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:1",
+   "1.1. Nhãn trạng thái bằng chữ trên thẻ lịch (Status Chips)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:2",
+   "1.2. Menu thẻ lịch, nút Reschedule & Giữ tính năng Move sang tháng khác (Hover Card, Reschedule & Move — Đã chốt với khách)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:3",
+   "1.3. Kiểm tra lịch trực của Bác sĩ (Vet Roster Check)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:4",
+   "1.4. Chuông thông báo & Phòng chờ (Notifications & Waiting Room)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:5",
+   "2.1 & 2.2. Bố cục Header mới & 5 Thẻ tóm tắt (Header & 5 Summary Cards)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:6",
+   "2.3. Thẻ Chỉ số Sinh hiệu (Collapsible Vitals Card)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:7",
+   "3.1. Tab History & Results (Bỏ cột Source, bấm cả dòng)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:8",
+   "3.2. Tab Rx — Kê lại đơn thuốc 1 chạm (1-Click Prescribe)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:9",
+   "3.3. Tab Reminders — Cột Status, Xem ngày gửi & Xóa kèm lý do",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:10",
+   "4. Bước 3: Ghi chú khám bệnh & AI (Note & AI Scribe)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:11",
+   "5. Bước 4: Tồn kho (ⓘ), Xét nghiệm (Lab), An toàn thuốc & Sơ đồ răng (Dental)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:12",
+   "6.1 & 6.4. Câu hỏi Tái khám (Revisit?) & Chuyển thanh toán TRƯỚC khi Ký Note",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:13",
+   "6.3. Danh sách 3 việc của Bác sĩ (Personal Task List trên Dashboard)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:14",
+   "8.1 & 6.4. Lễ tân Thu tiền trên Topbar & Xác nhận lịch Tái khám",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:15",
+   "6.2. Bác sĩ Ký Note sau khi đã thu tiền & Tự sinh Client Summary",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:16",
+   "7.1. Nhập thông tin Nội trú TRƯỚC khi tạo Báo giá (Inpatient Stay before Estimate)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:17",
+   "7.2. Gửi Báo giá, Chặn chữ ký rỗng & Thu tiền cọc (Send, Signature & Prepayment)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c1:18",
+   "7.3. Thêm điều trị lùi giờ trong Nội trú (IPD Past-Time Treatment)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:0",
+   "1. Mở đầu phần trình bày (Opening — Giới thiệu đợt Audit Invoice & Payment)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:1",
+   "2.1. Nhập \"Tiền khách đưa\" & Tính tiền thối (Cash Tendered & Change) hoặc Giữ làm Credit (Keep as Credit)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:2",
+   "2.2. Khách vãng lai (Walk-in Counter Sales) & Bố cục bán lẻ mới",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:3",
+   "2.3. Tiền cọc (Prepayment) ghi rõ phương thức & Không làm giảm Doanh thu",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:4",
+   "3.1. Đảo thanh toán khi thu nhầm (Reverse Payment)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:5",
+   "3.2. Hoàn trả tiền Credit cho khách (Refund Credit)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:6",
+   "4. Nhóm B4: Điều chỉnh số dư (Adjust Balance & 500k Approval Limit)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:7",
+   "5.1. Tab Lịch sử (History), Gộp dòng như IDEXX & Popup xem nhanh Client/Pet",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:8",
+   "5.2. Bản Sao kê (Statement) theo mẫu IDEXX & Trạng thái \"Đã gửi lần cuối\"",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c2:9",
+   "5.3. Đối soát Thu chi cuối ngày (Daily Cash Report), Nhật ký kiểm toán (Audit Log) & Cột Nguồn (Origin)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c3:0",
+   "3.1. Menu con ở Sidebar & Màn Đặt lịch (Bookings)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c3:1",
+   "3.2. Quản lý lưu trú (Stay Management): Dải Pet ngang & Chăm sóc",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c3:2",
+   "3.3. Tiền cọc qua Link/QR & Check-out bằng form Billing chuẩn",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c4:0",
+   "4.1. Tồn kho (Inventory → Stock) & Đề xuất đặt hàng (Suggested orders)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c4:1",
+   "4.2. Duyệt PO bằng Task & Nhận hàng có cảnh báo lệch giá",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c4:2",
+   "4.3. Trừ kho theo Invoice & Danh sách \"Chưa trừ kho\" (Not deducted)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c5:0",
+   "5.1. Một menu chung Tasks & Reminders & 4 kiểu xem",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c5:1",
+   "5.2. Một nút New cho cả Task và Reminder & Cài đặt mẫu tin (Setup)",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c5:2",
+   "5.3. Nhắc tái khám giao team CS & Nhắc tự động",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "s:c5:3",
+   "5.4. Bảng Kanban, Lịch gửi tin & Khóa việc đã xong",
+   "bước demo",
+   "1",
+   1
+  ],
+  [
+   "q:1",
+   "How are you today?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:2",
+   "Did you sleep well last night?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:3",
+   "What are your plans for today?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:4",
+   "What do you have for breakfast?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:5",
+   "Did you have a good weekend?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:6",
+   "How's the weather outside?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:7",
+   "Do you need any help with that?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:8",
+   "What time is it?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:9",
+   "Are you feeling okay?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:10",
+   "What did you do yesterday?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:11",
+   "Have you finished your homework / tasks?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:12",
+   "Have you read any good books recently?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:13",
+   "What's your favorite TV show?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:14",
+   "What are you having for lunch?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:15",
+   "How was work / school today?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:16",
+   "Do you have any hobbies?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:17",
+   "What's your favorite food?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:18",
+   "Are you going out tonight?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:19",
+   "Do you have any plans for the weekend?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:20",
+   "What time do you usually go to bed?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:21",
+   "Do you prefer tea or coffee?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:22",
+   "Did you exercise today?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:23",
+   "What's your favorite movie?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:24",
+   "Have you seen the latest news?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:25",
+   "Do you like to cook?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:26",
+   "How do you usually spend your evenings?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:27",
+   "Are you a morning person or a night owl?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:28",
+   "What's your favorite season?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:29",
+   "Do you have any pets?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:30",
+   "What's your favorite sport?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:31",
+   "Did you call your family recently?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:32",
+   "What's your favorite song?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:33",
+   "Are you reading any interesting articles?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:34",
+   "How do you commute to work / school?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:35",
+   "Do you have any travel plans?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:36",
+   "How do you relax after a long day?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:37",
+   "What's your favorite holiday destination?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:38",
+   "Are you learning anything new?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:39",
+   "How often do you exercise?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:40",
+   "What's your favorite way to spend a day off?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "t:1",
+   "Introducing Yourself",
+   "chủ đề xã giao",
+   "3",
+   1
+  ],
+  [
+   "t:2",
+   "Family",
+   "chủ đề xã giao",
+   "3",
+   1
+  ],
+  [
+   "t:3",
+   "Friends",
+   "chủ đề xã giao",
+   "3",
+   1
+  ],
+  [
+   "t:4",
+   "Weather",
+   "chủ đề xã giao",
+   "3",
+   2
+  ],
+  [
+   "t:5",
+   "Shopping",
+   "chủ đề xã giao",
+   "3",
+   2
+  ],
+  [
+   "t:6",
+   "Hobbies",
+   "chủ đề xã giao",
+   "3",
+   2
+  ],
+  [
+   "t:7",
+   "Food & Drinks",
+   "chủ đề xã giao",
+   "3",
+   2
+  ],
+  [
+   "w:accuracy",
+   "accuracy",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:invoice",
+   "invoice",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:payment",
+   "payment",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:compare",
+   "compare",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:missing accounting features",
+   "missing accounting features",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:delete",
+   "delete",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:mistake",
+   "mistake",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:reverse",
+   "reverse",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:full audit log",
+   "full audit log",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:recorded",
+   "recorded",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:finish",
+   "finish",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:cash",
+   "cash",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:before",
+   "before",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:track",
+   "track",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:calculate",
+   "calculate",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:registered client",
+   "registered client",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:notes",
+   "notes",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:unused credit",
+   "unused credit",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:back",
+   "back",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:period filters",
+   "period filters",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:also",
+   "also",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:note",
+   "note",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:panel",
+   "panel",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:third",
+   "third",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:revenue",
+   "revenue",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:method",
+   "method",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:daily",
+   "daily",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:bank transfer",
+   "bank transfer",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:credit balance",
+   "credit balance",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:card",
+   "card",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:history",
+   "history",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:screen",
+   "screen",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:statement",
+   "statement",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:generate",
+   "generate",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:unpaid invoice",
+   "unpaid invoice",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:directly",
+   "directly",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:usable",
+   "usable",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:open",
+   "open",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:suggested",
+   "suggested",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:due date",
+   "due date",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "w:7 days in advance",
+   "7 days in advance",
+   "thẻ từ",
+   "7",
+   1
+  ],
+  [
+   "p:0",
+   "Let me open the Suggested orders screen.",
+   "câu ngắn",
+   "3",
+   1
+  ],
+  [
+   "p:1",
+   "This task is past its due date.",
+   "câu ngắn",
+   "3",
+   1
+  ],
+  [
+   "p:2",
+   "The owner gets a reminder 7 days in advance.",
+   "câu ngắn",
+   "3",
+   1
+  ],
+  [
+   "p:3",
+   "The vet can add a Suggested day for the revisit.",
+   "câu ngắn",
+   "3",
+   1
+  ],
+  [
+   "j:2026-11-10-entry-01",
+   "Tuần làm việc năng suất & Cân bằng cuộc sống",
+   "nhật ký",
+   "6",
+   1
+  ],
+  [
+   "j:2026-11-17-entry-02",
+   "Một ngày làm việc Hybrid năng suất & Tiệc nhỏ cùng Team",
+   "nhật ký",
+   "6",
+   1
+  ],
+  [
+   "j:2026-12-02-entry-04",
+   "Rà soát nghiệp vụ dự án & Chuyện hay quên lịch gần đây",
+   "nhật ký",
+   "6",
+   1
+  ],
+  [
+   "r:adlc-phases",
+   "ADLC: Build with agents. Lead with intent.",
+   "bài đọc",
+   "7",
+   1
+  ]
  ]
 };
