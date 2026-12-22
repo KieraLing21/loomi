@@ -14,7 +14,7 @@
 
   /* ---------------- Lưu tiến độ trên máy ---------------- */
   const KEY = "loomi.english.v1";
-  const DEFAULT = { words: {}, steps: {}, last: null, log: [], nap: [], settings: { vi: false, qr: true, rate: 0.9 } };
+  const DEFAULT = { words: {}, steps: {}, last: null, log: [], nap: [], backupAt: null, settings: { vi: false, qr: true, rate: 0.9 } };
   let S;
   try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { S = {}; }
   S = { ...DEFAULT, ...S, settings: { ...DEFAULT.settings, ...(S.settings || {}) } };
@@ -27,6 +27,13 @@
      "s" = xong bước demo [cid, i] · "w" = chấm từ [từ, 1 đúng | 0 sai] */
   const nowTime = () => new Date().toTimeString().slice(0, 5);
   const logEvent = (...e) => { S.log.push([today(), nowTime(), ...e]); };
+
+  /* Sao lưu: nhắc khi đã có lịch sử mà quá 7 ngày chưa xuất file */
+  const BACKUP_DAYS = 7;
+  const daysSince = (d) => Math.round((new Date(today()) - new Date(d)) / 86400000);
+  const backupDue = () => S.log.length > 0 && (!S.backupAt || daysSince(S.backupAt) >= BACKUP_DAYS);
+  const backupLabel = () => !S.backupAt ? "chưa sao lưu lần nào"
+    : `${S.backupAt.split("-").reverse().join("/")} (${daysSince(S.backupAt) ? `${daysSince(S.backupAt)} ngày trước` : "hôm nay"})`;
 
   /* ---------------- Tiện ích ---------------- */
   const $ = (sel) => document.querySelector(sel);
@@ -495,7 +502,8 @@
     const stepsDone = D.demos.reduce((n, c) => n + doneCount(c), 0);
     out.push("", "## Tổng đến nay",
       `- Từ đã ổn: ${WORDS.filter(mastered).length}/${WORDS.length}`,
-      `- Bước demo đã luyện: ${stepsDone}/${stepsAll}`);
+      `- Bước demo đã luyện: ${stepsDone}/${stepsAll}`,
+      `- Sao lưu lần cuối: ${backupLabel()}`);
     return out.join("\n");
   }
 
@@ -518,9 +526,12 @@
     }
     const first = S.log.length ? S.log[0][0] : null;
     h += `<div class="section-title">💾 Sao lưu</div>
-      <div class="card"><p class="small muted" style="margin:0 0 10px">Xuất toàn bộ tiến độ và lịch sử ra file, lưu vào Tệp hoặc gửi sang máy tính.
+      <div class="card"><p class="small muted" style="margin:0 0 10px">Xuất toàn bộ tiến độ và lịch sử ra file, rồi gửi sang máy tính cho Claude cất vào bản sao lưu riêng. Nên làm mỗi ${BACKUP_DAYS} ngày.
       ${first ? `Lịch sử chi tiết có từ ${fmtDay(first)}.` : "Lịch sử chi tiết bắt đầu ghi từ buổi học tới."}</p>
-      <button class="btn ghost" data-act="export">⬇︎ Xuất toàn bộ lịch sử</button></div>
+      <p class="small" style="margin:0 0 10px">Sao lưu lần cuối: <b>${backupLabel()}</b></p>
+      <button class="btn ghost" data-act="export">⬇︎ Xuất toàn bộ lịch sử</button>
+      <button class="btn ghost" data-act="import" style="margin-top:8px">⬆︎ Nhập lại từ file sao lưu</button>
+      <input type="file" id="importfile" accept=".json,application/json" hidden></div>
       <p class="small muted" style="margin:16px 4px 0">Sắp có: lịch sử từng lượt, so với mốc đầu ra, bản ghi âm theo tháng.</p>`;
     return h;
   }
@@ -552,7 +563,7 @@
     try {
       const file = new File([txt], name, { type: "application/json" });
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        navigator.share({ files: [file], title: name }).catch(() => {});
+        navigator.share({ files: [file], title: name }).then(markBackup).catch(() => {});
         return;
       }
     } catch (e) { /* tải xuống */ }
@@ -560,6 +571,26 @@
     a.href = URL.createObjectURL(new Blob([txt], { type: "application/json" }));
     a.download = name; document.body.appendChild(a); a.click();
     setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    markBackup();
+  }
+  function markBackup() { S.backupAt = today(); save(); toast("Đã xuất · gửi file sang máy tính cho Claude"); rerender(); }
+
+  /* Nhập lại: thay tiến độ bằng file sao lưu; bản hiện tại giữ một bản dự phòng trên máy */
+  function importBackup(file) {
+    file.text().then((txt) => {
+      let b;
+      try { b = JSON.parse(txt); } catch (e) { toast("File không đọc được"); return; }
+      if (!b || b.app !== "loomi-english" || !b.data || typeof b.data !== "object") { toast("Không phải file sao lưu Loomi English"); return; }
+      const when = typeof b.exportedAt === "string" ? b.exportedAt.slice(0, 10).split("-").reverse().join("/") : "?";
+      const n = Array.isArray(b.data.log) ? b.data.log.length : 0;
+      if (!confirm(`Nhập bản sao lưu ngày ${when} (${n} thao tác)?\n\nTiến độ đang có trên máy (${S.log.length} thao tác) sẽ được thay bằng bản này. Bản đang có vẫn được giữ lại một bản dự phòng.`)) return;
+      try { localStorage.setItem(KEY + ".truoc-khi-nhap", JSON.stringify(S)); } catch (e) { /* bỏ qua */ }
+      const d = b.data;
+      S = { ...DEFAULT, ...d, settings: { ...DEFAULT.settings, ...(d.settings || {}) } };
+      if (!Array.isArray(S.log)) S.log = [];
+      if (!Array.isArray(S.nap)) S.nap = [];
+      save(); toast("Đã nhập lại tiến độ"); render();
+    });
   }
 
   /* ================= 🏠 Hôm nay ================= */
@@ -571,6 +602,8 @@
     const left = WORDS.filter((w) => !mastered(w)).length;
     let h = `<header class="brand"><h1>Loomi English</h1>
       <p>Hôm nay ${fmtDay(t)}${ev ? ` · đã có ${ev} thao tác` : ""}</p></header>`;
+    if (backupDue()) h += `<div class="card" style="margin-bottom:12px"><p class="small" style="margin:0 0 10px">💾 <b>Nên sao lưu tiến độ:</b> ${backupLabel()}. Tiến độ chỉ nằm trên iPhone này; mất máy là mất.</p>
+      <button class="btn ghost" data-act="export">⬇︎ Sao lưu ngay</button></div>`;
 
     h += `<section class="hero">`;
     if (last) {
@@ -810,6 +843,7 @@
       case "copysum": copyText(curSummary).then((ok) => toast(ok ? "Đã copy · dán vào chat với Claude" : "Không copy được, hãy bấm Gửi")); break;
       case "sharesum": navigator.share({ title: "Loomi English · Tóm tắt", text: curSummary }).catch(() => {}); break;
       case "export": exportAll(); break;
+      case "import": { const inp = $("#importfile"); if (inp) inp.click(); break; }
       case "napsave": {
         const text = ($("#naptext").value || "").trim();
         const topic = ($("#naptopic").value || "").trim();
@@ -835,6 +869,11 @@
       case "sayfix": speak(FIXES[+t.dataset.f].better[+t.dataset.b]); break;
       case "sayphrase": speak(PHRASES[+t.dataset.k].en); break;
     }
+  });
+
+  document.addEventListener("change", (e) => {
+    if (e.target.id !== "importfile" || !e.target.files || !e.target.files[0]) return;
+    importBackup(e.target.files[0]); e.target.value = "";
   });
 
   document.addEventListener("click", (e) => {
