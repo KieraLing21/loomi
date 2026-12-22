@@ -2858,7 +2858,50 @@ window.DATA = {
    ]
   }
  ],
- "napDone": [],
+ "napDone": [
+  "1797950999728"
+ ],
+ "napLessons": [
+  {
+   "file": "2026-12-22-hoan-tien-mot-phan",
+   "from": 1,
+   "ma": [
+    "1797950999728"
+   ],
+   "kind": "hoi-dap",
+   "q": "Can we give a client a partial refund?",
+   "en": "Yes. You can refund part of the credit.",
+   "vi": "Được. Có thể hoàn một phần credit.",
+   "ex": "Yes, you can. Staff choose how much to return, pick the refund method, and enter a reason.",
+   "qr": "partial refund [PA-shồl RI-phănđ] · part of the credit [pat ợv đờ KRÉ-địt] · refund method [RI-phănđ MÉ-thờđ] · reason [RI-zần]"
+  },
+  {
+   "file": "2026-12-22-hoan-tien-mot-phan",
+   "from": 1,
+   "ma": [
+    "1797950999728"
+   ],
+   "kind": "cum",
+   "q": "",
+   "en": "partial refund",
+   "vi": "hoàn tiền một phần",
+   "ex": "",
+   "qr": "PA-shồl RI-phănđ"
+  },
+  {
+   "file": "2026-12-22-hoan-tien-mot-phan",
+   "from": 1,
+   "ma": [
+    "1797950999728"
+   ],
+   "kind": "cum",
+   "q": "",
+   "en": "part of the amount",
+   "vi": "một phần số tiền",
+   "ex": "",
+   "qr": "pat ợv đi ờ-MAUNT"
+  }
+ ],
  "khung": {
   "outputs": [
    {
@@ -4040,6 +4083,27 @@ window.DATA = {
    "r:adlc-phases",
    "ADLC: Build with agents. Lead with intent.",
    "bài đọc",
+   "7",
+   1
+  ],
+  [
+   "n:Yes. You can refund part of the credit.",
+   "Yes. You can refund part of the credit.",
+   "mục nạp (hỏi-đáp)",
+   "2",
+   1
+  ],
+  [
+   "n:partial refund",
+   "partial refund",
+   "mục nạp (cụm)",
+   "7",
+   1
+  ],
+  [
+   "n:part of the amount",
+   "part of the amount",
+   "mục nạp (cụm)",
    "7",
    1
   ]

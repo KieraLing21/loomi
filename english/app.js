@@ -475,13 +475,14 @@
     },
     napcard(L, sc) {
       const c = L.napc[sc.c];
-      return lframe("Mục bạn đã nạp", `<div class="center col" style="gap:4px;margin-top:8px"><div class="lab">${S.srs[c.key] ? "Ôn lại mục bạn đã nạp" : "Mục mới bạn vừa nạp"}</div><div class="small muted">Đã duyệt trong app · bản tạm</div></div>
+      return lframe("Mục bạn đã nạp", `<div class="center col" style="gap:4px;margin-top:8px"><div class="lab">${S.srs[c.key] ? "Ôn lại mục bạn đã nạp" : "Mục mới bạn vừa nạp"}</div><div class="small muted">${c.official ? "Đã thành bài" : "Đã duyệt trong app · bản tạm"}</div></div>
         <div class="card col center" style="padding:22px 18px;align-items:center;gap:8px">
+          ${c.q ? `<div class="small muted">Khách hỏi:</div><div style="font-weight:600">${esc(c.q)}</div><button class="sbtn" data-act="saytxt" data-txt="${esc(c.q)}" data-r="1">${ic("vol", 16)}Nghe câu hỏi</button><div class="small muted" style="margin-top:6px">Bạn trả lời:</div>` : ""}
           <div class="bigword" style="font-size:${c.en.length > 24 ? 24 : 34}px;line-height:1.25">${esc(c.en)}</div>
           <div class="muted">${esc(c.vi)}</div>
           ${c.qr ? `<div class="small muted">Đọc nhanh: ${esc(c.qr)}</div>` : ""}
           <div class="row" style="gap:8px"><button class="sbtn" data-act="saytxt" data-txt="${esc(c.en)}" data-r="1">${ic("vol", 16)}Nghe 1.0</button><button class="sbtn" data-act="saytxt" data-txt="${esc(c.en)}" data-r="0.75">0.75</button></div>
-          ${c.ex ? `<div style="margin-top:6px">Nói to câu mẫu:<br><b>${esc(c.ex)}</b></div>` : `<div style="margin-top:6px">Nói to, rồi tự đặt một câu có mục này.</div>`}</div>
+          ${c.ex ? `<div style="margin-top:6px">${c.q ? "Nói dài hơn:" : "Nói to câu mẫu:"}<br><b>${esc(c.ex)}</b></div>` : `<div style="margin-top:6px">Nói to, rồi tự đặt một câu có mục này.</div>`}</div>
         ${gradesHtml([["Quên", "Gặp lại ngày mai", "vap", 0], ["Nhớ", "Giãn lịch gặp lại", "on", 2]], "ncgrade", `data-k="${esc(c.key)}"`)}`,
         `<button class="btn ghost" data-act="lnext">Bỏ qua thẻ này</button>`);
     },
@@ -1065,6 +1066,7 @@
     if (evalJob && evalJob.state === "busy" && evalJob.id === n.id) return ["hoc", "Claude đang đánh giá"];
     const ev = S.napEval[n.id];
     if (ev && ev.result) return ev.exported ? ["hoc", "Chờ lưu vào kho"] : allDecided(ev) ? ["on", "Đã duyệt trong app"] : ["smoke", "Chờ bạn duyệt"];
+    if (ghDraft.map[n.id] && ghDraft.map[n.id].da_duyet) return ["hoc", "Đã duyệt · chờ lên app"];
     if (ghDraft.map[n.id]) return ["smoke", "Có bản nháp"];
     if (n.gh) return ["hoc", "Đã tới repo"];
     return n.sent ? ["hoc", "Đã copy, chờ dán"] : ["cho", "Chờ gửi"];
@@ -1175,7 +1177,10 @@
   }
   // Mục đã duyệt trong app, tới lượt học: "ngay" hoặc tới khoảng lượt của "giai đoạn sau". Mới trước, rồi mục đến hạn ôn.
   function napTemp() {
-    const out = [], c = luotCount() + 1;
+    const out = [], c = luotCount() + 1, seen = new Set();
+    // Mục đã vào kho (da-nap/, build.py) trước; mục duyệt trong app cùng chữ thì không lặp
+    (D.napLessons || []).forEach((m) => { const key = "n:" + m.en; if (seen.has(key)) return; seen.add(key);
+      out.push({ key, en: m.en, vi: m.vi, qr: m.qr, ex: m.ex, q: m.q, official: true, ready: c >= (m.from || 0), xep: { kieu: "ngay" } }); });
     Object.entries(S.napEval).forEach(([id, ev]) => {
       if (!ev.result) return;
       ev.result.muc.forEach((m, k) => {
@@ -1183,6 +1188,8 @@
         if (!d || !["giu", "sua"].includes(d.c)) return;
         const it = effItem(m, d);
         const ready = it.xep.kieu === "ngay" || (it.xep.kieu === "giai_doan_sau" && c >= (it.xep.tu_luot || 1e9));
+        if (seen.has("n:" + it.en)) return;
+        seen.add("n:" + it.en);
         out.push({ key: "n:" + it.en, en: it.en, vi: it.vi, qr: it.doc_nhanh, ex: it.cau_mau, napId: id, ready, xep: it.xep });
       });
     });
@@ -1192,7 +1199,7 @@
     const all = napTemp().filter((x) => x.ready);
     const fresh = all.filter((x) => !S.srs[x.key]);
     const due = all.filter((x) => S.srs[x.key] && S.srs[x.key].due <= today());
-    return [...fresh, ...due].slice(0, n).map(({ key, en, vi, qr, ex }) => ({ key, en, vi, qr, ex }));
+    return [...fresh, ...due].slice(0, n).map(({ key, en, vi, qr, ex, q, official }) => ({ key, en, vi, qr, ex, q, official }));
   }
   function napDoneText(ids) {
     const out = [`# Loomi English · Nạp đã duyệt · ${fmtDay(today())} · ${ids.length} mục nạp`,
@@ -1294,7 +1301,8 @@
           return `<div class="nitem"><div class="row" style="justify-content:space-between;gap:8px"><span class="xs muted" style="font-weight:500">${esc(ty.short)} · ${fmtTime(n.t)}</span><span class="row" style="gap:6px">${pill(k, l)}${!n.sent && !(ev && ev.result) && !busy ? `<button class="link" data-act="napdel" data-id="${n.id}" aria-label="Xóa mục này">${ic("x", 15, 2.4)}</button>` : ""}</span></div>
             <div class="small" style="font-weight:500">${esc(n.topic || (n.text || "").slice(0, 90))}</div>
             ${err ? `<div class="xs" style="color:var(--vap)">${esc(evalJob.msg)} · mục vẫn được giữ</div>` : ""}
-            ${ghDraft.map[n.id] && !NAPDONE.has(n.id) && !(ev && ev.result) ? `<div class="xs muted">Claude đã làm bản nháp. Mở Claude Code, nói: <b>duyệt Nạp</b></div>` : ""}
+            ${ghDraft.map[n.id] && !NAPDONE.has(n.id) && !(ev && ev.result) ? `<div class="xs muted">${ghDraft.map[n.id].da_duyet ? "Bạn đã duyệt. Mục sẽ thành bài sau lần cập nhật app tới." : "Claude đã làm bản nháp. Mở Claude Code, nói: <b>duyệt Nạp</b>"}</div>` : ""}
+            ${NAPDONE.has(n.id) ? `<div class="xs muted">Đã vào bài học: tự xen vào các lượt tới.</div>` : ""}
             ${canEval ? `<div style="margin-top:4px"><button class="sbtn" data-act="evalask" data-id="${n.id}">${ic("chat", 15)} ${err ? "Thử lại" : "Claude đánh giá"}</button></div>` : ""}
             ${ev && ev.result && !NAPDONE.has(n.id) ? `<div style="margin-top:4px"><button class="sbtn" data-go="nap/duyet/${n.id}">${allDecided(ev) ? "Xem lại" : "Duyệt từng mục"} ${ic("chev", 15)}</button></div>` : ""}</div>`; }).join("") || `<div class="small muted" style="padding:10px 0">Chưa có mục nào. Chọn một loại ở trên để nạp.</div>`}</div>
         ${toExport.length ? `<div style="margin-top:10px;display:grid;gap:8px"><button class="btn soft" data-act="napexport">${hasGH() ? "Gửi" : "Copy"} khối Nạp đã duyệt (${toExport.length} mục)</button>
