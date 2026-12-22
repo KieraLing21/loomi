@@ -739,7 +739,7 @@ window.DATA = {
     {
      "term": "accuracy",
      "easy": "ÁC-kjơ-rờ-si",
-     "ipa": "/ˈæk.jə.rə.si/",
+     "ipa": "/ˈæk.jɚ.ə.si/",
      "stress": "âm 1",
      "tip": "Nhấn ngay âm đầu, 3 âm sau đọc lướt",
      "example": "We fixed the number **accuracy**.",
@@ -778,7 +778,7 @@ window.DATA = {
     {
      "term": "compare",
      "easy": "cầm-PE-ờ",
-     "ipa": "/kəmˈpeər/",
+     "ipa": "/kəmˈper/",
      "stress": "âm 2",
      "tip": "Âm đầu đọc rất nhẹ \"cầm\"",
      "example": "We **compared** our flow with IDEXX.",
@@ -791,7 +791,7 @@ window.DATA = {
     {
      "term": "missing accounting features",
      "easy": "MÍ-sing ờ-KAUN-ting PHI-chờz",
-     "ipa": "/ˈmɪs.ɪŋ əˈkaʊn.tɪŋ ˈfiː.tʃəz/",
+     "ipa": "/ˈmɪs.ɪŋ əˈkaʊn.tɪŋ ˈfiː.tʃɚz/",
      "stress": "MIS · KAUN · FEA",
      "tip": "3 từ, mỗi từ một âm nhấn. `features` có `/tʃ/` như \"ch\"",
      "example": "We fixed **missing accounting features**.",
@@ -828,7 +828,7 @@ window.DATA = {
     {
      "term": "reverse",
      "easy": "rì-VỚS",
-     "ipa": "/rɪˈvɜːs/",
+     "ipa": "/rɪˈvɝːs/",
      "stress": "âm 2",
      "tip": "`VỚS` tròn môi, `s` cuối rõ",
      "example": "Staff **reverse** the payment.",
@@ -841,7 +841,7 @@ window.DATA = {
     {
      "term": "full audit log",
      "easy": "phul O-địt log",
-     "ipa": "/fʊl ˈɔː.dɪt lɒɡ/",
+     "ipa": "/fʊl ˈɑː.dɪt lɑːɡ/",
      "stress": "AU",
      "tip": "`audit` nhấn âm đầu \"O\"; `g` cuối của `log`",
      "example": "…with a **full audit log**.",
@@ -852,7 +852,7 @@ window.DATA = {
     {
      "term": "recorded",
      "easy": "rì-KO-địđ",
-     "ipa": "/rɪˈkɔː.dɪd/",
+     "ipa": "/rɪˈkɔːr.dɪd/",
      "stress": "âm 2",
      "tip": "Động từ nhấn âm 2 (danh từ **REC**-ord nhấn âm 1). Đuôi `-ed` đọc \"địđ\"",
      "example": "a **recorded** payment",
@@ -932,7 +932,7 @@ window.DATA = {
     {
      "term": "registered client",
      "easy": "RÉ-dji-stờđ KLAI-ần",
-     "ipa": "/ˈredʒ.ɪ.stəd ˈklaɪ.ənt/",
+     "ipa": "/ˈredʒ.ɪ.stɚd ˈklaɪ.ənt/",
      "stress": "RE · CLI",
      "tip": "`-ed` sau âm \"r\" chỉ đọc `/d/`, không thêm \"địđ\"",
      "example": "For a **registered client**…",
@@ -945,7 +945,7 @@ window.DATA = {
     {
      "term": "notes",
      "easy": "nâuts",
-     "ipa": "/nəʊts/",
+     "ipa": "/noʊts/",
      "stress": "—",
      "tip": "Đuôi `ts` rõ",
      "example": "Staff can add line **notes**.",
@@ -984,7 +984,7 @@ window.DATA = {
     {
      "term": "period filters",
      "easy": "PÍA-ri-ờđ PHÍU-tờz",
-     "ipa": "/ˈpɪə.ri.əd ˈfɪl.təz/",
+     "ipa": "/ˈpɪr.i.əd ˈfɪl.tɚz/",
      "stress": "PE · FIL",
      "tip": "`period` 3 âm, nhấn âm đầu; `filters` có `l` cuối âm đầu (\"phíu\")",
      "example": "We added **period filters**.",
@@ -995,7 +995,7 @@ window.DATA = {
     {
      "term": "also",
      "easy": "ÔL-sâu",
-     "ipa": "/ˈɔːl.səʊ/",
+     "ipa": "/ˈɑːl.soʊ/",
      "stress": "âm 1",
      "tip": "Nhấn \"ÔL\", không đọc thành \"a-lô\"",
      "example": "We **also** added…",
@@ -1006,7 +1006,7 @@ window.DATA = {
     {
      "term": "note",
      "easy": "nâut",
-     "ipa": "/nəʊt/",
+     "ipa": "/noʊt/",
      "stress": "—",
      "tip": "\"âu\" tròn môi, `t` cuối",
      "example": "Let me **note** this down.",
@@ -1030,7 +1030,7 @@ window.DATA = {
     {
      "term": "third",
      "easy": "thớđ",
-     "ipa": "/θɜːd/",
+     "ipa": "/θɝːd/",
      "stress": "—",
      "tip": "`th` = lưỡi giữa răng thổi hơi; `d` cuối",
      "example": "Third**, in Counter Sales…",
@@ -1042,8 +1042,8 @@ window.DATA = {
     },
     {
      "term": "revenue",
-     "easy": "RÉ-vơ-niu",
-     "ipa": "/ˈrev.ən.juː/",
+     "easy": "RÉ-vơ-nu",
+     "ipa": "/ˈrev.ə.nuː/",
      "stress": "âm 1",
      "tip": "Nhấn âm đầu, kết thúc \"niu\"",
      "example": "It never reduces **revenue**.",
@@ -1080,7 +1080,7 @@ window.DATA = {
     {
      "term": "bank transfer",
      "easy": "béngk TRÁNS-phờ",
-     "ipa": "/bæŋk ˈtræns.fɜːr/",
+     "ipa": "/bæŋk ˈtræns.fɝː/",
      "stress": "TRANS",
      "tip": "Danh từ: nhấn âm đầu của `transfer`. `bank` có `ng` + `k`",
      "example": "paid by **bank transfer",
@@ -1104,7 +1104,7 @@ window.DATA = {
     {
      "term": "card",
      "easy": "kád",
-     "ipa": "/kɑːd/",
+     "ipa": "/kɑːrd/",
      "stress": "—",
      "tip": "Âm \"a\" dài, `d` cuối (khác `cart` /kɑːt/)",
      "example": "paid by **card",
@@ -1117,7 +1117,7 @@ window.DATA = {
     {
      "term": "history",
      "easy": "HÍS-tơ-ri",
-     "ipa": "/ˈhɪs.tər.i/",
+     "ipa": "/ˈhɪs.tɚ.i/",
      "stress": "âm 1",
      "tip": "Nhấn âm đầu, 2 âm sau lướt",
      "example": "the **History** tab",
@@ -1207,7 +1207,7 @@ window.DATA = {
     {
      "term": "open",
      "easy": "ÂU-pần",
-     "ipa": "/ˈəʊ.pən/",
+     "ipa": "/ˈoʊ.pən/",
      "stress": "âm 1",
      "tip": "\"ÂU\" tròn môi, không đọc \"ô-pen\"",
      "example": "Let me **open** this screen.",
@@ -1231,8 +1231,8 @@ window.DATA = {
     },
     {
      "term": "due date",
-     "easy": "đju đâyt",
-     "ipa": "/ˈdjuː deɪt/",
+     "easy": "đu đâyt",
+     "ipa": "/ˈduː deɪt/",
      "stress": "DUE",
      "tip": "`due` đọc \"đju\" (Anh-Mỹ có thể \"đu\"); `t` cuối của `date`",
      "example": "The task is past its **due date**.",
@@ -2873,7 +2873,7 @@ window.DATA = {
    "en": "Yes. You can refund part of the credit.",
    "vi": "Được. Có thể hoàn một phần credit.",
    "ex": "Yes, you can. Staff choose how much to return, pick the refund method, and enter a reason.",
-   "qr": "partial refund [PA-shồl RI-phănđ] · part of the credit [pat ợv đờ KRÉ-địt] · refund method [RI-phănđ MÉ-thờđ] · reason [RI-zần]"
+   "qr": "partial refund [PA-shồl RI-phănđ] /ˈpɑːr.ʃəl ˈriː.fʌnd/ · part of the credit [pat ợv đờ KRÉ-địt] /pɑːrt əv ðə ˈkred.ɪt/ · refund method [RI-phănđ MÉ-thờđ] /ˈriː.fʌnd ˈmeθ.əd/ · reason [RI-zần] /ˈriː.zən/"
   },
   {
    "file": "2026-12-22-hoan-tien-mot-phan",
@@ -2886,7 +2886,8 @@ window.DATA = {
    "en": "partial refund",
    "vi": "hoàn tiền một phần",
    "ex": "",
-   "qr": "PA-shồl RI-phănđ"
+   "qr": "PA-shồl RI-phănđ",
+   "ipa": "/ˈpɑːr.ʃəl ˈriː.fʌnd/"
   },
   {
    "file": "2026-12-22-hoan-tien-mot-phan",
@@ -2899,7 +2900,8 @@ window.DATA = {
    "en": "part of the amount",
    "vi": "một phần số tiền",
    "ex": "",
-   "qr": "pat ợv đi ờ-MAUNT"
+   "qr": "pat ợv đi ờ-MAUNT",
+   "ipa": "/pɑːrt əv ði əˈmaʊnt/"
   }
  ],
  "khung": {
