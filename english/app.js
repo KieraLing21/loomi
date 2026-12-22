@@ -26,12 +26,12 @@
      Lượt đang học dở nằm ở S.cur; lịch ôn ở S.srs (xem grade). */
   const KEY = "loomi.english.v1";
   const DEFAULT = { words: {}, steps: {}, last: null, log: [], nap: [], backupAt: null,
-    settings: { vi: false, qr: true, rate: 1, mode: "auto" }, srs: {}, srsV: 0, cyc: 0, cur: null, luotBase: 0, seenDone: [], lastQ: null, lastRead: null, napEval: {}, guide: {} };
+    settings: { vi: false, qr: true, rate: 1, mode: "auto" }, srs: {}, srsV: 0, cyc: 0, cur: null, luotBase: 0, seenDone: [], lastQ: null, lastRead: null, napEval: {}, guide: {}, tests: [] };
   let S;
   try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { S = {}; }
   function normalize() {
     S = { ...DEFAULT, ...S, settings: { ...DEFAULT.settings, ...(S.settings || {}) } };
-    ["log", "nap", "seenDone"].forEach((k) => { if (!Array.isArray(S[k])) S[k] = []; });
+    ["log", "nap", "seenDone", "tests"].forEach((k) => { if (!Array.isArray(S[k])) S[k] = []; });
     ["srs", "napEval", "guide"].forEach((k) => { if (!S[k] || typeof S[k] !== "object" || Array.isArray(S[k])) S[k] = {}; });
     if (![1, 0.75].includes(S.settings.rate)) S.settings.rate = S.settings.rate < 0.85 ? 0.75 : 1;
   }
@@ -120,7 +120,7 @@
   const shortTitle = (t) => t.replace(/\s*\(([^)]*)\)\s*$/, "").replace(/^Bước \d+:\s*/, "").replace(/^[\d.&\s]+\.?\s*/, "");
   const stepNo = (t) => (t.match(/^(\d+(?:\.\d+)?)/) || [])[1] || "";
   const ic = (n, s = 20, sw = 2) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${n === "play" ? "currentColor" : "none"}" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n] || ""}</svg>`;
-  const logo = (sm) => `<span class="logo ${sm ? "sm" : ""}" role="img" aria-label="Loomi"><svg width="${sm ? 18 : 22}" height="${sm ? 18 : 22}" viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M6 3v18M12 3v18M18 3v18" stroke="currentColor" stroke-width="2.2"/><path d="M2.5 12c2-3.5 4.5-3.5 6.5 0s4.5 3.5 6.5 0 4.5-3.5 6.5 0" stroke="var(--gold-d)" stroke-width="2.6"/></svg><span class="w">loomi</span></span>`;
+  const logo = (sm) => `<span class="logo ${sm ? "sm" : ""}" role="img" aria-label="Loomi"><svg width="${sm ? 18 : 22}" height="${sm ? 18 : 22}" viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M6 3v18M12 3v18M18 3v18" stroke="currentColor" stroke-width="2.2"/><path d="M2.5 12c2-3.5 4.5-3.5 6.5 0s4.5 3.5 6.5 0 4.5-3.5 6.5 0" stroke="var(--gold-d)" stroke-width="2.6"/></svg><span class="w">Loomi</span></span>`;
   const pill = (k, t) => `<span class="pill ${k}">${esc(t)}</span>`;
   const shuffle = (a) => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
   let toastT;
@@ -184,7 +184,7 @@
   const TEACHER = "Bạn là thầy dạy tiếng Anh (giọng Anh–Mỹ) cho một người Việt làm BA/Product, trình độ A1–A2, học trên điện thoại. " +
     "Quy tắc sửa: giữ tối đa từ của người học; chỉ dùng từ đơn giản, tối đa 2 từ mới mỗi câu; câu ngắn kiểu S + V + O; không dùng thành ngữ. " +
     "Người học có thể chen tiếng Việt khi bí từ: hãy dịch phần đó sang tiếng Anh đơn giản. Giải thích bằng tiếng Việt, ngắn, mỗi lỗi một dòng. " +
-    "Nếu câu đã đúng thì giữ nguyên và khen ngắn.";
+    "Nếu câu đã đúng thì giữ nguyên và khen ngắn. Khi nói với người học, xưng là Loomi và gọi người học là bạn (không xưng tôi, mình hay thầy).";
   async function claude(user, schema, opt) {
     const cfg = aiCfg();
     if (!cfg.key) throw new Error("Chưa kết nối Claude");
@@ -423,17 +423,17 @@
       } else if (L.type === "demo") {
         const s0 = L.steps[0], c = DEMOS.find((x) => x.id === s0.cid);
         title = `${c.order ? `Chặng ${c.order} · ` : ""}${esc(c.title)}: ${L.steps.length} bước`;
-        hello = dark ? `${L.steps.length} bước. Nói to. Chạy thử.` : "Hôm nay mình tập demo nhé!";
+        hello = dark ? `${L.steps.length} bước. Nói to. Chạy thử.` : "Hôm nay Loomi cùng bạn tập demo nhé!";
         rows = [["screen", `Học ${L.steps.length} bước demo: nghe, hiểu, nói theo nấc`], ["puzzle", "Xen thẻ từ cũ 15 giây"], ["repeat", "Cuối lượt: chạy thử liền, chỉ nhìn gợi ý"], ["clock", "Khoảng 20 phút · thoát vẫn giữ chỗ"]];
         btn = "Bắt đầu bước 1"; note = "Cần nói to. Đang ở chỗ đông người? Bấm ✕ rồi Đổi bài.";
       } else if (L.type === "nghe") {
         title = "Nghe câu hỏi và nghe chép câu demo";
-        hello = dark ? "Đeo tai nghe. Không cần nói to." : "Đeo tai nghe vào, mình nghe cùng nhau nhé!";
+        hello = dark ? "Đeo tai nghe. Không cần nói to." : "Đeo tai nghe vào, Loomi với bạn cùng nghe nhé!";
         rows = [["head", `Phần 1 · ${L.qs.length} câu hỏi: nghe 1.0, chưa rõ thì 0.75`], ["kbd", "Trả lời nhanh 1 câu: gõ hoặc nói nhỏ"], ["pen", `Phần 2 · Nghe chép ${L.dict.length} câu demo`], ["clock", "Khoảng 20 phút · thoát vẫn giữ chỗ"]];
         btn = "Bắt đầu nghe"; note = "Hợp lúc đi đường hoặc giờ trưa.";
       } else if (L.type === "viet") {
         title = esc(L.prompt[1]);
-        hello = dark ? "3–5 câu. 3 từ cũ. Đọc to." : "Kể mình nghe nhé!";
+        hello = dark ? "3–5 câu. 3 từ cũ. Đọc to." : "Kể Loomi nghe nhé!";
         rows = [["pen", "Viết 3–5 câu, dùng 3 từ cũ"], ["chat", hasAI() ? "Claude sửa từng câu, nói rõ vì sao" : "Nhờ Claude sửa (dán sang app Claude)"], ["read", "Đọc to bài đã sửa, câu đang đọc sáng lên"], ["clock", "Khoảng 20 phút · thoát vẫn giữ chỗ"]];
         btn = "Bắt đầu viết"; note = "Bài lưu trên máy. Muốn thành bài học thì gửi qua Nạp bài.";
       } else if (L.type === "ngan") {
@@ -1065,7 +1065,9 @@
     if (evalJob && evalJob.state === "busy" && evalJob.id === n.id) return ["hoc", "Claude đang đánh giá"];
     const ev = S.napEval[n.id];
     if (ev && ev.result) return ev.exported ? ["hoc", "Chờ lưu vào kho"] : allDecided(ev) ? ["on", "Đã duyệt trong app"] : ["smoke", "Chờ bạn duyệt"];
-    return n.sent ? ["hoc", "Đang chờ duyệt"] : ["cho", "Chờ gửi"];
+    if (ghDraft.map[n.id]) return ["smoke", "Có bản nháp"];
+    if (n.gh) return ["hoc", "Đã tới repo"];
+    return n.sent ? ["hoc", "Đã copy, chờ dán"] : ["cho", "Chờ gửi"];
   }
   function napText(items) {
     const out = [`# Loomi English · Nạp · ${fmtDay(today())} · ${items.length} mục`,
@@ -1084,7 +1086,7 @@
   /* ---------- Claude đánh giá Nạp ngay trong app (co-che-duyet.md mục 2d) ---------- */
   const KHUNG = D.khung || { outputs: [], plan: [], quota: [], groups: [], stages: [] };
   const KHO = D.kho || [];
-  const NAP_RULES = "Bạn là Claude, giúp đánh giá nội dung người học nạp vào Loomi English. Người học: BA/Product người Việt, tiếng Anh A1–A2, mục tiêu A2+, học trên iPhone, giọng mẫu Anh–Mỹ. " +
+  const NAP_RULES = "Bạn là Claude, làm việc trong app dưới tên Loomi: phần chữ người học đọc (tom_tat, ly_do, goi_y_nap_tiep…) xưng là Loomi, gọi người học là bạn. Bạn giúp đánh giá nội dung người học nạp vào Loomi English. Người học: BA/Product người Việt, tiếng Anh A1–A2, mục tiêu A2+, học trên iPhone, giọng mẫu Anh–Mỹ. " +
     "Làm các bước sau với mục nạp được gửi kèm. " +
     "(2) Đọc nội dung. Ảnh không đi qua app: chỉ có mô tả của người học. " +
     "(3) Phân loại thành các mục học: từ · cụm · câu · hội thoại · mẹo ngữ pháp · cách học. " +
@@ -1269,12 +1271,13 @@
       ${left ? "" : `<div class="card tight small">Đây là bản tạm trên iPhone. Lần sau ngồi máy tính: Nạp bài → <b>Copy khối Nạp đã duyệt</b> → dán cho Claude Code để lưu vào kho chính thức.</div><button class="btn primary" data-go="nap">Xong, về Nạp bài</button>`}`;
   }
   const napGuide = () => `<div class="card col guidecard" style="gap:10px"><div class="row" style="justify-content:space-between"><span class="lab">Nạp được xử lý thế nào</span><button class="link" data-act="napguide" aria-label="Đóng hướng dẫn">${ic("x", 16, 2.4)}</button></div>
-    ${[["inbox", "Bạn nạp một mục: câu nói sai, ý muốn học, chữ, link, ảnh, nhật ký"], ["chat", hasAI() ? "Bấm Claude đánh giá: Claude so với kho và lộ trình của bạn, khoảng nửa phút" : "Gửi cho Claude Code (copy, dán vào chat). Có API key thì Claude đánh giá ngay trong app"], ["check", "Bạn duyệt từng mục: Giữ, Sửa, Để sau hoặc Bỏ"], ["repeat", "Mục đã duyệt tự vào lượt học kế tiếp"], ["clip", "Lần sau ngồi máy tính: dán khối Nạp đã duyệt cho Claude Code để lưu vào kho chính thức"]]
+    ${[["inbox", "Bạn nạp một mục: câu nói sai, ý muốn học, chữ, link, ảnh, nhật ký"], ["chat", hasGH() ? "Bấm Gửi: mục tới thẳng repo riêng. Tối 21:30 Claude tự làm bản nháp, mục hiện Có bản nháp" + (hasAI() ? ". Muốn nhanh thì bấm Claude đánh giá ngay trong app" : "") : hasAI() ? "Bấm Claude đánh giá: Claude so với kho và lộ trình của bạn, khoảng nửa phút" : "Gửi cho Claude Code (copy, dán vào chat). Kết nối GitHub ở Cài đặt thì không phải dán"], ["check", "Bạn duyệt từng mục: Giữ, Sửa, Để sau hoặc Bỏ"], ["repeat", "Mục đã duyệt tự vào lượt học kế tiếp"], ["clip", hasGH() ? "Có bản nháp thì mở Claude Code, nói: duyệt Nạp. Mục duyệt trong app thì bấm Gửi khối Nạp đã duyệt" : "Lần sau ngồi máy tính: dán khối Nạp đã duyệt cho Claude Code để lưu vào kho chính thức"]]
       .map(([i, t], k) => `<div class="row small" style="align-items:flex-start"><span class="num" style="width:24px;height:24px;font-size:12px;flex-shrink:0">${k + 1}</span><span>${t}</span></div>`).join("")}
     <button class="btn soft" data-act="napguide">Đã hiểu</button></div>`;
 
-  let napAll = false;
+  let napAll = false, ghBusy = false;
   function viewNap() {
+    ghLoadDrafts();
     const pending = S.nap.filter((n) => !n.sent && !(S.napEval[n.id] && S.napEval[n.id].result) && !(evalJob && evalJob.state === "busy" && evalJob.id === n.id));
     const toExport = S.nap.filter((n) => !NAPDONE.has(n.id) && allDecided(S.napEval[n.id]) && !S.napEval[n.id].exported);
     const list = S.nap.slice().reverse();
@@ -1291,12 +1294,13 @@
           return `<div class="nitem"><div class="row" style="justify-content:space-between;gap:8px"><span class="xs muted" style="font-weight:500">${esc(ty.short)} · ${fmtTime(n.t)}</span><span class="row" style="gap:6px">${pill(k, l)}${!n.sent && !(ev && ev.result) && !busy ? `<button class="link" data-act="napdel" data-id="${n.id}" aria-label="Xóa mục này">${ic("x", 15, 2.4)}</button>` : ""}</span></div>
             <div class="small" style="font-weight:500">${esc(n.topic || (n.text || "").slice(0, 90))}</div>
             ${err ? `<div class="xs" style="color:var(--vap)">${esc(evalJob.msg)} · mục vẫn được giữ</div>` : ""}
+            ${ghDraft.map[n.id] && !NAPDONE.has(n.id) && !(ev && ev.result) ? `<div class="xs muted">Claude đã làm bản nháp. Mở Claude Code, nói: <b>duyệt Nạp</b></div>` : ""}
             ${canEval ? `<div style="margin-top:4px"><button class="sbtn" data-act="evalask" data-id="${n.id}">${ic("chat", 15)} ${err ? "Thử lại" : "Claude đánh giá"}</button></div>` : ""}
             ${ev && ev.result && !NAPDONE.has(n.id) ? `<div style="margin-top:4px"><button class="sbtn" data-go="nap/duyet/${n.id}">${allDecided(ev) ? "Xem lại" : "Duyệt từng mục"} ${ic("chev", 15)}</button></div>` : ""}</div>`; }).join("") || `<div class="small muted" style="padding:10px 0">Chưa có mục nào. Chọn một loại ở trên để nạp.</div>`}</div>
-        ${toExport.length ? `<div style="margin-top:10px;display:grid;gap:8px"><button class="btn soft" data-act="napexport">Copy khối Nạp đã duyệt (${toExport.length} mục)</button>
-          <div class="small muted center">Mục đã duyệt trong app đang là bản tạm. Dán khối này cho Claude Code để lưu vào kho chính thức.</div></div>` : ""}
-        ${pending.length ? `<div style="margin-top:10px;display:grid;gap:8px"><button class="btn primary" data-act="napsend">Gửi ${pending.length} mục chờ cho Claude</button>${navigator.share ? `<button class="btn ghost" data-act="napshare">Gửi qua app khác…</button>` : ""}
-          <div class="small muted center">${hasAI() ? "Hoặc bấm Claude đánh giá ở từng mục để duyệt ngay trên iPhone." : "Copy rồi dán vào chat với Claude (Claude Code). Claude làm bản nháp, bạn duyệt từng mục."}</div></div>` : ""}</div>`;
+        ${toExport.length ? `<div style="margin-top:10px;display:grid;gap:8px"><button class="btn soft" data-act="napexport">${hasGH() ? "Gửi" : "Copy"} khối Nạp đã duyệt (${toExport.length} mục)</button>
+          <div class="small muted center">Mục đã duyệt trong app đang là bản tạm. ${hasGH() ? "Gửi vào repo riêng, lần mở Claude Code tới sẽ lưu vào kho chính thức." : "Dán khối này cho Claude Code để lưu vào kho chính thức."}</div></div>` : ""}
+        ${pending.length ? `<div style="margin-top:10px;display:grid;gap:8px"><button class="btn primary" data-act="napsend" ${ghBusy ? "disabled" : ""}>${ghBusy ? "Đang gửi…" : `Gửi ${pending.length} mục chờ cho Claude`}</button>${navigator.share ? `<button class="btn ghost" data-act="napshare">Gửi qua app khác…</button>` : ""}
+          <div class="small muted center">${hasGH() ? "Mục tới thẳng repo riêng. Tối 21:30 Claude tự làm bản nháp." : "Copy rồi dán vào chat với Claude (Claude Code). Kết nối GitHub ở Cài đặt thì không phải dán."}${hasAI() ? " Hoặc bấm Claude đánh giá ở từng mục để duyệt ngay." : ""}</div></div>` : ""}</div>`;
   }
   function viewNapForm(k) {
     const ty = napType(k);
@@ -1317,6 +1321,73 @@
     const subs = { noisai: "Claude sẽ sửa thành bản Ngắn và Mở rộng", anh: "Chụp màn hình, slide, ghi chú tay" };
     return subHead("Nạp bài", "nap", esc(ty.t), subs[k] || "Lưu trên điện thoại, chờ gửi cho Claude") + body +
       `<div class="xs muted">Không ghi tên khách, tên công ty hay link nội bộ.</div><button class="btn primary" data-act="napsave" data-k="${ty.k}">Lưu vào hàng chờ ${ic("check", 19, 2.4)}</button>`;
+  }
+
+  /* ================= Kết nối GitHub (Nạp tự động, phần A) =================
+     Token và tên repo chỉ nằm ở khóa riêng này trên iPhone: không vào S, file sao lưu, tóm tắt hay khối copy.
+     App chỉ TẠO FILE MỚI trong repo riêng tư; không sửa, không xóa file có sẵn. Repo công khai thì từ chối. */
+  const GHK = "loomi.english.github";
+  const GHP = { inbox: "hoc-english/nap/inbox", draftMap: "hoc-english/nap/cho-duyet/tu-dong.json", choGhi: "hoc-english/ket-qua/cho-ghi", saoLuu: "hoc-english/ket-qua/sao-luu" };
+  const ghCfg = () => { try { return JSON.parse(localStorage.getItem(GHK)) || {}; } catch (e) { return {}; } };
+  const setGh = (c) => { try { localStorage.setItem(GHK, JSON.stringify(c)); } catch (e) { /* bỏ qua */ } };
+  const hasGH = () => { const c = ghCfg(); return !!(c.token && c.repo && c.ok); };
+  const stamp = () => new Date().toTimeString().slice(0, 8).replace(/:/g, "");
+  const b64 = (str) => { const u = new TextEncoder().encode(str); let bin = ""; for (let i = 0; i < u.length; i += 0x8000) bin += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(bin); };
+  const unb64 = (str) => { const bin = atob(str.replace(/\s/g, "")); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new TextDecoder().decode(u); };
+  async function gh(path, opt) {
+    const c = ghCfg();
+    if (!c.token || !c.repo) throw new Error("Chưa kết nối GitHub");
+    opt = opt || {};
+    const headers = { accept: "application/vnd.github+json", authorization: `Bearer ${c.token}`, "x-github-api-version": "2022-11-28" };
+    if (opt.body) headers["content-type"] = "application/json";
+    const ac = new AbortController(), tm = setTimeout(() => ac.abort(), opt.timeout || 30000);
+    let res;
+    try { res = await fetch(`https://api.github.com/repos/${c.repo}${path}`, { method: opt.method || "GET", headers, body: opt.body ? JSON.stringify(opt.body) : undefined, cache: "no-store", signal: ac.signal }); }
+    catch (e) { throw new Error("Mất mạng hoặc GitHub không trả lời"); }
+    finally { clearTimeout(tm); }
+    if (res.ok) return res.json();
+    const err = (m) => Object.assign(new Error(m), { status: res.status });
+    if (res.status === 401) throw err("Token sai hoặc đã hết hạn");
+    if (res.status === 404) throw err(path ? "Không thấy file" : "Không thấy repo, hoặc token không có quyền vào repo này");
+    if (res.status === 403) throw err("Token chưa có quyền ghi (cần Contents: Read and write)");
+    if (res.status === 409 || res.status === 422) throw err("File đã có");
+    throw err(`GitHub lỗi ${res.status}`);
+  }
+  async function ghConnect(token, repo) {
+    setGh({ ...ghCfg(), token, repo, ok: false });
+    const r = await gh("");
+    if (!r.private) { setGh({ ...ghCfg(), ok: false }); throw new Error("Repo này công khai. Loomi chỉ ghi vào repo riêng tư"); }
+    if (r.permissions && !r.permissions.push) { setGh({ ...ghCfg(), ok: false }); throw new Error("Tài khoản này không có quyền ghi vào repo"); }
+    setGh({ ...ghCfg(), ok: true, branch: r.default_branch || "main", at: today() });
+    return r;
+  }
+  // Tạo file mới; tên đã có thì thêm -2, -3… (không bao giờ ghi đè)
+  async function ghPut(path, text, msg) {
+    const c = ghCfg(), dot = path.lastIndexOf(".");
+    for (let k = 0; k < 5; k++) {
+      const p = k ? `${path.slice(0, dot)}-${k + 1}${path.slice(dot)}` : path;
+      try { await gh(`/contents/${p.split("/").map(encodeURIComponent).join("/")}`, { method: "PUT", body: { message: msg, content: b64(text), branch: c.branch || "main" }, timeout: 60000 }); return p; }
+      catch (e) { if (e.status !== 422 && e.status !== 409) throw e; }
+    }
+    throw new Error("File đã có");
+  }
+  // Bản nháp phần B: phiên Claude Code theo lịch ghi tu-dong.json { "<mã nạp>": { "ban_nhap": "...md", "ngay": "YYYY-MM-DD" } }
+  const ghDraft = { at: 0, map: {}, busy: false };
+  function ghLoadDrafts(force) {
+    if (!hasGH() || ghDraft.busy || !navigator.onLine || (!force && Date.now() - ghDraft.at < 180000)) return;
+    ghDraft.busy = true;
+    gh(`/contents/${GHP.draftMap}`).then((r) => JSON.parse(unb64(r.content || ""))).catch((e) => (e.status === 404 ? {} : null))
+      .then((m) => { ghDraft.busy = false; if (!m || typeof m !== "object") return; ghDraft.at = Date.now(); const changed = JSON.stringify(m) !== JSON.stringify(ghDraft.map); ghDraft.map = m; if (changed && route.tab === "nap") render(); });
+  }
+  const backupJson = () => JSON.stringify({ app: "loomi-english", key: KEY, exportedAt: new Date().toISOString(), data: S });
+  async function ghBackup() {
+    const p = await ghPut(`${GHP.saoLuu}/loomi-english-${today()}.json`, backupJson(), `Sao lưu tự động từ app ${today()}`);
+    S.backupAt = today(); save(); return p;
+  }
+  function ghAutoBackup() {
+    if (!hasGH() || ghCfg().autoBackup === false || !navigator.onLine || !S.log.length) return;
+    if (S.backupAt && daysSince(S.backupAt) < 7) return;
+    ghBackup().then(() => { toast("Đã tự sao lưu tiến độ vào repo riêng"); render(); }).catch(() => { /* để lần mở sau; banner nhắc vẫn hiện */ });
   }
 
   /* ================= 📈 Tiến độ ================= */
@@ -1348,7 +1419,8 @@
         <div class="m"><div style="font-size:16px;font-weight:800;color:inherit">Giai đoạn ${stg} · ${sname}</div><div>Lượt ${fmtN(Math.max(0, c - s0))}/${s1 - s0} của giai đoạn</div><div>Kiểm tra kế tiếp: <b>lượt ${nextCheck}</b></div><div>Dự kiến xong: <b style="color:var(--gold)">tháng ${end.getMonth() + 1}/${end.getFullYear()}</b></div></div></div>
       <div class="card"><div class="row" style="justify-content:space-between"><span class="lab">7 đầu ra</span><span class="xs muted">mốc ~235 → ~470 lượt</span></div>
         <div class="col" style="gap:0;margin-top:6px">${KHUNG.outputs.map((o) => `<div class="row small" style="justify-content:space-between;min-height:34px;border-top:1px solid var(--line)"><span><b>#${esc(o.n)}</b> ${esc(o.name)}</span><span class="muted" style="text-align:right;max-width:46%">${esc(o.m235)} → ${esc(o.m470)}</span></div>`).join("")}</div>
-        <div class="xs muted" style="margin-top:8px">Đo ở bài kiểm tra mỗi 72 lượt (lần tới: lượt ${nextCheck}). Dán phiếu chấm cho Claude để ghi kết quả.</div></div>
+        <div class="xs muted" style="margin-top:8px">Đo ở bài kiểm tra mỗi 72 lượt (lần tới: lượt ${nextCheck}). Làm bài xong thì điền phiếu chấm ngay trong app.</div>
+        <button class="sbtn" style="margin-top:10px" data-go="tiendo/phieu">${ic("check", 15)} ${testDue() ? "Tới lượt kiểm tra · điền phiếu chấm" : "Điền phiếu chấm"}</button></div>
       <div class="card"><div class="row" style="justify-content:space-between"><span class="lab">Tuần này</span><span class="small muted"><b style="color:var(--text);font-size:19px">${fmtN(wkTotal)}</b> lượt · gói Đầy đủ là 18</span></div>
         <div class="bars7">${wk.map((d, k) => `<div><i class="${d === today() ? "t" : perDay[k] ? "d" : ""}" style="height:${Math.max(4, (perDay[k] / maxD) * 60)}px"></i><span style="${d === today() ? "color:var(--text);font-weight:800" : ""}">${["T2", "T3", "T4", "T5", "T6", "T7", "CN"][k]}</span></div>`).join("")}</div>
         <div class="xs muted" style="margin-top:10px">Chỉ để xem. Học ít thì lộ trình tự giãn ra, không bị trễ.</div></div>
@@ -1428,8 +1500,9 @@
     return subHead("Tiến độ", "tiendo", `Tóm tắt ${day === today() ? "hôm nay" : fmtDay(day)}`, "") +
       `<div class="g3">${[[fmtN(L.reduce((n, e) => n + (e[4] === "ngan" ? 0.5 : 1), 0)), "lượt"], [`${mins}'`, "đã học"], [wd, "mục đã luyện"]].map(([n, l], k) => `<div class="stat t${k}"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("")}</div>
       <div class="card"><div class="xs muted" style="font-weight:700;margin-bottom:8px">BẢN ĐỂ DÁN CHO CLAUDE</div><pre class="sumtext">${esc(curSummary)}</pre></div>
-      <div class="small muted">Dán vào chat Claude Code để ghi lượt và cập nhật sổ lỗi.</div>
-      <div class="g2"><button class="btn primary" data-act="copysum">Copy</button>${navigator.share ? `<button class="btn soft" data-act="sharesum">Gửi…</button>` : ""}</div>`;
+      <div class="small muted">${hasGH() ? "Gửi vào repo riêng: lần mở Claude Code tới sẽ ghi lượt và cập nhật sổ lỗi." : "Dán vào chat Claude Code để ghi lượt và cập nhật sổ lỗi."}</div>
+      ${hasGH() ? `<button class="btn primary" data-act="ghsum" data-day="${day}" ${ghBusy ? "disabled" : ""}>${ghBusy ? "Đang gửi…" : "Gửi vào repo"}</button>` : ""}
+      <div class="g2"><button class="btn ${hasGH() ? "soft" : "primary"}" data-act="copysum">Copy</button>${navigator.share ? `<button class="btn soft" data-act="sharesum">Gửi…</button>` : ""}</div>`;
   }
 
   /* ---------- Cài đặt & sao lưu, Kết nối Claude ---------- */
@@ -1441,15 +1514,17 @@
         <div class="li"><span class="grow" style="font-weight:600">Tốc độ mặc định</span>${speedSeg()}</div>
         <div class="li"><span class="grow" style="font-weight:600">Hiện tiếng Việt khi học</span><button class="switch ${S.settings.vi ? "on" : ""}" role="switch" aria-checked="${!!S.settings.vi}" data-act="vi" aria-label="Hiện tiếng Việt"></button></div>
         <button class="li" data-go="tiendo/claude"><span class="grow"><b style="display:block;font-weight:600">Kết nối Claude</b><span class="xs muted">${cfg.key ? `${modelName()} · đã kết nối` : "Chưa kết nối · đang dùng bản mẫu"}</span></span>${ic("chev", 18)}</button>
+        <button class="li" data-go="tiendo/github"><span class="grow"><b style="display:block;font-weight:600">Kết nối GitHub</b><span class="xs muted">${hasGH() ? "Đã kết nối · Nạp và sao lưu tự gửi" : "Chưa kết nối · đang copy rồi dán"}</span></span>${ic("chev", 18)}</button>
         <div class="li"><span class="grow"><b style="display:block;font-weight:600">Lượt đã học trước khi app tự đếm</b><span class="xs muted">Số Claude đã đếm theo cách cũ (mỗi ~20' = 1 lượt)</span></span><input class="fi inline" id="luotbase" type="number" min="0" step="1" inputmode="numeric" value="${+S.luotBase || 0}" style="width:76px;text-align:center;padding:8px"></div></div>
       <div class="lab">Sao lưu tiến độ</div><div class="card list">
         <div class="li"><span class="grow"><b style="display:block;font-weight:600">Sao lưu lần cuối</b><span class="xs muted">${S.backupAt ? `${fmtDay(S.backupAt)} · nhắc lại sau 7 ngày` : "Tiến độ chỉ nằm trên iPhone này"}</span></span>${pill(S.backupAt && daysSince(S.backupAt) < 7 ? "on" : "vap", S.backupAt ? (daysSince(S.backupAt) ? `${daysSince(S.backupAt)} ngày trước` : "hôm nay") : "chưa có")}</div>
+        ${hasGH() ? `<button class="li" data-act="ghbackup"><span class="grow"><b style="display:block;font-weight:600">${ghBusy ? "Đang sao lưu…" : "Sao lưu vào repo riêng ngay"}</b><span class="xs muted">${ghCfg().autoBackup === false ? "Tự sao lưu đang tắt" : "App tự sao lưu mỗi 7 ngày khi mở app"}</span></span>${ic("chev", 18)}</button>` : ""}
         <button class="li" data-act="export"><span class="grow" style="font-weight:600">Xuất file sao lưu</span>${ic("chev", 18)}</button>
         <button class="li" data-act="import"><span class="grow" style="font-weight:600">Nhập lại từ file sao lưu</span>${ic("chev", 18)}</button></div>
       <div class="lab">Hướng dẫn</div><div class="card list"><button class="li" data-act="gopen"><span class="grow" style="font-weight:600">Xem lại cách dùng Loomi</span>${ic("chev", 18)}</button>
         <button class="li" data-act="napguideopen2"><span class="grow" style="font-weight:600">Nạp được xử lý thế nào</span>${ic("chev", 18)}</button></div>
       <input type="file" id="importfile" accept=".json,application/json" hidden>
-      <div class="xs muted">Xuất file rồi gửi sang máy tính cho Claude cất vào bản sao lưu riêng. File sao lưu không chứa API key.</div>`;
+      <div class="xs muted">${hasGH() ? "Đã kết nối GitHub: sao lưu tự vào repo riêng. Xuất file vẫn dùng được khi cần." : "Xuất file rồi gửi sang máy tính cho Claude cất vào bản sao lưu riêng."} File sao lưu không chứa API key hay token.</div>`;
   }
   let aiTest = "";
   function viewClaude() {
@@ -1469,8 +1544,73 @@
         <div class="row" style="align-items:flex-start"><span class="acc">${ic("link", 18, 2.2)}</span><span>Tạo key ở platform.claude.com (tài khoản Console, khác gói claude.ai).</span></div></div>`;
   }
 
+  /* ---------- Phiếu chấm kiểm tra (L000 và mỗi 72 lượt) ----------
+     Chỉ có ô điền theo mẫu cuối bo-de-kiem-tra.md; đề không nằm trong app. Lưu: gửi vào repo riêng (cho-ghi/) hoặc copy. */
+  const TEST_SET = { 0: 1, 72: 2, 144: 3, 216: 4, 288: 5, 360: 6, 432: 2, 470: 1 };
+  const testMark = () => { const c = luotCount(); return c >= 470 ? 470 : Math.floor(c / 72) * 72; };
+  const testDue = () => { const m = testMark(); return m >= 72 && !S.tests.some((x) => x.l === m); };
+  const lname = (n) => `L${String(n).padStart(3, "0")}`;
+  function viewPhieu() {
+    const m = testMark(), done = S.tests.filter((x) => x.l === m).slice(-1)[0];
+    const num = (id, ph, w) => `<input class="fi inline" id="${id}" type="number" min="0" inputmode="numeric" placeholder="${ph}" style="width:${w || 72}px;text-align:center;padding:8px">`;
+    const line = (label, inner) => `<div class="row" style="justify-content:space-between;gap:8px;min-height:46px"><span class="small" style="font-weight:600">${label}</span><span class="row" style="gap:6px">${inner}</span></div>`;
+    return subHead("Tiến độ", "tiendo", "Phiếu chấm kiểm tra", "Làm bài theo bộ đề trên máy tính, ghi âm cả buổi, rồi điền ngay ở đây.") +
+      `${done ? `<div class="card small">${pill("on", "Đã lưu")} Phiếu ${lname(m)} đã lưu ngày ${fmtDay(done.day)}. Điền lại sẽ thành một phiếu mới.</div>` : ""}
+      <div class="card col" style="gap:4px">
+        ${line("Lượt kiểm tra", `<span class="small muted">L</span>${num("pl", "", 76).replace('placeholder=""', `value="${m}"`)}`)}
+        ${line("Bộ đề", `<select class="fi inline" id="pbo" style="width:76px;padding:8px">${[1, 2, 3, 4, 5, 6].map((b) => `<option ${b === (TEST_SET[m] || 1) ? "selected" : ""}>${b}</option>`).join("")}</select>`)}</div>
+      <div class="lab">Phần 1 · Tự giới thiệu</div><div class="card col" style="gap:4px">
+        ${line("Nói liền được", `${num("p1m", "phút", 64)}<span class="xs muted">:</span>${num("p1s", "giây", 64)}`)}
+        ${line("Số lần chen tiếng Việt", num("p1vi", "lần"))}</div>
+      <div class="lab">Phần 2 · Demo Chặng 2</div><div class="card col" style="gap:4px">
+        ${line("Tổng thời gian (phút)", num("p2m", "phút"))}
+        ${line("Thời gian nhìn kịch bản (%)", num("p2p", "%"))}</div>
+      <div class="lab">Phần 3 · 10 câu hỏi</div><div class="card col" style="gap:10px">
+        <div class="xs muted">Bấm một lần: ✓ bắt đầu trả lời trong 5 giây. Bấm lần nữa: ✗ không kịp.</div>
+        <div class="g5" style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">${Array.from({ length: 10 }, (_, k) => `<button class="chip" style="justify-content:center;min-height:46px" data-act="pqt" data-k="${k}" data-v="">${k + 1}</button>`).join("")}</div>
+        <div class="small">Tổng ✓: <b id="pqsum">0</b> / 10</div>
+        <label><span class="fl">Câu bí nhất</span><input class="fi" id="pbi" type="text" maxlength="60" placeholder="Vd: câu 7" autocomplete="off"></label></div>
+      <label><span class="fl">Ghi chú (tự nhận xét)</span><textarea class="fi" id="pnote" rows="3" placeholder="Vd: phần demo bước 5 còn phải nhìn kịch bản nhiều"></textarea></label>
+      <div class="xs muted">Không ghi tên khách, tên công ty hay link nội bộ.</div>
+      <button class="btn primary" data-act="phieusave" ${ghBusy ? "disabled" : ""}>${ghBusy ? "Đang gửi…" : hasGH() ? "Lưu và gửi vào repo" : "Lưu và copy"}</button>
+      <div class="small muted center">${hasGH() ? "Phiếu tới repo riêng. Lần mở Claude Code tới sẽ ghi vào log và so với các lần trước." : "Dán phiếu vào chat với Claude Code. Kết nối GitHub ở Cài đặt thì phiếu tự gửi."}</div>`;
+  }
+  function phieuRead() {
+    const v = (id) => (($("#" + id) || {}).value || "").trim(), n = (id) => (v(id) === "" ? "__" : String(Math.max(0, +v(id) || 0)));
+    const q = [...document.querySelectorAll('[data-act="pqt"]')].map((b) => b.dataset.v);
+    const l = Math.max(0, +v("pl") || 0);
+    return { l, bo: +v("pbo") || 1, day: today(), p1m: n("p1m"), p1s: n("p1s"), p1vi: n("p1vi"), p2m: n("p2m"), p2p: n("p2p"), q, bi: v("pbi"), note: v("pnote") };
+  }
+  function phieuText(p) {
+    const qs = p.q.map((x, k) => `${k + 1} ${x === "ok" ? "✓" : x === "no" ? "✗" : "__"}`).join("  ");
+    return [`Kiểm tra ${lname(p.l)} · Bộ ${p.bo} · ngày ${p.day}`, "", "Phần 1 · Tự giới thiệu", `- Nói liền được: ${p.p1m} phút ${p.p1s} giây (trên 2 phút)`, `- Số lần chen tiếng Việt: ${p.p1vi}`,
+      "", "Phần 2 · Demo Chặng 2", `- Tổng thời gian: ${p.p2m} phút`, `- Thời gian nhìn kịch bản: khoảng ${p.p2p} %`,
+      "", "Phần 3 · 10 câu hỏi (✓ = bắt đầu trả lời trong 5 giây)", qs, `- Tổng ✓: ${p.q.filter((x) => x === "ok").length} / 10`, `- Câu bí nhất: ${p.bi || "__"}`,
+      "", "Ghi chú (tự nhận xét):", p.note || "", "", "(Gửi từ app Loomi English)"].join("\n");
+  }
+
+  let ghTest = "";
+  function viewGithub() {
+    const c = ghCfg(), ok = hasGH();
+    return subHead("Cài đặt", "tiendo/caidat", "Kết nối GitHub", "Nạp, tóm tắt và sao lưu tự tới repo riêng của bạn, không phải copy rồi dán.") +
+      `<div class="card col" style="gap:14px">
+        <label><span class="fl">Token GitHub (fine-grained)</span>${ok ? `<div class="row fi inline" style="min-height:50px"><span class="grow">github_pat_••••${esc(c.token.slice(-4))}</span>${pill("on", "Đã kết nối")}</div>`
+          : `<input class="fi" id="ghtoken" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">`}</label>
+        <label><span class="fl">Repo riêng tư</span>${ok ? `<div class="fi inline" style="min-height:50px;display:flex;align-items:center">${esc(c.repo)}</div>`
+          : `<input class="fi" id="ghrepo" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="tên-tài-khoản/tên-repo" value="${esc(c.repo || "")}">`}</label>
+        ${ok ? `<div class="row" style="justify-content:space-between"><span style="font-weight:600">Tự sao lưu mỗi 7 ngày</span><button class="switch ${c.autoBackup === false ? "" : "on"}" role="switch" aria-checked="${c.autoBackup !== false}" data-act="ghauto" aria-label="Tự sao lưu"></button></div>
+          <div class="g2"><button class="sbtn" style="justify-content:center" data-act="ghtest">Thử kết nối</button><button class="sbtn danger" style="justify-content:center" data-act="ghdel">Xóa token</button></div>`
+          : `<button class="btn primary" data-act="ghsave">Lưu và thử</button>`}
+        ${ghTest ? `<div class="small">${ghTest}</div>` : ""}</div>
+      <div class="card col small" style="gap:10px">
+        <div class="row" style="align-items:flex-start"><span class="acc">${ic("key", 18, 2.2)}</span><span>Token chỉ lưu trên iPhone này. Không vào file sao lưu, tóm tắt hay khối copy.</span></div>
+        <div class="row" style="align-items:flex-start"><span class="acc">${ic("check", 18, 2.2)}</span><span>App chỉ tạo file mới trong repo riêng tư, không sửa hay xóa gì. Repo công khai thì app từ chối.</span></div>
+        <div class="row" style="align-items:flex-start"><span class="acc">${ic("link", 18, 2.2)}</span><span>Tạo token: github.com → Settings → Developer settings → Fine-grained tokens. Chọn <b>Only select repositories</b> (chỉ repo riêng), quyền <b>Contents: Read and write</b>, hạn 90 ngày.</span></div>
+        <div class="row" style="align-items:flex-start"><span class="acc">${ic("repeat", 18, 2.2)}</span><span>Mất điện thoại: thu hồi token ở cùng chỗ trên GitHub. Lỗi mạng: app quay về copy rồi dán, mục vẫn được giữ.</span></div></div>`;
+  }
+
   function exportAll() {
-    const txt = JSON.stringify({ app: "loomi-english", key: KEY, exportedAt: new Date().toISOString(), data: S });
+    const txt = backupJson();
     const name = `loomi-english-${today()}.json`;
     try {
       const file = new File([txt], name, { type: "application/json" });
@@ -1540,7 +1680,7 @@
       else if (p[0] === "danap") html = viewNapDone();
       else html = viewLibrary();
     } else if (route.tab === "nap") html = p[0] === "new" ? viewNapForm(p[1]) : p[0] === "duyet" ? viewNapReview(p[1]) : viewNap();
-    else if (route.tab === "tiendo") html = p[0] === "ngay" ? viewSummary(p[1]) : p[0] === "caidat" ? viewSettings() : p[0] === "claude" ? viewClaude() : viewProgress();
+    else if (route.tab === "tiendo") html = p[0] === "ngay" ? viewSummary(p[1]) : p[0] === "caidat" ? viewSettings() : p[0] === "claude" ? viewClaude() : p[0] === "github" ? viewGithub() : p[0] === "phieu" ? viewPhieu() : viewProgress();
     else html = viewToday();
     v.innerHTML = html;
     document.body.classList.toggle("hide-tabs", lesson || !!$("#guide"));
@@ -1693,6 +1833,15 @@
         const pending = S.nap.filter((n) => !n.sent);
         const txt = napText(pending);
         const mark = () => { const d = today(); pending.forEach((n) => { n.sent = d; }); save(); render(); };
+        if (a === "napsend" && hasGH()) {
+          if (ghBusy) break;
+          ghBusy = true; render();
+          ghPut(`${GHP.inbox}/${today()}-nap-${stamp()}/nap.md`, txt, `Nạp từ app: ${pending.length} mục`)
+            .then(() => { const d = today(); pending.forEach((n) => { n.sent = d; n.gh = d; }); save(); toast("Đã tới repo · tối nay Claude làm bản nháp"); })
+            .catch((err) => { toast(`${err.message} · thử lại, hoặc Gửi qua app khác`); })
+            .finally(() => { ghBusy = false; render(); });
+          break;
+        }
         if (a === "napshare") navigator.share({ title: "Loomi English · Nạp", text: txt }).then(mark).catch(() => {});
         else copyText(txt).then((ok) => { if (ok) { mark(); toast("Đã copy · dán vào chat với Claude"); } else toast("Không copy được, hãy bấm Gửi qua app khác"); });
         break;
@@ -1725,6 +1874,12 @@
       case "napedcancel": delete S.napEval[t.dataset.id].editing; save(); render(); break;
       case "napexport": {
         const ids = S.nap.filter((n) => !NAPDONE.has(n.id) && allDecided(S.napEval[n.id]) && !S.napEval[n.id].exported).map((n) => n.id);
+        if (hasGH()) {
+          ghPut(`${GHP.inbox}/${today()}-da-duyet-${stamp()}/nap-da-duyet.md`, napDoneText(ids), `Nạp đã duyệt trong app: ${ids.length} mục`)
+            .then(() => { ids.forEach((id) => { S.napEval[id].exported = today(); const n = S.nap.find((x) => x.id === id); if (!n.sent) n.sent = today(); n.gh = n.gh || today(); }); save(); render(); toast("Đã gửi vào repo riêng"); })
+            .catch((err) => toast(`${err.message} · thử lại sau`));
+          break;
+        }
         copyText(napDoneText(ids)).then((ok) => { if (ok) { ids.forEach((id) => { S.napEval[id].exported = today(); const n = S.nap.find((x) => x.id === id); if (!n.sent) n.sent = today(); }); save(); render(); toast("Đã copy · dán vào chat với Claude Code"); } else toast("Không copy được"); });
         break;
       }
@@ -1736,6 +1891,41 @@
       case "gprev": guideStep = Math.max(0, guideStep - 1); showGuide(); break;
       case "gto": guideStep = +t.dataset.k; showGuide(); break;
       case "gskip": closeGuide(); break;
+      case "ghsave": {
+        const token = (($("#ghtoken") || {}).value || "").trim(), repo = (($("#ghrepo") || {}).value || "").trim().replace(/^https?:\/\/github\.com\//, "").replace(/\.git$|\/$/g, "");
+        if (!/^(github_pat_|ghp_)/.test(token)) { toast("Token phải bắt đầu bằng github_pat_"); break; }
+        if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) { toast("Repo ghi dạng tên-tài-khoản/tên-repo"); break; }
+        ghTest = "Đang thử…"; render();
+        ghConnect(token, repo).then(() => { ghTest = `<span class="pill on">Kết nối được</span> Repo riêng tư, có quyền ghi.`; ghLoadDrafts(true); })
+          .catch((err) => { ghTest = `<span class="pill vap">Lỗi</span> ${esc(err.message)}`; })
+          .finally(render);
+        break;
+      }
+      case "ghtest": { const c = ghCfg(); ghTest = "Đang thử…"; render(); ghConnect(c.token, c.repo).then(() => { ghTest = `<span class="pill on">Kết nối được</span> Repo riêng tư, có quyền ghi.`; }).catch((err) => { ghTest = `<span class="pill vap">Lỗi</span> ${esc(err.message)}`; }).finally(render); break; }
+      case "ghdel": if (confirm("Xóa token GitHub khỏi iPhone này? Nhớ thu hồi token trên GitHub nếu mất máy.")) { localStorage.removeItem(GHK); ghTest = ""; ghDraft.map = {}; render(); } break;
+      case "ghauto": { const c = ghCfg(); setGh({ ...c, autoBackup: c.autoBackup === false }); render(); break; }
+      case "ghbackup": if (!ghBusy) { ghBusy = true; render(); ghBackup().then(() => toast("Đã sao lưu vào repo riêng")).catch((err) => toast(err.message)).finally(() => { ghBusy = false; render(); }); } break;
+      case "ghsum": if (!ghBusy) { const day = t.dataset.day; ghBusy = true; render(); ghPut(`${GHP.choGhi}/${day}-tom-tat-${stamp()}.md`, summaryText(day), `Tóm tắt ngày ${day} từ app`).then(() => toast("Đã gửi tóm tắt vào repo riêng")).catch((err) => toast(err.message)).finally(() => { ghBusy = false; render(); }); } break;
+      case "pqt": {
+        const nx = { "": "ok", ok: "no", no: "" }[t.dataset.v];
+        t.dataset.v = nx; t.classList.toggle("on", nx === "ok"); t.textContent = `${+t.dataset.k + 1}${nx === "ok" ? " ✓" : nx === "no" ? " ✗" : ""}`;
+        t.style.opacity = nx === "no" ? ".6" : "";
+        const sum = $("#pqsum"); if (sum) sum.textContent = document.querySelectorAll('[data-act="pqt"][data-v="ok"]').length;
+        break;
+      }
+      case "phieusave": {
+        if (ghBusy) break;
+        const p = phieuRead(), txt = phieuText(p);
+        const keep = () => { S.tests.push({ ...p, at: new Date().toISOString() }); save(); };
+        if (hasGH()) {
+          // không render() lúc đang gửi để ô đã điền còn nguyên nếu lỗi
+          ghBusy = true; const label = t.textContent; t.disabled = true; t.textContent = "Đang gửi…";
+          ghPut(`${GHP.choGhi}/${p.day}-phieu-cham-${lname(p.l)}.md`, txt, `Phiếu chấm ${lname(p.l)} từ app`)
+            .then(() => { keep(); toast("Đã gửi phiếu chấm vào repo riêng"); ghBusy = false; go("tiendo"); })
+            .catch((err) => { ghBusy = false; t.disabled = false; t.textContent = label; toast(`${err.message} · phiếu vẫn còn, thử lại hoặc copy`); });
+        } else copyText(txt).then((ok) => { if (ok) { keep(); toast("Đã copy · dán vào chat với Claude Code"); go("tiendo"); } else toast("Không copy được"); });
+        break;
+      }
       case "aisave": {
         const key = (($("#aikey") || {}).value || "").trim();
         if (!/^sk-ant-/.test(key)) { toast("Key phải bắt đầu bằng sk-ant-"); break; }
@@ -1803,5 +1993,7 @@
   document.addEventListener("click", (e) => { if (e.target.closest('[data-act="updreload"]')) { save(); location.reload(); } });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkUpdate(); });
   setTimeout(checkUpdate, 3000);
+  setTimeout(() => { ghAutoBackup(); ghLoadDrafts(); }, 4000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") ghLoadDrafts(); });
   render();
 })();
