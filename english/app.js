@@ -1781,5 +1781,26 @@
   });
 
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+
+  /* ---------- Báo có bản mới ----------
+     So số ?v= của app.js đang chạy với số trong index.html mới nhất trên mạng (không dùng bộ nhớ đệm).
+     Kiểm tra lúc mở app và mỗi lần quay lại app; khác số thì hiện dòng "Đã có bản mới · Tải lại". */
+  const myVer = ((document.querySelector('script[src*="app.js"]') || {}).src || "").match(/[?&]v=(\d+)/);
+  let updShown = false;
+  function checkUpdate() {
+    if (!myVer || updShown || !navigator.onLine || location.protocol === "file:") return;
+    fetch("index.html?check=" + Date.now(), { cache: "no-store" }).then((r) => (r.ok ? r.text() : "")).then((html) => {
+      const m = html.match(/app\.js\?v=(\d+)/);
+      if (!m || +m[1] <= +myVer[1] || updShown) return;
+      updShown = true;
+      const el = document.createElement("div");
+      el.className = "updbar"; el.setAttribute("role", "status");
+      el.innerHTML = `<span class="acc">${ic("bell", 18)}</span><span class="grow"><b>Đã có bản mới</b><span class="xs muted" style="display:block">Tiến độ của bạn vẫn giữ nguyên</span></span><button class="sbtn" data-act="updreload">Tải lại</button>`;
+      document.body.appendChild(el);
+    }).catch(() => {});
+  }
+  document.addEventListener("click", (e) => { if (e.target.closest('[data-act="updreload"]')) { save(); location.reload(); } });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkUpdate(); });
+  setTimeout(checkUpdate, 3000);
   render();
 })();
