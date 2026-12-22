@@ -26,16 +26,17 @@
      Lượt đang học dở nằm ở S.cur; lịch ôn ở S.srs (xem grade). */
   const KEY = "loomi.english.v1";
   const DEFAULT = { words: {}, steps: {}, last: null, log: [], nap: [], backupAt: null,
-    settings: { vi: false, qr: true, rate: 1, mode: "auto" }, srs: {}, srsV: 0, cyc: 0, cur: null, luotBase: 0, seenDone: [], lastQ: null, lastRead: null, napEval: {}, guide: {}, tests: [] };
+    settings: { vi: false, qr: true, rate: 1, mode: "auto" }, srs: {}, srsV: 0, cyc: 0, cur: null, luotBase: 0, seenDone: [], lastQ: null, lastRead: null, napEval: {}, guide: {}, tests: [], sumSent: {}, sumRetry: [] };
   let S;
   try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { S = {}; }
   function normalize() {
     S = { ...DEFAULT, ...S, settings: { ...DEFAULT.settings, ...(S.settings || {}) } };
-    ["log", "nap", "seenDone", "tests"].forEach((k) => { if (!Array.isArray(S[k])) S[k] = []; });
-    ["srs", "napEval", "guide"].forEach((k) => { if (!S[k] || typeof S[k] !== "object" || Array.isArray(S[k])) S[k] = {}; });
+    ["log", "nap", "seenDone", "tests", "sumRetry"].forEach((k) => { if (!Array.isArray(S[k])) S[k] = []; });
+    ["srs", "napEval", "guide", "sumSent"].forEach((k) => { if (!S[k] || typeof S[k] !== "object" || Array.isArray(S[k])) S[k] = {}; });
     if (![1, 0.75].includes(S.settings.rate)) S.settings.rate = S.settings.rate < 0.85 ? 0.75 : 1;
   }
   normalize();
+  S.nap.forEach((n) => { if (NAPDONE.has(n.id) && !n.doneAt) n.doneAt = new Date().toLocaleDateString("sv-SE"); });
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* đầy bộ nhớ */ } };
   const today = () => new Date().toLocaleDateString("sv-SE");
   const nowTime = () => new Date().toTimeString().slice(0, 5);
@@ -55,6 +56,7 @@
     else if (g === 1) { it.due = addDays(t, INT[Math.max(0, it.b - 1)] || 1); if (!it.b) it.b = 1; }
     else { it.due = addDays(t, INT[Math.min(it.b, 4)]); it.b = Math.min(it.b + 1, 5); }
     it.n++; it.last = t; it.g = g;
+    if (!it.first) { it.first = t; it.firstL = Math.floor(luotCount()) + 1; } // lần đầu học (lượt #N), chỉ thêm trường
     S.srs[key] = it; logEvent("r", key, g); save();
     return it;
   }
@@ -189,7 +191,7 @@
     const cfg = aiCfg();
     if (!cfg.key) throw new Error("Chưa kết nối Claude");
     opt = typeof opt === "number" ? { maxTokens: opt } : (opt || {});
-    const body = { model: cfg.model || MODELS[0][0], max_tokens: opt.maxTokens || 4000, system: opt.system || TEACHER, messages: [{ role: "user", content: user }],
+    const body = { model: cfg.model || MODELS[0][0], max_tokens: opt.maxTokens || 4000, system: opt.system || TEACHER, messages: [{ role: "user", content: user }], // user: chuỗi, hoặc mảng khối (ảnh + chữ)
       output_config: { effort: opt.effort || "low", format: { type: "json_schema", schema } }, fallbacks: "default" };
     const headers = { "content-type": "application/json", "x-api-key": cfg.key, "anthropic-version": "2026-10-21",
       "anthropic-dangerous-direct-browser-access": "true", "anthropic-beta": "server-side-fallback-2026-07-01" };
@@ -383,7 +385,23 @@
       logEvent("l", "x", L.type, L.num);
       if (L.type === L.planned) S.cyc = ((S.cyc || 0) + 1) % 6;
     }
+    keepLessonText(L);
     save();
+    autoSendSummary();
+  }
+  // Q28b phần A: bài viết và câu Claude sửa không mất khi xong lượt. Chỉ ghi câu có sửa (lý do không rỗng).
+  function keepLessonText(L) {
+    const cut = (x, n) => String(x || "").slice(0, n || 200);
+    L.screens.filter((sc) => sc.k === "fix").forEach((sc) => {
+      const a = (L.ans || {})[sc.u], q = qOf(sc.q);
+      if (a && a.ai && a.ai.fixed && (a.ai.why || []).length) logEvent("f", "px", L.num || 0, cut(q && q.en), cut(a.text), cut(a.ai.fixed), cut(a.ai.why.join("; ")), cut(a.ai.short), cut(a.ai.long));
+    });
+    const v = (L.ans || {}).v;
+    if (L.type === "viet" && v && (v.text || v.paste)) {
+      const de = cut(Array.isArray(L.prompt) ? L.prompt[0] : L.prompt);
+      logEvent("v", L.num || 0, de, cut(v.text || v.paste, 1000));
+      if (v.ai) v.ai.sentences.filter((x) => x.why && x.fixed !== x.mine).forEach((x) => logEvent("f", "viet", L.num || 0, de, cut(x.mine), cut(x.fixed), cut(x.why), "", ""));
+    }
   }
   const ansOf = (u) => (S.cur.ans[u] = S.cur.ans[u] || {});
 
@@ -785,6 +803,8 @@
       <div class="days">${days}</div>
       <div class="card ach" style="padding:4px 16px"><div class="lab" style="padding-top:10px">${first ? "Bắt đầu từ đây" : "Những buổi trước bạn đã"}</div>${ach.map((x) => `<div class="it">${ic("check", 18, 2.6)}<span>${esc(x)}</span></div>`).join("")}</div>`;
     if (newDone) h += `<button class="banner" data-act="seedone">${ic("bell", 18)}<span class="grow small">${newDone} mục bạn nạp đã thành bài</span><b class="small">Học ngay</b></button>`;
+    const unsent = hasGH() ? [] : [...new Set(S.log.map((e) => e[0]))].filter((d) => d < today() && !S.sumSent[d] && !claudeWrote(d) && S.log.some((e) => e[0] === d && e[2] === "l"));
+    if (unsent.length) h += `<button class="banner" data-go="tiendo/ngay/${unsent[unsent.length - 1]}">${ic("chat", 18)}<span class="grow small">${unsent.length > 1 ? `${unsent.length} ngày chưa gửi tóm tắt` : `Ngày ${fmtDay(unsent[0]).slice(0, 5)} chưa gửi tóm tắt`} cho Claude</span><b class="small">Gửi</b></button>`;
     if (S.log.length && (!S.backupAt || daysSince(S.backupAt) >= 7)) h += `<button class="banner" data-go="tiendo/caidat">${ic("settings", 18)}<span class="grow small">Nên sao lưu tiến độ: ${S.backupAt ? `lần cuối ${fmtDay(S.backupAt)}` : "chưa sao lưu lần nào"}</span><b class="small">Sao lưu</b></button>`;
     if (S.cur && !S.cur.done && S.cur.type !== "q1") {
       const T = TYPES[S.cur.type];
@@ -1078,19 +1098,65 @@
       const ty = napType(n.type);
       out.push("", `## ${k + 1}. ${ty.t}${n.topic ? ` — ${n.topic}` : ""}`, `- Mã: ${n.id}`, `- Lúc: ${fmtTime(n.t)}`);
       if (n.where) out.push(`- Nói ở đâu: ${n.where}`);
-      if (n.photo) out.push("- Kèm ảnh: có, gửi riêng" + (n.via ? ` qua ${n.via}` : ""));
+      if (n.imgFiles && n.imgFiles.length) out.push(`- Ảnh: ${n.imgFiles.join(", ")}`);
+      else if (n.imgs) out.push(`- Ảnh: ${n.imgs} ảnh (chưa tới repo, gửi bằng "Gửi qua app khác")`);
+      else if (n.photo) out.push("- Kèm ảnh: có, gửi riêng" + (n.via ? ` qua ${n.via}` : ""));
       out.push("", n.text || "(trống)");
       if (n.meant) out.push("", `Ý muốn nói: ${n.meant}`);
       if (n.note) out.push(`Ghi chú: ${n.note}`);
     });
     return out.join("\n");
   }
+
+  /* ================= Ảnh nạp (Q27b): kho tạm IndexedDB, không vào localStorage hay file sao lưu =================
+     "anh": ảnh cỡ gửi (cạnh dài ≤ 1600px), xóa sau khi gửi về repo. "nho": ảnh nhỏ xem trước (~200px), giữ trên máy. */
+  const IMG_MAX = 5, IMG_SIDE = 1600, THUMB_SIDE = 200;
+  let idbP = null;
+  const idb = () => idbP || (idbP = new Promise((res, rej) => {
+    const r = indexedDB.open("loomi-english-anh", 1);
+    r.onupgradeneeded = () => { r.result.createObjectStore("anh"); r.result.createObjectStore("nho"); };
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  }));
+  const idbDo = (store, mode, fn) => idb().then((db) => new Promise((res, rej) => { const tx = db.transaction(store, mode), q = fn(tx.objectStore(store)); tx.oncomplete = () => res(q && q.result); tx.onerror = () => rej(tx.error); }));
+  const idbGet = (store, k) => idbDo(store, "readonly", (o) => o.get(k)).catch(() => null);
+  const idbSet = (store, k, v) => idbDo(store, "readwrite", (o) => o.put(v, k));
+  const idbDel = (store, k) => idbDo(store, "readwrite", (o) => o.delete(k)).catch(() => {});
+  function shrink(file, side, type) {
+    return new Promise((res, rej) => {
+      const url = URL.createObjectURL(file), im = new Image();
+      im.onload = () => {
+        const k = Math.min(1, side / Math.max(im.naturalWidth, im.naturalHeight));
+        const c = document.createElement("canvas"); c.width = Math.round(im.naturalWidth * k); c.height = Math.round(im.naturalHeight * k);
+        c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+        if (type === "url") res(c.toDataURL("image/jpeg", 0.7)); else c.toBlob((b) => (b ? res(b) : rej(new Error("Không đọc được ảnh"))), "image/jpeg", 0.82);
+      };
+      im.onerror = () => { URL.revokeObjectURL(url); rej(new Error("Không đọc được ảnh")); };
+      im.src = url;
+    });
+  }
+  const blobB64 = (b) => new Promise((res) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(",")[1]); r.readAsDataURL(b); });
+  let napImgs = []; // ảnh của form đang mở: [{ blob, thumb }]
+  function napImgsHtml() {
+    return `${napImgs.map((x, k) => `<div class="thumb"><img src="${x.thumb}" alt="Ảnh ${k + 1}"><button data-act="napimgdel" data-k="${k}" aria-label="Xóa ảnh ${k + 1}">${ic("x", 14, 2.6)}</button></div>`).join("")}
+      ${napImgs.length < IMG_MAX ? `<button class="thumb add" data-act="napimgpick" aria-label="Chọn ảnh">${ic("image", 22)}<span>${napImgs.length ? "Thêm" : "Chọn ảnh"}</span></button>` : ""}`;
+  }
+  const napImgsPaint = () => { const el = $("#napimgs"); if (el) el.innerHTML = napImgsHtml(); const c = $("#napimgcount"); if (c) c.textContent = `${napImgs.length}/${IMG_MAX} ảnh`; };
+  async function napImgsAdd(files) {
+    for (const f of [...files].slice(0, IMG_MAX - napImgs.length)) {
+      try { napImgs.push({ blob: await shrink(f, IMG_SIDE), thumb: await shrink(f, THUMB_SIDE, "url") }); } catch (e) { toast(e.message); }
+    }
+    napImgsPaint();
+  }
+  // Ảnh nhỏ của một mục, vẽ vào chỗ trống sau khi đọc xong kho tạm
+  function paintThumbs(id) {
+    idbGet("nho", id).then((th) => { const el = $("#thumbs-" + id); if (el && th && th.length) el.innerHTML = th.map((u, k) => `<div class="thumb"><img src="${u}" alt="Ảnh ${k + 1}"></div>`).join(""); });
+  }
   /* ---------- Claude đánh giá Nạp ngay trong app (co-che-duyet.md mục 2d) ---------- */
   const KHUNG = D.khung || { outputs: [], plan: [], quota: [], groups: [], stages: [] };
   const KHO = D.kho || [];
   const NAP_RULES = "Bạn là Claude, làm việc trong app dưới tên Loomi: phần chữ người học đọc (tom_tat, ly_do, goi_y_nap_tiep…) xưng là Loomi, gọi người học là bạn. Bạn giúp đánh giá nội dung người học nạp vào Loomi English. Người học: BA/Product người Việt, tiếng Anh A1–A2, mục tiêu A2+, học trên iPhone, giọng mẫu Anh–Mỹ. " +
     "Làm các bước sau với mục nạp được gửi kèm. " +
-    "(2) Đọc nội dung. Ảnh không đi qua app: chỉ có mô tả của người học. " +
+    "(2) Đọc nội dung, kể cả chữ trong ảnh gửi kèm (nếu có). Không có ảnh thì chỉ dựa vào mô tả của người học. " +
     "(3) Phân loại thành các mục học: từ · cụm · câu · hội thoại · mẹo ngữ pháp · cách học. " +
     "(4) Lọc trình độ. Quá khó nếu dính ít nhất một: từ trên B1 (trừ thuật ngữ công việc người học dùng hằng ngày, luôn giữ); câu trên 15 từ hoặc hơn một mệnh đề phụ; thuộc nhóm cụm câu chưa mở ở giai đoạn hiện tại; kỹ năng chưa tới (nghe tốc độ bản xứ, đoạn dài). Ưu tiên viết lại cho vừa sức; chỉ đề xuất để sau khi viết lại làm mất nghĩa. " +
     "(5) Chuẩn hóa: câu tiếng Anh sạch, giọng Mỹ; Đọc nhanh cho từ khó dạng 'word [phiên âm kiểu Việt]'; nghĩa tiếng Việt tách riêng; câu mẫu ngắn trong ngữ cảnh công việc của người học (demo phần mềm, họp, Slack). " +
@@ -1134,7 +1200,7 @@
     const bo = Object.values(S.napEval).flatMap((ev) => (ev.result ? ev.result.muc.filter((_, k) => (decOf(ev, k) || {}).c === "bo").map((m) => m.en) : []));
     const ty = napType(n.type);
     return JSON.stringify({
-      muc_nap: { loai: ty.t, chu_de: n.topic || "", noi_dung: n.text || "", y_muon_noi: n.meant || "", noi_o_dau: n.where || "", ghi_chu: n.note || "", co_anh: !!n.photo },
+      muc_nap: { loai: ty.t, chu_de: n.topic || "", noi_dung: n.text || "", y_muon_noi: n.meant || "", noi_o_dau: n.where || "", ghi_chu: n.note || "", co_anh: !!(n.photo || n.imgs), anh_gui_kem: n.aiImgs || 0 },
       vi_tri_hien_tai: { luot: c, giai_doan: stageOf(c), kiem_tra_gan_nhat: "chưa có kết quả trong app", tu_dang_vap: vap, cau_hoi_dang_vap: vapQ, muc_da_bo: bo },
       khung: KHUNG, danh_muc_kho: KHO,
     });
@@ -1166,7 +1232,10 @@
     if (!n || (evalJob && evalJob.state === "busy")) return;
     evalJob = { id, state: "busy", t0: Date.now() }; evalBar(); render();
     try {
-      const r = await claude(napPrompt(n), SCHEMA_NAP, { system: NAP_RULES, maxTokens: 12000, effort: "medium", timeout: 150000 });
+      const blobs = n.imgs && !n.noImgAI ? (await idbGet("anh", id)) || [] : [];
+      n.aiImgs = blobs.length;
+      const user = blobs.length ? [...(await Promise.all(blobs.map(blobB64))).map((data) => ({ type: "image", source: { type: "base64", media_type: "image/jpeg", data } })), { type: "text", text: napPrompt(n) }] : napPrompt(n);
+      const r = await claude(user, SCHEMA_NAP, { system: NAP_RULES, maxTokens: 12000, effort: "medium", timeout: 150000 });
       if (!r || !Array.isArray(r.muc)) throw new Error("Claude trả về thiếu phần");
       S.napEval[id] = { at: new Date().toISOString(), model: aiCfg().model || MODELS[0][0], result: r, dec: {}, exported: null };
       logEvent("e", id, r.muc.length); save();
@@ -1211,7 +1280,8 @@
       if (n.meant) out.push(`Ý muốn nói: ${n.meant}`);
       if (n.where) out.push(`Nói ở đâu: ${n.where}`);
       if (n.note) out.push(`Ghi chú: ${n.note}`);
-      if (n.photo) out.push("Kèm ảnh: có, gửi riêng" + (n.via ? ` qua ${n.via}` : ""));
+      if (n.imgFiles && n.imgFiles.length) out.push(`Ảnh: ${n.imgFiles.join(", ")}`);
+      else if (n.photo || n.imgs) out.push(`Kèm ảnh: ${n.imgs || "có"}${n.via ? ` (gửi riêng qua ${n.via})` : ""}`);
       out.push("", "### Đánh giá lại", `- Bạn đang ở: ${g.dang_o}`, `- Phục vụ: ${g.phuc_vu}`, `- Lấp chỗ trống: ${g.lap_cho_trong}`, `- Không đụng mục đã học: ${g.khong_dung_muc_da_hoc}`, `- Kết hợp với dữ liệu đã có: ${g.ket_hop}`, `- Gợi ý nạp tiếp: ${g.goi_y_nap_tiep}`);
       out.push("", "| # | Mục học (EN) | Nghĩa | Loại | So với kho | Phục vụ đầu ra | Xếp vào | Kết hợp với | Claude đề xuất | Lý do | Bạn quyết |", "| :-: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |");
       const cell = (x) => String(x ?? "").replace(/\|/g, "/").replace(/\n/g, " ");
@@ -1239,6 +1309,9 @@
       <div class="small muted" style="margin-top:-6px">Claude đọc mục này, so với kho và lộ trình của bạn, rồi đề xuất. Bạn duyệt từng mục. Khoảng nửa phút.</div>
       <label><span class="fl">Nội dung sẽ gửi (sửa được)</span><textarea class="fi" id="evtext" rows="5">${esc(n.text || "")}</textarea></label>
       ${warns.map((w) => `<div class="card tight small" style="color:var(--vap)">${esc(w)}</div>`).join("")}
+      ${n.imgs && !n.imgFiles ? `<div class="card tight col small" style="gap:8px"><div class="row" style="justify-content:space-between"><b>Gửi kèm ${n.imgs} ảnh cho Claude</b><button class="switch ${n.noImgAI ? "" : "on"}" role="switch" aria-checked="${!n.noImgAI}" data-act="evimg" data-id="${id}" aria-label="Gửi kèm ảnh"></button></div>
+        <span class="xs muted">Ảnh có mật khẩu, link nội bộ, dữ liệu khách thì tắt đi: ảnh vẫn gửi về repo riêng được. App không tự quét chữ trong ảnh.</span></div>` : ""}
+      ${n.imgs && n.imgFiles ? `<div class="xs muted">Ảnh đã gửi về repo riêng nên không còn trên máy: Claude chỉ đọc phần chữ.</div>` : ""}
       <div class="xs muted">Được gửi tên người, tên khách (Anthropic không công khai; bản trả về đã làm sạch). Không gửi mật khẩu, khóa, link nội bộ hay bản prod.</div>
       <button class="btn primary" data-act="evalgo" data-id="${id}">Gửi cho Claude đánh giá ${ic("arrow", 18, 2.4)}</button></div>`;
     document.body.appendChild(el);
@@ -1250,6 +1323,7 @@
     const cnt = (k) => r.muc.filter((m) => m.xep.kieu === k).length;
     const outs = [...new Set(r.muc.flatMap((m) => m.dau_ra))].sort().map((x) => { const o = KHUNG.outputs.find((y) => +y.n === x); return `#${x}${o ? " " + o.name : ""}`; });
     const left = r.muc.filter((_, k) => !decOf(ev, k)).length;
+    const openOrig = !ev.seenOrig; if (openOrig) { ev.seenOrig = today(); save(); } // mở sẵn ở lần duyệt đầu
     const items = r.muc.map((m, k) => {
       const d = decOf(ev, k), it = effItem(m, d), editing = ev.editing === k;
       const btns = Object.entries(CHOICE).map(([c, t]) => `<button class="${d && d.c === c ? "on" : ""} ${c}" data-act="napdec" data-id="${id}" data-k="${k}" data-c="${c}">${t}</button>`).join("");
@@ -1266,7 +1340,8 @@
         <div class="decs">${btns}</div></div>`;
     }).join("");
     return subHead("Nạp bài", "nap", "Claude đã đánh giá", `${esc(napType(n.type).t)}${n.topic ? " · " + esc(n.topic) : ""}`) +
-      `<div class="card col" style="gap:8px"><div class="lab">Kết quả nghĩa là gì</div><div style="font-weight:600">${esc(r.tom_tat)}</div>
+      `<details class="card" ${openOrig ? "open" : ""}><summary class="small" style="font-weight:700">Bạn đã nạp</summary><div style="margin-top:8px">${napOrigHtml(n)}</div></details>
+      <div class="card col" style="gap:8px"><div class="lab">Kết quả nghĩa là gì</div><div style="font-weight:600">${esc(r.tom_tat)}</div>
         <div class="g3">${[[cnt("ngay"), "học ngay"], [cnt("giai_doan_sau"), "xếp sau"], [cnt("de_sau") + cnt("bo"), "để sau / bỏ"]].map(([v, l], k) => `<div class="stat t${k}"><div class="n">${v}</div><div class="l">${l}</div></div>`).join("")}</div>
         <div class="small muted">Phục vụ: ${esc(outs.join(" · ") || "chưa rõ")}</div></div>
       <details class="card"><summary class="small" style="font-weight:700">Đánh giá lại so với từ trước tới giờ</summary><div class="small col" style="gap:4px;margin-top:8px">
@@ -1282,53 +1357,138 @@
       .map(([i, t], k) => `<div class="row small" style="align-items:flex-start"><span class="num" style="width:24px;height:24px;font-size:12px;flex-shrink:0">${k + 1}</span><span>${t}</span></div>`).join("")}
     <button class="btn soft" data-act="napguide">Đã hiểu</button></div>`;
 
-  let napAll = false, ghBusy = false;
+
+  /* ---------- Xem lại mục đã nạp (Q27c) + lọc + xóa mục chưa xử lý ---------- */
+  // Chưa xử lý = chưa được Claude đánh giá, chưa có bản nháp, chưa thành bài: được xóa
+  const napUntouched = (n) => !NAPDONE.has(n.id) && !(S.napEval[n.id] && S.napEval[n.id].result) && !ghDraft.map[n.id] && !(evalJob && evalJob.state === "busy" && evalJob.id === n.id);
+  function napOrigHtml(n) {
+    const row = (l, v) => (v ? `<div><span class="muted">${l}:</span> ${esc(v)}</div>` : "");
+    return `<div class="small col" style="gap:6px">${row("Loại", napType(n.type).t)}${row("Chủ đề", n.topic)}
+      ${n.text ? `<div class="napfull">${esc(n.text)}</div>` : ""}${row("Ý muốn nói", n.meant)}${row("Nói ở đâu", n.where)}${row("Ghi chú", n.note)}
+      ${n.imgs ? `<div class="thumbs" id="thumbs-${n.id}"><span class="xs muted">${n.imgFiles ? `${n.imgs} ảnh · bản đầy đủ nằm trong repo riêng` : `${n.imgs} ảnh trên máy`}</span></div>` : n.photo ? row("Ảnh", `gửi riêng${n.via ? " qua " + n.via : ""}`) : ""}</div>`;
+  }
+  // Thẻ học mục này sinh ra: trong kho (napLessons) hoặc bản tạm duyệt trong app
+  function napCardsOf(id) {
+    const off = (D.napLessons || []).filter((m) => (m.ma || []).includes(id)).map((m) => ({ en: m.en, vi: m.vi, from: m.from, official: true }));
+    if (off.length) return off;
+    const ev = S.napEval[id];
+    if (!ev || !ev.result) return [];
+    return ev.result.muc.map((m, k) => ({ m, d: decOf(ev, k) })).filter((x) => x.d && ["giu", "sua"].includes(x.d.c)).map((x) => { const it = effItem(x.m, x.d); return { en: it.en, vi: it.vi, official: false }; });
+  }
+  // Phần B: tiến độ học của một mục nạp
+  function napLearn(id) {
+    const cs = napCardsOf(id);
+    if (!cs.length) return null;
+    const seen = cs.filter((c) => S.srs["n:" + c.en]).length, ok = cs.filter((c) => stOf("n:" + c.en) === "on").length;
+    if (ok === cs.length) return ["on", "Đã thuộc", cs.length];
+    if (seen === cs.length) return ["on", "Đã học qua", cs.length];
+    if (seen) return ["hoc", `Đang học ${seen}/${cs.length} thẻ`, cs.length];
+    return ["cho", "Chưa học", cs.length];
+  }
+  function viewNapDetail(id) {
+    const n = S.nap.find((x) => x.id === id);
+    if (!n) return viewNap();
+    const ev = S.napEval[id], dm = ghDraft.map[id], done = NAPDONE.has(id);
+    const appr = (S.log.filter((e) => e[2] === "a" && e[3] === id).slice(-1)[0] || [])[0];
+    const steps = [["Đã lưu", n.t.slice(0, 10), true],
+      [n.gh ? "Đã tới repo" : "Đã gửi", n.gh || n.sent, !!n.sent],
+      [ev && ev.result ? "Claude đã đánh giá" : "Có bản nháp", ev && ev.result ? ev.at.slice(0, 10) : dm && dm.ngay, !!((ev && ev.result) || dm)],
+      ["Đã duyệt", (dm && dm.da_duyet) || (allDecided(ev) ? appr : ""), !!((dm && dm.da_duyet) || allDecided(ev) || done)],
+      ["Đã thành bài", n.doneAt, done]];
+    const cur = steps.map((x) => x[2]).lastIndexOf(true);
+    const nextTxt = done ? "Không cần làm gì: thẻ tự xen vào các lượt học." : cur === 0 ? (hasGH() ? "Bấm Gửi ở Nạp bài để mục tới repo riêng." : "Bấm Gửi ở Nạp bài rồi dán vào chat với Claude Code.") + (hasAI() ? " Hoặc bấm Claude đánh giá." : "")
+      : cur === 1 ? (n.gh ? "Chờ 21:30: Claude tự làm bản nháp." : "Dán khối Nạp vào chat với Claude Code.") + (hasAI() ? " Muốn nhanh thì bấm Claude đánh giá." : "")
+      : cur === 2 ? (ev && ev.result ? "Bấm Duyệt từng mục." : "Mở Claude Code, nói: duyệt Nạp.") : "Chờ lần cập nhật app tới (khoảng vài phút sau khi duyệt).";
+    const cards = napCardsOf(id), lv = napLearn(id);
+    const stName = { on: "ổn", hoc: "đang học", vap: "vấp", cho: "chưa học" };
+    setTimeout(() => paintThumbs(id), 0);
+    return subHead("Nạp bài", "nap", esc(napType(n.type).t), `Nạp lúc ${fmtTime(n.t)}`) +
+      `<div class="card">${napOrigHtml(n)}</div>
+      <div class="card col" style="gap:0"><div class="lab" style="margin-bottom:6px">Đang ở bước nào</div>
+        ${steps.map(([l, d, on], k) => `<div class="nstep ${on ? "on" : ""} ${k === cur ? "cur" : ""}"><i></i><span class="grow">${l}</span><span class="xs muted">${d ? fmtDay(d).slice(0, 5) : ""}</span></div>`).join("")}
+        <div class="small" style="margin-top:8px"><b>Tiếp theo:</b> ${nextTxt}</div></div>
+      ${cards.length ? `<div class="card col" style="gap:0"><div class="row" style="justify-content:space-between;margin-bottom:6px"><span class="lab">Mục học sinh ra</span>${lv ? pill(lv[0], lv[1]) : ""}</div>
+        ${cards.map((c) => { const it = S.srs["n:" + c.en];
+          return `<div class="row nstepc" style="align-items:flex-start"><button class="mplay" data-act="saytxt" data-txt="${esc(c.en)}" aria-label="Nghe">${ic("vol", 16)}</button><div class="grow"><div style="font-weight:700">${esc(c.en)}</div><div class="small muted">${esc(c.vi)}</div>
+            <div class="xs muted">${c.official ? "" : "Bản tạm · "}${it ? `Học lần đầu${it.firstL ? ` ở lượt #${it.firstL}` : ""}${it.first ? `, ${fmtDay(it.first).slice(0, 5)}` : ""} · mức ${stName[stOf("n:" + c.en)]} · ôn lại ${it.due && it.due > today() ? fmtDay(it.due).slice(0, 5) : "lượt tới"}` : `Chưa học${c.official && c.from > 1 ? ` · hiện từ lượt #${c.from}` : " · sẽ xen vào lượt tới"}`}</div></div></div>`; }).join("")}</div>`
+        : done ? `<div class="card small">Đã vào kho (không thành thẻ riêng, vd nhật ký).</div>` : ""}
+      ${ev && ev.result && !done ? `<button class="btn soft" data-go="nap/duyet/${id}">${allDecided(ev) ? "Xem lại bản duyệt" : "Duyệt từng mục"}</button>` : ""}
+      ${!n.sent && !(ev && ev.result) ? `<button class="btn soft" data-go="nap/sua/${id}">Sửa mục này</button>` : ""}
+      ${napUntouched(n) ? `<button class="btn ghost" style="color:var(--vap)" data-act="napdel" data-id="${id}">Xóa mục này</button>` : ""}`;
+  }
+  async function napDelete(ids) {
+    const items = S.nap.filter((n) => ids.includes(n.id) && napUntouched(n));
+    if (!items.length) return;
+    const inRepo = items.filter((n) => n.gh), copied = items.filter((n) => n.sent && !n.gh);
+    let msg = items.length > 1 ? `Xóa ${items.length} mục chưa xử lý?` : "Xóa mục này?";
+    if (inRepo.length) msg += `\n\n${inRepo.length} mục đã tới repo: app ghi thêm dấu hủy để Claude bỏ qua.`;
+    if (copied.length) msg += `\n\n${copied.length} mục đã copy: nếu bạn đã dán cho Claude thì nói Claude bỏ mục đó.`;
+    if (!confirm(msg)) return;
+    for (const n of inRepo) {
+      try { await ghPut(`${n.ghDir || GHP.inbox}/huy-${n.id}.md`, `Hủy mục nạp ${n.id}: người học đã xóa trong app ngày ${today()}. Không làm bản nháp cho mã này.\n`, `Hủy mục nạp ${n.id} từ app`); }
+      catch (e) { toast(`${e.message} · chưa xóa được mục đã tới repo`); return; }
+    }
+    S.nap = S.nap.filter((n) => !items.includes(n));
+    items.forEach((n) => { logEvent("x", n.id); idbDel("anh", n.id); idbDel("nho", n.id); });
+    save(); toast(items.length > 1 ? `Đã xóa ${items.length} mục` : "Đã xóa"); go("nap");
+  }
+  let napAll = false, ghBusy = false, napFilter = "";
   function viewNap() {
     ghLoadDrafts();
     const pending = S.nap.filter((n) => !n.sent && !(S.napEval[n.id] && S.napEval[n.id].result) && !(evalJob && evalJob.state === "busy" && evalJob.id === n.id));
     const toExport = S.nap.filter((n) => !NAPDONE.has(n.id) && allDecided(S.napEval[n.id]) && !S.napEval[n.id].exported);
-    const list = S.nap.slice().reverse();
-    const shown = napAll ? list : list.slice(0, 5);
+    const all = S.nap.slice().reverse();
+    const groups = [];
+    all.forEach((n) => { const l = napSt(n)[1], g = groups.find((x) => x[0] === l); if (g) g[1]++; else groups.push([l, 1]); });
+    if (napFilter && !groups.some((g) => g[0] === napFilter)) napFilter = "";
+    const list = napFilter ? all.filter((n) => napSt(n)[1] === napFilter) : all;
+    const shown = napAll || napFilter ? list : list.slice(0, 5);
+    const delAll = list.filter(napUntouched);
     return `${head()}<div class="row" style="justify-content:space-between;align-items:flex-end"><div><h1 class="h1">Nạp bài</h1><div class="sub">Gặp gì muốn học, nạp vào đây để thành bài.</div></div>${S.guide.nap ? `<button class="link" style="flex-shrink:0" data-act="napguideopen">Cách xử lý?</button>` : ""}</div>
       ${S.guide.nap ? "" : napGuide()}
       <div class="steps3"><div class="${pending.length || !S.nap.length ? "on" : ""}"><span>1</span>Nạp</div><div class="${!pending.length && S.nap.some((n) => n.sent && !NAPDONE.has(n.id)) ? "on" : ""}"><span>2</span>Gửi Claude</div><div><span>3</span>Duyệt, thành bài</div></div>
       <div class="g3">${NAP_TYPES.map((x) => `<button class="typebtn" data-go="nap/new/${x.k}">${ic(x.i, 20)}<span>${esc(x.short)}</span></button>`).join("")}</div>
-      <div class="card" style="padding:12px 16px 16px"><div class="row" style="justify-content:space-between"><span style="font-size:16px;font-weight:800">Mục bạn đã nạp</span>${list.length > 5 ? `<button class="link" data-act="napall">${napAll ? "Thu gọn" : "Xem tất cả"}</button>` : ""}</div>
+      <div class="card" style="padding:12px 16px 16px"><div class="row" style="justify-content:space-between"><span style="font-size:16px;font-weight:800">Mục bạn đã nạp</span>${list.length > 5 && !napFilter ? `<button class="link" data-act="napall">${napAll ? "Thu gọn" : "Xem tất cả"}</button>` : ""}</div>
+        ${groups.length > 1 ? `<div class="chips-x" role="group" aria-label="Lọc theo trạng thái"><button class="chip ${napFilter ? "" : "on"}" data-act="napfilter" data-v="">Tất cả · ${all.length}</button>${groups.map(([l, c]) => `<button class="chip ${napFilter === l ? "on" : ""}" data-act="napfilter" data-v="${esc(l)}">${esc(l)} · ${c}</button>`).join("")}</div>` : ""}
+        ${napFilter && delAll.length > 1 && delAll.length === list.length ? `<button class="link" style="color:var(--vap);margin:4px 0" data-act="napdelall">Xóa cả ${delAll.length} mục này</button>` : ""}
         <div>${shown.map((n) => { const ty = napType(n.type), [k, l] = napSt(n), ev = S.napEval[n.id];
           const busy = evalJob && evalJob.state === "busy" && evalJob.id === n.id, err = evalJob && evalJob.state === "err" && evalJob.id === n.id;
           // Mục đã bấm Gửi (chờ Claude Code) mà chưa thành bài vẫn cho đánh giá ngay trong app
           const canEval = hasAI() && !(ev && ev.result) && !busy && !NAPDONE.has(n.id);
-          return `<div class="nitem"><div class="row" style="justify-content:space-between;gap:8px"><span class="xs muted" style="font-weight:500">${esc(ty.short)} · ${fmtTime(n.t)}</span><span class="row" style="gap:6px">${pill(k, l)}${!n.sent && !(ev && ev.result) && !busy ? `<button class="link" data-act="napdel" data-id="${n.id}" aria-label="Xóa mục này">${ic("x", 15, 2.4)}</button>` : ""}</span></div>
-            <div class="small" style="font-weight:500">${esc(n.topic || (n.text || "").slice(0, 90))}</div>
+          return `<div class="nitem"><div class="row" style="justify-content:space-between;gap:8px"><span class="xs muted" style="font-weight:500">${esc(ty.short)} · ${fmtTime(n.t)}</span><span class="row" style="gap:6px">${pill(k, l)}${napUntouched(n) ? `<button class="link" data-act="napdel" data-id="${n.id}" aria-label="Xóa mục này">${ic("x", 15, 2.4)}</button>` : ""}</span></div>
+            <button class="nlink" data-go="nap/xem/${n.id}"><span class="small" style="font-weight:500">${esc(n.topic || (n.text || "").slice(0, 90))}${n.imgs ? ` · ${n.imgs} ảnh` : ""}</span>${ic("chev", 15)}</button>
+            ${NAPDONE.has(n.id) && napLearn(n.id) ? `<div class="xs" style="color:var(--${napLearn(n.id)[0] === "cho" ? "muted" : napLearn(n.id)[0] === "on" ? "on" : "hoc"})">${napLearn(n.id)[1]}</div>` : ""}
             ${err ? `<div class="xs" style="color:var(--vap)">${esc(evalJob.msg)} · mục vẫn được giữ</div>` : ""}
             ${ghDraft.map[n.id] && !NAPDONE.has(n.id) && !(ev && ev.result) ? `<div class="xs muted">${ghDraft.map[n.id].da_duyet ? "Bạn đã duyệt. Mục sẽ thành bài sau lần cập nhật app tới." : "Claude đã làm bản nháp. Mở Claude Code, nói: <b>duyệt Nạp</b>"}</div>` : ""}
             ${NAPDONE.has(n.id) ? `<div class="xs muted">Đã vào bài học: tự xen vào các lượt tới.</div>` : ""}
             ${canEval ? `<div style="margin-top:4px"><button class="sbtn" data-act="evalask" data-id="${n.id}">${ic("chat", 15)} ${err ? "Thử lại" : "Claude đánh giá"}</button></div>` : ""}
-            ${ev && ev.result && !NAPDONE.has(n.id) ? `<div style="margin-top:4px"><button class="sbtn" data-go="nap/duyet/${n.id}">${allDecided(ev) ? "Xem lại" : "Duyệt từng mục"} ${ic("chev", 15)}</button></div>` : ""}</div>`; }).join("") || `<div class="small muted" style="padding:10px 0">Chưa có mục nào. Chọn một loại ở trên để nạp.</div>`}</div>
+            ${ev && ev.result && !NAPDONE.has(n.id) ? `<div style="margin-top:4px"><button class="sbtn" data-go="nap/duyet/${n.id}">${allDecided(ev) ? "Xem lại" : "Duyệt từng mục"} ${ic("chev", 15)}</button></div>` : ""}</div>`; }).join("") || `<div class="small muted" style="padding:10px 0">${napFilter ? "Không có mục nào ở trạng thái này." : "Chưa có mục nào. Chọn một loại ở trên để nạp."}</div>`}</div>
         ${toExport.length ? `<div style="margin-top:10px;display:grid;gap:8px"><button class="btn soft" data-act="napexport">${hasGH() ? "Gửi" : "Copy"} khối Nạp đã duyệt (${toExport.length} mục)</button>
           <div class="small muted center">Mục đã duyệt trong app đang là bản tạm. ${hasGH() ? "Gửi vào repo riêng, lần mở Claude Code tới sẽ lưu vào kho chính thức." : "Dán khối này cho Claude Code để lưu vào kho chính thức."}</div></div>` : ""}
         ${pending.length ? `<div style="margin-top:10px;display:grid;gap:8px"><button class="btn primary" data-act="napsend" ${ghBusy ? "disabled" : ""}>${ghBusy ? "Đang gửi…" : `Gửi ${pending.length} mục chờ cho Claude`}</button>${navigator.share ? `<button class="btn ghost" data-act="napshare">Gửi qua app khác…</button>` : ""}
           <div class="small muted center">${hasGH() ? "Mục tới thẳng repo riêng. Tối 21:30 Claude tự làm bản nháp." : "Copy rồi dán vào chat với Claude (Claude Code). Kết nối GitHub ở Cài đặt thì không phải dán."}${hasAI() ? " Hoặc bấm Claude đánh giá ở từng mục để duyệt ngay." : ""}</div></div>` : ""}</div>`;
   }
-  function viewNapForm(k) {
-    const ty = napType(k);
-    const field = (id, label, ph, rows) => `<label><span class="fl">${label}</span>${rows ? `<textarea id="${id}" class="fi" rows="${rows}" placeholder="${esc(ph)}"></textarea>` : `<input id="${id}" class="fi" type="text" maxlength="90" placeholder="${esc(ph)}" autocomplete="off">`}</label>`;
+  function viewNapForm(k, ed) {
+    const ty = napType(k), v = (f) => esc((ed && ed[f]) || "");
+    const fk = { naptext: "text", napmeant: "meant", napnote: "note", naptopic: "topic" };
+    const field = (id, label, ph, rows) => `<label><span class="fl">${label}</span>${rows ? `<textarea id="${id}" class="fi" rows="${rows}" placeholder="${esc(ph)}">${v(fk[id])}</textarea>` : `<input id="${id}" class="fi" type="text" maxlength="90" placeholder="${esc(ph)}" autocomplete="off" value="${v(fk[id])}">`}</label>`;
     let body = "";
     if (k === "noisai") {
       body = field("naptext", "Câu bạn đã nói (gõ đúng như đã nói)", "The card only change color, so it hard to read.", 3) +
         field("napmeant", "Ý bạn muốn nói (tiếng Việt cũng được)", "Thẻ trước chỉ đổi màu nên khó đọc trạng thái", 3) +
-        `<div><span class="fl">Nói ở đâu</span><div class="wrap" id="napwhere">${["Demo", "Họp", "Chat", "Ngoài giờ"].map((x, i) => `<button class="chip ${i ? "" : "on"}" data-act="napchip" data-v="${x}">${x}</button>`).join("")}</div></div>` +
+        `<div><span class="fl">Nói ở đâu</span><div class="wrap" id="napwhere">${["Demo", "Họp", "Chat", "Ngoài giờ"].map((x, i) => `<button class="chip ${(ed ? ed.where === x : !i) ? "on" : ""}" data-act="napchip" data-v="${x}">${x}</button>`).join("")}</div></div>` +
         field("napnote", "Ghi chú (không bắt buộc)", "Khách hỏi lại, mình bí từ");
     } else if (k === "anh") {
-      body = `<div class="card col center" style="align-items:center;border:2px dashed var(--line);box-shadow:none;background:transparent"><span class="iconbox t2">${ic("image", 19)}</span><b>Ảnh gửi riêng sang máy tính</b><span class="small muted">App chỉ ghi lại ảnh nói về gì, ảnh không đi qua app</span></div>` +
-        field("naptopic", "Chủ đề", "Slide họp release tháng 12") + field("naptext", "Ảnh có gì, muốn học gì", ty.ph, 3) +
-        `<div><span class="fl">Gửi ảnh qua</span><div class="wrap" id="napwhere">${["Zalo cho chính mình", "Email", "iCloud Drive"].map((x, i) => `<button class="chip ${i ? "" : "on"}" data-act="napchip" data-v="${x}">${x}</button>`).join("")}</div></div>`;
+      body = `<div><div class="row" style="justify-content:space-between"><span class="fl">Ảnh (thư viện hoặc chụp mới)</span><span class="xs muted" id="napimgcount">${napImgs.length}/${IMG_MAX} ảnh</span></div>
+          <div class="thumbs" id="napimgs">${napImgsHtml()}</div><input type="file" id="napfile" accept="image/*" multiple hidden></div>` +
+        field("naptopic", "Chủ đề", "Slide họp release tháng 12") + field("naptext", "Muốn học gì trong ảnh (không bắt buộc)", ty.ph, 3) +
+        `<div class="xs muted">App thu nhỏ ảnh ngay trên máy. Ảnh chỉ về repo riêng của bạn, không bao giờ lên app công khai.</div>`;
     } else {
       body = field("naptopic", "Chủ đề ngắn", "Vd: hoàn tiền một phần") + field("naptext", k === "link" ? "Link + muốn học phần nào" : "Nội dung", ty.ph, 7);
     }
     const subs = { noisai: "Claude sẽ sửa thành bản Ngắn và Mở rộng", anh: "Chụp màn hình, slide, ghi chú tay" };
-    return subHead("Nạp bài", "nap", esc(ty.t), subs[k] || "Lưu trên điện thoại, chờ gửi cho Claude") + body +
-      `<div class="xs muted">Không ghi tên khách, tên công ty hay link nội bộ.</div><button class="btn primary" data-act="napsave" data-k="${ty.k}">Lưu vào hàng chờ ${ic("check", 19, 2.4)}</button>`;
+    return subHead("Nạp bài", ed ? `nap/xem/${ed.id}` : "nap", ed ? "Sửa mục chờ gửi" : esc(ty.t), ed ? esc(ty.t) : subs[k] || "Lưu trên điện thoại, chờ gửi cho Claude") + body +
+      `<div class="xs muted">Không ghi tên khách, tên công ty hay link nội bộ.</div><button class="btn primary" data-act="napsave" data-k="${ty.k}" ${ed ? `data-edit="${ed.id}"` : ""}>${ed ? "Lưu bản sửa" : "Lưu vào hàng chờ"} ${ic("check", 19, 2.4)}</button>`;
   }
 
   /* ================= Kết nối GitHub (Nạp tự động, phần A) =================
@@ -1370,11 +1530,12 @@
     return r;
   }
   // Tạo file mới; tên đã có thì thêm -2, -3… (không bao giờ ghi đè)
-  async function ghPut(path, text, msg) {
+  const ghPut = (path, text, msg) => ghPutB64(path, b64(text), msg);
+  async function ghPutB64(path, content, msg) {
     const c = ghCfg(), dot = path.lastIndexOf(".");
     for (let k = 0; k < 5; k++) {
       const p = k ? `${path.slice(0, dot)}-${k + 1}${path.slice(dot)}` : path;
-      try { await gh(`/contents/${p.split("/").map(encodeURIComponent).join("/")}`, { method: "PUT", body: { message: msg, content: b64(text), branch: c.branch || "main" }, timeout: 60000 }); return p; }
+      try { await gh(`/contents/${p.split("/").map(encodeURIComponent).join("/")}`, { method: "PUT", body: { message: msg, content, branch: c.branch || "main" }, timeout: 60000 }); return p; }
       catch (e) { if (e.status !== 422 && e.status !== 409) throw e; }
     }
     throw new Error("File đã có");
@@ -1437,7 +1598,7 @@
       <div class="g2"><div class="card" style="padding:14px"><div class="lab">Yếu nhất</div><div class="small col" style="gap:4px;margin-top:8px">${weak.map((w) => `<div class="row" style="justify-content:space-between"><span>${esc(w.term)}</span><b style="color:var(--vap)">${errCount(w)}</b></div>`).join("") || `<span class="muted">Chưa có từ vấp</span>`}</div></div>
         <div class="card" style="padding:14px"><div class="lab">Từ vựng</div><div style="font-size:32px;font-weight:800;line-height:1;margin-top:10px;color:var(--on)">${ok}<span class="small muted" style="font-weight:500"> /${WORDS.length} đã thuộc</span></div></div></div>
       <div class="card" style="padding:14px 16px 4px"><div class="lab">Lịch sử từng ngày</div>${days.map((d) => { const L = doneLuot().filter((e) => e[0] === d);
-        return `<button class="row" style="width:100%;border:0;background:transparent;justify-content:space-between;min-height:46px;border-top:1px solid var(--line);padding:0" data-go="tiendo/ngay/${d}"><span><b>${d === today() ? "Hôm nay" : fmtDay(d).slice(0, 5)}</b> <span class="muted">· ${L.length ? `${fmtN(L.reduce((n, e) => n + (e[4] === "ngan" ? 0.5 : 1), 0))} lượt · ${[...new Set(L.map((e) => TYPES[e[4]] ? TYPES[e[4]].name : e[4]))].join(", ")}` : "có luyện"}</span></span><span class="link">Tóm tắt ${ic("chev", 15)}</span></button>`; }).join("") || `<div class="small muted" style="padding:10px 0">Chưa có buổi nào.</div>`}</div>
+        return `<button class="row" style="width:100%;border:0;background:transparent;justify-content:space-between;min-height:46px;border-top:1px solid var(--line);padding:0" data-go="tiendo/ngay/${d}"><span><b>${d === today() ? "Hôm nay" : fmtDay(d).slice(0, 5)}</b> <span class="muted">· ${L.length ? `${fmtN(L.reduce((n, e) => n + (e[4] === "ngan" ? 0.5 : 1), 0))} lượt · ${[...new Set(L.map((e) => TYPES[e[4]] ? TYPES[e[4]].name : e[4]))].join(", ")}` : "có luyện"}</span></span><span class="row" style="gap:6px">${pill(...dayTag(d))}${ic("chev", 15)}</span></button>`; }).join("") || `<div class="small muted" style="padding:10px 0">Chưa có buổi nào.</div>`}</div>
       <button class="card tight row" style="width:100%;text-align:left" data-go="tiendo/caidat"><span class="iconbox">${ic("settings", 19)}</span><span class="grow"><b style="display:block">Cài đặt &amp; sao lưu</b><span class="xs muted">Chế độ ${isDark() ? "tối" : "sáng"} · tốc độ ${S.settings.rate === 1 ? "1.0" : "0.75"} · sao lưu ${S.backupAt ? fmtDay(S.backupAt).slice(0, 5) : "chưa có"}</span></span>${ic("chev", 18)}</button>`;
   }
 
@@ -1474,8 +1635,26 @@
       out.push("", `## Phản xạ: ${qs.length} câu`);
       qs.forEach((e) => { const q = qOf(e[3]); out.push(`- Câu ${e[3]}${q ? ` "${q.en}"` : ""}: ${["Vấp", "Tạm ổn", "Trôi chảy"][e[4]] || "?"}${e[5] ? ` · trả lời: "${e[5]}"` : ""}`); });
     }
+    const fx = d.ev.filter((e) => e[2] === "f");
+    if (fx.length) {
+      out.push("", `## Câu đã sửa: ${fx.length} câu (mẫu Phần B của file lượt)`);
+      fx.forEach((e, k) => {
+        const [, , , src, num, de, mine, fixed, why, short, long] = e;
+        out.push("", `### ${k + 1}. ${src === "viet" ? "Bài viết" : "Phản xạ"} · lượt #${num}${de ? ` · ${src === "viet" ? "đề" : "câu hỏi"}: "${de}"` : ""}`,
+          `* ❌ **${src === "viet" ? "Đã viết" : "Đã nói"}:** "${mine}"`, `* ✅ **Nói lại:** "${fixed}"`);
+        if (short) out.push(`* Hoặc: ⚡ ${short}`);
+        if (long) out.push(`* Hoặc: 🌱 ${long}`);
+        if (why) out.push("* 💡 **Vì sao:**", ...why.split("; ").map((x) => `  * ${x}`));
+      });
+    }
+    const vt = d.ev.filter((e) => e[2] === "v");
+    if (vt.length) { out.push("", "## Bài viết"); vt.forEach((e) => out.push("", `- Lượt #${e[3]} · đề: ${e[4] || "?"}`, "", e[5])); }
     const dic = d.ev.filter((e) => e[2] === "d");
-    if (dic.length) out.push("", `## Nghe chép: ${dic.reduce((a, e) => a + e[3], 0)}/${dic.reduce((a, e) => a + e[4], 0)} từ đúng`);
+    if (dic.length) {
+      out.push("", `## Nghe chép: ${dic.reduce((a, e) => a + e[3], 0)}/${dic.reduce((a, e) => a + e[4], 0)} từ đúng`);
+      const miss = [...new Set(dic.flatMap((e) => (Array.isArray(e[5]) ? e[5] : [])))];
+      if (miss.length) out.push(`- Nghe sót: ${miss.join(", ")}`);
+    }
     const run = d.ev.filter((e) => e[2] === "c");
     if (run.length) out.push(`- Chạy thử demo: ${run.map((e) => `${Math.floor(e[3] / 60)}:${String(e[3] % 60).padStart(2, "0")} (${["vấp", "tạm ổn", "trôi chảy"][e[4]]})`).join(", ")}`);
     out.push("", `## Demo: ${d.steps.length} bước`);
@@ -1492,13 +1671,45 @@
     if (bad.length) out.push(`- Vẫn sai: ${bad.join(", ")}`);
     const top = WORDS.filter((w) => wordSt(w) === "vap").sort((a, b) => errCount(b) - errCount(a)).slice(0, 5);
     if (top.length) { out.push("", "## Còn vấp nhiều nhất"); top.forEach((w) => out.push(`- ${w.term} — sai ${errCount(w)} lần`)); }
+    const rv = d.ev.filter((e) => e[2] === "r");
+    if (rv.length) {
+      const KIND = { w: "từ", q: "câu hỏi", n: "mục nạp", s: "bước demo", p: "câu ngắn" }, by = {};
+      rv.forEach((e) => { const k = KIND[String(e[3]).split(":")[0]] || "khác"; by[k] = (by[k] || 0) + 1; });
+      const nm = (key) => { const [p, ...r] = String(key).split(":"); const x = r.join(":"); if (p === "s") { const [cid, i] = r; const c = DEMOS.find((y) => y.id === cid); return `${c ? c.title : cid} bước ${+i + 1}`; } return x; };
+      const other = rv.filter((e) => !/^[wq]:/.test(e[3]));
+      const last = new Map(); other.forEach((e) => last.set(e[3], e[4]));
+      const vap = [...last].filter(([, g]) => g === 0).map(([k]) => nm(k)), up = [...last].filter(([k, g]) => g === 2 && S.srs[k] && S.srs[k].b >= 3).map(([k]) => nm(k));
+      out.push("", `## Thẻ ôn: ${rv.length} lần`, `- Theo loại: ${Object.entries(by).map(([k, n]) => `${k} ${n}`).join(" · ")}`);
+      if (vap.length) out.push(`- Vấp: ${vap.join(", ")}`);
+      if (up.length) out.push(`- Lên nấc Trôi chảy: ${up.join(", ")}`);
+      const napR = [...new Set(rv.filter((e) => String(e[3]).startsWith("n:")).map((e) => e[3].slice(2)))];
+      if (napR.length) out.push(`- Mục nạp đã học: ${napR.join(", ")}`);
+    }
+    const rd = [...new Set(d.ev.filter((e) => e[2] === "o").map((e) => e[3]))], apr = new Set(d.ev.filter((e) => e[2] === "a").map((e) => e[3]));
+    if (rd.length || apr.size) { out.push("", "## Khác"); if (rd.length) out.push(`- Bài đọc đã mở: ${rd.join(", ")}`); if (apr.size) out.push(`- Mục Nạp đã duyệt trong app: ${apr.size}`); }
     const napN = d.ev.filter((e) => e[2] === "n").length;
-    if (napN) out.push("", `## Nạp: ${napN} mục (gửi riêng qua menu Nạp bài)`);
+    if (napN) out.push("", `## Nạp: ${napN} mục · xem tab Nạp bài`);
     const stepsAll = D.demos.reduce((a, c) => a + c.steps.length, 0), stepsDone = D.demos.reduce((a, c) => a + doneCount(c), 0);
     out.push("", "## Tổng đến nay", `- Lượt: ${luotCount()}/470 · giai đoạn ${stageOf(luotCount())}`, `- Từ đã ổn: ${WORDS.filter(mastered).length}/${WORDS.length}`, `- Bước demo đã luyện: ${stepsDone}/${stepsAll}`, `- Sao lưu lần cuối: ${backupLabel()}`);
     return out.join("\n");
   }
   let curSummary = "";
+  const markSent = (day) => { S.sumSent[day] = new Date().toISOString(); S.sumRetry = S.sumRetry.filter((x) => x !== day); save(); };
+  const claudeWrote = (day) => (D.sessions || []).some((x) => x.date === day);
+  const dayTag = (day) => (claudeWrote(day) ? ["on", "Claude đã ghi"] : S.sumSent[day] ? ["hoc", "Đã gửi"] : ["cho", "Chưa gửi"]);
+  // Có token: tới Tổng kết là gửi tóm tắt cả ngày (bản đủ tới lúc đó). Lỗi mạng thì gửi lại khi mở app.
+  function sendSummary(day) {
+    return ghPut(`${GHP.choGhi}/${day}-tom-tat-${stamp()}.md`, summaryText(day), `Tóm tắt ngày ${day} từ app`).then(() => markSent(day));
+  }
+  function autoSendSummary() {
+    if (!hasGH()) return;
+    const day = today();
+    sendSummary(day).catch(() => { if (!S.sumRetry.includes(day)) S.sumRetry.push(day); save(); });
+  }
+  function retrySummaries() {
+    if (!hasGH() || !navigator.onLine || !S.sumRetry.length) return;
+    S.sumRetry.slice().forEach((day) => sendSummary(day).catch(() => {}));
+  }
   function viewSummary(day) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(day || "")) return viewProgress();
     curSummary = summaryText(day);
@@ -1695,7 +1906,8 @@
       else if (p[0] === "doc") html = p[1] ? viewReader(p[1], p[2]) : viewDocs();
       else if (p[0] === "danap") html = viewNapDone();
       else html = viewLibrary();
-    } else if (route.tab === "nap") html = p[0] === "new" ? viewNapForm(p[1]) : p[0] === "duyet" ? viewNapReview(p[1]) : viewNap();
+    } else if (route.tab === "nap") html = p[0] === "new" ? viewNapForm(p[1]) : p[0] === "duyet" ? viewNapReview(p[1]) : p[0] === "xem" ? viewNapDetail(p[1])
+      : p[0] === "sua" ? (() => { const n = S.nap.find((x) => x.id === p[1]); return n && !n.sent ? viewNapForm(n.type, n) : viewNap(); })() : viewNap();
     else if (route.tab === "tiendo") html = p[0] === "ngay" ? viewSummary(p[1]) : p[0] === "caidat" ? viewSettings() : p[0] === "claude" ? viewClaude() : p[0] === "github" ? viewGithub() : p[0] === "phieu" ? viewPhieu() : viewProgress();
     else html = viewToday();
     v.innerHTML = html;
@@ -1784,7 +1996,7 @@
       case "saydict": speak(L.dict[+t.dataset.d]); break;
       case "dcheck": {
         const d = +t.dataset.d, x = ansOf("d" + d); x.text = ($("#ldict") || {}).value || "";
-        const r = diffWords(L.dict[d], x.text); x.ok = r.ok; x.total = r.total; logEvent("d", r.ok, r.total); save(); lgo(1); break;
+        const r = diffWords(L.dict[d], x.text); x.ok = r.ok; x.total = r.total; logEvent("d", r.ok, r.total, r.marks.filter((m) => !m.ok).map((m) => m.w.replace(/[.,!?;:"]/g, "")).slice(0, 10)); save(); lgo(1); break;
       }
       case "vsend": {
         const x = ansOf("v"); x.text = ($("#lviet") || {}).value || x.text || "";
@@ -1825,37 +2037,67 @@
       case "rdpick": readCur = +t.dataset.k; render(); speak(readerLines()[readCur]); logEvent("o", `${route.parts[1]}/${route.parts[2]}`); save(); break;
       case "rdplay": speak(readerLines()[readCur]); if (!readCur) { logEvent("o", `${route.parts[1]}/${route.parts[2]}`); save(); } break;
       case "rdnext": case "rdprev": { const n = +t.dataset.n || readerLines().length; readCur = Math.max(0, Math.min(n - 1, readCur + (a === "rdnext" ? 1 : -1))); render(); if (a === "rdnext") speak(readerLines()[readCur]); break; }
-      case "copysum": copyText(curSummary).then((ok) => toast(ok ? "Đã copy · dán vào chat với Claude" : "Không copy được, hãy bấm Gửi")); break;
-      case "sharesum": navigator.share({ title: "Loomi English · Tóm tắt", text: curSummary }).catch(() => {}); break;
+      case "copysum": copyText(curSummary).then((ok) => { if (ok) markSent(route.parts[1]); toast(ok ? "Đã copy · dán vào chat với Claude" : "Không copy được, hãy bấm Gửi"); }); break;
+      case "sharesum": navigator.share({ title: "Loomi English · Tóm tắt", text: curSummary }).then(() => markSent(route.parts[1])).catch(() => {}); break;
       case "export": exportAll(); break;
       case "import": { const inp = $("#importfile"); if (inp) inp.click(); break; }
       case "napchip": t.parentElement.querySelectorAll(".chip").forEach((c) => c.classList.toggle("on", c === t)); break;
       case "napsave": {
         const val = (id) => (($("#" + id) || {}).value || "").trim();
-        const text = val("naptext"), topic = val("naptopic");
-        if (!text && !topic) { toast("Viết vài chữ trước đã"); break; }
+        const text = val("naptext"), topic = val("naptopic"), k = t.dataset.k, edId = t.dataset.edit;
+        if (!text && !topic && !(k === "anh" && napImgs.length)) { toast(k === "anh" ? "Chọn ảnh hoặc ghi chủ đề trước đã" : "Viết vài chữ trước đã"); break; }
         const chip = document.querySelector("#napwhere .chip.on");
-        const now = new Date(), k = t.dataset.k;
-        const item = { id: String(now.getTime()), t: `${today()}T${now.toTimeString().slice(0, 8)}`, type: k, topic, text, photo: k === "anh", sent: null };
+        const now = new Date();
+        const item = edId ? S.nap.find((x) => x.id === edId) : { id: String(now.getTime()), t: `${today()}T${now.toTimeString().slice(0, 8)}`, type: k, sent: null };
+        if (!item || item.sent) { go("nap"); break; }
+        Object.assign(item, { topic, text });
         if (k === "noisai") { item.meant = val("napmeant"); item.note = val("napnote"); item.where = chip ? chip.dataset.v : ""; }
-        if (k === "anh") item.via = chip ? chip.dataset.v : "";
-        S.nap.push(item); logEvent("n", k); save();
-        toast("Đã lưu · chờ gửi cho Claude"); go("nap");
+        if (k === "anh") { item.imgs = napImgs.length; item.photo = napImgs.length > 0; delete item.via;
+          if (napImgs.length) { idbSet("anh", item.id, napImgs.map((x) => x.blob)).catch(() => toast("Không lưu được ảnh trên máy")); idbSet("nho", item.id, napImgs.map((x) => x.thumb)).catch(() => {}); }
+          else { idbDel("anh", item.id); idbDel("nho", item.id); } }
+        if (edId) { logEvent("m", item.id); save(); toast("Đã lưu bản sửa"); go("nap/xem/" + item.id); }
+        else { S.nap.push(item); logEvent("n", k); save(); toast("Đã lưu · chờ gửi cho Claude"); go("nap"); }
+        napImgs = [];
         break;
       }
-      case "napdel": if (confirm("Xóa mục này?")) { S.nap = S.nap.filter((n) => n.id !== t.dataset.id); save(); render(); } break;
+      case "napimgpick": { const f = $("#napfile"); if (f) f.click(); break; }
+      case "napimgdel": napImgs.splice(+t.dataset.k, 1); napImgsPaint(); break;
+      case "napfilter": napFilter = t.dataset.v; render(); break;
+      case "napdel": napDelete([t.dataset.id]); break;
+      case "napdelall": napDelete(S.nap.filter((n) => napSt(n)[1] === napFilter).map((n) => n.id)); break;
+      case "evimg": { const n = S.nap.find((x) => x.id === t.dataset.id); n.noImgAI = !n.noImgAI; save(); t.classList.toggle("on", !n.noImgAI); t.setAttribute("aria-checked", String(!n.noImgAI)); break; }
       case "napall": napAll = !napAll; render(); break;
       case "napsend": case "napshare": {
         const pending = S.nap.filter((n) => !n.sent);
-        const txt = napText(pending);
+        let txt = napText(pending);
         const mark = () => { const d = today(); pending.forEach((n) => { n.sent = d; }); save(); render(); };
         if (a === "napsend" && hasGH()) {
           if (ghBusy) break;
           ghBusy = true; render();
-          ghPut(`${GHP.inbox}/${today()}-nap-${stamp()}/nap.md`, txt, `Nạp từ app: ${pending.length} mục`)
-            .then(() => { const d = today(); pending.forEach((n) => { n.sent = d; n.gh = d; }); save(); toast("Đã tới repo · tối nay Claude làm bản nháp"); })
-            .catch((err) => { toast(`${err.message} · thử lại, hoặc Gửi qua app khác`); })
+          const dir = `${GHP.inbox}/${today()}-nap-${stamp()}`;
+          (async () => {
+            for (const n of pending.filter((x) => x.imgs)) {
+              const blobs = (await idbGet("anh", n.id)) || [], names = [];
+              for (let k = 0; k < blobs.length; k++) names.push((await ghPutB64(`${dir}/anh-${n.id}-${k + 1}.jpg`, await blobB64(blobs[k]), `Ảnh nạp ${n.id} (${k + 1}/${blobs.length})`)).split("/").pop());
+              n.imgFiles = names;
+            }
+            await ghPut(`${dir}/nap.md`, napText(pending), `Nạp từ app: ${pending.length} mục`);
+          })()
+            .then(() => { const d = today(); pending.forEach((n) => { n.sent = d; n.gh = d; n.ghDir = dir; if (n.imgs) idbDel("anh", n.id); }); save(); toast("Đã tới repo · tối nay Claude làm bản nháp"); })
+            .catch((err) => { pending.forEach((n) => { delete n.imgFiles; }); toast(`${err.message} · thử lại, hoặc Gửi qua app khác`); })
             .finally(() => { ghBusy = false; render(); });
+          break;
+        }
+        if (a === "napshare" && pending.some((n) => n.imgs)) {
+          (async () => {
+            const files = [];
+            for (const n of pending.filter((x) => x.imgs)) ((await idbGet("anh", n.id)) || []).forEach((b, k) => files.push(new File([b], `anh-${n.id}-${k + 1}.jpg`, { type: "image/jpeg" })));
+            pending.forEach((n) => { if (n.imgs) n.imgFiles = files.filter((f) => f.name.includes(n.id)).map((f) => f.name); });
+            txt = napText(pending);
+            const data = navigator.canShare && navigator.canShare({ files }) ? { title: "Loomi English · Nạp", text: txt, files } : { title: "Loomi English · Nạp", text: txt };
+            if (!data.files) toast("Máy không gửi được ảnh kèm, chỉ gửi chữ");
+            await navigator.share(data); mark();
+          })().catch(() => { pending.forEach((n) => { delete n.imgFiles; }); });
           break;
         }
         if (a === "napshare") navigator.share({ title: "Loomi English · Nạp", text: txt }).then(mark).catch(() => {});
@@ -1921,7 +2163,7 @@
       case "ghdel": if (confirm("Xóa token GitHub khỏi iPhone này? Nhớ thu hồi token trên GitHub nếu mất máy.")) { localStorage.removeItem(GHK); ghTest = ""; ghDraft.map = {}; render(); } break;
       case "ghauto": { const c = ghCfg(); setGh({ ...c, autoBackup: c.autoBackup === false }); render(); break; }
       case "ghbackup": if (!ghBusy) { ghBusy = true; render(); ghBackup().then(() => toast("Đã sao lưu vào repo riêng")).catch((err) => toast(err.message)).finally(() => { ghBusy = false; render(); }); } break;
-      case "ghsum": if (!ghBusy) { const day = t.dataset.day; ghBusy = true; render(); ghPut(`${GHP.choGhi}/${day}-tom-tat-${stamp()}.md`, summaryText(day), `Tóm tắt ngày ${day} từ app`).then(() => toast("Đã gửi tóm tắt vào repo riêng")).catch((err) => toast(err.message)).finally(() => { ghBusy = false; render(); }); } break;
+      case "ghsum": if (!ghBusy) { const day = t.dataset.day; ghBusy = true; render(); sendSummary(day).then(() => toast("Đã gửi tóm tắt vào repo riêng")).catch((err) => toast(err.message)).finally(() => { ghBusy = false; render(); }); } break;
       case "pqt": {
         const nx = { "": "ok", ok: "no", no: "" }[t.dataset.v];
         t.dataset.v = nx; t.classList.toggle("on", nx === "ok"); t.textContent = `${+t.dataset.k + 1}${nx === "ok" ? " ✓" : nx === "no" ? " ✗" : ""}`;
@@ -1960,6 +2202,7 @@
   });
   function hiLine(k) { document.querySelectorAll(".sline").forEach((n) => n.classList.toggle("speaking", +n.dataset.li === k)); }
 
+  document.addEventListener("change", (e) => { if (e.target.id === "napfile" && e.target.files.length) { napImgsAdd(e.target.files); e.target.value = ""; } });
   document.addEventListener("input", (e) => {
     const t = e.target;
     if (t.id === "libq") { libQ = t.value; $("#libres").innerHTML = libResults(); return; }
@@ -2009,7 +2252,7 @@
   document.addEventListener("click", (e) => { if (e.target.closest('[data-act="updreload"]')) { save(); location.reload(); } });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkUpdate(); });
   setTimeout(checkUpdate, 3000);
-  setTimeout(() => { ghAutoBackup(); ghLoadDrafts(); }, 4000);
+  setTimeout(() => { ghAutoBackup(); ghLoadDrafts(); retrySummaries(); }, 4000);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") ghLoadDrafts(); });
   render();
 })();
