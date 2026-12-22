@@ -1523,8 +1523,16 @@
         <button class="li" data-act="import"><span class="grow" style="font-weight:600">Nhập lại từ file sao lưu</span>${ic("chev", 18)}</button></div>
       <div class="lab">Hướng dẫn</div><div class="card list"><button class="li" data-act="gopen"><span class="grow" style="font-weight:600">Xem lại cách dùng Loomi</span>${ic("chev", 18)}</button>
         <button class="li" data-act="napguideopen2"><span class="grow" style="font-weight:600">Nạp được xử lý thế nào</span>${ic("chev", 18)}</button></div>
+      <div class="xs muted center">${verLabel()}</div>
       <input type="file" id="importfile" accept=".json,application/json" hidden>
       <div class="xs muted">${hasGH() ? "Đã kết nối GitHub: sao lưu tự vào repo riêng. Xuất file vẫn dùng được khi cần." : "Xuất file rồi gửi sang máy tính cho Claude cất vào bản sao lưu riêng."} File sao lưu không chứa API key hay token.</div>`;
+  }
+  // Số phiên bản dạng YYYYMMDDNN (deploy.py tự đặt) → "Phiên bản 22/12/2026 · bản 1"
+  function verLabel() {
+    const m = ((document.querySelector('script[src*="app.js"]') || {}).src || "").match(/[?&]v=(\d+)/);
+    if (!m) return "";
+    const v = m[1];
+    return v.length === 10 ? `Phiên bản ${v.slice(6, 8)}/${v.slice(4, 6)}/${v.slice(0, 4)} · bản ${+v.slice(8)}` : `Phiên bản ${v}`;
   }
   let aiTest = "";
   function viewClaude() {
