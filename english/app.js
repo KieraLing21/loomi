@@ -283,8 +283,8 @@
     const pool = [...due, ...wordsByNeed().filter((w) => !mastered(w)).map((w) => w.term)];
     return [...new Set(pool)].slice(0, n).map((t) => WORDS.find((w) => w.term === t)).filter(Boolean);
   }
-  const gradesHtml = (items, act, extra = "") => `<div class="grades" style="grid-template-columns:repeat(${items.length},minmax(0,1fr))">` +
-    items.map(([t, d, k, g]) => `<button class="${k}" data-act="${act}" data-g="${g}" ${extra}>${t}<small>${d}</small></button>`).join("") + `</div>`;
+  const gradesHtml = (items, act, extra = "", sel = null, sug = null) => `<div class="grades" style="grid-template-columns:repeat(${items.length},minmax(0,1fr))">` +
+    items.map(([t, d, k, g]) => `<button class="${k}${g === sel ? " sel" : ""}${g === sug ? " sug" : ""}" data-act="${act}" data-g="${g}" ${extra}>${g === sel ? "✓ " : ""}${t}<small>${d}</small></button>`).join("") + `</div>`;
 
   /* ================= Dựng lượt =================
      Mỗi lượt: danh sách màn hình. Mới : cũ ≈ 2 : 1 (ôn xen, không có phần ôn riêng). */
@@ -369,10 +369,12 @@
   const curScreen = () => S.cur && S.cur.screens[S.cur.i];
   function lgo(delta) {
     const L = S.cur; if (!L) return;
+    if (recCur) recStop();
     let i = L.i + delta;
     while (L.screens[i] && L.screens[i].long && L.mode === "nhanh") i += delta > 0 ? 1 : -1;
     L.i = Math.max(0, Math.min(L.screens.length - 1, i));
     const sc = curScreen();
+    if (sc.k === "word" && delta < 0) ansOf("w:" + sc.w).t0 = 0; // quay lại thẻ từ: đếm 15 giây lại từ đầu
     if (sc.k === "sum") finishLesson();
     save(); stopSpeak(); stopTimers(); render(); window.scrollTo(0, 0);
     if (sc.k === "listen" || sc.k === "nlisten") { const q = QA.find((x) => x.id === sc.q); setTimeout(() => speak(q.en, { rate: 1 }), 250); }
@@ -534,7 +536,7 @@
     const L = S.cur, sc = curScreen();
     const segs = Array.from({ length: L.units }, (_, k) => `<i class="${k < (sc.u || 0) || sc.k === "sum" ? "on" : ""}"></i>`).join("");
     return `<div class="ltop"><div class="r1">${logo(true)}<span>${esc(label)}</span></div>
-      <div class="r2"><button class="sqbtn" data-act="lexit" aria-label="Thoát lượt, giữ chỗ đang học">${ic("x", 18, 2.2)}</button><div class="segs">${segs}</div></div></div>
+      <div class="r2"><button class="sqbtn" data-act="lexit" aria-label="Thoát lượt, giữ chỗ đang học">${ic("x", 18, 2.2)}</button>${L.i > 0 && sc.k !== "sum" ? `<button class="sqbtn" data-act="lback" aria-label="Quay lại màn trước">${ic("back", 18, 2.4)}</button>` : ""}<div class="segs">${segs}</div></div></div>
       ${inner}
       <div class="lfoot"><div class="in">${foot || ""}${note ? `<div class="note">${note}</div>` : ""}</div></div>`;
   }
@@ -609,24 +611,28 @@
         <div class="card col center" style="padding:22px 18px;align-items:center">
           <div class="cring" id="cring" style="background:conic-gradient(var(--gold) 0 ${(left / 15) * 100}%, var(--surf2) 0 100%)"><span>${left}</span></div>
           <div class="bigword" style="margin-top:6px">${esc(w.term)}</div>
-          <div class="muted">${esc(w.easy)}${w.ipa ? ` · ${esc(w.ipa)}` : ""}</div>
+          <div class="muted">${esc(w.easy)}${w.ipa ? ` · ${ipaHtml(w.ipa)}` : ""}</div>
           <button class="sbtn" data-act="sayword" data-t="${esc(w.term)}">${ic("vol", 16)}Nghe</button>
           <div style="margin-top:8px">Nói một câu có từ này.<br><span class="small muted">${w.example ? "Gợi ý: " + md(w.example) : ""}</span></div></div>
-        ${gradesHtml([["Quên", "Gặp lại ngày mai", "vap", 0], ["Nhớ", "Giãn lịch gặp lại", "on", 2]], "wgrade", `data-t="${esc(w.term)}"`)}`,
-        `<button class="btn ghost" data-act="lnext">Bỏ qua thẻ này</button>`);
+        ${recUI("w:" + w.term, { target: w.term, step: "the-tu", id: w.term, label: "Bấm để đọc từ này", hint: "Máy nghe ra đúng từ là bạn đọc rõ" })}
+        <div class="small muted">Bạn còn nhớ từ này không?</div>
+        ${gradesHtml([["Quên", "Gặp lại ngày mai", "vap", 0], ["Nhớ", "Giãn lịch gặp lại", "on", 2]], "wgrade", `data-t="${esc(w.term)}"`, a.g)}`,
+        `<button class="btn primary big" data-act="cardnext" data-k="${esc("w:" + w.term)}">Học tiếp ${ic("arrow", 19, 2.4)}</button>`);
     },
     napcard(L, sc) {
-      const c = L.napc[sc.c];
+      const c = L.napc[sc.c], na = ansOf("c:" + c.key);
       return lframe("Mục bạn đã nạp", `<div class="center col" style="gap:4px;margin-top:8px"><div class="lab">${S.srs[c.key] ? "Ôn lại mục bạn đã nạp" : "Mục mới bạn vừa nạp"}</div><div class="small muted">${c.official ? "Đã thành bài" : "Đã duyệt trong app · bản tạm"}</div></div>
         <div class="card col center" style="padding:22px 18px;align-items:center;gap:8px">
           ${c.q ? `<div class="small muted">Khách hỏi:</div><div style="font-weight:600">${esc(c.q)}</div><button class="sbtn" data-act="saytxt" data-txt="${esc(c.q)}" data-r="1">${ic("vol", 16)}Nghe câu hỏi</button><div class="small muted" style="margin-top:6px">Bạn trả lời:</div>` : ""}
           <div class="bigword" style="font-size:${c.en.length > 24 ? 24 : 34}px;line-height:1.25">${esc(c.en)}</div>
           <div class="muted">${esc(c.vi)}</div>
-          ${c.qr ? `<div class="small muted">Đọc nhanh: ${esc(c.qr)}</div>` : ""}
+          ${c.qr || c.ipa ? `<div class="small muted">Đọc nhanh: ${esc(c.qr || "")}${c.ipa ? ` · ${ipaHtml(c.ipa)}` : ""}</div>` : ""}
           <div class="row" style="gap:8px"><button class="sbtn" data-act="saytxt" data-txt="${esc(c.en)}" data-r="1">${ic("vol", 16)}Nghe 1.0</button><button class="sbtn" data-act="saytxt" data-txt="${esc(c.en)}" data-r="0.75">0.75</button></div>
           ${c.ex ? `<div style="margin-top:6px">${c.q ? "Nói dài hơn:" : "Nói to câu mẫu:"}<br><b>${esc(c.ex)}</b></div>` : `<div style="margin-top:6px">Nói to, rồi tự đặt một câu có mục này.</div>`}</div>
-        ${gradesHtml([["Quên", "Gặp lại ngày mai", "vap", 0], ["Nhớ", "Giãn lịch gặp lại", "on", 2]], "ncgrade", `data-k="${esc(c.key)}"`)}`,
-        `<button class="btn ghost" data-act="lnext">Bỏ qua thẻ này</button>`);
+        ${recUI("c:" + c.key, { target: c.ex && !c.q ? c.ex : c.en, step: "muc-nap", id: c.en, label: "Bấm để nói to", hint: "Máy so với câu mẫu, chỉ ra từ chưa rõ" })}
+        <div class="small muted">Bạn còn nhớ mục này không?</div>
+        ${gradesHtml([["Quên", "Gặp lại ngày mai", "vap", 0], ["Nhớ", "Giãn lịch gặp lại", "on", 2]], "ncgrade", `data-k="${esc(c.key)}"`, na.g)}`,
+        `<button class="btn primary big" data-act="cardnext" data-k="${esc("c:" + c.key)}">Học tiếp ${ic("arrow", 19, 2.4)}</button>`);
     },
     listen(L, sc) {
       const q = qOf(sc.q), a = ansOf(sc.u), w = L.words[sc.u % Math.max(1, L.words.length)];
@@ -637,23 +643,26 @@
           <button class="play xl" data-act="sayq" data-q="${q.id}" aria-label="Nghe lại câu hỏi">${ic("play", 44, 1)}</button>
           <div class="wave">${hs.map((h) => `<i style="height:${h}px"></i>`).join("")}</div>${speedSeg()}</div>
         <div class="card tight row"><span class="iconbox">${ic("eye", 19)}</span><span class="grow small muted">${a.show ? `<b style="color:var(--text)">${esc(q.en)}</b>` : "Câu hỏi đang ẩn để luyện nghe"}</span><button class="sbtn" data-act="showq" data-u="${sc.u}">${a.show ? "Ẩn" : "Hiện chữ"}</button></div>
-        ${ww && L.type !== "ngan" ? `<div class="tryw">${ic("puzzle", 20, 2.3)}<div><div class="small">Thử dùng trong câu trả lời</div><div class="w">${esc(ww.term)} <span class="small muted" style="font-weight:500">${esc(ww.easy)}</span></div></div></div>` : ""}`,
+        ${ww && L.type !== "ngan" ? `<div class="tryw">${ic("puzzle", 20, 2.3)}<div><div class="small">Thử dùng trong câu trả lời</div><div class="w">${esc(ww.term)} <span class="small muted" style="font-weight:500">${esc(ww.easy)}${ww.ipa ? ` · ${ipaHtml(ww.ipa)}` : ""}</span></div></div></div>` : ""}`,
         `<button class="btn primary big" data-act="lnext">Mình trả lời ${ic("mic", 19, 2.4)}</button>`);
     },
     answer(L, sc) {
       const q = qOf(sc.q), a = ansOf(sc.u);
       return lframe(L.type === "q1" ? "Một câu" : nofq(L, sc), `<div class="col" style="gap:6px;margin-top:6px"><div class="lab">Bước 2 · Tự trả lời</div>
           <div style="font-size:23px;font-weight:700;letter-spacing:-.02em;line-height:1.3">${esc(q.en)}</div><div class="small muted">${esc(q.vi)}</div></div>
-        <label><span class="fl">Câu trả lời của bạn</span><textarea class="fi big" id="lans" data-u="${sc.u}" rows="4" placeholder="Gõ, hoặc bấm micro trên bàn phím để nói">${esc(a.text || "")}</textarea></label>
-        <div class="g2"><div class="card tight row small">${ic("mic", 18, 2.3)}<span>Nói: bấm micro trên bàn phím</span></div><div class="card tight row small">${ic("kbd", 18, 2.3)}<span>Bí từ? Chen tiếng Việt</span></div></div>`,
+        ${recUI("a" + sc.u, { u: sc.u, into: "#lans", label: "Bấm để nói câu trả lời", hint: "Loomi nghe rồi điền chữ vào ô; bấm lần nữa để dừng" })}
+        <label><span class="fl">Câu trả lời của bạn</span><textarea class="fi big" id="lans" data-u="${sc.u}" rows="3" placeholder="Gõ câu trả lời, hoặc bấm micro ở trên để nói">${esc(a.text || "")}</textarea></label>
+        <div class="xs muted">Bí từ? Gõ chen tiếng Việt vào câu, Claude sẽ đổi sang tiếng Anh giúp.</div>`,
         `<button class="btn primary big" data-act="tofix">Xem bản sửa ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="skipq">Bỏ qua câu này</button>`);
     },
     fix(L, sc) {
       const q = qOf(sc.q), a = ansOf(sc.u);
       const nhanh = L.mode === "nhanh";
       const g = levelOf(q, "g"), y = levelOf(q, "y"), b = levelOf(q, "b");
-      let body = `<div class="lab">Bước 3 · Bản sửa</div>`;
-      if (a.text) body += `<div class="card tight"><div class="xs muted" style="font-weight:700">CÂU BẠN NÓI</div><div style="font-size:17px;margin-top:4px">${esc(a.text)}</div></div>`;
+      const empty = !(a.text || "").trim(), mine = REC["a" + sc.u];
+      let body = `<div class="lab">Bước 3 · ${a.ai || a.aiBusy ? "Bản sửa" : empty ? "Gợi ý trả lời" : "Đối chiếu với mẫu"}</div>`;
+      if (!empty) body += `<div class="card tight"><div class="row"><span class="xs muted grow" style="font-weight:700">CÂU BẠN NÓI</span>${mine && mine.url ? `<button class="sbtn" data-act="recplay" data-k="a${sc.u}">${ic("play", 14, 1)}Giọng mình</button>` : ""}</div><div style="font-size:17px;margin-top:4px">${esc(a.text)}</div></div>`;
+      else body += `<div class="card tight row" style="align-items:flex-start"><span class="iconbox t1">${ic("bulb", 19)}</span><span class="grow small">Bạn chưa trả lời câu này. Có thể trả lời theo mẫu dưới đây, rồi bấm <b>Thử tự trả lời</b> để nói bằng câu của mình.</span></div>`;
       if (a.aiBusy) {
         body += `<div class="card"><div class="row" style="margin-bottom:14px"><span class="dot"></span><b>${isDark() ? "Claude đang sửa…" : "Claude đang sửa câu của bạn…"}</b></div>
           <div class="col">${[92, 70, 84, 48].map((w) => `<span class="skel" style="width:${w}%"></span>`).join("")}</div></div><div class="small muted center">Thường mất vài giây</div>`;
@@ -668,27 +677,32 @@
           <div class="wrap">${(ai.used_words || []).map((w) => pill("on", "Dùng đúng: " + w)).join("")}${(ai.new_words || []).map((w) => pill("smoke", `Từ mới: ${w.en}${w.ipa ? " " + w.ipa : ""} · ${w.vi}`)).join("")}</div>`;
       } else {
         if (a.aiErr) body += `<div class="card tight small" style="color:var(--vap)">${esc(a.aiErr)} · đang hiện bản mẫu</div>`;
-        body += `<div class="card col" style="gap:10px"><div class="xs muted" style="font-weight:700">BẢN MẪU SOẠN SẴN</div>
+        body += `<div class="card col" style="gap:10px"><div class="xs muted" style="font-weight:700">${empty ? "BẠN CÓ THỂ TRẢ LỜI THEO MẪU NÀY" : "BẠN CÓ THỂ NÓI THEO MẪU NÀY"}</div>
           <div class="row">${pill("on", "Ngắn")}<span class="grow"></span><button class="mplay" data-act="saytxt" data-txt="${esc(plain(g.en) + " " + plain(q.follow))}" aria-label="Nghe">${ic("vol", 17)}</button></div><div style="font-weight:600">${md(g.en)} ${md(q.follow)}</div>
           ${nhanh ? "" : `<div class="row">${pill("hoc", "Mở rộng")}<span class="grow"></span><button class="mplay" data-act="saytxt" data-txt="${esc(plain(y.en) + " " + plain(b.en))}" aria-label="Nghe">${ic("vol", 17)}</button></div><div style="font-weight:600">${md(y.en)}</div><div class="small">${md(b.en)}</div>`}
           ${S.settings.vi ? `<div class="small muted">${esc(g.vi)}</div>` : ""}</div>
           ${a.text ? `<button class="btn soft" data-act="askclaude" data-u="${sc.u}">${ic("chat", 18)} ${hasAI() ? "Thử lại với Claude" : "Nhờ Claude sửa câu của bạn"}</button>
           <div class="small muted center">${hasAI() ? "" : "Copy câu hỏi + câu bạn gõ, dán sang app Claude. Muốn sửa ngay trong app: Tiến độ → Cài đặt → Kết nối Claude."}</div>` : ""}`;
       }
+      const retry = `<button class="btn ${empty ? "primary big" : "ghost"}" data-act="lback">${empty ? "Thử tự trả lời " + ic("mic", 19, 2.4) : "Trả lời lại câu này"}</button>`;
       if (nhanh) {
         body += `<div class="h3">Bạn trả lời thế nào?</div>` + gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Gặp lại vài ngày", "hoc", 1], ["Trôi chảy", "Giãn lịch", "on", 2]], "qgrade", `data-q="${q.id}"`);
-        return lframe(nofq(L, sc), body, "");
+        return lframe(nofq(L, sc), body, empty ? retry : "");
       }
-      return lframe(L.type === "q1" ? "Một câu" : nofq(L, sc), body, `<button class="btn primary big" data-act="lnext">Nói lại theo nấc ${ic("arrow", 19, 2.4)}</button>`);
+      return lframe(L.type === "q1" ? "Một câu" : nofq(L, sc), body, empty
+        ? retry + `<button class="btn ghost" data-act="lnext">Nói theo mẫu này ${ic("arrow", 17, 2.4)}</button>`
+        : `<button class="btn primary big" data-act="lnext">Nói lại theo nấc ${ic("arrow", 19, 2.4)}</button>` + retry);
     },
     nac(L, sc) {
       const q = qOf(sc.q), a = ansOf(sc.u);
       const lv = a.lv || 0;
       const target = (a.ai && a.ai.long) || plain(levelOf(q, "y").en);
       const kws = (a.ai && a.ai.keywords && a.ai.keywords.length ? a.ai.keywords : bolds(levelOf(q, "y").en)).slice(0, 5);
+      const rk = `n${sc.u}_${lv}`;
       return lframe(L.type === "q1" ? "Một câu" : nofq(L, sc), nacBlock(lv, target, kws, "Bước 4 · Nói lại theo nấc") +
-        `<div class="h3">${isDark() ? "Bạn nói thế nào?" : "Bạn thấy mình nói thế nào?"}</div>` +
-        gradesHtml([["Vấp", "Nói lại nấc này", "vap", 0], ["Tạm ổn", lv < 2 ? "Sang nấc sau" : "Gặp lại vài ngày", "hoc", 1], ["Trôi chảy", lv < 2 ? "Sang nấc sau" : "Giãn lịch", "on", 2]], "nacgrade", `data-u="${sc.u}"`), "");
+        recUI(rk, { target, step: "noi-lai", id: q.id, label: "Bấm rồi nói to cả câu", hint: "Máy so với câu mẫu, chỉ ra từ chưa rõ" }) +
+        `<div class="h3">${isDark() ? "Bạn nói thế nào?" : "Bạn thấy mình nói thế nào?"}</div>` + sugLine(rk, ["Vấp", "Tạm ổn", "Trôi chảy"]) +
+        gradesHtml([["Vấp", "Nói lại nấc này", "vap", 0], ["Tạm ổn", lv < 2 ? "Sang nấc sau" : "Gặp lại vài ngày", "hoc", 1], ["Trôi chảy", lv < 2 ? "Sang nấc sau" : "Giãn lịch", "on", 2]], "nacgrade", `data-u="${sc.u}"`, null, sugOf(rk)), "");
     },
     learn(L, sc) {
       const s = L.steps[sc.u], st = findStep(s.cid, s.i), c = DEMOS.find((x) => x.id === s.cid);
@@ -877,7 +891,7 @@
   }
   async function runAiFix(u) {
     const L = S.cur, a = ansOf(u), sc = L.screens.find((s) => s.k === "fix" && s.u === u), q = qOf(sc.q);
-    a.aiBusy = true; a.aiErr = null; save(); render();
+    a.aiBusy = true; a.aiErr = null; a.aiFor = a.text; save(); render();
     const token = (a.tok = Date.now());
     try {
       const r = await claude(pxPrompt(q, a.text, L.words), SCHEMA_PX);
@@ -1900,7 +1914,7 @@
   function viewWhatsNew() {
     if (S.seenNew !== newKey()) { S.seenNew = newKey(); save(); }
     return subHead("Cài đặt", "tiendo/caidat", "Có gì mới", "Bấm một dòng để mở đúng chỗ đó.") +
-      WHATS_NEW.slice(0, 5).map((w, i) => `<div class="lab">${verText(w.v || appVer())}${i ? "" : " · đang dùng"}</div><div class="card list">${w.items.map(([t, g]) =>
+      WHATS_NEW.slice(0, 5).map((w) => `<div class="lab">${verText(w.v || appVer())}${(w.v || appVer()) === appVer() ? " · đang dùng" : ""}</div><div class="card list">${w.items.map(([t, g]) =>
         `<button class="li" data-go="${esc(newRoute(g))}"><span class="grow" style="font-weight:600">${esc(t)}</span>${ic("chev", 18)}</button>`).join("")}</div>`).join("");
   }
   // Số phiên bản dạng YYYYMMDDNN (deploy.py tự đặt) → "Phiên bản 22/12/2026 · bản 1"
@@ -2096,6 +2110,21 @@
       case "ldrop": if (confirm("Bỏ lượt đang học dở? Lượt này sẽ không được tính.")) { S.cur = null; save(); render(); } break;
       case "lexit": stopSpeak(); stopTimers(); save(); go(L && L.type === "q1" ? `them/hoi/${L.qs[0]}` : ""); break;
       case "lnext": lgo(1); break;
+      case "lback": { if (sc && sc.k === "answer") { const el = $("#lans"); if (el) ansOf(sc.u).text = el.value; } lgo(-1); break; }
+      case "cardnext": { // thẻ từ, thẻ mục Nạp: chọn Nhớ/Quên trước, bấm Học tiếp mới ghi điểm
+        const k = t.dataset.k, x = ansOf(k);
+        if (x.g != null && x.applied !== x.g) { if (k.startsWith("w:")) gradeWord(k.slice(2), x.g); else grade(k.slice(2), x.g); x.applied = x.g; }
+        save(); lgo(1); break;
+      }
+      case "rec": { const k = t.dataset.k; if (recCur === k) recStop(); else recStart(k); break; }
+      case "recplay": { const r = REC[t.dataset.k]; if (r && r.url) { stopSpeak(); const au = new Audio(r.url); au.play().catch(() => toast("Chưa phát được, thử bấm lại")); } break; }
+      case "pmword": {
+        const w = t.dataset.w, hit = WORDS.find((x) => x.term.toLowerCase() === w.toLowerCase());
+        speak(w, { rate: 0.7 });
+        toast(hit ? `${hit.term} · ${hit.easy}${hit.ipa ? " · " + hit.ipa : ""}` : `${w} · nghe chậm rồi đọc theo`);
+        break;
+      }
+      case "ipahelp": toast(ipaHelp(t.dataset.ipa)); break;
       case "lnext2": lgo(2); break;
       case "lmode": L.mode = t.dataset.m; save(); render(); break;
       case "lmore": { const nt = nextType(); S.cur = null; startLesson(nt); break; }
@@ -2105,7 +2134,8 @@
       case "saytxt": speak(t.dataset.txt, { rate: t.dataset.r ? +t.dataset.r : undefined }); break;
       case "sayword": speak(t.dataset.t, { rate: S.settings.rate === 1 ? 0.9 : 0.7 }); break;
       case "tofix": {
-        const x = ansOf(sc.u); x.text = ($("#lans") || {}).value || x.text || "";
+        const el = $("#lans"), x = ansOf(sc.u); x.text = el ? el.value : x.text || "";
+        if (x.ai && x.aiFor != null && x.aiFor !== x.text) x.ai = null; // trả lời lại: sửa theo câu mới
         lgo(1);
         if (x.text.trim() && hasAI() && !x.ai) runAiFix(sc.u);
         break;
@@ -2126,9 +2156,10 @@
         const fin = x.vap && g === 1 ? 1 : g;
         grade("q:" + sc.q, fin); logEvent("q", sc.q, fin, (x.text || "").slice(0, 160)); save(); lgo(1); break;
       }
-      case "wgrade": case "wcard": {
+      case "wgrade": { ansOf("w:" + t.dataset.t).g = +t.dataset.g; save(); render(); break; }
+      case "wcard": {
         const g = +t.dataset.g; gradeWord(t.dataset.t, g); save();
-        if (a === "wgrade") { ansOf("w:" + t.dataset.t).g = g; lgo(1); } else { toast(g === 2 ? "Giãn lịch gặp lại" : g === 1 ? "Gặp lại sau vài ngày" : "Gặp lại ngày mai"); go("them/tu"); }
+        toast(g === 2 ? "Giãn lịch gặp lại" : g === 1 ? "Gặp lại sau vài ngày" : "Gặp lại ngày mai"); go("them/tu");
         break;
       }
       case "sayline": { const s = L.steps[sc.u], st = findStep(s.cid, s.i); hiLine(+t.dataset.k); speak(st.en[+t.dataset.k], { onend: () => hiLine(-1) }); break; }
@@ -2258,7 +2289,7 @@
         else copyText(txt).then((ok) => { if (ok) { mark(); toast("Đã copy · dán vào chat với Claude"); } else toast("Không copy được, hãy bấm Gửi qua app khác"); });
         break;
       }
-      case "ncgrade": grade(t.dataset.k, +t.dataset.g); save(); lgo(1); break;
+      case "ncgrade": { ansOf("c:" + t.dataset.k).g = +t.dataset.g; save(); render(); break; }
       case "evalask": openEvalSheet(t.dataset.id); break;
       case "evalgo": {
         const n = S.nap.find((x) => x.id === t.dataset.id), v = (($("#evtext") || {}).value || "").trim();
