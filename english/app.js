@@ -1910,6 +1910,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122210", items: [
+      ["Số phiên bản dạng Ngày.00.Lần, xem cuối Cài đặt", "tiendo/caidat"],
+    ] },
     { id: "2026-12-22-4", ngay: "22/12/2026", items: [
       ["Ghi âm câu trả lời ngay trong app, nghe lại giọng mình", "them/hoi"],
       ["Nói lại theo mẫu: máy chỉ ra từ chưa nghe rõ, gợi ý mức chấm", "them/hoi"],
@@ -1945,7 +1948,9 @@
   }
   // Số phiên bản dạng YYYYMMDDNN (deploy.py tự đặt) → "Phiên bản 22/12/2026 · bản 1"
   const appVer = () => ((((document.querySelector('script[src*="app.js"]') || {}).src || "").match(/[?&]v=(\d+)/)) || [])[1] || "";
-  const verText = (v) => !v ? "" : v.length === 10 ? `Phiên bản ${v.slice(6, 8)}/${v.slice(4, 6)}/${v.slice(0, 4)} · bản ${+v.slice(8)}` : `Phiên bản ${v}`;
+  // Hiện dạng Ngày.00.Lần (người dùng chọn 2026-12-22): lần deploy đầu ngày 22 = 22.00.00, lần sau 22.00.01…
+  const p2 = (n) => String(n).padStart(2, "0");
+  const verText = (v) => !v ? "" : v.length === 10 ? `Phiên bản ${v.slice(6, 8)}.${p2(Math.floor((+v.slice(8) - 1) / 100))}.${p2((+v.slice(8) - 1) % 100)}` : `Phiên bản ${v}`;
   function verLabel() { return verText(appVer()); }
   let aiTest = "";
   function viewClaude() {
