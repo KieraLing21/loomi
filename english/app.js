@@ -1913,11 +1913,11 @@
     { v: "2026122210", items: [
       ["Số phiên bản dạng Ngày.00.Lần, xem cuối Cài đặt", "tiendo/caidat"],
     ] },
-    { id: "2026-12-22-4", ngay: "22/12/2026", items: [
+    { v: "2026122209", items: [
       ["Ghi âm câu trả lời ngay trong app, nghe lại giọng mình", "them/hoi"],
       ["Nói lại theo mẫu: máy chỉ ra từ chưa nghe rõ, gợi ý mức chấm", "them/hoi"],
       ["Chưa trả lời thì hiện gợi ý trả lời theo mẫu, không phải bản sửa", "them/hoi"],
-      ["Thẻ học: chọn Nhớ / Quên rồi bấm Học tiếp; nút ‹ để quay lại thẻ trước", ""],
+      ["Thẻ học: chọn Nhớ / Quên rồi bấm Học tiếp; nút ‹ để quay lại thẻ trước", "them/tu"],
       ["Phiên âm chuẩn (IPA) cạnh cách đọc; chạm để xem cách đọc âm khó", "them/tu"],
     ] },
     { v: "2026122206", items: [
@@ -1943,10 +1943,10 @@
   function viewWhatsNew() {
     if (S.seenNew !== newKey()) { S.seenNew = newKey(); save(); }
     return subHead("Cài đặt", "tiendo/caidat", "Có gì mới", "Bấm một dòng để mở đúng chỗ đó.") +
-      WHATS_NEW.slice(0, 5).map((w) => `<div class="lab">${verText(w.v || appVer())}${(w.v || appVer()) === appVer() ? " · đang dùng" : ""}</div><div class="card list">${w.items.map(([t, g]) =>
+      WHATS_NEW.slice(0, 8).map((w) => `<div class="lab">${verText(w.v || appVer())}${(w.v || appVer()) === appVer() ? " · đang dùng" : ""}</div><div class="card list">${w.items.map(([t, g]) =>
         `<button class="li" data-go="${esc(newRoute(g))}"><span class="grow" style="font-weight:600">${esc(t)}</span>${ic("chev", 18)}</button>`).join("")}</div>`).join("");
   }
-  // Số phiên bản dạng YYYYMMDDNN (deploy.py tự đặt) → "Phiên bản 22/12/2026 · bản 1"
+  // Số phiên bản dạng YYYYMMDDNN (deploy.py tự đặt) → "Phiên bản 22.00.00"
   const appVer = () => ((((document.querySelector('script[src*="app.js"]') || {}).src || "").match(/[?&]v=(\d+)/)) || [])[1] || "";
   // Hiện dạng Ngày.00.Lần (người dùng chọn 2026-12-22): lần deploy đầu ngày 22 = 22.00.00, lần sau 22.00.01…
   const p2 = (n) => String(n).padStart(2, "0");
