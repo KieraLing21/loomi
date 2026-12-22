@@ -3135,6 +3135,284 @@ window.DATA = {
    }
   ]
  },
+ "patterns": [
+  {
+   "g": 1,
+   "name": "Câu đơn & 3 thì",
+   "formula": "Before, … + V-ed → Now, you can + V → Next week, we will + V",
+   "ex": [
+    {
+     "en": "Before, staff wrote appointments on paper.",
+     "qr": "wrote [râut] · appointments [ờ-POINT-mầnts] · on paper [on PÂY-pờ]",
+     "vi": "Trước đây, nhân viên ghi lịch hẹn ra giấy."
+    },
+    {
+     "en": "Now, you can see all appointments on one screen.",
+     "qr": "can see [ken si] · one screen [wăn SKRIN]",
+     "vi": "Bây giờ, bạn có thể xem mọi lịch hẹn trên một màn hình."
+    },
+    {
+     "en": "Next week, we will add a new report.",
+     "qr": "will add [wiồ ÉĐ] · report [rì-PO:T]",
+     "vi": "Tuần sau, chúng tôi sẽ thêm một báo cáo mới."
+    },
+    {
+     "en": "Before, the reminder went to the vet. Now, it goes to the CS team.",
+     "qr": "went [went] · goes [gâuz] · CS team [xi-ÉT tim]",
+     "vi": "Trước đây, lời nhắc gửi cho bác sĩ. Bây giờ, nó gửi cho team CS."
+    },
+    {
+     "en": "Yesterday, I tested the invoice page. Today, I am fixing two bugs.",
+     "qr": "tested [TÉS-tịđ] · fixing [FÍK-sing] · bugs [bắgz]",
+     "vi": "Hôm qua tôi đã test trang hóa đơn. Hôm nay tôi đang sửa hai lỗi."
+    }
+   ]
+  },
+  {
+   "g": 2,
+   "name": "Dẫn dắt khi demo",
+   "formula": "Look here. · When I click …, the system … · First … Then …",
+   "ex": [
+    {
+     "en": "Look here. This is the new button.",
+     "qr": "look here [luk HIA] · new [nju]",
+     "vi": "Nhìn chỗ này. Đây là nút mới."
+    },
+    {
+     "en": "When I click Save, the system shows a warning.",
+     "qr": "click [klik] · shows [shâuz] · warning [WO-ning]",
+     "vi": "Khi tôi bấm Lưu, hệ thống hiện một cảnh báo."
+    },
+    {
+     "en": "Let me show you how it works.",
+     "qr": "show you [SHÂU ju] · works [wơks]",
+     "vi": "Để tôi cho bạn xem nó chạy thế nào."
+    },
+    {
+     "en": "First, I open the invoice. Then, I click Collect payment.",
+     "qr": "first [phơst] · then [đen] · collect payment [kờ-LÉKT PÂY-mần]",
+     "vi": "Đầu tiên, tôi mở hóa đơn. Sau đó, tôi bấm Thu tiền."
+    },
+    {
+     "en": "As you can see, the status is now Arrived.",
+     "qr": "as you can see [ez ju ken SI] · status [STÂY-tờs] · arrived [ờ-RAIVĐ]",
+     "vi": "Như bạn thấy, trạng thái bây giờ là Đã đến."
+    }
+   ]
+  },
+  {
+   "g": 3,
+   "name": "Cứu cánh",
+   "formula": "xin nhắc lại · xin nói chậm · hẹn trả lời sau",
+   "ex": [
+    {
+     "en": "Sorry, I didn't catch that.",
+     "qr": "didn't catch [ĐÍ-đần KETCH]",
+     "vi": "Xin lỗi, tôi nghe chưa kịp."
+    },
+    {
+     "en": "Could you speak a bit slower, please?",
+     "qr": "speak [spik] · a bit slower [ờ bít SLÂU-ờ]",
+     "vi": "Bạn nói chậm hơn một chút được không?"
+    },
+    {
+     "en": "Let me check and get back to you by tomorrow.",
+     "qr": "get back to you [ghét BÉK tu ju] · tomorrow [tờ-MO-râu]",
+     "vi": "Để tôi kiểm tra rồi trả lời bạn trước ngày mai."
+    },
+    {
+     "en": "That's a good question. Give me a moment to think.",
+     "qr": "question [QUÉS-chần] · moment [MÂU-mần]",
+     "vi": "Câu hỏi hay đó. Cho tôi một chút để suy nghĩ."
+    },
+    {
+     "en": "Could you type it in the chat, please?",
+     "qr": "type [taip] · chat [chet]",
+     "vi": "Bạn gõ vào khung chat giúp tôi được không?"
+    }
+   ]
+  },
+  {
+   "g": 4,
+   "name": "Xã giao & hỏi lại",
+   "formula": "chào → hỏi thăm → đáp ngắn → hỏi lại → chào kết",
+   "ex": [
+    {
+     "en": "Nice to see you again.",
+     "qr": "nice [nais] · again [ờ-GHEN]",
+     "vi": "Rất vui được gặp lại bạn."
+    },
+    {
+     "en": "How was your weekend?",
+     "qr": "how was [hau woz] · weekend [UÍK-end]",
+     "vi": "Cuối tuần của bạn thế nào?"
+    },
+    {
+     "en": "Really? Tell me more!",
+     "qr": "really [RIA-li] · tell me more [tel mi MO]",
+     "vi": "Thật à? Kể thêm đi!"
+    },
+    {
+     "en": "That sounds great!",
+     "qr": "sounds [saunđz] · great [greit]",
+     "vi": "Nghe tuyệt quá!"
+    },
+    {
+     "en": "Have a nice day. Talk to you soon.",
+     "qr": "talk [tók] · soon [sun]",
+     "vi": "Chúc bạn một ngày tốt lành. Nói chuyện sau nhé."
+    }
+   ]
+  },
+  {
+   "g": 5,
+   "name": "Hỏi & xác nhận lại",
+   "formula": "Do you mean …? · So, you want …, right? · Just to confirm, …",
+   "ex": [
+    {
+     "en": "Do you mean the invoice screen or the payment screen?",
+     "qr": "do you mean [đu ju MIN] · or [o]",
+     "vi": "Ý anh/chị là màn hình hóa đơn hay màn hình thanh toán?"
+    },
+    {
+     "en": "So, you want a warning before staff save, right?",
+     "qr": "so you want [sâu ju WÓNT] · before [bì-PHO] · right [rait]",
+     "vi": "Vậy anh/chị muốn có cảnh báo trước khi nhân viên lưu, đúng không?"
+    },
+    {
+     "en": "Just to confirm, the deadline is next Friday?",
+     "qr": "just to confirm [djắst tu cần-PHƠM] · next Friday [nékst PHRAI-đây]",
+     "vi": "Để xác nhận lại, hạn chót là thứ Sáu tuần sau phải không?"
+    },
+    {
+     "en": "Could you give me an example?",
+     "qr": "give me [GHÍV mi] · an example [ần ig-ZÉM-pồ]",
+     "vi": "Anh/chị cho tôi một ví dụ được không?"
+    },
+    {
+     "en": "Let me repeat to make sure I understand: you need two reports, not one.",
+     "qr": "let me repeat [let mi rì-PÍT] · make sure [mêik SHUA] · two reports [tu rì-PO:TS]",
+     "vi": "Để tôi nhắc lại cho chắc là tôi hiểu: anh/chị cần hai báo cáo, không phải một."
+    },
+    {
+     "en": "Who will use this feature most?",
+     "qr": "who will use [hu wiồ JUZ] · most [mâust]",
+     "vi": "Ai sẽ dùng tính năng này nhiều nhất?"
+    }
+   ]
+  },
+  {
+   "g": 6,
+   "name": "Báo tiến độ",
+   "formula": "I have finished … (xong) · I'm working on … (đang làm) · It will be ready by … (khi nào xong) · I'm waiting for … (đang chờ)",
+   "ex": [
+    {
+     "en": "Yesterday, I finished the test cases. Today, I'm writing the user guide.",
+     "qr": "finished [PHÍ-nisht] · test cases [TEST kêi-sịz] · writing [RAI-ting]",
+     "vi": "Hôm qua tôi làm xong các test case. Hôm nay tôi đang viết hướng dẫn sử dụng."
+    },
+    {
+     "en": "I have finished about half of the requirements.",
+     "qr": "have finished [hev PHÍ-nisht] · about half [ờ-BAUT HÁF]",
+     "vi": "Tôi đã làm xong khoảng một nửa phần yêu cầu."
+    },
+    {
+     "en": "I'm still working on the boarding flow.",
+     "qr": "still working on [stiồ UƠ-king on] · boarding flow [BO-đing phlâu]",
+     "vi": "Tôi vẫn đang làm luồng lưu trú."
+    },
+    {
+     "en": "I'm waiting for the client's answer about the deposit rule.",
+     "qr": "waiting for [UÂY-ting pho] · answer [ÁN-sờ]",
+     "vi": "Tôi đang chờ khách trả lời về quy tắc tiền cọc."
+    },
+    {
+     "en": "It will be ready by Wednesday, if the client replies today.",
+     "qr": "ready by [RÉ-đi bai] · Wednesday [UÉNZ-đây] · replies [rì-PLAIZ]",
+     "vi": "Thứ Tư sẽ xong, nếu hôm nay khách trả lời."
+    },
+    {
+     "en": "There is one problem: the test site is slow, so testing takes longer.",
+     "qr": "there is one problem [đe-ờ iz wăn PRÓ-blầm] · slow [slâu] · takes longer [têiks LONG-gờ]",
+     "vi": "Có một vấn đề: trang test chạy chậm nên test lâu hơn."
+    }
+   ]
+  },
+  {
+   "g": 7,
+   "name": "Giải thích logic",
+   "formula": "If …, the system will … (điều kiện → kết quả) · because … (lý do) · After that, … (bước tiếp) · Otherwise, … (nếu không)",
+   "ex": [
+    {
+     "en": "If the vet is off, the system will show a warning.",
+     "qr": "if [ip] · the system will [đờ SÍS-tầm wiồ]",
+     "vi": "Nếu bác sĩ nghỉ, hệ thống sẽ hiện cảnh báo."
+    },
+    {
+     "en": "Staff must enter a reason, because every change needs a record.",
+     "qr": "because [bì-KÓZ] · needs a record [nidz ờ RÉ-co:đ]",
+     "vi": "Nhân viên phải nhập lý do, vì mọi thay đổi đều cần được ghi lại."
+    },
+    {
+     "en": "First, the vet clicks Ready to pay. After that, reception collects the payment.",
+     "qr": "after that [ÁP-tờ đét] · collects the payment [cờ-LÉKTS đờ PÂY-mần]",
+     "vi": "Đầu tiên bác sĩ bấm Chờ thanh toán. Sau đó lễ tân thu tiền."
+    },
+    {
+     "en": "The vet can add a suggested day. Otherwise, reception gets a task.",
+     "qr": "otherwise [Ă-đờ-waiz] · gets a task [ghéts ờ TÁSK]",
+     "vi": "Bác sĩ có thể nhập ngày đề xuất. Nếu không, lễ tân sẽ nhận việc."
+    },
+    {
+     "en": "When goods arrive, staff enter the cost. If it is higher, the system will create a task.",
+     "qr": "when [wen] · goods arrive [guđz ờ-RAIV]",
+     "vi": "Khi hàng về, nhân viên nhập giá. Nếu giá cao hơn, hệ thống sẽ tạo việc."
+    },
+    {
+     "en": "This means staff don't need to check it by hand.",
+     "qr": "this means [đis MINZ] · don't need to [đâunt NIĐ tu] · by hand [bai HÉNĐ]",
+     "vi": "Nghĩa là nhân viên không cần kiểm tra bằng tay."
+    }
+   ]
+  },
+  {
+   "g": 8,
+   "name": "Ý kiến trong họp",
+   "formula": "I think … · I suggest we … · What do you think? (mời người khác nói) · đồng ý / chưa đồng ý một cách lịch sự",
+   "ex": [
+    {
+     "en": "I think we should test it with one clinic first.",
+     "qr": "I think [ai THINK] · test it [TÉS-tịt] · first [phơst]",
+     "vi": "Tôi nghĩ mình nên thử với một phòng khám trước."
+    },
+    {
+     "en": "I suggest we move this feature to the next sprint.",
+     "qr": "I suggest we [ai sờ-DJÉST wi] · the next sprint [đờ nékst SPRINT]",
+     "vi": "Tôi đề xuất mình dời tính năng này sang sprint sau."
+    },
+    {
+     "en": "How do you feel about this idea?",
+     "qr": "how do you feel about [hau đu ju PHIL ờ-BAUT]",
+     "vi": "Mọi người thấy ý này thế nào?"
+    },
+    {
+     "en": "I agree with Ben. It's simple for staff.",
+     "qr": "I agree with [ai ờ-GRI wiđ] · it's simple [ịts SÍM-pồ]",
+     "vi": "Tôi đồng ý với Ben. Nó đơn giản cho nhân viên."
+    },
+    {
+     "en": "I see your point, but I'm worried about the deadline.",
+     "qr": "I see your point [ai si jo POINT] · worried about [UƠ-riđ ờ-BAUT]",
+     "vi": "Tôi hiểu ý anh, nhưng tôi lo về hạn chót."
+    },
+    {
+     "en": "Maybe we can ask the client before we decide.",
+     "qr": "maybe we can [MÂY-bi wi ken] · ask the client [ásk đờ KLAI-ần] · before we decide [bì-PHO wi đì-SAIĐ]",
+     "vi": "Có lẽ mình nên hỏi khách trước khi quyết định."
+    }
+   ]
+  }
+ ],
  "kho": [
   [
    "s:c0:0",

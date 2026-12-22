@@ -375,3 +375,17 @@ html[data-mode="dark"] .updbar { background: var(--surf2); box-shadow: inset 0 0
 .miss[data-act] { cursor: pointer; }
 .toast { white-space: pre-line; }
 .qrlist { width: 100%; display: flex; flex-direction: column; gap: 4px; font-size: 14px; text-align: left; background: var(--surf2); border-radius: 12px; padding: 10px 12px; }
+
+/* Điểm 1–10, đạt 8 (2026-12-22) */
+.score { display: flex; align-items: center; gap: 12px; background: var(--hoc-bg); color: var(--text); border-radius: 18px; padding: 10px 14px; box-shadow: inset 0 0 0 1px var(--hoc-s); }
+.score.ok { background: var(--on-bg); box-shadow: inset 0 0 0 1px var(--on-s); }
+.score > b { font-size: 30px; font-weight: 800; line-height: 1; color: var(--hoc); min-width: 54px; }
+.score.ok > b { color: var(--on); }
+.score > b small { font-size: 14px; font-weight: 600; color: var(--muted); }
+.sbars { position: relative; display: flex; align-items: flex-end; gap: 6px; height: 96px; margin-top: 10px; }
+.sbars > div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.sbars i { width: 100%; max-width: 26px; border-radius: 6px 6px 2px 2px; background: var(--hoc-s); display: block; }
+.sbars i.ok { background: var(--on-s); }
+.sbars b { font-size: 10px; font-weight: 700; color: var(--muted); }
+.sbars span { font-size: 10px; color: var(--muted); height: 14px; }
+.sbars u { position: absolute; left: 0; right: 0; bottom: 65px; border-top: 1.5px dashed var(--muted); opacity: .6; }
