@@ -22,6 +22,7 @@
        "l" lượt ["b"|"x", loại, số lượt] · "r" ôn [khóa, 0|1|2] · "q" câu phản xạ [id, điểm]
        "d" nghe chép [đúng, tổng] · "c" chạy thử demo [giây, điểm] · "o" mở đọc [j|r/id]  (từ v8)
        "e" Claude đánh giá Nạp [mã nạp, số mục] · "a" bạn duyệt mục [mã nạp, thứ tự, giu|sua|desau|bo]
+       "p" ghi âm, máy nghe [bước, mã câu/từ, số từ, [từ máy không nghe ra]]   (từ 2026-12-22, đề xuất ghi-am-va-phien-am)
      Đánh giá Nạp trong app ở S.napEval[mã nạp] (co-che-duyet.md mục 2d); bản tạm, về kho qua khối "Nạp đã duyệt".
      Lượt đang học dở nằm ở S.cur; lịch ôn ở S.srs (xem grade). */
   const KEY = "loomi.english.v1";
@@ -126,7 +127,7 @@
   const pill = (k, t) => `<span class="pill ${k}">${esc(t)}</span>`;
   const shuffle = (a) => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
   let toastT;
-  function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2200); }
+  function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), Math.max(2200, String(msg).length * 55)); }
   async function copyText(txt) {
     try { await navigator.clipboard.writeText(txt); return true; } catch (e) { /* cách cũ */ }
     const ta = document.createElement("textarea"); ta.value = txt; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;opacity:0";
@@ -227,7 +228,7 @@
       long: { type: "string", description: "Bản Mở rộng: 2–3 câu, có lý do, đúng ngữ pháp" },
       keywords: { type: "array", items: { type: "string" }, description: "3–5 cụm từ khóa lấy từ bản Mở rộng" },
       used_words: { type: "array", items: { type: "string" }, description: "Từ trong danh sách 'thử dùng' mà người học đã dùng đúng" },
-      new_words: { type: "array", items: { type: "object", additionalProperties: false, required: ["en", "vi"], properties: { en: { type: "string" }, vi: { type: "string" } } }, description: "Tối đa 3 từ mới đáng học" },
+      new_words: { type: "array", items: { type: "object", additionalProperties: false, required: ["en", "vi", "ipa"], properties: { en: { type: "string" }, vi: { type: "string" }, ipa: { type: "string", description: "Phiên âm IPA giọng Mỹ, có dấu nhấn ˈ, trong /.../" } } }, description: "Tối đa 3 từ mới đáng học" },
     } };
   const SCHEMA_VIET = { type: "object", additionalProperties: false, required: ["sentences", "used_words", "repeat_error"],
     properties: {
@@ -405,6 +406,129 @@
   }
   const ansOf = (u) => (S.cur.ans[u] = S.cur.ans[u] || {});
 
+  /* ---------- Ghi âm + máy nghe (duyệt 2026-12-22, hoc-english/lo-trinh/de-xuat-thay-doi/2026-12-22-ghi-am-va-phien-am.md)
+     iPhone vừa ghi âm (MediaRecorder) vừa nhận chữ en-US (SpeechRecognition, nếu Safari cho).
+     Âm thanh chỉ nằm trong bộ nhớ (REC), mất khi đóng app; không lưu localStorage, không gửi đi đâu.
+     Chỉ chữ máy nghe được và từ lệch được lưu (S.cur.ans, log "p"). */
+  const REC = {}, RECOPT = {};
+  let recCur = null;
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const canRec = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+  async function recStart(key) {
+    if (recCur) recStop();
+    stopSpeak();
+    const opt = RECOPT[key] || {};
+    if (opt.into) { const el = $(opt.into); if (el) ansOf(opt.u).text = el.value; }
+    const old = REC[key] || {};
+    const r = REC[key] = { on: true, text: "", done: "", interim: "", url: old.url, srOk: !!SR, err: "", finished: false };
+    recCur = key;
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const chunks = [], mr = new MediaRecorder(stream);
+      r.stream = stream; r.mr = mr;
+      mr.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+      mr.onstop = () => {
+        if (old.url) URL.revokeObjectURL(old.url);
+        r.url = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || "audio/mp4" }));
+        stream.getTracks().forEach((t) => t.stop());
+        if (!r.on) render();
+      };
+      mr.start();
+    } catch (e) {
+      r.on = false; recCur = null; r.err = "Chưa mở được micro. Vào Cài đặt iPhone → Safari → Micrô, chọn Cho phép.";
+      render(); return;
+    }
+    if (SR) {
+      try {
+        const sr = new SR(); r.sr = sr;
+        sr.lang = "en-US"; sr.continuous = true; sr.interimResults = true;
+        sr.onresult = (e) => {
+          let fin = "", inter = "";
+          for (let i = 0; i < e.results.length; i++) { const t = e.results[i][0].transcript; if (e.results[i].isFinal) fin += t + " "; else inter += t; }
+          r.text = (r.done + " " + fin).trim(); r.interim = inter; recLive(key);
+        };
+        sr.onerror = (e) => { if (!["no-speech", "aborted"].includes(e.error)) r.srOk = false; };
+        sr.onend = () => {
+          r.done = r.text;
+          if (r.on) { try { sr.start(); } catch (_) { /* iOS hay tự dừng, nghe tiếp */ } } else recFinish(key);
+        };
+        sr.start();
+      } catch (e) { r.srOk = false; }
+    }
+    render();
+  }
+  function recStop() {
+    const key = recCur, r = REC[key];
+    recCur = null;
+    if (!r) return;
+    r.on = false;
+    try { if (r.mr && r.mr.state !== "inactive") r.mr.stop(); } catch (_) { /* đã dừng */ }
+    if (r.sr) { try { r.sr.stop(); } catch (_) { /* đã dừng */ } setTimeout(() => recFinish(key), 1500); } else recFinish(key);
+  }
+  function recFinish(key) {
+    const r = REC[key];
+    if (!r || r.finished) return;
+    r.finished = true;
+    const said = (r.text || r.interim || "").trim();
+    r.said = said; r.interim = "";
+    const opt = RECOPT[key] || {};
+    if (opt.u != null && opt.into && said) { const a = ansOf(opt.u); a.text = ((a.text || "").trim() + " " + said).trim(); }
+    if (opt.target && said) pmCheck(key, opt);
+    save(); render();
+  }
+  // Máy nghe được gì so với câu mẫu: từ lệch thì tô, ghi log "p"; từ đã có trong sổ lỗi thì tăng Sai trong app (một lần mỗi lượt).
+  function pmCheck(key, opt) {
+    const L = S.cur, r = REC[key];
+    const res = diffWords(opt.target, r.said);
+    const miss = [...new Set(res.marks.filter((m) => !m.ok).map((m) => m.w.replace(/[^\w'-]/g, "")).filter(Boolean))];
+    const pm = (ansOf("pm").list = ansOf("pm").list || {});
+    pm[key] = { said: r.said.slice(0, 200), miss, total: res.total, marks: res.marks.map((m) => [m.w, m.ok ? 1 : 0]) };
+    logEvent("p", opt.step || "", String(opt.id || ""), res.total, miss.slice(0, 10));
+    L.pmVap = L.pmVap || [];
+    miss.forEach((w) => {
+      const hit = WORDS.find((x) => x.term.toLowerCase() === w.toLowerCase());
+      if (hit && !L.pmVap.includes(hit.term)) { L.pmVap.push(hit.term); gradeWord(hit.term, 0); }
+    });
+  }
+  const pmOf = (key) => (((S.cur.ans.pm || {}).list || {})[key]);
+  const sugOf = (key) => { const p = pmOf(key); return p ? (p.miss.length === 0 ? 2 : p.miss.length <= 2 ? 1 : 0) : null; };
+  function recLive(key) { const el = $("#reclive"), r = REC[key]; if (el && r) el.innerHTML = `${esc(r.text)} <span class="muted">${esc(r.interim)}</span>`; }
+  // Nút ghi âm dùng chung. opt: { u, into } điền chữ vào ô trả lời · { target, step, id } so với câu mẫu
+  function recUI(key, opt = {}) {
+    RECOPT[key] = opt;
+    if (!canRec()) return "";
+    const r = REC[key] || {}, on = recCur === key && r.on, p = opt.target ? pmOf(key) : null;
+    let h = `<div class="recbox"><button class="recbtn ${on ? "on" : ""}" data-act="rec" data-k="${esc(key)}" aria-label="${on ? "Dừng ghi âm" : "Ghi âm"}">${on ? '<i class="stopsq"></i>' : ic("mic", 26, 2.2)}</button>
+      <div class="grow"><b class="small" style="display:block">${on ? "Đang nghe… bấm để dừng" : opt.label || "Bấm để nói"}</b>
+      ${on ? `<div class="small" id="reclive">${esc(r.text || "")}</div>` : r.url ? `<button class="sbtn" style="margin-top:6px" data-act="recplay" data-k="${esc(key)}">${ic("play", 14, 1)}Nghe lại giọng mình</button>` : `<span class="xs muted">${opt.hint || "Loomi ghi âm để bạn nghe lại; âm thanh không lưu, không gửi đi"}</span>`}</div></div>`;
+    if (r.err) h += `<div class="small" style="color:var(--vap)">${esc(r.err)}</div>`;
+    else if (!on && r.finished && (!SR || r.srOk === false) ) h += `<div class="xs muted">iPhone chưa cho Loomi nghe ra chữ, chỉ ghi âm được. Bạn vẫn nghe lại để tự so${opt.into ? "; chữ thì gõ vào ô" : ""}.</div>`;
+    else if (!on && r.finished && !r.said) h += `<div class="xs muted">Máy chưa nghe ra chữ nào. Nói to, gần micro hơn rồi thử lại.</div>`;
+    if (p) {
+      const line = p.marks.map(([w, ok]) => (ok ? esc(w) : `<span class="miss" data-act="pmword" data-w="${esc(w.replace(/[^\w'-]/g, ""))}">${esc(w)}</span>`)).join(" ");
+      h += `<div class="card tight col" style="gap:6px"><div class="row"><span class="xs muted grow" style="font-weight:700">MÁY NGHE ĐƯỢC ${p.total - p.miss.length}/${p.total} TỪ</span></div>
+        <div style="font-size:16px;line-height:1.7">${line}</div>
+        <div class="xs muted">Máy nghe thành: “${esc(p.said)}”</div>
+        ${p.miss.length ? `<div class="xs muted">Chạm từ tô đỏ để nghe chậm và xem cách đọc.</div>` : ""}</div>`;
+    }
+    return h;
+  }
+  const sugLine = (key, names) => { const g = sugOf(key), p = pmOf(key); return g == null ? "" : `<div class="small muted">Loomi gợi ý: <b>${names[g]}</b>${p.miss.length ? ` (máy không nghe ra ${p.miss.length} từ)` : " (máy nghe ra hết)"}. Bạn vẫn là người chọn.</div>`; };
+  // IPA: chạm để xem cách đọc ký hiệu thuộc 5 nhóm lỗi trong sổ lỗi phát âm (quyết định 4 của đề xuất).
+  const ipaHtml = (ipa) => (ipa ? `<span class="ipa" data-act="ipahelp" data-ipa="${esc(ipa)}">${esc(ipa)}</span>` : "");
+  function ipaHelp(ipa) {
+    const b = String(ipa).replace(/^\/|\/$/g, ""), out = [];
+    if (b.includes("ˈ")) out.push("ˈ đứng trước âm nhấn: đọc to, dài, cao hơn");
+    if (/θ/.test(b)) out.push("θ (th gió): đầu lưỡi giữa hai hàm răng, thổi hơi");
+    if (/ð/.test(b)) out.push("ð (th rung): như θ nhưng rung cổ");
+    if (/ɪd$/.test(b)) out.push("-ɪd: đuôi -ed sau t/d đọc 'ịđ'");
+    const cl = b.match(/(?:^|[.ˈˌ ])(s[ptk][rl]?|[ptkbgf][rl])/);
+    if (cl) out.push(`Cụm "${cl[1]}": đọc liền, không chèn "ơ"`);
+    const last = b.replace(/[ː.]/g, "").slice(-1);
+    if (/[ptkdbgsʃzfvθmn]/.test(last)) out.push(`Âm cuối /${last}/: phải nghe thấy, đừng nuốt`);
+    return (out.length ? out : ["Phiên âm chuẩn giọng Mỹ"]).join("\n");
+  }
+
   /* ---------- khung màn hình lượt ---------- */
   function lframe(label, inner, foot, note) {
     const L = S.cur, sc = curScreen();
@@ -541,7 +665,7 @@
           <div style="font-size:18px;font-weight:700">${esc(ai.fixed)}</div>${ai.why.length ? `<ul class="small muted" style="margin:0;padding-left:18px">${ai.why.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>
           <div class="card col" style="gap:10px"><div class="row">${pill("on", "Ngắn")}<span class="grow"></span><button class="mplay" data-act="saytxt" data-txt="${esc(ai.short)}" aria-label="Nghe">${ic("vol", 17)}</button></div><div style="font-weight:600">${esc(ai.short)}</div>
           ${nhanh ? "" : `<div class="row">${pill("hoc", "Mở rộng")}<span class="grow"></span><button class="mplay" data-act="saytxt" data-txt="${esc(ai.long)}" aria-label="Nghe">${ic("vol", 17)}</button></div><div style="font-weight:600">${esc(ai.long)}</div>`}</div>
-          <div class="wrap">${(ai.used_words || []).map((w) => pill("on", "Dùng đúng: " + w)).join("")}${(ai.new_words || []).map((w) => pill("smoke", `Từ mới: ${w.en} · ${w.vi}`)).join("")}</div>`;
+          <div class="wrap">${(ai.used_words || []).map((w) => pill("on", "Dùng đúng: " + w)).join("")}${(ai.new_words || []).map((w) => pill("smoke", `Từ mới: ${w.en}${w.ipa ? " " + w.ipa : ""} · ${w.vi}`)).join("")}</div>`;
       } else {
         if (a.aiErr) body += `<div class="card tight small" style="color:var(--vap)">${esc(a.aiErr)} · đang hiện bản mẫu</div>`;
         body += `<div class="card col" style="gap:10px"><div class="xs muted" style="font-weight:700">BẢN MẪU SOẠN SẴN</div>
@@ -1749,11 +1873,11 @@
       <input type="file" id="importfile" accept=".json,application/json" hidden>
       <div class="xs muted">${hasGH() ? "Đã kết nối GitHub: sao lưu tự vào repo riêng. Xuất file vẫn dùng được khi cần." : "Xuất file rồi gửi sang máy tính cho Claude cất vào bản sao lưu riêng."} File sao lưu không chứa API key hay token.</div>`;
   }
-  /* Có gì mới: mỗi lần đổi app thì THÊM một mục lên đầu, KHÔNG ghi v (app hiện số của bản đang chạy),
-     và điền v cho mục đứng đầu cũ = số nó đã được deploy (xem ?v= của english/index.html trên mạng).
+  /* Có gì mới: mỗi lần đổi app thì THÊM một mục lên đầu, dạng "{ items: [" (KHÔNG ghi v):
+     deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
-    { items: [
+    { v: "2026122206", items: [
       ["Có gì mới ghi theo số phiên bản", "tiendo/moi"],
     ] },
     { v: "2026122204", items: [
