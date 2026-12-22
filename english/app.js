@@ -158,7 +158,37 @@
     voice = vs.find((v) => /Samantha|Ava|Google US English|Aria|Jenny/i.test(v.name)) || vs.find((v) => /en[-_]US/i.test(v.lang)) || vs[0] || null;
   }
   if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-  function stopSpeak() { speakToken++; if ("speechSynthesis" in window) speechSynthesis.cancel(); document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on")); }
+  /* Nút Ngưng chung (người học yêu cầu 2026-12-22): tự hiện ở mọi màn khi đang đọc mẫu, phát giọng mình hoặc ghi âm; bấm là dừng hết.
+     Nằm ngoài #view nên render() không xóa. Chỗ nào dùng speak()/speakSeq()/recUI()/data-act="recplay" là tự có, không cần làm thêm. */
+  let curAudio = null, stopPoll = null, speakAt = 0, speakBusy = false;
+  function busyKind() {
+    if (recCur && REC[recCur] && REC[recCur].on) return "Đang ghi âm";
+    if (curAudio && !curAudio.paused && !curAudio.ended) return "Đang phát giọng mình";
+    if (speakBusy && "speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending || Date.now() - speakAt < 1500)) return "Đang đọc mẫu";
+    return "";
+  }
+  function stopBarSync() {
+    let bar = document.getElementById("stopbar");
+    if (!bar) { bar = document.createElement("button"); bar.id = "stopbar"; bar.type = "button"; bar.className = "stopbar"; bar.dataset.act = "stopall"; bar.hidden = true; document.body.appendChild(bar); }
+    const k = busyKind();
+    if (k) {
+      if (bar.dataset.k !== k) { bar.innerHTML = `<i></i><b>Ngưng</b><small>${k}</small>`; bar.dataset.k = k; bar.setAttribute("aria-label", `Ngưng · ${k}`); }
+      bar.hidden = false;
+      if (!stopPoll) stopPoll = setInterval(stopBarSync, 400);
+    } else {
+      bar.hidden = true; bar.dataset.k = "";
+      if (stopPoll) { clearInterval(stopPoll); stopPoll = null; }
+    }
+  }
+  function stopAll() {
+    const wasRec = recCur;
+    if (wasRec) recStop();
+    if (curAudio) { try { curAudio.pause(); } catch (_) { /* đã dừng */ } curAudio = null; }
+    stopSpeak();
+    stopBarSync();
+    if (wasRec) render();
+  }
+  function stopSpeak() { speakToken++; speakBusy = false; if ("speechSynthesis" in window) speechSynthesis.cancel(); document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on")); }
   function speak(text, { rate, onend } = {}) {
     if (!("speechSynthesis" in window)) { toast("Máy này chưa hỗ trợ đọc mẫu"); return; }
     stopSpeak();
@@ -167,8 +197,11 @@
     u.lang = "en-US"; if (voice) u.voice = voice;
     u.rate = rate || S.settings.rate;
     document.querySelectorAll(".wave,.play.xl").forEach((n) => n.classList.add("on"));
-    u.onend = () => { if (my === speakToken) { document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on")); if (onend) onend(); } };
+    u.onend = () => { if (my === speakToken) { speakBusy = false; document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on")); if (onend) onend(); } };
+    u.onerror = () => { if (my === speakToken) speakBusy = false; };
+    if (curAudio) { try { curAudio.pause(); } catch (_) { /* đã dừng */ } curAudio = null; }
     speechSynthesis.speak(u);
+    speakBusy = true; speakAt = Date.now(); stopBarSync();
   }
   function speakSeq(texts, onEach, onDone) {
     let i = 0;
@@ -254,7 +287,7 @@
     return { tab: parts[0] || "today", parts: parts.slice(1) };
   }
   const go = (h) => { if (location.hash === "#" + h) render(); else location.hash = h; window.scrollTo(0, 0); };
-  window.addEventListener("hashchange", () => { if (recCur) recStop(); stopSpeak(); closeDry(); stopTimers(); render(); window.scrollTo(0, 0); });
+  window.addEventListener("hashchange", () => { if (recCur) recStop(); if (curAudio) { curAudio.pause(); curAudio = null; } stopSpeak(); closeDry(); stopTimers(); render(); window.scrollTo(0, 0); });
   let timers = [];
   const stopTimers = () => { timers.forEach(clearInterval); timers = []; };
 
@@ -477,6 +510,7 @@
     const r = REC[key] = { on: true, starting: true, t0: Date.now(), text: "", done: "", interim: "", url: old.url, srOk: !!SR, mrOk: true, err: "", finished: false, pm: null, restarts: 0 };
     r.blobP = new Promise((res) => { r.blobRes = res; });
     recCur = key;
+    setTimeout(stopBarSync, 0);
     if (SR) {
       try {
         const sr = new SR(); r.sr = sr;
@@ -2275,6 +2309,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122217", items: [
+      ["Nút Ngưng ở góc trên: hiện khi đang đọc mẫu, phát giọng mình hoặc ghi âm; bấm là dừng hết", "them/tu"],
+    ] },
     { v: "2026122216", items: [
       ["Từ của tôi: bấm micro đọc từ và câu mẫu, Loomi gợi ý chấm", "them/tu"],
       ["Bước demo: micro dưới từng câu, chấm Vấp / Tạm ổn / Trôi chảy", "them/demo"],
@@ -2539,7 +2576,17 @@
         if (recCur === k) { if (r && (r.starting || Date.now() - r.t0 < 600)) break; recStop(); } else recStart(k);
         break;
       }
-      case "recplay": { const r = REC[t.dataset.k]; if (r && r.url) { stopSpeak(); const au = new Audio(r.url); au.play().catch(() => toast("Chưa phát được, thử bấm lại")); } break; }
+      case "recplay": {
+        const r = REC[t.dataset.k];
+        if (r && r.url) {
+          stopSpeak(); if (curAudio) curAudio.pause();
+          const au = curAudio = new Audio(r.url);
+          au.onended = au.onpause = stopBarSync;
+          au.play().then(stopBarSync).catch(() => toast("Chưa phát được, thử bấm lại"));
+        }
+        break;
+      }
+      case "stopall": stopAll(); break;
       case "pmword": {
         const w = t.dataset.w, hit = WORDS.find((x) => x.term.toLowerCase() === w.toLowerCase());
         speak(w, { rate: 0.7 });
