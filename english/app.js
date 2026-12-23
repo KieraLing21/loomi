@@ -23,6 +23,9 @@
        "d" nghe chép [đúng, tổng] · "c" chạy thử demo [giây, điểm] · "o" mở đọc [j|r/id]  (từ v8)
        "e" Claude đánh giá Nạp [mã nạp, số mục] · "a" bạn duyệt mục [mã nạp, thứ tự, giu|sua|desau|bo]
        "p" ghi âm, máy nghe [bước, mã câu/từ, số từ, [từ máy không nghe ra]]   (từ 2026-12-22, đề xuất ghi-am-va-phien-am)
+       "u" giọng đo trên máy [bước, khóa ghi âm, độ chắc chắn 0–1, trôi chảy 0–3, số lần ngừng >1s, đoạn liền dài nhất (giây), từ/phút, × thời gian mẫu, lượt #]
+       "k" sửa câu trên máy: [mã câu, [luật đã tự sửa], số chỗ tự sửa, số từ tiếng Việt đã đổi, [tiếng Việt chưa biết], [lỗi cũ gặp lại]]
+           hoặc ["bi-tu", tiếng Việt, tiếng Anh] · ["tu-dien", tiếng Việt, tiếng Anh] · ["luat-sai", mã luật] · ["cap-sai", cụm]   (từ 2026-12-23, đề xuất cham-giong-tren-may)
        "g" điểm 1–10 [chỗ, mã, điểm, nhanh, rõ, đúng, lượt #]   (từ 2026-12-22, đề xuất diem-theo-khung-va-mau-cau; đạt = 8)
      Đánh giá Nạp trong app ở S.napEval[mã nạp] (co-che-duyet.md mục 2d); bản tạm, về kho qua khối "Nạp đã duyệt".
      Lượt đang học dở nằm ở S.cur; lịch ôn ở S.srs (xem grade). */
@@ -386,6 +389,9 @@
     if (type !== "q1") { // Phần E3: từ máy chưa nghe rõ ở lần trước → đọc lại đầu lượt (thôi khi đã Trôi chảy 3 ngày)
       const pr = dueKeys("m:").filter((k) => (S.srs[k].b || 0) < 3).slice(0, 3);
       if (pr.length) { L.pron = pr.map((k) => k.slice(2)); L.screens.splice(1, 0, ...L.pron.map((w) => ({ k: "pron", w, u: 0 }))); }
+      // F2: lỗi sửa câu lặp từ 2 lượt → nói lại cụm đúng đầu lượt (thôi khi đã Trôi chảy 3 lần)
+      const fr = dueKeys("f:").filter((k) => (S.srs[k].b || 0) < 3 && (S.fixBook || {})[k.slice(2)] && !S.fixBook[k.slice(2)].off).slice(0, 2);
+      if (fr.length) L.screens.splice(1, 0, ...fr.map((k) => ({ k: "fixr", f: k.slice(2), u: 0 })));
     }
     if (type !== "q1") {
       const nc = napCardsFor(2);
@@ -528,9 +534,9 @@
         sr.lang = "en-US"; sr.continuous = true; sr.interimResults = true; sr.maxAlternatives = 1;
         sr.onresult = (e) => {
           if (r.dead) return;
-          let fin = "", inter = "";
-          for (let i = 0; i < e.results.length; i++) { const t = e.results[i][0].transcript; if (e.results[i].isFinal) fin += t + " "; else inter += t; }
-          r.text = (r.done + " " + fin).trim(); r.interim = inter; r.heard = true; recLive(key);
+          let fin = "", inter = ""; const cs = [];
+          for (let i = 0; i < e.results.length; i++) { const t = e.results[i][0].transcript; if (e.results[i].isFinal) { fin += t + " "; const c = e.results[i][0].confidence; if (c > 0) cs.push(c); } else inter += t; }
+          r.text = (r.done + " " + fin).trim(); r.interim = inter; r.heard = true; r.cfCur = cs; recLive(key);
         };
         sr.onerror = (e) => {
           if (r.dead) return;
@@ -541,6 +547,7 @@
         sr.onend = () => {
           if (r.dead) return;
           r.done = (r.text + " " + (r.interim || "")).trim(); r.text = r.done; r.interim = "";
+          r.cfDone = (r.cfDone || []).concat(r.cfCur || []); r.cfCur = [];
           if (r.on && r.srOk && r.restarts < 8) { r.restarts++; setTimeout(() => { if (r.on) { try { sr.start(); } catch (_) { /* đang chạy */ } } }, 120); }
           else if (!r.on) recFinish(key, r);
         };
@@ -551,10 +558,10 @@
     navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }).then((stream) => {
       if (!r.on || r.dead) { stream.getTracks().forEach((t) => t.stop()); r.blobRes(null); return; }
       const chunks = [], mr = new MediaRecorder(stream);
-      r.stream = stream; r.mr = mr;
+      r.stream = stream; r.mr = mr; envStart(r, stream);
       mr.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
       mr.onstop = () => {
-        stream.getTracks().forEach((t) => t.stop()); // trả micro ngay để giọng mẫu phát to lại
+        envStop(r); stream.getTracks().forEach((t) => t.stop()); // trả micro ngay để giọng mẫu phát to lại
         const blob = new Blob(chunks, { type: mr.mimeType || "audio/mp4" });
         if (r.dead || REC[key] !== r) { r.blobRes(null); return; }
         if (blob.size) {
@@ -573,6 +580,32 @@
       render();
     });
   }
+  /* Đo giọng trên máy (đề xuất cham-giong-tren-may, Phần A–B): độ to mỗi 50 ms → chỗ ngừng, đoạn nói liền, tốc độ.
+     Chỉ để xem, không chấm điểm (B), trừ khi chưa có lần "Nói lại câu đúng" thì Rõ lấy theo độ chắc chắn máy nghe (A). */
+  let AC = null;
+  function envStart(r, stream) {
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      if (AC.state === "suspended") AC.resume();
+      const src = AC.createMediaStreamSource(stream), an = AC.createAnalyser(); an.fftSize = 1024; src.connect(an);
+      const buf = new Float32Array(an.fftSize); r.env = []; r.envSrc = src;
+      r.envT = setInterval(() => { an.getFloatTimeDomainData(buf); let x = 0; for (let i = 0; i < buf.length; i++) x += buf[i] * buf[i]; r.env.push(Math.sqrt(x / buf.length)); }, 50);
+    } catch (_) { r.env = null; }
+  }
+  function envStop(r) { if (r.envT) clearInterval(r.envT); r.envT = null; try { r.envSrc && r.envSrc.disconnect(); } catch (_) { /* đã ngắt */ } }
+  function fluency(r, said, target) {
+    const e = r.env; if (!e || e.length < 20) return null;
+    const sorted = [...e].sort((a, b) => a - b), floor = sorted[Math.floor(e.length * 0.1)], peak = sorted[Math.floor(e.length * 0.95)];
+    const th = Math.max(0.01, floor + (peak - floor) * 0.18), on = e.map((x) => x > th);
+    let first = on.indexOf(true), last = on.lastIndexOf(true); if (first < 0) return { quiet: true };
+    let pauses = 0, run = 0, best = 0, gap = 0;
+    for (let i = first; i <= last; i++) { if (on[i]) { if (gap >= 20) pauses++; if (gap >= 8) run = 0; gap = 0; run++; best = Math.max(best, run); } else { gap++; if (gap < 8) run++; } }
+    const secs = (last - first + 1) / 20, words = String(said || "").split(/\s+/).filter(Boolean).length, wpm = secs > 0.5 ? Math.round(words / secs * 60) : 0;
+    const ratio = target ? +(secs / Math.max(0.6, String(target).split(/\s+/).length / 2.5)).toFixed(1) : null; // giọng mẫu ~150 từ/phút
+    const low = peak < 0.03, longest = +(best / 20).toFixed(1);
+    let sc = 3; if (pauses >= 2) sc--; if ((ratio && ratio > 2) || (wpm && wpm < 60)) sc--; if (words >= 6 && longest < 3) sc--;
+    return { secs: +secs.toFixed(1), pauses, longest, wpm, ratio, low, sc: Math.max(0, sc) };
+  }
   function recStop() {
     const key = recCur, r = REC[key];
     recCur = null;
@@ -590,8 +623,13 @@
     r.said = said; r.interim = "";
     if (!said && r.srOk) micNote("nhan-chu:rong");
     const opt = RECOPT[key] || {};
+    const cf = (r.cfDone || []).concat(r.cfCur || []); r.conf = cf.length ? +(cf.reduce((n, x) => n + x, 0) / cf.length).toFixed(2) : 0;
+    r.flu = said ? fluency(r, said, opt.target) : null; r.env = null;
+    if (said && (r.flu || r.conf)) { const L = ctx(); logEvent("u", (L.free ? "ht-" : "") + (opt.step || (opt.into ? "tu-tra-loi" : "")), key, r.conf || "", r.flu ? r.flu.sc : "", r.flu ? r.flu.pauses : "", r.flu ? r.flu.longest : "", r.flu ? r.flu.wpm : "", r.flu && r.flu.ratio != null ? r.flu.ratio : "", L.num || 0); }
     if (opt.u != null && opt.into && said) { const a = ansOf(opt.u); a.text = ((a.text || "").trim() + " " + said).trim(); a.spoken = true; }
     if (opt.target && said) pmCheck(key, opt);
+    const ms = key.match(/^q(\d+):sua$/), csc = S.cur && S.cur.screens ? S.cur.screens[S.cur.i] : null;
+    if (ms && csc && csc.k === "eval") { const a = ansOf(csc.u); if (a.goodSaved && !a.ai) answerScoreLocal(qOf(+ms[1]), a); }
     if (r.blobP) r.blobP.then((blob) => { if (blob && blob.size) recPut(key, { blob, said, at: r.at, pm: r.pm }); });
     save(); render();
   }
@@ -647,6 +685,12 @@
         <div class="xs muted">Máy nghe thành: “${esc(p.said)}”</div>
         ${p.miss.length ? `<div class="xs muted">Chạm từ tô đỏ để nghe chậm và xem cách đọc, rồi bấm micro nói lại.</div>` : ""}</div>`;
     }
+    if (!on && r.flu && !r.old) {
+      const f = r.flu;
+      h += f.quiet || f.low ? `<div class="xs" style="color:var(--vap)">Giọng hơi nhỏ, máy khó nghe. Cầm iPhone gần miệng hơn rồi nói lại.</div>`
+        : `<div class="xs muted">Trôi chảy ${f.sc}/3 · ${f.secs} giây${f.wpm ? ` · ${f.wpm} từ/phút` : ""} · ${f.pauses ? `ngừng lâu ${f.pauses} lần` : "không ngừng lâu"} · đoạn nói liền dài nhất ${String(f.longest).replace(".", ",")} giây${f.ratio ? ` · ${String(f.ratio).replace(".", ",")}× thời gian giọng mẫu` : ""}</div>`;
+    }
+    if (!on && r.url && opt.target && !r.old) h += `<button class="sbtn" data-act="recvs" data-k="${esc(key)}" data-txt="${esc(opt.target)}">${ic("play", 14, 1)}So với mẫu: nghe mình rồi nghe mẫu</button>`;
     if (!on) h += scoreHtml(key);
     return h;
   }
@@ -890,7 +934,8 @@
         ${patHtml(q)}
         ${recUI(`q${q.id}:tl`, { u: sc.u, into: "#lans", label: "Bấm để nói câu trả lời", again: "Bấm để nói thêm", hint: "Loomi nghe rồi điền chữ vào ô; bấm lần nữa để dừng" })}
         <label><span class="fl">Câu trả lời của bạn</span><textarea class="fi big" id="lans" data-u="${sc.u}" rows="3" placeholder="Gõ câu trả lời, hoặc bấm micro ở trên để nói">${esc(a.text || "")}</textarea></label>
-        <div class="xs muted">Bí từ? Gõ chen tiếng Việt vào câu, Claude sẽ đổi sang tiếng Anh giúp. Muốn nói lại từ đầu thì xóa chữ trong ô.</div>`,
+        <div class="row" style="gap:8px"><button class="sbtn" data-act="bitu" data-u="${sc.u}">🇻🇳 ${biBusy ? "Đang nghe tiếng Việt…" : "Bí từ: nói tiếng Việt"}</button><span class="grow"></span><button class="sbtn" data-act="clearans" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div>
+        <div class="xs muted">Bí từ? Bấm 🇻🇳 rồi nói 1–3 từ tiếng Việt, hoặc gõ chen tiếng Việt vào câu: Loomi tự đổi sang tiếng Anh.</div>`,
         `<button class="btn primary big" data-act="tofix">Xem đánh giá ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="skipq">Bỏ qua câu này</button>`);
     },
     // Bước 3 (mới, theo góp ý 2026-12-22): đánh giá đúng câu bạn nói trước, rồi mới học theo mẫu.
@@ -907,7 +952,8 @@
       const ai = a.ai;
       if (ai && a.spoken) body += scoreHtml(`q${q.id}:tl`);
       else if (ai) body += `<div class="score ${a.dung >= 3 ? "ok" : ""}"><b>${a.dung ?? "–"}<small>/3</small></b><div class="grow small">Điểm Đúng (câu gõ)<div class="xs muted">Nói bằng micro để được chấm đủ 10 điểm: Nhanh, Rõ, Đúng</div></div></div>`;
-      else if (a.spoken) body += `<div class="score"><b>${nhanhOf(a)}<small>/4</small></b><div class="grow small">Điểm Nhanh<div class="xs muted">Kết nối Claude để được chấm Rõ và Đúng</div></div></div>`;
+      else if (a.spoken && a.goodSaved) body += scoreHtml(`q${q.id}:tl`);
+      else if (a.spoken) body += `<div class="score"><b>${nhanhOf(a)}<small>/4</small></b><div class="grow small">Điểm Nhanh<div class="xs muted">Chốt câu đúng ở dưới để có điểm Đúng; nói lại câu đúng để có điểm Rõ</div></div></div>`;
       if (ai) {
         const d = diffHtml(a.text, ai.fixed), ok = !ai.why.length && !(ai.heard_wrong || []).length;
         body += `<div class="card col" style="gap:8px"><div class="row"><span class="xs muted grow" style="font-weight:700">BẠN NÓI${ok ? "" : " · CHỖ GẠCH LÀ CHƯA ĐÚNG"}</span>${mineBtn}</div>
@@ -923,11 +969,9 @@
         if (pills) body += `<div class="wrap">${pills}</div>`;
         body += `<div class="lab" style="margin-top:4px">Nói lại câu đúng</div>` + recUI(`q${q.id}:sua`, { target: ai.fixed, step: "noi-lai-cau-sua", id: q.id, label: "Bấm rồi nói lại câu đúng", hint: "Máy so với câu đúng, chỉ ra từ chưa rõ" });
       } else {
-        body += `<div class="card tight"><div class="row"><span class="xs muted grow" style="font-weight:700">BẠN NÓI</span>${mineBtn}</div><div style="font-size:17px;margin-top:4px">${esc(a.text)}</div></div>`;
-        if (a.aiErr) body += `<div class="card tight small" style="color:var(--vap)">${esc(a.aiErr)}</div>`;
-        body += `<div class="card tight small">${hasAI() ? "Loomi chưa chấm được câu này." : "Để Loomi chấm câu của bạn ngay trong app (đúng sai, vì sao, từ đọc chưa rõ), cần kết nối Claude: Tiến độ → Cài đặt → Kết nối Claude."} Bạn vẫn nghe lại giọng mình và học theo mẫu ở bước sau.</div>
-          <button class="btn soft" data-act="askclaude" data-u="${sc.u}">${ic("chat", 18)} ${hasAI() ? "Chấm lại với Claude" : "Copy để nhờ app Claude chấm"}</button>`;
+        body += evalLocal(q, a, sc, mineBtn);
       }
+      body += `<button class="btn ghost" data-act="askclaude" data-u="${sc.u}">✨ ${hasAI() ? (ai ? "Chấm lại với Claude" : "Chấm thêm với Claude") : "Tích hợp Claude"}${hasAI() ? "" : ` <span class="xs muted">· dự kiến triển khai sau</span>`}</button>`;
       return lframe(L.type === "q1" ? "Một câu" : nofq(L, sc), body, foot);
     },
     fix(L, sc) {
@@ -941,14 +985,14 @@
       else body += `<div class="small muted">Nghe mẫu, bấm micro nói theo. Máy chỉ ra từ bạn nói đúng và từ chưa rõ.</div>`;
       if (a.aiBusy) body += `<div class="card tight small">Claude đang sửa, tạm dùng mẫu soạn sẵn.</div>`;
       if (ai && !hasEval) body += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">ĐÃ SỬA</div><div style="font-size:18px;font-weight:700">${esc(ai.fixed)}</div>${ai.why.length ? `<ul class="small muted" style="margin:0;padding-left:18px">${ai.why.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>`;
-      const shortT = ai ? ai.short : plain(g.en) + " " + plain(q.follow), longT = ai ? ai.long : plain(y.en) + " " + plain(b.en);
+      const mine = !ai && a.goodSaved && (a.good || "").trim() ? a.good.trim() : "";
+      const shortT = ai ? ai.short : mine || plain(g.en) + " " + plain(q.follow), longT = ai ? ai.long : plain(y.en) + " " + plain(b.en);
       body += `<div class="card col" style="gap:8px"><div class="row">${pill("on", "Ngắn")}<span class="grow"></span><button class="mplay" data-act="saytxt" data-txt="${esc(shortT)}" aria-label="Nghe">${ic("vol", 17)}</button><button class="mplay" data-act="saytxt" data-txt="${esc(shortT)}" data-r="0.75" aria-label="Nghe chậm" style="font-size:12px;font-weight:800">0.75</button></div>
-          <div style="font-weight:600">${ai ? esc(ai.short) : `${md(g.en)} ${md(q.follow)}`}</div>${!ai && S.settings.vi ? `<div class="small muted">${esc(g.vi)}</div>` : ""}</div>
+          <div style="font-weight:600">${ai ? esc(ai.short) : mine ? esc(mine) : `${md(g.en)} ${md(q.follow)}`}</div>${mine ? `<div class="xs muted">Câu đúng bạn đã chốt ở bước trước</div>` : !ai && S.settings.vi ? `<div class="small muted">${esc(g.vi)}</div>` : ""}</div>
         ${recUI(`q${q.id}:ngan`, { target: shortT, step: "mau-ngan", id: q.id, label: "Bấm rồi nói bản Ngắn" })}`;
       if (!nhanh) body += `<div class="card col" style="gap:8px"><div class="row">${pill("hoc", "Mở rộng")}<span class="grow"></span><button class="mplay" data-act="saytxt" data-txt="${esc(longT)}" aria-label="Nghe">${ic("vol", 17)}</button><button class="mplay" data-act="saytxt" data-txt="${esc(longT)}" data-r="0.75" aria-label="Nghe chậm" style="font-size:12px;font-weight:800">0.75</button></div>
           <div style="font-weight:600">${ai ? esc(ai.long) : `${md(y.en)} <span class="small" style="font-weight:500">${md(b.en)}</span>`}</div></div>
         ${recUI(`q${q.id}:dai`, { target: longT, step: "mau-dai", id: q.id, label: "Bấm rồi nói bản Mở rộng" })}`;
-      if (!empty && !ai && !hasEval) body += `<button class="btn soft" data-act="askclaude" data-u="${sc.u}">${ic("chat", 18)} ${hasAI() ? "Thử lại với Claude" : "Nhờ Claude sửa câu của bạn"}</button>`;
       const retry = `<button class="btn ${empty ? "primary big" : "ghost"}" data-act="lback">${empty ? "Thử tự trả lời " + ic("mic", 19, 2.4) : "Quay lại phần đánh giá"}</button>`;
       if (nhanh) {
         const sk = `q${q.id}:ngan`;
@@ -1085,6 +1129,16 @@
         ${sents[cur] ? recUI(`vr:${L.num}:${cur}`, { target: sents[cur], step: "doc-to", id: `câu ${cur + 1}`, label: "Bấm rồi đọc to câu này", hint: "Máy so với câu đã sửa, tô đỏ chỗ chưa nghe rõ" }) : ""}`,
         `<button class="btn primary big" data-act="lnext">Xong đọc ${ic("check", 19, 2.4)}</button>`);
     },
+    fixr(L, sc) {
+      const e = (S.fixBook || {})[sc.f] || { bad: sc.f, good: "", why: "" }, rk = "f:" + sc.f;
+      return lframe("Lỗi hay lặp lại", `<div class="col" style="gap:8px;margin-top:10px"><div class="lab">Bạn đã sửa lỗi này ${e.n || 2} lần</div>
+          <div class="card col" style="gap:6px"><div class="small"><s>${esc(e.bad)}</s></div><div class="row"><div style="font-size:22px;font-weight:700" class="grow">${esc(e.good || "(bỏ)")}</div>${e.good ? `<button class="mplay" data-act="saytxt" data-txt="${esc(e.good)}" aria-label="Nghe">${ic("vol", 17)}</button>` : ""}</div>
+          ${e.why ? `<div class="small muted">${whyHtml(e.why)}</div>` : ""}${e.ex ? `<div class="xs muted">Câu cũ: “${esc(e.ex)}”</div>` : ""}</div></div>
+        ${e.good ? recUI(rk, { target: e.good, step: "loi-lap", id: sc.f, label: "Bấm rồi nói cụm đúng" }) : ""}
+        <div class="row" style="justify-content:flex-end"><button class="linkbtn xs" data-act="fixoff" data-f="${esc(sc.f)}">Cặp sửa này sai, bỏ đi</button></div>
+        <div class="h3">Lần này thế nào?</div>${sugLine(rk, ["Vấp", "Tạm ổn", "Trôi chảy"])}` +
+        gradesHtml([["Vấp", "Gặp lại ngày mai", "vap", 0], ["Tạm ổn", "Sau vài ngày", "hoc", 1], ["Trôi chảy", "Giãn lịch", "on", 2]], "fixgrade", `data-f="${esc(sc.f)}"`), "");
+    },
     pron(L, sc) {
       const rk = "m:" + sc.w;
       return lframe("Đọc lại từ lần trước", `<div class="col center" style="align-items:center;gap:8px;margin-top:10px"><div class="lab">Lần trước máy chưa nghe rõ từ này</div>
@@ -1185,6 +1239,222 @@
     const a = String(mine || "").split(/\s+/).filter(Boolean), b = String(fixed || "").split(/\s+/).filter(Boolean);
     const r = lcs(a.map(normW), b.map(normW));
     return { a: a.map((w, k) => (r.keepA[k] ? esc(w) : `<s>${esc(w)}</s>`)).join(" "), b: b.map((w, k) => (r.keepB[k] ? esc(w) : `<span class="ok">${esc(w)}</span>`)).join(" ") };
+  }
+  /* ---------- Sửa câu trên máy, không cần Claude (đề xuất cham-giong-tren-may, Phần F, duyệt 2026-12-23)
+     F1 bộ luật (D.fixRules, chỉ có khi luat-sua-cau.md đã duyệt) · F2 sổ sửa câu S.fixBook · F3 Bí từ: tiếng Việt → tiếng Anh
+     (thứ tự tra: từ chính mình thêm S.myDict → từ khóa chặng demo, mục đã nạp → 800 từ cốt lõi D.viDict → hỏi người học)
+     F4 ô "Câu đúng" (Hiệu đính của iPhone) · F5 câu mẫu gần ý. Máy không hiểu ý câu: chỉ sửa chỗ chắc chắn, còn lại gợi ý. */
+  const VI_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
+  const viKey = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/[.,!?;:"“”()]/g, "").replace(/\s+/g, " ").trim();
+  let ownDictC = null, coreDictC = null;
+  function ownDict() { // từ của chính mình: từ khóa các chặng demo, mục đã nạp (cụm ngắn)
+    if (ownDictC) return ownDictC;
+    const m = new Map(), add = (vi, en) => { const k = viKey(vi); if (k && en && !m.has(k)) m.set(k, en); };
+    const kit = D.demoKit || { chang: {} };
+    Object.values(kit.chang || {}).forEach((c) => (c.words || []).forEach((w) => String(w.vi || "").replace(/\(.*?\)/g, "").split(/[/,;]| · /).forEach((v) => add(v, w.en))));
+    (D.napLessons || []).filter((n) => n.en && n.en.split(/\s+/).length <= 4).forEach((n) => String(n.vi || "").split(/[/,;]/).forEach((v) => add(v, n.en.replace(/[.!?]$/, ""))));
+    return (ownDictC = m);
+  }
+  const coreDict = () => coreDictC || (coreDictC = new Map((D.viDict || []).map(([vi, en]) => [viKey(vi), en])));
+  function viLookup(vi) {
+    const k = viKey(vi); if (!k) return null;
+    const core = coreDict().get(k), en = (S.myDict || {})[k] || ownDict().get(k) || core || null;
+    return en && core && en.toLowerCase() === core.toLowerCase() ? core : en; // "Invoice" ở từ khóa chặng → "invoice" như từ thường
+  }
+  const whyHtml = (t) => esc(t).replace(/\*([^*]+)\*/g, "<i>$1</i>");
+  // Thay các cụm tiếng Việt (chữ có dấu) bằng tiếng Anh: thử cụm dài nhất trước
+  function viReplace(words) {
+    const out = [], edits = [], missing = [];
+    for (let i = 0; i < words.length;) {
+      if (!VI_RE.test(words[i])) { out.push(words[i++]); continue; }
+      let j = i; while (j < words.length && VI_RE.test(words[j])) j++;
+      let k = i;
+      while (k < j) {
+        let hit = null, len = j - k;
+        for (; len > 0; len--) { const ph = words.slice(k, k + len).join(" "), en = viLookup(ph); if (en) { hit = { ph, en }; break; } }
+        if (hit) { const tail = (words[k + len - 1].match(/[.,!?;:]+$/) || [""])[0]; out.push(hit.en + tail); edits.push({ kind: "vi", from: viKey(hit.ph), to: hit.en, why: "Đổi tiếng Việt sang tiếng Anh." }); k += len; }
+        else { const st = k; while (k < j && !viLookup(words[k])) k++; const ph = words.slice(st, k).join(" "); out.push(ph); missing.push(viKey(ph)); }
+      }
+      i = j;
+    }
+    return { words: out, edits, missing };
+  }
+  const ruleRx = (r) => { try { return (r._rx = r._rx || new RegExp(r.re, "gi")); } catch (e) { return null; } };
+  const keepCase = (m, out) => (m && m[0] === m[0].toUpperCase() && m[0] !== m[0].toLowerCase() ? out.charAt(0).toUpperCase() + out.slice(1) : out);
+  function ruleFill(r, m, groups) {
+    let out = r.to.replace(/\$(\d)/g, (_, n) => groups[n - 1] || "");
+    return out.replace(/\{(\d)\}/g, (_, n) => (r.map || {})[String(groups[n - 1] || "").toLowerCase()] || groups[n - 1] || "");
+  }
+  // Cặp "cụm sai → cụm đúng" từ mục Câu cần sửa (Phần B các lượt): dùng như lỗi cũ, chỉ gợi ý
+  let fixPairsC = null;
+  function fixPairs() {
+    if (fixPairsC) return fixPairsC;
+    fixPairsC = [];
+    FIXES.forEach((f) => (f.better || []).slice(0, 1).forEach((b) => diffRuns(plain(f.said).split(/\s+/), plain(b).split(/\s+/)).forEach((r) => {
+      if (r.bad.length && r.bad.length <= 5 && r.good.length <= 5) fixPairsC.push({ bad: r.bad.join(" ").replace(/[.,!?]$/, ""), good: r.good.join(" ").replace(/[.,!?]$/, ""), why: plain((f.why || [])[0] || "").slice(0, 140), ex: plain(f.said), src: "phan-b" });
+    })));
+    return fixPairsC;
+  }
+  function diffRuns(aw, bw) {
+    aw = aw.filter(Boolean); bw = bw.filter(Boolean);
+    const r = lcs(aw.map(normW), bw.map(normW)), runs = [];
+    let i = 0, j = 0;
+    while (i < aw.length || j < bw.length) {
+      if (i < aw.length && j < bw.length && r.keepA[i] && r.keepB[j]) { i++; j++; continue; }
+      const bad = [], good = [];
+      while (i < aw.length && !r.keepA[i]) bad.push(aw[i++]);
+      while (j < bw.length && !r.keepB[j]) good.push(bw[j++]);
+      if (bad.length || good.length) runs.push({ bad, good }); else { i++; j++; }
+    }
+    return runs;
+  }
+  const escRx = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  function localFix(text) {
+    const w0 = String(text || "").normalize("NFC").split(/\s+/).filter(Boolean);
+    const vr = viReplace(w0);
+    let t = vr.words.join(" ");
+    const edits = [...vr.edits], hints = [];
+    (D.fixRules || []).forEach((r) => {
+      if ((S.ruleOff || {})[r.id]) return;
+      const rx = ruleRx(r); if (!rx) return;
+      rx.lastIndex = 0;
+      if (r.kind === "hint") { const m = t.match(rx); if (m) hints.push({ kind: "rule", id: r.id, from: m[0], why: r.why }); return; }
+      t = t.replace(rx, (...args) => { const m = args[0], groups = args.slice(1, -2).filter((x) => typeof x !== "object"); const out = keepCase(m, ruleFill(r, m, groups)); if (out !== m) edits.push({ kind: "rule", id: r.id, from: m, to: out, why: r.why }); return out; });
+    });
+    // lỗi cũ (sổ sửa câu + Câu cần sửa): chỉ gợi ý, có câu cũ làm ngữ cảnh
+    const seen = new Set();
+    [...Object.values(S.fixBook || {}).filter((x) => !x.off), ...fixPairs()].forEach((p) => {
+      const k = p.bad.toLowerCase(); if (seen.has(k) || p.bad.length < 3) return;
+      if (new RegExp(`(^|[^\\w'])${escRx(p.bad)}(?=$|[^\\w'])`, "i").test(t)) { seen.add(k); hints.push({ kind: "old", from: p.bad, to: p.good, why: p.why, ex: p.ex, n: p.n || 1, src: p.src || "tu-sua" }); }
+    });
+    return { fixed: t, edits, hints, missing: vr.missing };
+  }
+  // Lý do 1 dòng cho chỗ người học tự sửa (Hiệu đính) mà không khớp luật nào
+  const PAST = { went: "go", saw: "see", came: "come", had: "have", made: "make", said: "say", took: "take", got: "get", knew: "know", sent: "send", found: "find", gave: "give", told: "tell", bought: "buy", thought: "think", wrote: "write", met: "meet", paid: "pay" };
+  function editWhy(bad, good) {
+    const b = bad.map(normW), g = good.map(normW), B = b.join(" "), G = g.join(" ");
+    const art = (x) => x.filter((w) => ["a", "an", "the"].includes(w)).length;
+    if (!g.length) return "Bỏ từ thừa.";
+    if (!b.length) return art(g) ? "Danh từ đếm được, số ít cần a / an / the." : "Thêm từ còn thiếu cho câu đủ ý.";
+    if (b.length === 1 && g.length === 1) {
+      const x = b[0], y = g[0];
+      if (y === x + "s" || y === x + "es" || (x.endsWith("y") && y === x.slice(0, -1) + "ies")) return "Thêm -s: nhiều hơn một, hoặc động từ sau he / she / it.";
+      if (x === y + "s" || x === y + "es") return "Bỏ -s: số ít, hoặc sau I / you / we / they.";
+      if (PAST[y] === x || y === x + "ed" || y === x + "d") return "Chuyện đã xảy ra: dùng quá khứ.";
+      if (PAST[x] === y || x === y + "ed" || x === y + "d") return "Sau did / to / can…: dùng động từ nguyên mẫu.";
+      if (["in", "on", "at", "for", "to", "with", "of", "about", "from", "by"].includes(x) && ["in", "on", "at", "for", "to", "with", "of", "about", "from", "by"].includes(y)) return `Cụm này đi với "${y}", không phải "${x}".`;
+    }
+    if (art(g) > art(b) && G.replace(/\b(a|an|the) /g, "") === B.replace(/\b(a|an|the) /g, "")) return "Danh từ đếm được, số ít cần a / an / the.";
+    if (art(b) > art(g) && B.replace(/\b(a|an|the) /g, "") === G.replace(/\b(a|an|the) /g, "")) return "Chỗ này không cần a / an / the.";
+    if (b.some((w) => ["am", "is", "are"].includes(w)) && !g.some((w) => ["am", "is", "are"].includes(w))) return "Bỏ am / is / are thừa trước động từ.";
+    return "Đổi từ cho đúng nghĩa, tự nhiên hơn.";
+  }
+  // Số chỗ phải sửa giữa câu nói và câu đúng (chỗ chen tiếng Việt tính ½)
+  function editSpots(said, good) {
+    return diffRuns(String(said).split(/\s+/), String(good).split(/\s+/)).reduce((n, r) => n + (r.bad.length && r.bad.every((w) => VI_RE.test(w)) ? 0.5 : 1), 0);
+  }
+  // Câu mẫu gần ý nhất (F5): nhiều từ chung nhất, bỏ từ quá thường
+  
+  function nearSample(q, text) {
+    const mine = new Set(String(text).split(/\s+/).map(normW).filter((w) => w && !STOPW.has(w)));
+    if (!mine.size) return null;
+    let best = null;
+    (q.levels || []).forEach((l) => { const en = plain(l.en), ws = en.split(/\s+/).map(normW).filter((w) => w && !STOPW.has(w)); const hit = ws.filter((w) => mine.has(w)).length; const sc = hit / Math.max(3, ws.length); if (hit && (!best || sc > best.sc)) best = { en, vi: l.vi, sc }; });
+    return best && best.sc >= 0.15 ? best : null;
+  }
+  // Ghi câu đúng: chấm Đúng, cất cặp sửa vào sổ (F2), xếp ôn lỗi lặp từ 2 lượt
+  function commitGood(q, a, L) {
+    const good = String(a.good || "").trim(); if (!good) return;
+    a.goodSaved = true;
+    const lf = localFix(a.text), spots = editSpots(a.text, good);
+    a.dungL = Math.max(0, 3 - spots);
+    S.fixBook = S.fixBook || {};
+    const userRuns = diffRuns(lf.fixed.split(/\s+/), good.split(/\s+/)).filter((r) => r.bad.length && r.bad.length <= 5 && r.good.length <= 5 && !r.bad.some((w) => VI_RE.test(w)));
+    userRuns.forEach((r) => {
+      const bad = r.bad.join(" ").replace(/[.,!?]$/, ""), goodP = r.good.join(" ").replace(/[.,!?]$/, ""), k = bad.toLowerCase();
+      if (bad.length < 3 || normW(bad) === normW(goodP)) return;
+      const e = S.fixBook[k] || (S.fixBook[k] = { bad, good: goodP, why: editWhy(r.bad, r.good), ex: plain(a.text).slice(0, 160), n: 0, luots: [], at: today(), src: "tu-sua" });
+      e.n++; if (!e.luots.includes(L.num || 0)) e.luots.push(L.num || 0);
+      if (e.luots.length >= 2) grade("f:" + k, 0); // lặp từ 2 lượt: xen vào bài ôn lượt sau
+    });
+    lf.edits.filter((e) => e.kind === "rule").forEach((e) => { S.ruleHits = S.ruleHits || {}; S.ruleHits[e.id] = (S.ruleHits[e.id] || 0) + 1; });
+    const olds = lf.hints.filter((h) => h.kind === "old").map((h) => h.from);
+    logEvent("k", String(q.id), lf.edits.filter((e) => e.kind === "rule").map((e) => e.id), userRuns.length, lf.edits.filter((e) => e.kind === "vi").length, lf.missing.slice(0, 5), olds.slice(0, 5));
+    answerScoreLocal(q, a);
+  }
+  // Điểm tự trả lời chấm trên máy: Nhanh 4 · Rõ 3 · Đúng 3 (Rõ lấy từ lần "Nói lại câu đúng"; chưa nói thì theo mức chắc chắn của máy)
+  function scorePartsLocal(q, a) {
+    const nh = nhanhOf(a), du = a.dungL ?? Math.max(0, 3 - editSpots(a.text, a.good || a.text));
+    const sua = (REC[`q${q.id}:sua`] || {}).pm, r0 = REC[`q${q.id}:tl`] || {};
+    let ro = null;
+    if (sua && sua.total) ro = Math.round((3 * (sua.total - sua.miss.length)) / sua.total * 2) / 2;
+    else if (r0.conf > 0) ro = Math.round(3 * r0.conf * 2) / 2;
+    return { nhanh: nh, ro, dung: du };
+  }
+  function answerScoreLocal(q, a) {
+    if (!a.spoken) return;
+    const p = scorePartsLocal(q, a), ro = p.ro == null ? 0 : p.ro, score = Math.max(1, Math.round(p.nhanh + ro + p.dung)), parts = { nhanh: p.nhanh, ro, dung: p.dung };
+    const key = `q${q.id}:tl`, it = (ctx().ans.sc || {})[key];
+    if (it && a.scoredFor === a.text) { it.last = score; it.best = Math.max(it.best, score); it.parts = parts; if (it.n === 1) it.first = score; save(); return; } // cập nhật sau khi nói lại câu đúng, không tính thêm lần
+    a.scoredFor = a.text; scoreNote(key, "tu-tra-loi", q.id, score, parts);
+  }
+  // F3 Bí từ: nghe 1–3 từ tiếng Việt (vi-VN, nghe một lần), tra theo thứ tự rồi chèn tiếng Anh vào ô trả lời
+  let biBusy = false;
+  function biTu(u) {
+    if (!SR) { toast("iPhone chưa cho nghe tiếng Việt. Gõ chen tiếng Việt vào câu, Loomi tự đổi."); return; }
+    if (biBusy) return;
+    const go = () => {
+      let got = false, sr;
+      try { sr = new SR(); sr.lang = "vi-VN"; sr.continuous = false; sr.interimResults = false; sr.maxAlternatives = 1; } catch (_) { toast("Chưa mở được nghe tiếng Việt"); return; }
+      biBusy = true; render();
+      sr.onresult = (e) => {
+        got = true;
+        const vi = String(e.results[0][0].transcript || "").trim(); if (!vi) return;
+        const whole = viLookup(vi), vr = whole ? null : viReplace(vi.split(/\s+/)), en = whole || vr.words.join(" ");
+        const el = $("#lans"), x = ansOf(u); x.text = ((el ? el.value : x.text || "").trim() + " " + en).trim(); if (el) el.value = x.text;
+        logEvent("k", "bi-tu", vi, whole || (vr.missing.length ? "" : en)); save();
+        toast(whole || !vr.missing.length ? `«${vi}» → ${en}` : `Loomi chưa biết «${vr.missing.join(", ")}»: giữ tiếng Việt, hỏi bạn ở bước đánh giá`);
+      };
+      sr.onerror = (e) => { if (e.error !== "no-speech" && e.error !== "aborted") micNote("bi-tu:" + e.error); };
+      sr.onend = () => { biBusy = false; if (!got) toast("Chưa nghe rõ. Bấm lại rồi nói 1–3 từ tiếng Việt"); render(); };
+      try { sr.start(); } catch (_) { biBusy = false; render(); }
+    };
+    const cur = recCur && REC[recCur]; // đang ghi tiếng Anh: dừng, chờ lưu xong rồi mới nghe tiếng Việt
+    if (cur && cur.on) { recStop(); setTimeout(go, 1400); } else go();
+  }
+  // Màn Đánh giá khi không có Claude: Loomi sửa chỗ chắc chắn, bạn chốt câu đúng (có thể nhờ Hiệu đính của iPhone)
+  function evalLocal(q, a, sc, mineBtn) {
+    const lf = localFix(a.text), saved = !!a.goodSaved, good = a.good != null ? a.good : lf.fixed;
+    const d = diffHtml(a.text, lf.fixed), changed = lf.edits.length > 0;
+    let h = `<div class="card col" style="gap:8px"><div class="row"><span class="xs muted grow" style="font-weight:700">BẠN NÓI</span>${mineBtn}</div>
+      <div style="font-size:17px">${changed ? d.a : esc(a.text)}</div>`;
+    if (changed) h += `<div style="height:1px;background:var(--line)"></div><div class="row"><span class="xs muted grow" style="font-weight:700">LOOMI SỬA TRÊN MÁY · CHỖ XANH</span><button class="mplay" data-act="saytxt" data-txt="${esc(lf.fixed)}" aria-label="Nghe">${ic("vol", 17)}</button></div>
+      <div style="font-size:18px;font-weight:700">${d.b}</div>
+      <div class="xs muted" style="font-weight:700;margin-top:2px">VÌ SAO</div>
+      <div class="col" style="gap:6px">${lf.edits.map((e) => `<div class="small"><b>${esc(e.from)} → ${esc(e.to)}</b>: ${whyHtml(e.why)}${e.kind === "rule" ? ` <button class="linkbtn xs" data-act="rulebad" data-id="${esc(e.id)}">Sửa này sai</button>` : ""}</div>`).join("")}</div>`;
+    else h += `<div class="small muted">Loomi chưa thấy lỗi nào chắc chắn. Máy chỉ bắt lỗi quen thuộc, nên bạn vẫn đọc lại hoặc nhờ Hiệu đính ở ô dưới.</div>`;
+    if (lf.hints.length) h += `<div class="xs muted" style="font-weight:700;margin-top:2px">GỢI Ý, BẠN TỰ QUYẾT</div><div class="col" style="gap:8px">${lf.hints.map((x) => x.kind === "old"
+      ? `<div class="small">Lỗi cũ${x.n > 1 ? ` (${x.n} lần)` : ""}: <b>${esc(x.from)}</b> → <b>${esc(x.to)}</b>${x.why ? `. ${whyHtml(x.why)}` : ""}${x.ex ? `<div class="xs muted">Câu cũ: “${esc(x.ex)}”</div>` : ""} <button class="linkbtn xs" data-act="hintapply" data-u="${sc.u}" data-from="${esc(x.from)}" data-to="${esc(x.to)}">Sửa như vậy</button></div>`
+      : `<div class="small">“${esc(x.from)}”: ${whyHtml(x.why)}</div>`).join("")}</div>`;
+    h += `</div>`;
+    if (lf.missing.length) h += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">TỪ TIẾNG VIỆT LOOMI CHƯA BIẾT</div>
+      ${lf.missing.map((m, k) => `<div class="row" style="gap:8px"><span class="small grow">«${esc(m)}» tiếng Anh là…</span><input class="fi" style="max-width:150px" id="vm${k}" data-vi="${esc(m)}" placeholder="vd: invoice"><button class="sbtn" data-act="vmsave" data-k="${k}" data-u="${sc.u}">Lưu</button></div>`).join("")}
+      <div class="xs muted">Lưu rồi thì lần sau bạn nói tiếng Việt từ này, Loomi tự đổi.</div></div>`;
+    h += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">CÂU ĐÚNG · BẠN CHỐT</div>
+      <textarea class="fi big" id="lgood" data-u="${sc.u}" rows="3" placeholder="Viết câu đúng của bạn">${esc(good)}</textarea>
+      <div class="xs muted">Muốn iPhone sửa giúp: chạm giữ chữ trong ô → <b>Công cụ viết</b> → <b>Hiệu đính</b>, rồi bấm Lưu.</div>
+      <div class="row" style="gap:8px;flex-wrap:wrap"><button class="sbtn" data-act="goodsave" data-u="${sc.u}">${ic("check", 14, 2.6)}Lưu câu đúng</button><button class="sbtn" data-act="goodok" data-u="${sc.u}">Câu này đã đúng</button><span class="grow"></span><button class="sbtn" data-act="cleargood" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div></div>`;
+    if (saved) {
+      const runs = diffRuns(String(a.text).split(/\s+/), good.split(/\s+/)).filter((r) => r.bad.length || r.good.length);
+      const dd = diffHtml(a.text, good);
+      h += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">${runs.length ? `SO VỚI CÂU BẠN NÓI · ${runs.length} CHỖ SỬA` : "CÂU CỦA BẠN ĐÃ ĐÚNG"}</div>
+        <div style="font-size:18px;font-weight:700">${dd.b}</div>
+        ${runs.length ? `<div class="col" style="gap:6px">${runs.slice(0, 6).map((r) => { const rule = lf.edits.find((e) => { const fw = String(e.from).split(/\s+/).map(normW), tw = String(e.to).split(/\s+/).map(normW); return r.bad.every((w) => fw.includes(normW(w))) && r.good.every((w) => tw.includes(normW(w))) && (r.bad.length + r.good.length) > 0; }); const why = rule ? rule.why : r.bad.length && r.bad.every((w) => VI_RE.test(w)) ? "Đổi tiếng Việt sang tiếng Anh." : editWhy(r.bad, r.good); return `<div class="small">${r.bad.length ? `<s>${esc(r.bad.join(" "))}</s> ` : ""}→ <b>${esc(r.good.join(" ") || "(bỏ)")}</b>: ${whyHtml(why)}</div>`; }).join("")}</div>` : ""}</div>`;
+      h += `<div class="lab" style="margin-top:4px">Nói lại câu đúng</div>` + recUI(`q${q.id}:sua`, { target: good, step: "noi-lai-cau-sua", id: q.id, label: "Bấm rồi nói lại câu đúng", hint: "Máy so với câu đúng, chỉ ra từ chưa rõ; lần nói này cho điểm Rõ" });
+    }
+    const ns = nearSample(q, saved ? good : lf.fixed);
+    if (ns) h += `<div class="card col" style="gap:6px"><div class="row"><span class="xs muted grow" style="font-weight:700">CÂU MẪU GẦN Ý BẠN NHẤT</span><button class="mplay" data-act="saytxt" data-txt="${esc(ns.en)}" aria-label="Nghe">${ic("vol", 17)}</button></div><div style="font-weight:600">${esc(ns.en)}</div>${S.settings.vi && ns.vi ? `<div class="small muted">${esc(ns.vi)}</div>` : ""}</div>`;
+    return h;
   }
   async function runAiFix(u) {
     const L = S.cur, a = ansOf(u), sc = L.screens.find((s) => s.k === "answer" && s.u === u), q = qOf(sc.q);
@@ -2252,7 +2522,7 @@
     if (top.length) { out.push("", "## Còn vấp nhiều nhất"); top.forEach((w) => out.push(`- ${w.term} — sai ${errCount(w)} lần`)); }
     const rv = d.ev.filter((e) => e[2] === "r");
     if (rv.length) {
-      const KIND = { w: "từ", q: "câu hỏi", n: "mục nạp", s: "bước demo", p: "câu ngắn", m: "đọc lại từ", k: "từ khóa chặng", kq: "câu khách hỏi", kp: "câu dẫn dắt", kr: "câu cứu cánh" }, by = {};
+      const KIND = { w: "từ", q: "câu hỏi", n: "mục nạp", s: "bước demo", p: "câu ngắn", m: "đọc lại từ", k: "từ khóa chặng", kq: "câu khách hỏi", kp: "câu dẫn dắt", kr: "câu cứu cánh", f: "lỗi sửa câu lặp" }, by = {};
       rv.forEach((e) => { const k = KIND[String(e[3]).split(":")[0]] || "khác"; by[k] = (by[k] || 0) + 1; });
       const nm = (key) => { const [p, ...r] = String(key).split(":"); const x = r.join(":"); if (p === "s") { const [cid, i] = r; const c = DEMOS.find((y) => y.id === cid); return `${c ? c.title : cid} bước ${+i + 1}`; } return x; };
       const other = rv.filter((e) => !/^[wq]:/.test(e[3]));
@@ -2263,6 +2533,27 @@
       if (up.length) out.push(`- Lên nấc Trôi chảy: ${up.join(", ")}`);
       const napR = [...new Set(rv.filter((e) => String(e[3]).startsWith("n:")).map((e) => e[3].slice(2)))];
       if (napR.length) out.push(`- Mục nạp đã học: ${napR.join(", ")}`);
+    }
+    // Đề xuất cham-giong-tren-may: giọng đo trên máy (log "u") và sửa câu trên máy (log "k")
+    const uv = d.ev.filter((e) => e[2] === "u" && e[6] !== "");
+    if (uv.length) {
+      const avg = (xs) => xs.length ? (xs.reduce((n, x) => n + +x, 0) / xs.length).toFixed(1).replace(".", ",") : "–";
+      const cf = uv.filter((e) => e[5] !== "").map((e) => e[5]), slow = uv.filter((e) => e[10] !== "" && +e[10] > 2).length;
+      out.push("", `## Giọng (đo trên máy): ${uv.length} lần nói`, `- Trôi chảy trung bình ${avg(uv.map((e) => e[6]))}/3 · ngừng lâu ${uv.reduce((n, e) => n + (+e[7] || 0), 0)} lần · đoạn nói liền dài nhất ${Math.max(...uv.map((e) => +e[8] || 0)).toString().replace(".", ",")} giây`);
+      out.push(`- Máy nghe chắc chắn trung bình ${avg(cf)} (0–1)${slow ? ` · ${slow} lần chậm hơn 2× giọng mẫu` : ""}`);
+    }
+    const kv = d.ev.filter((e) => e[2] === "k");
+    if (kv.length) {
+      const cm = kv.filter((e) => Array.isArray(e[4])), rules = {}, miss = new Set(), olds = new Set();
+      cm.forEach((e) => { e[4].forEach((id) => (rules[id] = (rules[id] || 0) + 1)); (e[7] || []).forEach((m) => miss.add(m)); (e[8] || []).forEach((m) => olds.add(m)); });
+      out.push("", `## Sửa trên máy: ${cm.length} câu chốt câu đúng`);
+      if (Object.keys(rules).length) out.push(`- Luật đã tự sửa: ${Object.entries(rules).map(([k, n]) => `${k}×${n}`).join(" · ")}`);
+      const self = cm.reduce((n, e) => n + (+e[5] || 0), 0); if (self) out.push(`- Chỗ bạn tự sửa (Hiệu đính hoặc tự viết): ${self}`);
+      const bi = kv.filter((e) => e[3] === "bi-tu"); if (bi.length) out.push(`- Bí từ đã nói: ${bi.map((e) => `${e[4]}${e[5] ? " → " + e[5] : " (chưa biết)"}`).join(" · ")}`);
+      const dict = kv.filter((e) => e[3] === "tu-dien"); if (dict.length) out.push(`- Từ tự thêm: ${dict.map((e) => `${e[4]} = ${e[5]}`).join(" · ")}`);
+      if (miss.size) out.push(`- Tiếng Việt Loomi chưa biết: ${[...miss].join(", ")}`);
+      if (olds.size) out.push(`- Lỗi cũ gặp lại: ${[...olds].join(", ")}`);
+      const bad = kv.filter((e) => e[3] === "luat-sai" || e[3] === "cap-sai"); if (bad.length) out.push(`- Bạn báo sửa sai: ${bad.map((e) => e[4]).join(", ")}${Object.keys(S.ruleOff || {}).length ? ` · luật đang tắt: ${Object.keys(S.ruleOff).join(", ")}` : ""}`);
     }
     const rd = [...new Set(d.ev.filter((e) => e[2] === "o").map((e) => e[3]))], apr = new Set(d.ev.filter((e) => e[2] === "a").map((e) => e[3]));
     const mic = (S.micLog || []).filter((e) => e[0] === day);
@@ -2331,6 +2622,12 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122302", items: [
+      ["Đánh giá câu bạn nói chạy ngay trên máy: Loomi sửa lỗi quen thuộc kèm lý do ngắn, bạn chốt câu đúng (có thể nhờ Hiệu đính của iPhone)", "them/tu"],
+      ["Ô Câu trả lời có nút Xóa hết và nút 🇻🇳 Bí từ: nói tiếng Việt, Loomi đổi sang tiếng Anh", "them/tu"],
+      ["Sau mỗi lần nói: dòng Trôi chảy (ngừng lâu, đoạn nói liền) và nút So với mẫu", "them/tu"],
+      ["Nút Tích hợp Claude: dự kiến triển khai sau, thay cho copy dán sang app Claude", "them/tu"],
+    ] },
     { v: "2026122301", items: [
       ["Ghi âm: dừng xong bấm nói lại được ngay, không còn mất lần nói mới", "them/tu"],
       ["Mọi nút nghe và Giọng mình: bấm một lần là nghe, bấm lần nữa là ngưng (bỏ thanh Ngưng nổi)", "them/tu"],
@@ -2594,7 +2891,10 @@
       case "lstart": startLesson(t.dataset.t, { q: +t.dataset.q }); break;
       case "ldrop": if (confirm("Bỏ lượt đang học dở? Lượt này sẽ không được tính.")) { S.cur = null; save(); render(); } break;
       case "lexit": stopSpeak(); stopTimers(); save(); go(L && L.type === "q1" ? `them/hoi/${L.qs[0]}` : ""); break;
-      case "lnext": lgo(1); break;
+      case "lnext": {
+        if (sc && sc.k === "eval") { const x = ansOf(sc.u); if (!x.ai && !x.goodSaved && (x.text || "").trim()) { const el = $("#lgood"); x.good = el ? el.value.trim() || localFix(x.text).fixed : localFix(x.text).fixed; commitGood(qOf(sc.q), x, L); save(); } }
+        lgo(1); break;
+      }
       case "lback": { if (sc && sc.k === "answer") { const el = $("#lans"); if (el) ansOf(sc.u).text = el.value; } lgo(-1); break; }
       case "cardnext": { // thẻ từ, thẻ mục Nạp: chọn Nhớ/Quên trước, bấm Học tiếp mới ghi điểm
         const k = t.dataset.k, x = ansOf(k);
@@ -2649,11 +2949,48 @@
       }
       case "skipq": { const x = ansOf(sc.u); x.text = ""; let j = L.i + 1; while (L.screens[j] && L.screens[j].u === sc.u) j++; L.i = j - 1; lgo(1); break; }
       case "aistop": { const x = ansOf(+t.dataset.u); x.tok = 0; x.aiBusy = false; x.aiErr = "Đã bỏ qua bước Claude chấm"; save(); render(); break; }
-      case "askclaude": {
-        const x = ansOf(+t.dataset.u), q = qOf(sc.q);
+      case "askclaude": { // Claude ngay trong app (cần kết nối); chưa có thì báo dự kiến (duyệt 2026-12-23: bỏ copy dán sang app Claude)
         if (hasAI()) { runAiFix(+t.dataset.u); break; }
-        copyText(copyPrompt(q.en, x.text)).then((ok) => toast(ok ? "Đã copy · mở app Claude và dán vào" : "Không copy được"));
+        toast("Tích hợp Claude ngay trong app: dự kiến triển khai sau. Hiện Loomi sửa câu trên máy.");
         break;
+      }
+      case "clearans": { const x = ansOf(+t.dataset.u); x.text = ""; const el = $("#lans"); if (el) { el.value = ""; el.focus(); } save(); break; }
+      case "cleargood": { const x = ansOf(+t.dataset.u); x.good = ""; x.goodSaved = false; const el = $("#lgood"); if (el) { el.value = ""; el.focus(); } save(); break; }
+      case "goodsave": case "goodok": {
+        const u = +t.dataset.u, x = ansOf(u), el = $("#lgood");
+        x.good = a === "goodok" ? x.text : el ? el.value.trim() : x.good || "";
+        if (!x.good.trim()) { toast("Ô câu đúng đang trống"); break; }
+        commitGood(qOf(sc.q), x, L); save(); render();
+        toast(a === "goodok" ? "Đã ghi: câu của bạn đúng" : "Đã lưu câu đúng · giờ nói lại một lần");
+        break;
+      }
+      case "hintapply": {
+        const x = ansOf(+t.dataset.u), el = $("#lgood"), from = t.dataset.from, to = t.dataset.to;
+        const cur = el ? el.value : x.good != null ? x.good : localFix(x.text).fixed;
+        x.good = cur.replace(new RegExp(`(^|[^\\w'])${escRx(from)}(?=$|[^\\w'])`, "i"), (m, p) => p + to); x.goodSaved = false; save(); render(); break;
+      }
+      case "vmsave": {
+        const el = $("#vm" + t.dataset.k), en = el ? el.value.trim() : "";
+        if (!en) { toast("Gõ tiếng Anh trước đã"); break; }
+        S.myDict = S.myDict || {}; S.myDict[viKey(el.dataset.vi)] = en; logEvent("k", "tu-dien", el.dataset.vi, en);
+        const x = ansOf(+t.dataset.u); if (!x.goodSaved) x.good = null; save(); render(); toast(`Đã nhớ: «${el.dataset.vi}» = ${en}`); break;
+      }
+      case "rulebad": {
+        const id = t.dataset.id; S.ruleBad = S.ruleBad || {}; S.ruleBad[id] = (S.ruleBad[id] || 0) + 1; logEvent("k", "luat-sai", id);
+        const hits = (S.ruleHits || {})[id] || 0;
+        if (S.ruleBad[id] * 10 >= Math.max(10, hits)) { S.ruleOff = S.ruleOff || {}; S.ruleOff[id] = today(); toast(`Đã tắt luật ${id} · báo trong tóm tắt`); }
+        else toast(`Đã ghi: luật ${id} sửa sai`);
+        save(); render(); break;
+      }
+      case "bitu": biTu(+t.dataset.u); break;
+      case "recvs": { // So với mẫu: nghe giọng mình rồi nghe giọng mẫu
+        const r = REC[t.dataset.k], txt = t.dataset.txt;
+        if (!r || !r.url) break;
+        stopSpeak(); stopAudio(); curAudio = new Audio(r.url); markPlay(t);
+        const done = () => { unmarkPlay(); curAudio = null; };
+        curAudio.onended = () => { done(); speak(txt, { mark: t }); };
+        curAudio.onpause = () => { if (curAudio && !curAudio.ended) done(); };
+        curAudio.play().catch(done); break;
       }
       case "qgrade": { const g = capByScore("q" + t.dataset.q, +t.dataset.g), x = ansOf(sc.u); grade("q:" + t.dataset.q, g); logEvent("q", +t.dataset.q, g, (x.text || "").slice(0, 160)); save(); lgo(1); break; }
       case "nacgrade": {
@@ -2719,6 +3056,8 @@
         save(); toast(g === 2 ? "Giãn lịch gặp lại" : g === 1 ? "Gặp lại sau vài ngày" : "Gặp lại ngày mai");
         go(`them/demo/${cid}/kit/${kind}/${n + 1 < items.length ? n + 1 : "xong"}`); break;
       }
+      case "fixgrade": { const k = "f:" + t.dataset.f; grade(k, capByScore(k, +t.dataset.g)); save(); lgo(1); break; }
+      case "fixoff": { const e = (S.fixBook || {})[t.dataset.f]; if (e) { e.off = today(); logEvent("k", "cap-sai", t.dataset.f); } save(); toast("Đã bỏ cặp sửa này"); lgo(1); break; }
       case "prongrade": { const k = "m:" + t.dataset.w; grade(k, capByScore(k, +t.dataset.g)); save(); lgo(1); break; }
       case "dqagrade": { const k = t.dataset.k, g = capByScore(t.dataset.rk, +t.dataset.g); if (k.startsWith("w:")) gradeWord(k.slice(2), g); else grade(k, g); save(); lgo(1); break; }
       case "stepgrade": {
@@ -2919,6 +3258,7 @@
     if (t.id === "libq") { libQ = t.value; $("#libres").innerHTML = libResults(); return; }
     if (!S.cur) return;
     if (t.id === "lans") { ansOf(+t.dataset.u).text = t.value; save(); }
+    if (t.id === "lgood") { const x = ansOf(+t.dataset.u); x.good = t.value; x.goodSaved = false; save(); }
     if (t.id === "ldict") { ansOf("d" + t.dataset.d).text = t.value; save(); }
     if (t.id === "vpaste") { ansOf("v").paste = t.value; save(); }
     if (t.id === "lviet") {

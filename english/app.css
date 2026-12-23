@@ -395,3 +395,5 @@ html[data-mode="dark"] .updbar { background: var(--surf2); box-shadow: inset 0 0
 .play.xl .stopsq.sm { width: 34px; height: 34px; border-radius: 8px; }
 .playing { box-shadow: inset 0 0 0 2px currentColor; }
 .play.xl.playing { box-shadow: none; }
+/* nút chữ nhỏ trong dòng (Sửa này sai, Sửa như vậy) */
+.linkbtn { background: none; border: 0; padding: 2px 0; color: var(--text); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
