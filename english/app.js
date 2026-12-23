@@ -525,7 +525,12 @@
     if (prev && !prev.finished && !prev.old) recKill(prev);
     stopSpeak(); stopAudio();
     const opt = RECOPT[key] || {};
-    if (opt.into) { const el = $(opt.into), a = ansOf(opt.u); if (el) a.text = el.value; if (!a.recT0) a.recT0 = Date.now(); }
+    if (opt.into) {
+      const el = $(opt.into), a = ansOf(opt.u), f = opt.field || "text";
+      a[f] = opt.replace ? "" : el ? el.value : a[f] || ""; // ô Câu đúng: nói là thay cả câu trong ô
+      if (f === "text" && !a.recT0) a.recT0 = Date.now();
+      if (f === "good") a.goodSaved = false;
+    }
     const old = prev || {};
     const r = REC[key] = { on: true, starting: true, t0: Date.now(), text: "", done: "", interim: "", url: old.url, srOk: !!SR, mrOk: true, err: "", finished: false, pm: null, restarts: 0 };
     r.blobP = new Promise((res) => { r.blobRes = res; });
@@ -641,7 +646,7 @@
     r.flu = said ? fluency(r, said, opt.target) : null; r.env = null; clearTimeout(r.viT);
     (r.viLog || []).forEach((c) => logEvent("k", "bi-tu", c.vi, c.missing.length ? "" : c.en));
     if (said && (r.flu || r.conf)) { const L = ctx(); logEvent("u", (L.free ? "ht-" : "") + (opt.step || (opt.into ? "tu-tra-loi" : "")), key, r.conf || "", r.flu ? r.flu.sc : "", r.flu ? r.flu.pauses : "", r.flu ? r.flu.longest : "", r.flu ? r.flu.wpm : "", r.flu && r.flu.ratio != null ? r.flu.ratio : "", L.num || 0); }
-    if (opt.u != null && opt.into && said) { const a = ansOf(opt.u); a.text = ((a.text || "").trim() + " " + said).trim(); a.spoken = true; }
+    if (opt.u != null && opt.into && said) { const a = ansOf(opt.u), f = opt.field || "text"; a[f] = ((a[f] || "").trim() + " " + said).trim(); if (f === "text") a.spoken = true; else a.goodSaved = false; }
     if (opt.target && said) pmCheck(key, opt);
     const ms = key.match(/^q(\d+):sua$/), csc = S.cur && S.cur.screens ? S.cur.screens[S.cur.i] : null;
     if (ms && csc && csc.k === "eval") { const a = ansOf(csc.u); if (a.goodSaved && !a.ai) answerScoreLocal(qOf(+ms[1]), a); }
@@ -676,16 +681,28 @@
   function recLive(key) {
     const el = $("#reclive"), r = REC[key], o = RECOPT[key] || {};
     if (el && r) el.innerHTML = `${esc(r.text)} <span class="muted">${esc(r.interim)}</span>`;
-    if (r && o.into && o.u != null) { const ta = $(o.into); if (ta) { ta.value = [(ansOf(o.u).text || "").trim(), r.text, r.interim].filter(Boolean).join(" "); viMissPaint(ta.value); } } // chữ vào ô ngay khi nói
+    if (r && o.into && o.u != null) { const ta = $(o.into); if (ta) { ta.value = [(ansOf(o.u)[o.field || "text"] || "").trim(), r.text, r.interim].filter(Boolean).join(" "); if (!o.field) viMissPaint(ta.value); } } // chữ vào ô ngay khi nói
   }
-  // Chữ tiếng Việt còn trong ô mà từ điển trên máy chưa có: báo ngay, chỉ cách đổi bằng Dịch của iPhone
-  function viMissHtml(text) {
-    const m = [...new Set(localFix(text || "").missing)];
-    if (!m.length) return "";
-    return `<div class="card tight col" style="gap:4px;border:1px solid var(--vap-s)"><div class="small"><b>Loomi chưa biết:</b> ${m.map((x) => `«${esc(x)}»`).join(", ")}</div>
-      <div class="xs muted">Từ điển trên máy chưa có các từ này nên giữ tiếng Việt. Đổi ngay: chạm giữ chữ đó trong ô → <b>Dịch</b> → <b>Thay bằng bản dịch</b>. Hoặc để nguyên, bước Đánh giá sẽ hỏi và nhớ cho lần sau.</div></div>`;
+  const viMissPaint = (text) => { const el = $("#livefix"); if (el) el.innerHTML = liveFixHtml(text, +el.dataset.u); };
+  /* Loomi sửa trên máy ngay ở màn trả lời, cập nhật khi đang nói/gõ (người học đề xuất 2026-12-23: sửa ở màn nói luôn,
+     màn Đánh giá chỉ lấy câu đã sửa cho đỡ rối). Ô trả lời giữ nguyên văn để tính điểm Đúng. */
+  function liveFixHtml(text, u) {
+    if (!String(text || "").trim()) return "";
+    const lf = localFix(text), d = diffHtml(text, lf.fixed), changed = lf.edits.length > 0;
+    if (!changed && !lf.hints.length && !lf.missing.length) return `<div class="xs muted" style="color:var(--on)">${ic("check", 13, 2.6)} Loomi chưa thấy lỗi chắc chắn trong câu này.</div>`;
+    let h = `<div class="card tight col" style="gap:8px">`;
+    if (changed) h += `<div class="row"><span class="xs muted grow" style="font-weight:700">LOOMI SỬA TRÊN MÁY · CHỖ XANH</span><button class="mplay" data-act="saytxt" data-txt="${esc(lf.fixed)}" aria-label="Nghe">${ic("vol", 17)}</button></div>
+      <div style="font-size:17px;font-weight:700">${d.b}</div>
+      <div class="col" style="gap:4px">${lf.edits.map((e) => `<div class="xs"><b>${esc(e.from)} → ${esc(e.to)}</b>: ${whyHtml(e.why)}${e.kind === "rule" ? ` <button class="linkbtn xs" data-act="rulebad" data-id="${esc(e.id)}">Sửa này sai</button>` : ""}</div>`).join("")}</div>`;
+    if (lf.hints.length) h += `<div class="xs muted" style="font-weight:700">GỢI Ý, BẠN TỰ QUYẾT</div>${lf.hints.map((x) => x.kind === "old"
+      ? `<div class="xs">Lỗi cũ${x.n > 1 ? ` (${x.n} lần)` : ""}: <b>${esc(x.from)}</b> → <b>${esc(x.to)}</b>${x.why ? `. ${whyHtml(x.why)}` : ""} <button class="linkbtn xs" data-act="hintapply" data-u="${u}" data-from="${esc(x.from)}" data-to="${esc(x.to)}">Sửa như vậy</button></div>`
+      : `<div class="xs">“${esc(x.from)}”: ${whyHtml(x.why)}</div>`).join("")}`;
+    const miss = [...new Set(lf.missing)];
+    if (miss.length) h += `<div class="xs" style="font-weight:700;color:var(--vap)">LOOMI CHƯA BIẾT TỪ NÀY</div>
+      ${miss.map((m, k) => `<div class="row" style="gap:8px"><span class="small grow">«${esc(m)}» tiếng Anh là…</span><input class="fi" style="max-width:140px" id="vm${k}" data-vi="${esc(m)}" placeholder="vd: lollipop"><button class="sbtn" data-act="vmsave" data-k="${k}" data-u="${u}">Lưu</button></div>`).join("")}
+      <div class="xs muted">Không biết thì chạm giữ chữ đó trong ô → <b>Dịch</b> → <b>Thay bằng bản dịch</b>.</div>`;
+    return h + `</div>`;
   }
-  const viMissPaint = (text) => { const el = $("#vimiss"); if (el) el.innerHTML = viMissHtml(text); };
   // Tiếng Việt → tiếng Anh cho một cụm nghe được (cả cụm trước, rồi từng phần)
   function viConvert(t) {
     const vi = String(t || "").trim(), whole = viLookup(vi);
@@ -981,9 +998,9 @@
         ${recUI(`q${q.id}:tl`, { u: sc.u, into: "#lans", label: "Bấm để nói câu trả lời", again: "Bấm để nói thêm", hint: "Loomi nghe rồi điền chữ vào ô; bấm lần nữa để dừng" })}
         <label><span class="fl">Câu trả lời của bạn</span><textarea class="fi big" id="lans" data-u="${sc.u}" rows="3" placeholder="Gõ câu trả lời, hoặc bấm micro ở trên để nói">${esc(a.text || "")}</textarea></label>
         <div class="row" style="justify-content:flex-end;margin-top:-4px"><button class="sbtn" data-act="clearans" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div>
-        <div id="vimiss">${viMissHtml(a.text)}</div>
+        <div id="livefix" data-u="${sc.u}">${liveFixHtml(a.text, sc.u)}</div>
         ${biBox(sc.u)}
-        <div class="xs muted">Hoặc gõ chen tiếng Việt vào câu: Loomi tự đổi sang tiếng Anh ở bước đánh giá.</div>`,
+        <div class="xs muted">Hoặc gõ chen tiếng Việt vào câu: Loomi đổi sang tiếng Anh ngay ở khung Loomi sửa trên máy.</div>`,
         `<button class="btn primary big" data-act="tofix">Xem đánh giá ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="skipq">Bỏ qua câu này</button>`);
     },
     // Bước 3 (mới, theo góp ý 2026-12-22): đánh giá đúng câu bạn nói trước, rồi mới học theo mẫu.
@@ -1517,24 +1534,17 @@
   function evalLocal(q, a, sc, mineBtn) {
     const lf = localFix(a.text), saved = !!a.goodSaved, good = a.good != null ? a.good : lf.fixed;
     const d = diffHtml(a.text, lf.fixed), changed = lf.edits.length > 0;
-    let h = `<div class="card col" style="gap:8px"><div class="row"><span class="xs muted grow" style="font-weight:700">BẠN NÓI</span>${mineBtn}</div>
-      <div style="font-size:17px">${changed ? d.a : esc(a.text)}</div>`;
-    if (changed) h += `<div style="height:1px;background:var(--line)"></div><div class="row"><span class="xs muted grow" style="font-weight:700">LOOMI SỬA TRÊN MÁY · CHỖ XANH</span><button class="mplay" data-act="saytxt" data-txt="${esc(lf.fixed)}" aria-label="Nghe">${ic("vol", 17)}</button></div>
-      <div style="font-size:18px;font-weight:700">${d.b}</div>
-      <div class="xs muted" style="font-weight:700;margin-top:2px">VÌ SAO</div>
-      <div class="col" style="gap:6px">${lf.edits.map((e) => `<div class="small"><b>${esc(e.from)} → ${esc(e.to)}</b>: ${whyHtml(e.why)}${e.kind === "rule" ? ` <button class="linkbtn xs" data-act="rulebad" data-id="${esc(e.id)}">Sửa này sai</button>` : ""}</div>`).join("")}</div>`;
-    else h += `<div class="small muted">Loomi chưa thấy lỗi nào chắc chắn. Máy chỉ bắt lỗi quen thuộc, nên bạn vẫn đọc lại hoặc nhờ Hiệu đính ở ô dưới.</div>`;
-    if (lf.hints.length) h += `<div class="xs muted" style="font-weight:700;margin-top:2px">GỢI Ý, BẠN TỰ QUYẾT</div><div class="col" style="gap:8px">${lf.hints.map((x) => x.kind === "old"
-      ? `<div class="small">Lỗi cũ${x.n > 1 ? ` (${x.n} lần)` : ""}: <b>${esc(x.from)}</b> → <b>${esc(x.to)}</b>${x.why ? `. ${whyHtml(x.why)}` : ""}${x.ex ? `<div class="xs muted">Câu cũ: “${esc(x.ex)}”</div>` : ""} <button class="linkbtn xs" data-act="hintapply" data-u="${sc.u}" data-from="${esc(x.from)}" data-to="${esc(x.to)}">Sửa như vậy</button></div>`
-      : `<div class="small">“${esc(x.from)}”: ${whyHtml(x.why)}</div>`).join("")}</div>`;
-    h += `</div>`;
-    if (lf.missing.length) h += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">TỪ TIẾNG VIỆT LOOMI CHƯA BIẾT</div>
-      ${lf.missing.map((m, k) => `<div class="row" style="gap:8px"><span class="small grow">«${esc(m)}» tiếng Anh là…</span><input class="fi" style="max-width:150px" id="vm${k}" data-vi="${esc(m)}" placeholder="vd: invoice"><button class="sbtn" data-act="vmsave" data-k="${k}" data-u="${sc.u}">Lưu</button></div>`).join("")}
-      <div class="xs muted">Lưu rồi thì lần sau bạn nói tiếng Việt từ này, Loomi tự đổi.</div></div>`;
-    h += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">CÂU ĐÚNG · BẠN CHỐT</div>
-      <textarea class="fi big" id="lgood" data-u="${sc.u}" rows="3" placeholder="Viết câu đúng của bạn">${esc(good)}</textarea>
-      <div class="xs muted">Muốn iPhone sửa giúp: chạm giữ chữ trong ô → <b>Công cụ viết</b> → <b>Hiệu đính</b>, rồi bấm Lưu.</div>
-      <div class="row" style="gap:8px;flex-wrap:wrap"><button class="sbtn" data-act="goodsave" data-u="${sc.u}">${ic("check", 14, 2.6)}Lưu câu đúng</button><button class="sbtn" data-act="goodok" data-u="${sc.u}">Câu này đã đúng</button><span class="grow"></span><button class="sbtn" data-act="cleargood" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div></div>`;
+    // Màn trả lời đã hiện chỗ Loomi sửa; ở đây chỉ còn câu bạn nói (một dòng) và ô Câu đúng
+    let h = `<div class="card tight col" style="gap:4px"><div class="row"><span class="xs muted grow" style="font-weight:700">BẠN NÓI · NGUYÊN VĂN</span>${mineBtn}</div><div class="small muted">${esc(a.text)}</div>${changed ? `<div class="xs muted">Loomi đã sửa ${lf.edits.length} chỗ trên máy, câu đã sửa nằm sẵn trong ô dưới.</div>` : ""}</div>`;
+    const miss = [...new Set(lf.missing)];
+    if (miss.length) h += `<div class="card tight col" style="gap:8px"><div class="xs" style="font-weight:700;color:var(--vap)">CÒN TỪ TIẾNG VIỆT LOOMI CHƯA BIẾT</div>
+      ${miss.map((m, k) => `<div class="row" style="gap:8px"><span class="small grow">«${esc(m)}» tiếng Anh là…</span><input class="fi" style="max-width:140px" id="vm${k}" data-vi="${esc(m)}" placeholder="vd: lollipop"><button class="sbtn" data-act="vmsave" data-k="${k}" data-u="${sc.u}">Lưu</button></div>`).join("")}</div>`;
+    h += `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">CÂU ĐÚNG · BẠN CHỐT${saved ? " · ĐÃ LƯU" : ""}</div>
+      <div class="xs muted">${a.good != null && a.good !== lf.fixed ? "Câu bạn đang sửa." : changed || lf.missing.length ? "Loomi điền sẵn câu đã sửa trên máy." : "Loomi điền sẵn câu bạn nói (chưa thấy lỗi chắc chắn)."} Sửa tiếp nếu cần, rồi bấm <b>Lưu</b>.</div>
+      <textarea class="fi big" id="lgood" data-u="${sc.u}" rows="3" placeholder="Viết hoặc nói câu đúng của bạn">${esc(good)}</textarea>
+      ${recUI(`q${q.id}:dung`, { u: sc.u, into: "#lgood", field: "good", replace: true, label: "Hoặc bấm để nói cả câu đúng", again: "Bấm để nói lại cả câu đúng", hint: "Nói là thay chữ trong ô; bấm lần nữa để dừng" })}
+      <div class="xs muted">Muốn iPhone sửa giúp: chạm giữ chữ trong ô → <b>Công cụ viết</b> → <b>Hiệu đính</b>.</div>
+      <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn primary" style="flex:1" data-act="goodsave" data-u="${sc.u}">${ic("check", 16, 2.6)} Lưu câu trong ô là câu đúng</button><button class="sbtn" data-act="cleargood" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div></div>`;
     if (saved) {
       const runs = diffRuns(String(a.text).split(/\s+/), good.split(/\s+/)).filter((r) => r.bad.length || r.good.length);
       const dd = diffHtml(a.text, good);
@@ -2749,6 +2759,10 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122309", items: [
+      ["Loomi sửa trên máy ngay ở màn trả lời, trong lúc bạn nói; màn Đánh giá chỉ còn câu đã sửa để bạn chốt", "them/tu"],
+      ["Ô Câu đúng có micro: nói cả câu đúng là thay chữ trong ô; nút Lưu luôn lưu đúng câu đang nằm trong ô", "them/tu"],
+    ] },
     { v: "2026122308", items: [
       ["Có sẵn vài mục nạp mẫu để thử thẻ Cấu trúc câu và Ngữ pháp; khung câu bạn nạp hiện ở ô Mẫu câu kể cả khi thuộc giai đoạn sau", "them/tu"],
     ] },
@@ -3106,14 +3120,15 @@
       case "cleargood": { const x = ansOf(+t.dataset.u); x.good = ""; x.goodSaved = false; const el = $("#lgood"); if (el) { el.value = ""; el.focus(); } save(); break; }
       case "goodsave": case "goodok": {
         const u = +t.dataset.u, x = ansOf(u), el = $("#lgood");
-        x.good = a === "goodok" ? x.text : el ? el.value.trim() : x.good || "";
-        if (!x.good.trim()) { toast("Ô câu đúng đang trống"); break; }
+        x.good = el ? el.value.trim() : (x.good != null ? x.good : localFix(x.text).fixed).trim(); // luôn lưu câu đang nằm trong ô, không lấy câu gốc
+        if (!x.good) { toast("Ô câu đúng đang trống"); break; }
         commitGood(qOf(sc.q), x, L); save(); render();
-        toast(a === "goodok" ? "Đã ghi: câu của bạn đúng" : "Đã lưu câu đúng · giờ nói lại một lần");
+        toast(x.good === (x.text || "").trim() ? "Đã ghi: câu bạn nói đã đúng" : "Đã lưu câu đúng · giờ nói lại một lần");
         break;
       }
       case "hintapply": {
         const x = ansOf(+t.dataset.u), el = $("#lgood"), from = t.dataset.from, to = t.dataset.to;
+        if (!el && $("#lans")) { const ta = $("#lans"); x.text = ta.value.replace(new RegExp(`(^|[^\\w'])${escRx(from)}(?=$|[^\\w'])`, "i"), (m, p) => p + to); ta.value = x.text; save(); viMissPaint(x.text); break; } // ở màn trả lời: sửa thẳng câu trả lời
         const cur = el ? el.value : x.good != null ? x.good : localFix(x.text).fixed;
         x.good = cur.replace(new RegExp(`(^|[^\\w'])${escRx(from)}(?=$|[^\\w'])`, "i"), (m, p) => p + to); x.goodSaved = false; save(); render(); break;
       }
