@@ -2902,6 +2902,68 @@ window.DATA = {
    "ex": "",
    "qr": "pat ợv đi ờ-MAUNT",
    "ipa": "/pɑːrt əv ði əˈmaʊnt/"
+  },
+  {
+   "file": "2026-12-23-du-lieu-thu-loai",
+   "from": 1,
+   "ma": [],
+   "kind": "cum",
+   "q": "",
+   "en": "follow up",
+   "vi": "hỏi lại sau, theo sát việc",
+   "ex": "",
+   "qr": "pho-lâu ắp",
+   "ipa": "/ˈfɑː.loʊ ʌp/"
+  },
+  {
+   "file": "2026-12-23-du-lieu-thu-loai",
+   "from": 1,
+   "ma": [],
+   "kind": "khung",
+   "q": "",
+   "en": "Let me ___ first.",
+   "ex": "Let me check the invoice first.",
+   "vi": "Để tôi ___ trước đã.",
+   "when": "Cần thời gian kiểm tra trước khi trả lời",
+   "g": 5,
+   "qr": ""
+  },
+  {
+   "file": "2026-12-23-du-lieu-thu-loai",
+   "from": 1,
+   "ma": [],
+   "kind": "khung",
+   "q": "",
+   "en": "I'm still working on ___.",
+   "ex": "I'm still working on the report.",
+   "vi": "Tôi vẫn đang làm ___.",
+   "when": "Báo việc chưa xong",
+   "g": 6,
+   "qr": ""
+  },
+  {
+   "file": "2026-12-23-du-lieu-thu-loai",
+   "from": 1,
+   "ma": [],
+   "kind": "meo",
+   "q": "Không nói \"married with\"",
+   "en": "She is married to a doctor",
+   "ex": "She is married with a doctor",
+   "vi": "\"cưới ai\" là *married to* (người), không dùng *with*.",
+   "rule": true,
+   "qr": ""
+  },
+  {
+   "file": "2026-12-23-du-lieu-thu-loai",
+   "from": 1,
+   "ma": [],
+   "kind": "meo",
+   "q": "Việc đang làm dở thì dùng \"am / is / are + -ing\"",
+   "en": "I'm working on the report now",
+   "ex": "I work on the report now",
+   "vi": "việc chưa xong, đang làm quanh lúc nói thì dùng *I'm working on…*, không dùng *I work on…*.",
+   "rule": false,
+   "qr": ""
   }
  ],
  "khung": {
@@ -10911,6 +10973,16 @@ window.DATA = {
    "why": "Câu hỏi thì đưa *can / will…* lên đầu: *Can you see it?* (nói *You can see it?* chỉ khi ngạc nhiên).",
    "src": "[EGP] A1 questions with modals",
    "map": {}
+  },
+  {
+   "id": "N:2026-12-23-du-lieu-thu-loai:1",
+   "name": "Không nói \"married with\"",
+   "re": "\\bmarried with\\b",
+   "to": "married to",
+   "kind": "fix",
+   "why": "\"cưới ai\" là *married to* (người), không dùng *with*.",
+   "src": "[PEU] mục *marry* · dữ liệu thử 2026-12-23",
+   "map": {}
   }
  ],
  "demoKit": {
@@ -12839,6 +12911,41 @@ window.DATA = {
    "part of the amount",
    "mục nạp (từ vựng)",
    "7",
+   1
+  ],
+  [
+   "n:follow up",
+   "follow up",
+   "mục nạp (từ vựng)",
+   "7",
+   1
+  ],
+  [
+   "n:Let me ___ first.",
+   "Let me ___ first.",
+   "mục nạp (cấu trúc câu)",
+   "3",
+   1
+  ],
+  [
+   "n:I'm still working on ___.",
+   "I'm still working on ___.",
+   "mục nạp (cấu trúc câu)",
+   "3",
+   1
+  ],
+  [
+   "n:She is married to a doctor",
+   "She is married to a doctor",
+   "mục nạp (ngữ pháp)",
+   "4",
+   1
+  ],
+  [
+   "n:I'm working on the report now",
+   "I'm working on the report now",
+   "mục nạp (ngữ pháp)",
+   "4",
    1
   ]
  ]

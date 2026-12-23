@@ -802,7 +802,8 @@
   const stageGroups = () => { const c = luotCount(); return c < 144 ? [1, 2, 3, 4] : c < 290 ? [1, 2, 3, 4, 5, 6] : [1, 2, 3, 4, 5, 6, 7, 8]; };
   function patsFor(q) {
     if (!q || !PATS.length) return [];
-    const t = q.en.toLowerCase(), ok = stageGroups(), gs = [];
+    const napG = (D.napLessons || []).filter((n) => n.kind === "khung" && n.g).map((n) => n.g); // khung bạn tự nạp: hiện cả khi nhóm thuộc giai đoạn sau
+    const t = q.en.toLowerCase(), ok = [...new Set([...stageGroups(), ...napG])], gs = [];
     [[6, /working on|this week|progress|finish|task|project|busy|deadline|ready/], [8, /think|opinion|idea|suggest|prefer|should|favou?rite/], [7, /why|how does|explain|process|work\?/],
       [5, /mean|confirm|clarify/], [1, /before|used to|yesterday|last |next |will |plan|future|did you|have you/], [4, /how are|how's|weekend|hobby|like|free time|family|feel|today/]]
       .forEach(([g, re]) => { if (re.test(t) && ok.includes(g) && !gs.includes(g)) gs.push(g); });
@@ -2748,6 +2749,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122308", items: [
+      ["Có sẵn vài mục nạp mẫu để thử thẻ Cấu trúc câu và Ngữ pháp; khung câu bạn nạp hiện ở ô Mẫu câu kể cả khi thuộc giai đoạn sau", "them/tu"],
+    ] },
     { v: "2026122307", items: [
       ["Màn Đánh giá giờ tự sửa 31 lỗi ngữ pháp quen thuộc (bộ luật đã duyệt), mỗi chỗ có lý do ngắn", "them/tu"],
       ["Mục bạn nạp chia theo Loại: Từ vựng thành thẻ từ và vào Bí từ; Cấu trúc câu thành thẻ nói câu của bạn theo khung; Ngữ pháp thành thẻ mẹo và luật sửa câu", "them/tu"],
