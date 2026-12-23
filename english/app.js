@@ -418,6 +418,7 @@
   const curScreen = () => S.cur && S.cur.screens[S.cur.i];
   function lgo(delta) {
     const L = S.cur; if (!L) return;
+    if (biSR || biState) { biEnd(""); } // rời màn: tắt hẳn Bí từ
     if (recCur) recStop();
     let i = L.i + delta;
     // bỏ qua: bước nấc ở chế độ Nhanh; bước Đánh giá khi chưa trả lời gì
@@ -518,6 +519,7 @@
     if (r.blobRes) r.blobRes(null);
   }
   function recStart(key) {
+    if (biSR || biBusy()) { biEnd(""); setTimeout(() => recStart(key), 400); return; } // trả micro từ Bí từ trước, rồi mới nghe tiếng Anh
     if (recCur && recCur !== key) recStop();
     const prev = REC[key];
     if (prev && !prev.finished && !prev.old) recKill(prev);
@@ -600,7 +602,7 @@
     let first = on.indexOf(true), last = on.lastIndexOf(true); if (first < 0) return { quiet: true };
     let pauses = 0, run = 0, best = 0, gap = 0;
     for (let i = first; i <= last; i++) { if (on[i]) { if (gap >= 20) pauses++; if (gap >= 8) run = 0; gap = 0; run++; best = Math.max(best, run); } else { gap++; if (gap < 8) run++; } }
-    const secs = (last - first + 1) / 20, words = String(said || "").split(/\s+/).filter(Boolean).length, wpm = secs > 0.5 ? Math.round(words / secs * 60) : 0;
+    const secs = (last - first + 1) / 20, words = String(said || "").split(/\s+/).filter(Boolean).length; if (words < 3) return null; const wpm = secs > 0.5 ? Math.round(words / secs * 60) : 0;
     const ratio = target ? +(secs / Math.max(0.6, String(target).split(/\s+/).length / 2.5)).toFixed(1) : null; // giọng mẫu ~150 từ/phút
     const low = peak < 0.03, longest = +(best / 20).toFixed(1);
     let sc = 3; if (pauses >= 2) sc--; if ((ratio && ratio > 2) || (wpm && wpm < 60)) sc--; if (words >= 6 && longest < 3) sc--;
@@ -934,8 +936,9 @@
         ${patHtml(q)}
         ${recUI(`q${q.id}:tl`, { u: sc.u, into: "#lans", label: "Bấm để nói câu trả lời", again: "Bấm để nói thêm", hint: "Loomi nghe rồi điền chữ vào ô; bấm lần nữa để dừng" })}
         <label><span class="fl">Câu trả lời của bạn</span><textarea class="fi big" id="lans" data-u="${sc.u}" rows="3" placeholder="Gõ câu trả lời, hoặc bấm micro ở trên để nói">${esc(a.text || "")}</textarea></label>
-        <div class="row" style="gap:8px"><button class="sbtn" data-act="bitu" data-u="${sc.u}">🇻🇳 ${biBusy ? "Đang nghe tiếng Việt…" : "Bí từ: nói tiếng Việt"}</button><span class="grow"></span><button class="sbtn" data-act="clearans" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div>
-        <div class="xs muted">Bí từ? Bấm 🇻🇳 rồi nói 1–3 từ tiếng Việt, hoặc gõ chen tiếng Việt vào câu: Loomi tự đổi sang tiếng Anh.</div>`,
+        <div class="row" style="justify-content:flex-end;margin-top:-4px"><button class="sbtn" data-act="clearans" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div>
+        ${biBox(sc.u)}
+        <div class="xs muted">Hoặc gõ chen tiếng Việt vào câu: Loomi tự đổi sang tiếng Anh ở bước đánh giá.</div>`,
         `<button class="btn primary big" data-act="tofix">Xem đánh giá ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="skipq">Bỏ qua câu này</button>`);
     },
     // Bước 3 (mới, theo góp ý 2026-12-22): đánh giá đúng câu bạn nói trước, rồi mới học theo mẫu.
@@ -1398,29 +1401,53 @@
     if (it && a.scoredFor === a.text) { it.last = score; it.best = Math.max(it.best, score); it.parts = parts; if (it.n === 1) it.first = score; save(); return; } // cập nhật sau khi nói lại câu đúng, không tính thêm lần
     a.scoredFor = a.text; scoreNote(key, "tu-tra-loi", q.id, score, parts);
   }
-  // F3 Bí từ: nghe 1–3 từ tiếng Việt (vi-VN, nghe một lần), tra theo thứ tự rồi chèn tiếng Anh vào ô trả lời
-  let biBusy = false;
+  /* F3 Bí từ: nghe 1–3 từ tiếng Việt (vi-VN), tra theo thứ tự rồi chèn tiếng Anh vào ô trả lời.
+     Bật/tắt như nút ghi âm: bấm là nghe, bấm lần nữa là dừng. Trạng thái luôn hiện ở ô Bí từ:
+     "" chưa nghe · "mo" đang mở micro · "nghe" đang nghe (nút đỏ nhấp nháy) · "doi" đang đổi · kết quả giữ lại tới lần sau.
+     Sửa 2026-12-23: không treo khi iPhone không báo kết thúc (tự hủy sau 8 giây im), và hủy hẳn phiên tiếng Việt
+     trước khi bấm micro tiếng Anh, để micro tiếng Anh nghe lại được ngay. */
+  let biSR = null, biState = "", biMsg = "", biTimer = null;
+  const biBusy = () => biState === "mo" || biState === "nghe" || biState === "doi";
+  function biPaint() { const el = $("#bibox"); if (el) el.outerHTML = biBox(+el.dataset.u); }
+  function biBox(u) {
+    const on = biState === "mo" || biState === "nghe";
+    const title = biState === "mo" ? "Đang mở micro… chờ chữ “Đang nghe” rồi nói" : biState === "nghe" ? "Đang nghe tiếng Việt… nói xong bấm để dừng" : biState === "doi" ? "Đang đổi sang tiếng Anh…" : "Bí từ: bấm rồi nói tiếng Việt";
+    return `<div class="recbox sm" id="bibox" data-u="${u}"><button class="recbtn sm ${on ? "on" : ""} ${biState === "mo" ? "wait" : ""}" data-act="bitu" data-u="${u}" aria-label="${on ? "Dừng nghe tiếng Việt" : "Nghe tiếng Việt"}">${on ? '<i class="stopsq sm"></i>' : '<b style="font-size:13px">VI</b>'}</button>
+      <div class="grow"><b class="small" style="display:block">${title}</b><span class="xs ${biMsg && biMsg.startsWith("!") ? "" : "muted"}" ${biMsg && biMsg.startsWith("!") ? 'style="color:var(--vap)"' : ""}>${biMsg ? esc(biMsg.replace(/^!/, "")) : "Nói 1–3 từ, Loomi chèn tiếng Anh vào cuối ô"}</span></div></div>`;
+  }
+  function biEnd(msg) { clearTimeout(biTimer); biTimer = null; const sr = biSR; biSR = null; if (sr) { sr.onresult = sr.onerror = sr.onend = sr.onstart = sr.onaudiostart = null; try { sr.abort(); } catch (_) { /* đã dừng */ } } if (msg != null) biMsg = msg; biState = ""; biPaint(); }
   function biTu(u) {
-    if (!SR) { toast("iPhone chưa cho nghe tiếng Việt. Gõ chen tiếng Việt vào câu, Loomi tự đổi."); return; }
-    if (biBusy) return;
+    if (!SR) { biMsg = "!iPhone chưa cho nghe tiếng Việt. Gõ chen tiếng Việt vào câu, Loomi tự đổi."; biPaint(); return; }
+    if (biState === "nghe" || biState === "mo") { // bấm lần nữa: dừng, lấy chữ đã nghe
+      if (biSR) { biState = "doi"; biPaint(); try { biSR.stop(); } catch (_) { biEnd(); } biTimer = setTimeout(() => biEnd(biMsg || "!Chưa nghe ra chữ nào. Bấm lại, chờ chữ “Đang nghe” rồi nói to hơn."), 2500); } else biEnd();
+      return;
+    }
+    if (biState === "doi") return;
     const go = () => {
       let got = false, sr;
-      try { sr = new SR(); sr.lang = "vi-VN"; sr.continuous = false; sr.interimResults = false; sr.maxAlternatives = 1; } catch (_) { toast("Chưa mở được nghe tiếng Việt"); return; }
-      biBusy = true; render();
+      try { sr = new SR(); sr.lang = "vi-VN"; sr.continuous = false; sr.interimResults = true; sr.maxAlternatives = 1; } catch (_) { biMsg = "!Chưa mở được nghe tiếng Việt"; biPaint(); return; }
+      biSR = sr; biState = "mo"; biMsg = ""; biPaint();
+      const listening = () => { if (biSR === sr && biState === "mo") { biState = "nghe"; biPaint(); } };
+      sr.onstart = listening; sr.onaudiostart = listening;
+      const arm = () => { clearTimeout(biTimer); biTimer = setTimeout(() => { if (biSR === sr) biEnd(got ? null : "!Không nghe thấy gì trong 8 giây. Bấm lại để nói."); }, 8000); };
+      arm();
       sr.onresult = (e) => {
+        if (biSR !== sr) return;
+        const last = e.results[e.results.length - 1], vi = String(last[0].transcript || "").trim();
+        if (!vi) return;
+        if (!last.isFinal) { biMsg = `Đang nghe: «${vi}»`; listening(); biPaint(); arm(); return; }
         got = true;
-        const vi = String(e.results[0][0].transcript || "").trim(); if (!vi) return;
         const whole = viLookup(vi), vr = whole ? null : viReplace(vi.split(/\s+/)), en = whole || vr.words.join(" ");
         const el = $("#lans"), x = ansOf(u); x.text = ((el ? el.value : x.text || "").trim() + " " + en).trim(); if (el) el.value = x.text;
         logEvent("k", "bi-tu", vi, whole || (vr.missing.length ? "" : en)); save();
-        toast(whole || !vr.missing.length ? `«${vi}» → ${en}` : `Loomi chưa biết «${vr.missing.join(", ")}»: giữ tiếng Việt, hỏi bạn ở bước đánh giá`);
+        biEnd(whole || !vr.missing.length ? `Nghe được «${vi}» → đã chèn “${en}”` : `!Nghe được «${vi}» nhưng Loomi chưa biết «${vr.missing.join(", ")}»: giữ tiếng Việt, hỏi bạn ở bước đánh giá`);
       };
-      sr.onerror = (e) => { if (e.error !== "no-speech" && e.error !== "aborted") micNote("bi-tu:" + e.error); };
-      sr.onend = () => { biBusy = false; if (!got) toast("Chưa nghe rõ. Bấm lại rồi nói 1–3 từ tiếng Việt"); render(); };
-      try { sr.start(); } catch (_) { biBusy = false; render(); }
+      sr.onerror = (e) => { if (biSR !== sr) return; if (e.error !== "no-speech" && e.error !== "aborted") micNote("bi-tu:" + e.error); biEnd(e.error === "not-allowed" || e.error === "service-not-allowed" ? "!iPhone chưa cho dùng micro: Cài đặt → Safari → Micrô → Cho phép" : e.error === "no-speech" ? "!Không nghe thấy gì. Bấm lại, chờ chữ “Đang nghe” rồi nói." : null); };
+      sr.onend = () => { if (biSR === sr) biEnd(got ? null : "!Chưa nghe ra chữ nào. Bấm lại, chờ chữ “Đang nghe” rồi nói to hơn."); };
+      try { sr.start(); } catch (_) { biEnd("!Micro đang bận. Chờ 1 giây rồi bấm lại."); }
     };
     const cur = recCur && REC[recCur]; // đang ghi tiếng Anh: dừng, chờ lưu xong rồi mới nghe tiếng Việt
-    if (cur && cur.on) { recStop(); setTimeout(go, 1400); } else go();
+    if (cur && cur.on) { biState = "mo"; biMsg = "Đang lưu phần tiếng Anh vừa nói…"; biPaint(); recStop(); setTimeout(() => { biState = ""; go(); }, 1400); } else go();
   }
   // Màn Đánh giá khi không có Claude: Loomi sửa chỗ chắc chắn, bạn chốt câu đúng (có thể nhờ Hiệu đính của iPhone)
   function evalLocal(q, a, sc, mineBtn) {
@@ -2622,6 +2649,10 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122303", items: [
+      ["Bí từ thành nút bật/tắt như micro: nút đỏ nhấp nháy và chữ “Đang nghe” là Loomi đang nghe; nghe xong hiện “Nghe được «…» → đã chèn …”", "them/tu"],
+      ["Nghe tiếng Việt xong bấm micro tiếng Anh nghe lại được ngay", "them/tu"],
+    ] },
     { v: "2026122302", items: [
       ["Đánh giá câu bạn nói chạy ngay trên máy: Loomi sửa lỗi quen thuộc kèm lý do ngắn, bạn chốt câu đúng (có thể nhờ Hiệu đính của iPhone)", "them/tu"],
       ["Ô Câu trả lời có nút Xóa hết và nút 🇻🇳 Bí từ: nói tiếng Việt, Loomi đổi sang tiếng Anh", "them/tu"],

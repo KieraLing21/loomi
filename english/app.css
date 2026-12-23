@@ -397,3 +397,7 @@ html[data-mode="dark"] .updbar { background: var(--surf2); box-shadow: inset 0 0
 .play.xl.playing { box-shadow: none; }
 /* nút chữ nhỏ trong dòng (Sửa này sai, Sửa như vậy) */
 .linkbtn { background: none; border: 0; padding: 2px 0; color: var(--text); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+/* ô Bí từ: nút nhỏ cùng kiểu nút ghi âm (đỏ nhấp nháy = đang nghe; mờ = đang mở micro, chưa nói) */
+.recbox.sm { padding: 10px 12px; }
+.recbtn.sm { width: 44px; height: 44px; flex: none; }
+.recbtn.sm.wait { opacity: .6; animation: none; }
