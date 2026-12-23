@@ -676,8 +676,16 @@
   function recLive(key) {
     const el = $("#reclive"), r = REC[key], o = RECOPT[key] || {};
     if (el && r) el.innerHTML = `${esc(r.text)} <span class="muted">${esc(r.interim)}</span>`;
-    if (r && o.into && o.u != null) { const ta = $(o.into); if (ta) ta.value = [(ansOf(o.u).text || "").trim(), r.text, r.interim].filter(Boolean).join(" "); } // chữ vào ô ngay khi nói
+    if (r && o.into && o.u != null) { const ta = $(o.into); if (ta) { ta.value = [(ansOf(o.u).text || "").trim(), r.text, r.interim].filter(Boolean).join(" "); viMissPaint(ta.value); } } // chữ vào ô ngay khi nói
   }
+  // Chữ tiếng Việt còn trong ô mà từ điển trên máy chưa có: báo ngay, chỉ cách đổi bằng Dịch của iPhone
+  function viMissHtml(text) {
+    const m = [...new Set(localFix(text || "").missing)];
+    if (!m.length) return "";
+    return `<div class="card tight col" style="gap:4px;border:1px solid var(--vap-s)"><div class="small"><b>Loomi chưa biết:</b> ${m.map((x) => `«${esc(x)}»`).join(", ")}</div>
+      <div class="xs muted">Từ điển trên máy chưa có các từ này nên giữ tiếng Việt. Đổi ngay: chạm giữ chữ đó trong ô → <b>Dịch</b> → <b>Thay bằng bản dịch</b>. Hoặc để nguyên, bước Đánh giá sẽ hỏi và nhớ cho lần sau.</div></div>`;
+  }
+  const viMissPaint = (text) => { const el = $("#vimiss"); if (el) el.innerHTML = viMissHtml(text); };
   // Tiếng Việt → tiếng Anh cho một cụm nghe được (cả cụm trước, rồi từng phần)
   function viConvert(t) {
     const vi = String(t || "").trim(), whole = viLookup(vi);
@@ -708,7 +716,7 @@
     // Không thêm nút nghe mẫu ở đây: màn nào cũng đã có nút nghe ngay phía trên (góp ý 2026-12-22)
     let h = `<div class="recbox"><button class="recbtn ${on ? "on" : ""}" data-act="rec" data-k="${esc(key)}" aria-label="${on ? "Dừng ghi âm" : "Ghi âm"}">${on ? '<i class="stopsq"></i>' : ic("mic", 26, 2.2)}</button>
       <div class="grow"><b class="small" style="display:block">${on ? (r.starting ? "Đang mở micro… bấm lần nữa để hủy" : r.lang === "vi-VN" ? (r.langReady ? "🇻🇳 Đang nghe TIẾNG VIỆT… nói 1–3 từ" : "Đang chuyển sang tiếng Việt… chờ chút") : r.switching ? "Đang quay lại tiếng Anh… chờ chút" : "Đang nghe tiếng Anh… nói xong bấm để dừng") : saving ? "Đang lưu lần vừa nói…" : r.url ? (opt.again || "Bấm để nói lại") : opt.label || "Bấm để nói"}</b>
-      ${on ? `<div class="small" id="reclive">${esc(r.text || "")}</div>${opt.into && r.srOk !== false && !r.starting ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap"><button class="sbtn ${r.lang === "vi-VN" ? "vion" : ""}" data-act="recvi" data-k="${esc(key)}">${r.lang === "vi-VN" ? "Quay lại tiếng Anh" : "🇻🇳 Bí từ: nói tiếng Việt"}</button>${r.viLog && r.viLog.length ? `<span class="xs muted">${r.viLog.slice(-1).map((c) => c.missing.length ? `«${esc(c.vi)}»: Loomi chưa biết, giữ tiếng Việt` : `«${esc(c.vi)}» → ${esc(c.en)}`)[0]}</span>` : r.viMiss ? `<span class="xs" style="color:var(--vap)">Chưa nghe ra tiếng Việt, đã quay lại tiếng Anh</span>` : ""}</div>` : ""}` : btns.length ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap">${btns.join("")}</div>` : `<span class="xs muted">${opt.hint || "Loomi giữ lần ghi âm cuối trên máy để bạn nghe lại"}</span>`}</div></div>`;
+      ${on ? `<div class="small" id="reclive">${esc(r.text || "")}</div>${opt.into && r.srOk !== false && !r.starting ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap"><button class="sbtn ${r.lang === "vi-VN" ? "vion" : ""}" data-act="recvi" data-k="${esc(key)}">${r.lang === "vi-VN" ? "Quay lại tiếng Anh" : "🇻🇳 Bí từ: nói tiếng Việt"}</button>${r.viLog && r.viLog.length ? `<span class="xs muted">${r.viLog.slice(-1).map((c) => c.missing.length ? `«${esc(c.vi)}»: từ điển chưa có, giữ tiếng Việt (xem dưới ô)` : `«${esc(c.vi)}» → ${esc(c.en)}`)[0]}</span>` : r.viMiss ? `<span class="xs" style="color:var(--vap)">Chưa nghe ra tiếng Việt, đã quay lại tiếng Anh</span>` : ""}</div>` : ""}` : btns.length ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap">${btns.join("")}</div>` : `<span class="xs muted">${opt.hint || "Loomi giữ lần ghi âm cuối trên máy để bạn nghe lại"}</span>`}</div></div>`;
     if (r.err) h += `<div class="small" style="color:var(--vap)">${esc(r.err)}</div>`;
     else if (!on && r.finished && !r.old && r.mrOk === false && r.srOk) h += `<div class="xs muted">Lần này iPhone không cho ghi âm, chỉ nhận chữ. Bấm micro lại nếu muốn nghe lại giọng mình.</div>`;
     else if (!on && r.finished && !r.old && (!SR || r.srOk === false)) h += `<div class="xs muted">iPhone chưa cho Loomi nghe ra chữ, chỉ ghi âm được. Bạn vẫn nghe lại để tự so${opt.into ? "; chữ thì gõ vào ô" : ""}.</div>`;
@@ -970,6 +978,7 @@
         ${recUI(`q${q.id}:tl`, { u: sc.u, into: "#lans", label: "Bấm để nói câu trả lời", again: "Bấm để nói thêm", hint: "Loomi nghe rồi điền chữ vào ô; bấm lần nữa để dừng" })}
         <label><span class="fl">Câu trả lời của bạn</span><textarea class="fi big" id="lans" data-u="${sc.u}" rows="3" placeholder="Gõ câu trả lời, hoặc bấm micro ở trên để nói">${esc(a.text || "")}</textarea></label>
         <div class="row" style="justify-content:flex-end;margin-top:-4px"><button class="sbtn" data-act="clearans" data-u="${sc.u}">${ic("x", 14)}Xóa hết</button></div>
+        <div id="vimiss">${viMissHtml(a.text)}</div>
         ${biBox(sc.u)}
         <div class="xs muted">Hoặc gõ chen tiếng Việt vào câu: Loomi tự đổi sang tiếng Anh ở bước đánh giá.</div>`,
         `<button class="btn primary big" data-act="tofix">Xem đánh giá ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="skipq">Bỏ qua câu này</button>`);
@@ -1280,6 +1289,8 @@
      F1 bộ luật (D.fixRules, chỉ có khi luat-sua-cau.md đã duyệt) · F2 sổ sửa câu S.fixBook · F3 Bí từ: tiếng Việt → tiếng Anh
      (thứ tự tra: từ chính mình thêm S.myDict → từ khóa chặng demo, mục đã nạp → 800 từ cốt lõi D.viDict → hỏi người học)
      F4 ô "Câu đúng" (Hiệu đính của iPhone) · F5 câu mẫu gần ý. Máy không hiểu ý câu: chỉ sửa chỗ chắc chắn, còn lại gợi ý. */
+  // Chữ tiếng Việt không dấu hay đi sau một chữ có dấu ("trải qua", "giúp cho"): tính chung vào cụm tiếng Việt
+  const VI_NODIA = new Set("qua cho khi xin anh em con hay nhanh theo trong sau nghe xem mua vui xa nhau chung tim tin sinh ngon".split(" "));
   const VI_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
   const viKey = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/[.,!?;:"“”()]/g, "").replace(/\s+/g, " ").trim();
   let ownDictC = null, coreDictC = null;
@@ -1303,7 +1314,7 @@
     const out = [], edits = [], missing = [];
     for (let i = 0; i < words.length;) {
       if (!VI_RE.test(words[i])) { out.push(words[i++]); continue; }
-      let j = i; while (j < words.length && VI_RE.test(words[j])) j++;
+      let j = i; while (j < words.length && (VI_RE.test(words[j]) || (j > i && VI_NODIA.has(normW(words[j]))))) j++;
       let k = i;
       while (k < j) {
         let hit = null, len = j - k;
@@ -2683,6 +2694,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122305", items: [
+      ["Dưới ô Câu trả lời: Loomi báo từ tiếng Việt nào từ điển trên máy chưa có, kèm cách đổi bằng Dịch của iPhone", "them/tu"],
+    ] },
     { v: "2026122304", items: [
       ["Đang nói tiếng Anh mà bí từ: bấm 🇻🇳 Bí từ ngay trong ô micro, nói tiếng Việt, Loomi đổi sang tiếng Anh đúng chỗ rồi tự nghe tiếng Anh tiếp, không phải dừng ghi", "them/tu"],
       ["Chữ bạn nói hiện vào ô Câu trả lời ngay trong lúc nói", "them/tu"],
@@ -3327,7 +3341,7 @@
     const t = e.target;
     if (t.id === "libq") { libQ = t.value; $("#libres").innerHTML = libResults(); return; }
     if (!S.cur) return;
-    if (t.id === "lans") { ansOf(+t.dataset.u).text = t.value; save(); }
+    if (t.id === "lans") { ansOf(+t.dataset.u).text = t.value; save(); viMissPaint(t.value); }
     if (t.id === "lgood") { const x = ansOf(+t.dataset.u); x.good = t.value; x.goodSaved = false; save(); }
     if (t.id === "ldict") { ansOf("d" + t.dataset.d).text = t.value; save(); }
     if (t.id === "vpaste") { ansOf("v").paste = t.value; save(); }
