@@ -820,7 +820,8 @@
     if (S.settings.pat === false) return `<button class="link" data-act="pattoggle">${ic("bulb", 15)} Hiện mẫu câu có thể dùng</button>`;
     return `<div class="card tight col" style="gap:10px"><div class="row"><span class="xs muted grow" style="font-weight:700">MẪU CÂU CÓ THỂ DÙNG</span><button class="link" data-act="pattoggle">Ẩn</button></div>` +
       ps.map((p) => `<div class="col" style="gap:4px"><div class="xs" style="font-weight:700;color:var(--acc)">${esc(p.name)} · ${esc(p.formula)}</div>
-        <div class="row" style="align-items:flex-start;gap:8px"><button class="mplay" data-act="saytxt" data-txt="${esc(p.one.en)}" aria-label="Nghe">${ic("vol", 16)}</button><div class="grow"><div style="font-weight:600">${esc(p.one.en)}</div>${S.settings.vi ? `<div class="xs muted">${esc(p.one.vi)}</div>` : ""}</div></div></div>`).join("") + `</div>`;
+        <div class="row" style="align-items:flex-start;gap:8px"><button class="mplay" data-act="saytxt" data-txt="${esc(p.one.en)}" aria-label="Nghe">${ic("vol", 16)}</button><div class="grow"><div style="font-weight:600">${esc(p.one.en)}</div>${S.settings.vi ? `<div class="xs muted">${esc(p.one.vi)}</div>` : ""}</div></div>
+        ${(D.napLessons || []).filter((n) => n.kind === "khung" && n.g === p.g).slice(0, 1).map((n) => `<div class="row" style="align-items:flex-start;gap:8px"><button class="mplay" data-act="saytxt" data-txt="${esc(n.ex || n.en)}" aria-label="Nghe">${ic("vol", 16)}</button><div class="grow"><div style="font-weight:600">${esc(n.en)} <span class="xs" style="color:var(--acc)">· bạn nạp</span></div>${n.ex ? `<div class="xs muted">${esc(n.ex)}</div>` : ""}</div></div>`).join("")}</div>`).join("") + `</div>`;
   }
   function notePatUse(L, groups) {
     S.patUse = S.patUse || {};
@@ -942,6 +943,7 @@
     },
     napcard(L, sc) {
       const c = L.napc[sc.c], na = ansOf("c:" + c.key);
+      if (c.kind === "khung" || c.kind === "meo") return napCardKind(L, c, na);
       return lframe("Mục bạn đã nạp", `<div class="center col" style="gap:4px;margin-top:8px"><div class="lab">${S.srs[c.key] ? "Ôn lại mục bạn đã nạp" : "Mục mới bạn vừa nạp"}</div><div class="small muted">${c.official ? "Đã thành bài" : "Đã duyệt trong app · bản tạm"}</div></div>
         <div class="card col center" style="padding:22px 18px;align-items:center;gap:8px">
           ${c.q ? `<div class="small muted">Khách hỏi:</div><div style="font-weight:600">${esc(c.q)}</div><button class="sbtn" data-act="saytxt" data-txt="${esc(c.q)}" data-r="1">${ic("vol", 16)}Nghe câu hỏi</button><div class="small muted" style="margin-top:6px">Bạn trả lời:</div>` : ""}
@@ -1299,7 +1301,7 @@
     const m = new Map(), add = (vi, en) => { const k = viKey(vi); if (k && en && !m.has(k)) m.set(k, en); };
     const kit = D.demoKit || { chang: {} };
     Object.values(kit.chang || {}).forEach((c) => (c.words || []).forEach((w) => String(w.vi || "").replace(/\(.*?\)/g, "").split(/[/,;]| · /).forEach((v) => add(v, w.en))));
-    (D.napLessons || []).filter((n) => n.en && n.en.split(/\s+/).length <= 4).forEach((n) => String(n.vi || "").split(/[/,;]/).forEach((v) => add(v, n.en.replace(/[.!?]$/, ""))));
+    (D.napLessons || []).filter((n) => n.en && (n.kind === "cum" || n.kind === "hoi-dap") && n.en.split(/\s+/).length <= 4).forEach((n) => String(n.vi || "").split(/[/,;]/).forEach((v) => add(v, n.en.replace(/[.!?]$/, ""))));
     return (ownDictC = m);
   }
   const coreDict = () => coreDictC || (coreDictC = new Map((D.viDict || []).map(([vi, en]) => [viKey(vi), en])));
@@ -2150,7 +2152,7 @@
     const out = [], c = luotCount() + 1, seen = new Set();
     // Mục đã vào kho (da-nap/, build.py) trước; mục duyệt trong app cùng chữ thì không lặp
     (D.napLessons || []).forEach((m) => { const key = "n:" + m.en; if (seen.has(key)) return; seen.add(key);
-      out.push({ key, en: m.en, vi: m.vi, qr: m.qr, ipa: m.ipa || "", ex: m.ex, q: m.q, official: true, ready: c >= (m.from || 0), xep: { kieu: "ngay" } }); });
+      out.push({ key, en: m.en, vi: m.vi, qr: m.qr, ipa: m.ipa || "", ex: m.ex, q: m.q, kind: m.kind, when: m.when, g: m.g, rule: m.rule, official: true, ready: c >= (m.from || 0), xep: { kieu: "ngay" } }); });
     Object.entries(S.napEval).forEach(([id, ev]) => {
       if (!ev.result) return;
       ev.result.muc.forEach((m, k) => {
@@ -2165,11 +2167,47 @@
     });
     return out;
   }
+  /* Loại Cấu trúc câu / Ngữ pháp của mục nạp (đề xuất cot-loai-khi-nap, duyệt 2026-12-23).
+     Cấu trúc câu: nghe ví dụ, rồi nói MỘT CÂU CỦA BẠN theo khung; máy kiểm phần cố định của khung có trong câu.
+     Ngữ pháp: câu sai gạch, câu đúng, vì sao; nói câu đúng; mẹo có dòng Sai thì đã thành luật sửa câu ở màn Đánh giá. */
+  function khungCheck(khung, said) {
+    const fixed = String(khung).split(/_{2,}|\.\.\./).map((x) => x.split(/\s+/).map(normW).filter(Boolean)).filter((x) => x.length);
+    const sw = String(said || "").split(/\s+/).map(normW);
+    const has = (part) => sw.some((_, i) => part.every((w, k) => sw[i + k] === w));
+    const miss = fixed.filter((part) => !has(part)).map((x) => x.join(" "));
+    return { ok: !miss.length, miss };
+  }
+  function napCardKind(L, c, na) {
+    const head = `<div class="center col" style="gap:4px;margin-top:8px"><div class="lab">${S.srs[c.key] ? "Ôn lại mục bạn đã nạp" : "Mục mới bạn vừa nạp"} · ${c.kind === "khung" ? "Cấu trúc câu" : "Ngữ pháp"}</div></div>`;
+    const play = (t) => `<div class="row" style="gap:8px"><button class="sbtn" data-act="saytxt" data-txt="${esc(t)}" data-r="1">${ic("vol", 16)}Nghe 1.0</button><button class="sbtn" data-act="saytxt" data-txt="${esc(t)}" data-r="0.75">0.75</button></div>`;
+    let body;
+    if (c.kind === "khung") {
+      const rk = `c:${c.key}:khung`, r = REC[rk] || {}, chk = r.said && !r.old ? khungCheck(c.en, r.said) : null;
+      body = `${head}<div class="card col center" style="padding:20px 18px;align-items:center;gap:8px">
+          <div class="bigword" style="font-size:${c.en.length > 24 ? 24 : 30}px;line-height:1.25">${esc(c.en)}</div><div class="muted">${esc(c.vi)}</div>
+          ${c.when ? `<div class="xs muted">Dùng khi: ${esc(c.when)}</div>` : ""}</div>
+        ${c.ex ? `<div class="card col" style="gap:8px"><div class="xs muted" style="font-weight:700">VÍ DỤ</div><div style="font-size:17px;font-weight:700">${esc(c.ex)}</div>${play(c.ex)}</div>` : ""}
+        <div class="lab" style="margin-top:4px">Giờ nói một câu của bạn theo khung này</div>
+        ${recUI(rk, { step: "muc-nap", id: c.en, label: "Bấm rồi nói câu của bạn", hint: "Thay từ của bạn vào chỗ ___; máy kiểm bạn có giữ đúng khung không" })}
+        ${chk ? `<div class="card tight small" style="${chk.ok ? "color:var(--on)" : "color:var(--vap)"}">${chk.ok ? `${ic("check", 15, 2.6)} Đúng khung. Máy nghe: “${esc(r.said)}”` : `Chưa đủ khung, thiếu: ${chk.miss.map((x) => `«${esc(x)}»`).join(", ")}. Máy nghe: “${esc(r.said)}”`}</div>` : ""}`;
+    } else {
+      body = `${head}<div class="card col" style="gap:10px">
+          <div style="font-weight:700">${esc(c.q)}</div>
+          <div class="small"><s>${esc(c.ex)}</s></div>
+          <div class="row"><div class="grow" style="font-size:20px;font-weight:700">${esc(c.en)}</div><button class="mplay" data-act="saytxt" data-txt="${esc(c.en)}" aria-label="Nghe">${ic("vol", 17)}</button></div>
+          ${c.vi ? `<div class="small muted">${whyHtml(c.vi)}</div>` : ""}
+          ${c.rule ? `<div class="xs" style="color:var(--on)">${ic("check", 13, 2.6)} Đã thành luật sửa câu: bạn nói sai chỗ này, màn Đánh giá tự sửa.</div>` : ""}</div>
+        ${recUI(`c:${c.key}:ngan`, { target: c.en, step: "muc-nap", id: c.en, label: "Bấm rồi nói câu đúng" })}`;
+    }
+    return lframe("Mục bạn đã nạp", body + `<div class="small muted">Bạn còn nhớ mục này không?</div>
+        ${gradesHtml([["Quên", "Gặp lại ngày mai", "vap", 0], ["Nhớ", "Giãn lịch gặp lại", "on", 2]], "ncgrade", `data-k="${esc(c.key)}"`, na.g)}`,
+      `<button class="btn primary big" data-act="cardnext" data-k="${esc("c:" + c.key)}">Học tiếp ${ic("arrow", 19, 2.4)}</button>`);
+  }
   function napCardsFor(n) {
     const all = napTemp().filter((x) => x.ready);
     const fresh = all.filter((x) => !S.srs[x.key]);
     const due = all.filter((x) => S.srs[x.key] && S.srs[x.key].due <= today());
-    return [...fresh, ...due].slice(0, n).map(({ key, en, vi, qr, ipa, ex, q, official }) => ({ key, en, vi, qr, ipa, ex, q, official }));
+    return [...fresh, ...due].slice(0, n).map(({ key, en, vi, qr, ipa, ex, q, official, kind, when, g, rule }) => ({ key, en, vi, qr, ipa, ex, q, official, kind, when, g, rule }));
   }
   function napDoneText(ids) {
     const out = [`# Loomi English · Nạp đã duyệt · ${fmtDay(today())} · ${ids.length} mục nạp`,
@@ -2710,6 +2748,10 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122307", items: [
+      ["Màn Đánh giá giờ tự sửa 31 lỗi ngữ pháp quen thuộc (bộ luật đã duyệt), mỗi chỗ có lý do ngắn", "them/tu"],
+      ["Mục bạn nạp chia theo Loại: Từ vựng thành thẻ từ và vào Bí từ; Cấu trúc câu thành thẻ nói câu của bạn theo khung; Ngữ pháp thành thẻ mẹo và luật sửa câu", "them/tu"],
+    ] },
     { v: "2026122306", items: [
       ["Bí từ biết thêm khoảng 1.000 từ đời thường (trải qua, dài, nhiều việc, mệt lả…) và hiểu cả cách nói đệm như “bị mệt lắm rồi”", "them/tu"],
     ] },

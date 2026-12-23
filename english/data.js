@@ -10563,7 +10563,356 @@ window.DATA = {
    "a lot of work"
   ]
  ],
- "fixRules": [],
+ "fixRules": [
+  {
+   "id": "L01",
+   "name": "There have a … → There is a …",
+   "re": "\\bthere (?:have|has) (a|an|one)\\b",
+   "to": "there is $1",
+   "kind": "fix",
+   "why": "Nói \"có một cái gì đó\" thì dùng *There is a…*, không dùng *have* (have là \"ai đó có\").",
+   "src": "[Người Việt] · [PEU] mục *there is*",
+   "map": {}
+  },
+  {
+   "id": "L02",
+   "name": "There have … → There are …",
+   "re": "\\bthere (?:have|has)\\b",
+   "to": "there are",
+   "kind": "fix",
+   "why": "\"Có nhiều cái\" thì dùng *There are…*; *have* chỉ dùng khi nói ai đó có gì.",
+   "src": "[Người Việt] · [PEU] mục *there is*",
+   "map": {}
+  },
+  {
+   "id": "L03",
+   "name": "It have → It has",
+   "re": "(?<!does )(?<!did )(?<!can )(?<!will )(?<!would )(?<!should )(?<!could )(?<!must )(?<!may )(?<!to )\\b(it|he|she) have\\b",
+   "to": "$1 has",
+   "kind": "fix",
+   "why": "Sau *he / she / it* thì *have* đổi thành *has*.",
+   "src": "[EGP] A1 present simple · [Lỗi của bạn]",
+   "map": {}
+  },
+  {
+   "id": "L04",
+   "name": "She don't → She doesn't",
+   "re": "\\b(he|she|it) (?:don't|do not)\\b",
+   "to": "$1 doesn't",
+   "kind": "fix",
+   "why": "Phủ định với *he / she / it* dùng *doesn't*, không dùng *don't*.",
+   "src": "[EGP] A1 present simple negative",
+   "map": {}
+  },
+  {
+   "id": "L05",
+   "name": "He go / She do → He goes / She does",
+   "re": "(?<!does )(?<!did )(?<!can )(?<!will )(?<!would )(?<!should )(?<!could )(?<!must )(?<!to )(?<!let )\\b(he|she) (go|do)\\b",
+   "to": "$1 $2es",
+   "kind": "fix",
+   "why": "Sau *he / she*, động từ thêm *-s* (*go → goes*, *do → does*).",
+   "src": "[EGP] A1 present simple 3rd person",
+   "map": {}
+  },
+  {
+   "id": "L06",
+   "name": "He want / She need → He wants / She needs",
+   "re": "(?<!does )(?<!did )(?<!can )(?<!will )(?<!would )(?<!should )(?<!could )(?<!must )(?<!to )(?<!let )\\b(he|she) (want|need|work|like|know|use|make|show|send|check|help|think|see|call|ask|book|pay|say)\\b",
+   "to": "$1 $2s",
+   "kind": "fix",
+   "why": "Sau *he / she*, động từ thêm *-s* (*want → wants*).",
+   "src": "[EGP] A1 present simple 3rd person",
+   "map": {}
+  },
+  {
+   "id": "L07",
+   "name": "can to see → can see",
+   "re": "\\b(can|could|should|will|would|must|may|might) to (\\w+)",
+   "to": "$1 $2",
+   "kind": "fix",
+   "why": "Sau *can, will, should…* dùng động từ nguyên mẫu, không có *to*.",
+   "src": "[EGP] A1 modals · [PEU] mục *modal verbs*",
+   "map": {}
+  },
+  {
+   "id": "L08",
+   "name": "can able to → can",
+   "re": "\\b(can|could) able to\\b",
+   "to": "$1",
+   "kind": "fix",
+   "why": "*can* đã là \"có thể\", không cần thêm *able to*.",
+   "src": "[Người Việt] · [PEU] mục *can / be able to*",
+   "map": {}
+  },
+  {
+   "id": "L09",
+   "name": "didn't went → didn't go",
+   "re": "\\b(didn't|did not|doesn't|does not|don't|do not|did) (went|saw|came|had|made|said|took|got|knew|sent|found|gave|told|bought|thought|wrote|left|met|paid|began|forgot)\\b",
+   "to": "$1 {2}",
+   "kind": "fix",
+   "why": "Sau *did / didn't* thì động từ để nguyên mẫu, vì *did* đã chỉ quá khứ rồi.",
+   "src": "[EGP] A2 past simple negative · [PEU] mục *do*",
+   "map": {
+    "went": "go",
+    "saw": "see",
+    "came": "come",
+    "had": "have",
+    "made": "make",
+    "said": "say",
+    "took": "take",
+    "got": "get",
+    "knew": "know",
+    "sent": "send",
+    "found": "find",
+    "gave": "give",
+    "told": "tell",
+    "bought": "buy",
+    "thought": "think",
+    "wrote": "write",
+    "left": "leave",
+    "met": "meet",
+    "paid": "pay",
+    "began": "begin",
+    "forgot": "forget"
+   }
+  },
+  {
+   "id": "L10",
+   "name": "didn't checked → didn't check (gợi ý)",
+   "re": "\\b(?:didn't|did not) (\\w+ed)\\b",
+   "to": "",
+   "kind": "hint",
+   "why": "Sau *didn't* dùng động từ nguyên mẫu, bỏ *-ed* (*didn't check*, không phải *didn't checked*).",
+   "src": "[EGP] A2 past simple negative",
+   "map": {}
+  },
+  {
+   "id": "L11",
+   "name": "to checked → to check (gợi ý)",
+   "re": "\\bto (\\w{2,}[^e\\s]ed)\\b",
+   "to": "",
+   "kind": "hint",
+   "why": "Sau *to* dùng động từ nguyên mẫu (*to check*), không thêm *-ed*.",
+   "src": "[EGP] A1 *want to + infinitive*",
+   "map": {}
+  },
+  {
+   "id": "L12",
+   "name": "I am agree → I agree",
+   "re": "\\b(i|we|they|you) (?:am|are|'m|'re) agree\\b",
+   "to": "$1 agree",
+   "kind": "fix",
+   "why": "*agree* đã là động từ (\"đồng ý\"), không cần *am / are* phía trước.",
+   "src": "[Người Việt] · [PEU] mục lỗi *agree*",
+   "map": {}
+  },
+  {
+   "id": "L13",
+   "name": "I am work here (gợi ý)",
+   "re": "\\b(?:i am|i'm|we are|they are) (work|live|want|need|like|know|think|understand|use)\\b",
+   "to": "",
+   "kind": "hint",
+   "why": "Hoặc bỏ *am / are* (*I work here*), hoặc thêm *-ing* nếu đang diễn ra (*I am working*). Không dùng *am* + động từ nguyên mẫu.",
+   "src": "[EGP] A1 present simple / present continuous · [Người Việt]",
+   "map": {}
+  },
+  {
+   "id": "L14",
+   "name": "I very like → I really like",
+   "re": "\\b(i|we|they|you) very (like|love|want|enjoy|need)\\b",
+   "to": "$1 really $2",
+   "kind": "fix",
+   "why": "*very* không đứng trước động từ. Muốn nói \"rất thích\" thì dùng *really like* (hoặc *like … very much*).",
+   "src": "[PEU] mục *very* · [Người Việt]",
+   "map": {}
+  },
+  {
+   "id": "L15",
+   "name": "more better → better",
+   "re": "\\bmore (better|worse|easier|faster|bigger|cheaper|higher|lower|smaller|simpler|quicker)\\b",
+   "to": "$1",
+   "kind": "fix",
+   "why": "*better, easier…* đã là \"hơn\" rồi, không thêm *more*.",
+   "src": "[EGP] A2 comparatives",
+   "map": {}
+  },
+  {
+   "id": "L16",
+   "name": "more easy → easier",
+   "re": "\\bmore (easy|fast|cheap|big|small|high|low|quick|simple|busy|late|early)\\b",
+   "to": "{1}",
+   "kind": "fix",
+   "why": "Tính từ ngắn so sánh bằng cách thêm *-er* (*easy → easier*), không dùng *more*.",
+   "src": "[EGP] A2 comparatives",
+   "map": {
+    "easy": "easier",
+    "fast": "faster",
+    "cheap": "cheaper",
+    "big": "bigger",
+    "small": "smaller",
+    "high": "higher",
+    "low": "lower",
+    "quick": "quicker",
+    "simple": "simpler",
+    "busy": "busier",
+    "late": "later",
+    "early": "earlier"
+   }
+  },
+  {
+   "id": "L17",
+   "name": "discuss about → discuss",
+   "re": "\\bdiscuss(es|ed|ing)? about\\b",
+   "to": "discuss$1",
+   "kind": "fix",
+   "why": "*discuss* đã có nghĩa \"bàn về\", không cần *about*.",
+   "src": "[PEU] mục *discuss*",
+   "map": {}
+  },
+  {
+   "id": "L18",
+   "name": "return back → return",
+   "re": "\\breturn(s|ed|ing)? back\\b",
+   "to": "return$1",
+   "kind": "fix",
+   "why": "*return* đã là \"quay lại / trả lại\", thêm *back* là thừa.",
+   "src": "[PEU] mục từ thừa",
+   "map": {}
+  },
+  {
+   "id": "L19",
+   "name": "repeat again → repeat",
+   "re": "\\brepeat(s|ed|ing)? again\\b",
+   "to": "repeat$1",
+   "kind": "fix",
+   "why": "*repeat* đã là \"nói / làm lại\", không cần *again*.",
+   "src": "[PEU] mục từ thừa",
+   "map": {}
+  },
+  {
+   "id": "L20",
+   "name": "explain me → explain to me",
+   "re": "\\bexplain (me|us|him|her|them)\\b",
+   "to": "explain to $1",
+   "kind": "fix",
+   "why": "Sau *explain* phải có *to* trước người nghe: *explain to me*.",
+   "src": "[PEU] mục *explain*",
+   "map": {}
+  },
+  {
+   "id": "L21",
+   "name": "a invoice → an invoice",
+   "re": "\\ba (?!eu|one\\b|once\\b|uni|use)([aeiou]\\w*)",
+   "to": "an $1",
+   "kind": "fix",
+   "why": "Trước từ bắt đầu bằng âm *a, e, i, o, u* thì dùng *an* (*an invoice*); riêng *a user, a unit, a one-time…* vẫn dùng *a* vì đọc là \"giu\", \"oăn\".",
+   "src": "[EGP] A1 articles · [PEU] mục *a / an*",
+   "map": {}
+  },
+  {
+   "id": "L22",
+   "name": "two invoice → two invoices",
+   "re": "\\b(two|three|four|five|six|seven|eight|nine|ten|many|several|all the) (invoice|task|item|user|client|day|week|month|step|file|report|button|screen|tab|payment|order|pet|owner|reminder|filter)\\b",
+   "to": "$1 $2s",
+   "kind": "fix",
+   "why": "Nhiều hơn một thì danh từ thêm *-s* (*two invoices*).",
+   "src": "[EGP] A1 plural nouns · [Người Việt] (tiếng Việt không đổi danh từ số nhiều)",
+   "map": {}
+  },
+  {
+   "id": "L23",
+   "name": "people is → people are",
+   "re": "\\bpeople (is|was)\\b",
+   "to": "people {1}",
+   "kind": "fix",
+   "why": "*people* là số nhiều (\"nhiều người\"), nên dùng *are / were*.",
+   "src": "[EGP] A1 plural nouns · [PEU] mục *people*",
+   "map": {
+    "is": "are",
+    "was": "were"
+   }
+  },
+  {
+   "id": "L24",
+   "name": "informations → information",
+   "re": "\\b(information|advice|feedback|equipment|software|knowledge|staff)s\\b",
+   "to": "$1",
+   "kind": "fix",
+   "why": "*information, feedback, software, staff…* không thêm *-s*, dù nghĩa là nhiều.",
+   "src": "[EGP] A2 uncountable nouns · [PEU] mục *uncountable nouns*",
+   "map": {}
+  },
+  {
+   "id": "L25",
+   "name": "the same with → the same as",
+   "re": "\\bthe same with\\b",
+   "to": "the same as",
+   "kind": "fix",
+   "why": "\"Giống như\" là *the same as*, không phải *the same with*.",
+   "src": "[PEU] mục *same*",
+   "map": {}
+  },
+  {
+   "id": "L26",
+   "name": "since 3 days → for 3 days",
+   "re": "\\bsince (\\d+|two|three|four|five|a few|many) (days|weeks|months|years|hours)\\b",
+   "to": "for $1 $2",
+   "kind": "fix",
+   "why": "Nói **khoảng thời gian** (3 ngày) dùng *for*; *since* đi với **mốc** (since Monday).",
+   "src": "[EGP] A2 *for / since* · [PEU] mục *since / for*",
+   "map": {}
+  },
+  {
+   "id": "L27",
+   "name": "according to me → in my opinion",
+   "re": "\\baccording to me\\b",
+   "to": "in my opinion",
+   "kind": "fix",
+   "why": "*according to* dùng cho người khác hoặc tài liệu; nói ý mình thì dùng *in my opinion* hoặc *I think*.",
+   "src": "[PEU] mục *according to*",
+   "map": {}
+  },
+  {
+   "id": "L28",
+   "name": "let me to check → let me check",
+   "re": "\\blet (me|us|him|her|them) to (\\w+)",
+   "to": "let $1 $2",
+   "kind": "fix",
+   "why": "Sau *let me / let us* dùng động từ nguyên mẫu, không có *to*.",
+   "src": "[EGP] A2 *let + object + infinitive*",
+   "map": {}
+  },
+  {
+   "id": "L29",
+   "name": "it's depend on → it depends on",
+   "re": "\\b(?:it's|it is) depend(?:s|ing)? on\\b",
+   "to": "it depends on",
+   "kind": "fix",
+   "why": "\"Tùy vào\" là *it depends on*; *depend* là động từ nên không dùng với *is*.",
+   "src": "[PEU] mục *depend*",
+   "map": {}
+  },
+  {
+   "id": "L30",
+   "name": "Có từ chỉ quá khứ nhưng động từ ở hiện tại (gợi ý)",
+   "re": "\\b(?:yesterday|last (?:week|month|year|night|time))\\b[^.?!]*\\b(?:i|we|they|he|she) (go|do|have|check|send|make|see|meet|work|talk|call|fix|test)\\b",
+   "to": "",
+   "kind": "hint",
+   "why": "Có *yesterday / last week…* là chuyện đã qua, nên dùng quá khứ (*went, checked, sent…*).",
+   "src": "[EGP] A2 past simple",
+   "map": {}
+  },
+  {
+   "id": "L31",
+   "name": "Câu hỏi chưa đảo trợ động từ (gợi ý)",
+   "re": "^(?:you|we|they|he|she|it) (?:can|will|should|could) [^.?!]*\\?",
+   "to": "",
+   "kind": "hint",
+   "why": "Câu hỏi thì đưa *can / will…* lên đầu: *Can you see it?* (nói *You can see it?* chỉ khi ngạc nhiên).",
+   "src": "[EGP] A1 questions with modals",
+   "map": {}
+  }
+ ],
  "demoKit": {
   "phrases": [
    {
@@ -12481,14 +12830,14 @@ window.DATA = {
   [
    "n:partial refund",
    "partial refund",
-   "mục nạp (cụm)",
+   "mục nạp (từ vựng)",
    "7",
    1
   ],
   [
    "n:part of the amount",
    "part of the amount",
-   "mục nạp (cụm)",
+   "mục nạp (từ vựng)",
    "7",
    1
   ]
