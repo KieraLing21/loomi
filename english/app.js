@@ -23,7 +23,7 @@
        "d" nghe chép [đúng, tổng] · "c" chạy thử demo [giây, điểm] · "o" mở đọc [j|r/id]  (từ v8)
        "e" Claude đánh giá Nạp [mã nạp, số mục] · "a" bạn duyệt mục [mã nạp, thứ tự, giu|sua|desau|bo]
        "p" ghi âm, máy nghe [bước, mã câu/từ, số từ, [từ máy không nghe ra]]   (từ 2026-12-22, đề xuất ghi-am-va-phien-am)
-       "u" giọng đo trên máy [bước, khóa ghi âm, độ chắc chắn 0–1, trôi chảy 0–3, số lần ngừng >1s, đoạn liền dài nhất (giây), từ/phút, × thời gian mẫu, lượt #]
+       "u" giọng đo trên máy [bước, khóa ghi âm, độ chắc chắn 0–1, trôi chảy 0–3, số lần ngừng >1s, đoạn liền dài nhất (giây), từ/phút, × thời gian mẫu, lượt #, số lần chọn cách nghe khác]
        "k" sửa câu trên máy: [mã câu, [luật đã tự sửa], số chỗ tự sửa, số từ tiếng Việt đã đổi, [tiếng Việt chưa biết], [lỗi cũ gặp lại]]
            hoặc ["bi-tu", tiếng Việt, tiếng Anh] · ["tu-dien", tiếng Việt, tiếng Anh] · ["luat-sai", mã luật] · ["cap-sai", cụm]   (từ 2026-12-23, đề xuất cham-giong-tren-may)
        "g" điểm 1–10 [chỗ, mã, điểm, nhanh, rõ, đúng, lượt #]   (từ 2026-12-22, đề xuất diem-theo-khung-va-mau-cau; đạt = 8)
@@ -539,7 +539,7 @@
     if (SR) {
       try {
         const sr = new SR(); r.sr = sr;
-        sr.lang = "en-US"; sr.continuous = true; sr.interimResults = true; sr.maxAlternatives = 1;
+        sr.lang = "en-US"; sr.continuous = true; sr.interimResults = true; sr.maxAlternatives = 3; // lấy vài cách nghe, chọn cách khớp từ đang học
         r.lang = "en-US"; r.viLog = []; r.viDone = [];
         const ready = () => { if (r.dead || r.langReady) return; r.langReady = true; if (r.lang === "vi-VN" || r.afterSw) { r.afterSw = false; render(); recLive(key); } };
         sr.onstart = ready; sr.onaudiostart = ready;
@@ -551,9 +551,13 @@
             const t = e.results[i][0].transcript;
             if (!e.results[i].isFinal) { inter += vi ? `«${t.trim()}»` : t; continue; }
             if (vi) { // Bí từ giữa lúc nói: đổi sang tiếng Anh ngay, giữ đúng chỗ trong câu, rồi quay lại nghe tiếng Anh
-              const c = viConvert(t); fin += c.en + " ";
+              const c = viBestAlt(e.results[i]); fin += c.en + " ";
               if (!r.viDone.includes(i)) { r.viDone.push(i); r.viLog.push(c); recViBack(key, r); }
-            } else { fin += t + " "; const c = e.results[i][0].confidence; if (c > 0) cs.push(c); }
+            } else {
+              const pk = pickAlt(e.results[i], key); fin += pk.t + " ";
+              if (pk.alt && !(r.altDone || []).includes(i)) { r.altDone = (r.altDone || []).concat(i); r.altN = (r.altN || 0) + 1; }
+              const c = e.results[i][0].confidence; if (c > 0) cs.push(c);
+            }
           }
           r.text = (r.done + " " + fin).trim(); r.interim = inter; r.heard = true; if (!vi) r.cfCur = cs; recLive(key);
         };
@@ -568,7 +572,7 @@
           r.done = (r.text + " " + (r.interim || "")).trim(); r.text = r.done; r.interim = "";
           r.cfDone = (r.cfDone || []).concat(r.cfCur || []); r.cfCur = [];
           const sw = r.switching; r.switching = false; r.langReady = false; r.afterSw = sw;
-          if (r.on && r.srOk && (sw || r.restarts < 8)) { if (!sw) r.restarts++; sr.lang = r.lang; r.viDone = []; setTimeout(() => { if (r.on) { try { sr.start(); } catch (_) { /* đang chạy */ } } }, sw ? 60 : 120); }
+          if (r.on && r.srOk && (sw || r.restarts < 8)) { if (!sw) r.restarts++; sr.lang = r.lang; r.viDone = []; r.altDone = []; setTimeout(() => { if (r.on) { try { sr.start(); } catch (_) { /* đang chạy */ } } }, sw ? 60 : 120); }
           else if (!r.on) recFinish(key, r);
         };
         sr.start();
@@ -646,7 +650,7 @@
     const cf = (r.cfDone || []).concat(r.cfCur || []); r.conf = cf.length ? +(cf.reduce((n, x) => n + x, 0) / cf.length).toFixed(2) : 0;
     r.flu = said ? fluency(r, said, opt.target) : null; r.env = null; clearTimeout(r.viT);
     (r.viLog || []).forEach((c) => logEvent("k", "bi-tu", c.vi, c.missing.length ? "" : c.en));
-    if (said && (r.flu || r.conf)) { const L = ctx(); logEvent("u", (L.free ? "ht-" : "") + (opt.step || (opt.into ? "tu-tra-loi" : "")), key, r.conf || "", r.flu ? r.flu.sc : "", r.flu ? r.flu.pauses : "", r.flu ? r.flu.longest : "", r.flu ? r.flu.wpm : "", r.flu && r.flu.ratio != null ? r.flu.ratio : "", L.num || 0); }
+    if (said && (r.flu || r.conf)) { const L = ctx(); logEvent("u", (L.free ? "ht-" : "") + (opt.step || (opt.into ? "tu-tra-loi" : "")), key, r.conf || "", r.flu ? r.flu.sc : "", r.flu ? r.flu.pauses : "", r.flu ? r.flu.longest : "", r.flu ? r.flu.wpm : "", r.flu && r.flu.ratio != null ? r.flu.ratio : "", L.num || 0, r.altN || 0); }
     if (opt.u != null && opt.into && said) { const a = ansOf(opt.u), f = opt.field || "text"; a[f] = ((a[f] || "").trim() + " " + said).trim(); if (f === "text") a.spoken = true; else a.goodSaved = false; }
     if (opt.target && said) pmCheck(key, opt);
     const ms = key.match(/^q(\d+):sua$/), csc = S.cur && S.cur.screens ? S.cur.screens[S.cur.i] : null;
@@ -679,6 +683,36 @@
   }
   const pmOf = (key) => (((ctx().ans.pm || {}).list || {})[key]); // chỉ lần nói trong lượt này (để gợi ý chấm)
   const sugOf = (key) => { const s = (ctx().ans.sc || {})[key]; return s ? (s.last >= 8 ? 2 : s.last >= 5 ? 1 : 0) : null; };
+  /* Nghe đúng hơn (người học chọn 2026-12-23): iPhone trả vài cách nghe cho mỗi đoạn. Loomi chọn cách có nhiều từ
+     đang học nhất (câu mẫu của màn này, từ khóa chặng demo, thẻ từ, câu hỏi, mục đã nạp, mẫu câu), vd "in voice" → "invoice".
+     Không cách nào khớp hơn thì giữ cách máy chắc nhất (cách đầu). iPhone chỉ trả một cách thì như cũ. */
+  let CTXW = null;
+  function ctxWords() {
+    if (CTXW) return CTXW;
+    const set = new Set(), add = (t) => String(t || "").split(/[\s/]+/).map(normW).forEach((w) => { if (w.length > 2 && !STOPW.has(w)) set.add(w); });
+    WORDS.forEach((w) => add(w.term));
+    Object.values((D.demoKit || {}).chang || {}).forEach((c) => (c.words || []).forEach((w) => add(w.en)));
+    ((D.demoKit || {}).phrases || []).forEach((x) => add(x.en));
+    QA.forEach((q) => { add(q.en); (q.levels || []).forEach((l) => add(plain(l.en))); });
+    (D.napLessons || []).forEach((n) => { add(n.en); add(n.ex); });
+    PATS.forEach((p) => p.ex.forEach((x) => add(x.en)));
+    return (CTXW = set);
+  }
+  function pickAlt(res, key) {
+    const t0 = res[0].transcript;
+    if (!res.length || res.length < 2) return { t: t0, alt: false };
+    const tg = new Set(String((RECOPT[key] || {}).target || "").split(/\s+/).map(normW).filter(Boolean)), cw = ctxWords();
+    const score = (t) => t.split(/\s+/).map(normW).filter(Boolean).reduce((n, w) => n + (tg.has(w) ? 2 : cw.has(w) ? 1 : 0), 0);
+    let best = 0, bs = score(t0);
+    for (let k = 1; k < res.length; k++) { const sc = score(res[k].transcript); if (sc > bs) { bs = sc; best = k; } }
+    return { t: res[best].transcript, alt: best > 0 };
+  }
+  // Tiếng Việt: chọn cách nghe mà từ điển đổi được nhiều nhất (ít chữ "chưa biết" nhất)
+  function viBestAlt(res) {
+    let best = viConvert(res[0].transcript);
+    for (let k = 1; k < res.length; k++) { const c = viConvert(res[k].transcript); if (c.missing.length < best.missing.length) best = c; }
+    return best;
+  }
   function recLive(key) {
     const el = $("#reclive"), r = REC[key], o = RECOPT[key] || {};
     if (el && r) el.innerHTML = `${esc(r.text)} <span class="muted">${esc(r.interim)}</span>`;
@@ -1515,7 +1549,7 @@
     if (biState === "doi") return;
     const go = () => {
       let got = false, sr;
-      try { sr = new SR(); sr.lang = "vi-VN"; sr.continuous = false; sr.interimResults = true; sr.maxAlternatives = 1; } catch (_) { biMsg = "!Chưa mở được nghe tiếng Việt"; biPaint(); return; }
+      try { sr = new SR(); sr.lang = "vi-VN"; sr.continuous = false; sr.interimResults = true; sr.maxAlternatives = 3; } catch (_) { biMsg = "!Chưa mở được nghe tiếng Việt"; biPaint(); return; }
       biSR = sr; biState = "mo"; biMsg = ""; biPaint();
       const listening = () => { if (biSR === sr && biState === "mo") { biState = "nghe"; biPaint(); } };
       sr.onstart = listening; sr.onaudiostart = listening;
@@ -1527,7 +1561,7 @@
         if (!vi) return;
         if (!last.isFinal) { biMsg = `Đang nghe: «${vi}»`; listening(); biPaint(); arm(); return; }
         got = true;
-        const whole = viLookup(vi), vr = whole ? null : viReplace(vi.split(/\s+/)), en = whole || vr.words.join(" ");
+        const bc = viBestAlt(last), whole = bc.missing.length ? null : bc.en, vr = whole ? null : viReplace(bc.vi.split(/\s+/)), en = whole || vr.words.join(" ");
         const el = $("#lans"), x = ansOf(u); x.text = ((el ? el.value : x.text || "").trim() + " " + en).trim(); if (el) el.value = x.text;
         logEvent("k", "bi-tu", vi, whole || (vr.missing.length ? "" : en)); save();
         biEnd(whole || !vr.missing.length ? `Nghe được «${vi}» → đã chèn “${en}”` : `!Nghe được «${vi}» nhưng Loomi chưa biết «${vr.missing.join(", ")}»: giữ tiếng Việt, hỏi bạn ở bước đánh giá`);
@@ -2688,7 +2722,8 @@
       const avg = (xs) => xs.length ? (xs.reduce((n, x) => n + +x, 0) / xs.length).toFixed(1).replace(".", ",") : "–";
       const cf = uv.filter((e) => e[5] !== "").map((e) => e[5]), slow = uv.filter((e) => e[10] !== "" && +e[10] > 2).length;
       out.push("", `## Giọng (đo trên máy): ${uv.length} lần nói`, `- Trôi chảy trung bình ${avg(uv.map((e) => e[6]))}/3 · ngừng lâu ${uv.reduce((n, e) => n + (+e[7] || 0), 0)} lần · đoạn nói liền dài nhất ${Math.max(...uv.map((e) => +e[8] || 0)).toString().replace(".", ",")} giây`);
-      out.push(`- Máy nghe chắc chắn trung bình ${avg(cf)} (0–1)${slow ? ` · ${slow} lần chậm hơn 2× giọng mẫu` : ""}`);
+      const alt = uv.reduce((n, e) => n + (+e[12] || 0), 0);
+      out.push(`- Máy nghe chắc chắn trung bình ${avg(cf)} (0–1)${slow ? ` · ${slow} lần chậm hơn 2× giọng mẫu` : ""}${alt ? ` · Loomi chọn cách nghe khớp từ đang học ${alt} lần` : ""}`);
     }
     const kv = d.ev.filter((e) => e[2] === "k");
     if (kv.length) {
@@ -2770,6 +2805,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122311", items: [
+      ["Nghe đúng hơn: Loomi xem vài cách iPhone nghe được và chọn cách khớp với từ bạn đang học (vd “in voice” → “invoice”); Bí từ chọn cách nghe tiếng Việt mà từ điển hiểu được", "them/tu"],
+    ] },
     { v: "2026122310", items: [
       ["Trả lời lại bằng câu khác: Loomi làm câu đúng mới theo câu vừa nói, không so với câu đúng đã lưu lần trước", "them/tu"],
     ] },
