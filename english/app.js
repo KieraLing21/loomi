@@ -158,50 +158,50 @@
     voice = vs.find((v) => /Samantha|Ava|Google US English|Aria|Jenny/i.test(v.name)) || vs.find((v) => /en[-_]US/i.test(v.lang)) || vs[0] || null;
   }
   if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-  /* Nút Ngưng chung (người học yêu cầu 2026-12-22): tự hiện ở mọi màn khi đang đọc mẫu, phát giọng mình hoặc ghi âm; bấm là dừng hết.
-     Nằm ngoài #view nên render() không xóa. Chỗ nào dùng speak()/speakSeq()/recUI()/data-act="recplay" là tự có, không cần làm thêm. */
-  let curAudio = null, stopPoll = null, speakAt = 0, speakBusy = false;
-  function busyKind() {
-    if (recCur && REC[recCur] && REC[recCur].on) return "Đang ghi âm";
-    if (curAudio && !curAudio.paused && !curAudio.ended) return "Đang phát giọng mình";
-    if (speakBusy && "speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending || Date.now() - speakAt < 1500)) return "Đang đọc mẫu";
-    return "";
+  /* Nghe: bấm một lần là nghe, bấm lần nữa là ngưng (người học yêu cầu 2026-12-23, thay cho thanh Ngưng nổi).
+     Áp cho mọi nút đọc mẫu (data-act bắt đầu bằng "say", rplay, rdplay) và nút "Giọng mình" (recplay):
+     nút đang phát đổi biểu tượng thành ô vuông dừng. Màn mới chỉ cần dùng speak()/speakSeq()/recplay là tự có. */
+  let curAudio = null, speakBusy = false, playMark = null, clickPlay = null;
+  const PLAY_ACTS = /^(say\w*|rplay|rdplay|recplay)$/;
+  const playSig = (el) => el.dataset.act + "|" + JSON.stringify(el.dataset);
+  function markPlay(el) {
+    unmarkPlay();
+    if (!el || !el.isConnected) return;
+    playMark = { sig: playSig(el), el, html: el.innerHTML };
+    el.classList.add("playing"); el.setAttribute("aria-pressed", "true");
+    const svg = el.querySelector("svg");
+    if (svg) svg.outerHTML = '<i class="stopsq sm" aria-hidden="true"></i>';
   }
-  function stopBarSync() {
-    let bar = document.getElementById("stopbar");
-    if (!bar) { bar = document.createElement("button"); bar.id = "stopbar"; bar.type = "button"; bar.className = "stopbar"; bar.dataset.act = "stopall"; bar.hidden = true; document.body.appendChild(bar); }
-    const k = busyKind();
-    if (k) {
-      if (bar.dataset.k !== k) { bar.innerHTML = `<i></i><b>Ngưng</b><small>${k}</small>`; bar.dataset.k = k; bar.setAttribute("aria-label", `Ngưng · ${k}`); }
-      bar.hidden = false;
-      if (!stopPoll) stopPoll = setInterval(stopBarSync, 400);
-    } else {
-      bar.hidden = true; bar.dataset.k = "";
-      if (stopPoll) { clearInterval(stopPoll); stopPoll = null; }
-    }
+  function unmarkPlay() {
+    if (!playMark) return;
+    const { el, html } = playMark; playMark = null;
+    if (el && el.isConnected) { el.classList.remove("playing"); el.removeAttribute("aria-pressed"); el.innerHTML = html; }
   }
-  function stopAll() {
-    const wasRec = recCur;
-    if (wasRec) recStop();
-    if (curAudio) { try { curAudio.pause(); } catch (_) { /* đã dừng */ } curAudio = null; }
-    stopSpeak();
-    stopBarSync();
-    if (wasRec) render();
-  }
-  function stopSpeak() { speakToken++; speakBusy = false; if ("speechSynthesis" in window) speechSynthesis.cancel(); document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on")); }
-  function speak(text, { rate, onend } = {}) {
+  const isPlaying = (el) => !!playMark && playMark.sig === playSig(el) && (speakBusy || !!(curAudio && !curAudio.paused));
+  function stopAudio() { if (curAudio) { const au = curAudio; curAudio = null; try { au.pause(); } catch (_) { /* đã dừng */ } } }
+  function stopSpeak() { speakToken++; speakBusy = false; if ("speechSynthesis" in window) speechSynthesis.cancel(); document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on")); unmarkPlay(); }
+  // opt.mark: nút sẽ đổi thành nút dừng khi đọc mà không do bấm (vd tự đọc câu hỏi khi mở màn)
+  function speak(text, { rate, onend, mark } = {}) {
     if (!("speechSynthesis" in window)) { toast("Máy này chưa hỗ trợ đọc mẫu"); return; }
-    stopSpeak();
+    const from = clickPlay && Date.now() - clickPlay.at < 80 ? clickPlay.el : mark || null;
+    clickPlay = null;
+    speakToken++; speechSynthesis.cancel(); stopAudio();
+    if (from) markPlay(from); // đọc nối tiếp (speakSeq) thì giữ nguyên nút đang dừng
     const my = speakToken;
     const u = new SpeechSynthesisUtterance(plain(text));
     u.lang = "en-US"; if (voice) u.voice = voice;
     u.rate = rate || S.settings.rate;
     document.querySelectorAll(".wave,.play.xl").forEach((n) => n.classList.add("on"));
-    u.onend = () => { if (my === speakToken) { speakBusy = false; document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on")); if (onend) onend(); } };
-    u.onerror = () => { if (my === speakToken) speakBusy = false; };
-    if (curAudio) { try { curAudio.pause(); } catch (_) { /* đã dừng */ } curAudio = null; }
+    const end = (ok) => {
+      if (my !== speakToken) return;
+      document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on"));
+      if (ok && onend) onend();
+      if (my === speakToken) { speakBusy = false; unmarkPlay(); } // onend không đọc tiếp thì nút về như cũ
+    };
+    u.onend = () => end(true);
+    u.onerror = () => end(false);
     speechSynthesis.speak(u);
-    speakBusy = true; speakAt = Date.now(); stopBarSync();
+    speakBusy = true;
   }
   function speakSeq(texts, onEach, onDone) {
     let i = 0;
@@ -287,7 +287,7 @@
     return { tab: parts[0] || "today", parts: parts.slice(1) };
   }
   const go = (h) => { if (location.hash === "#" + h) render(); else location.hash = h; window.scrollTo(0, 0); };
-  window.addEventListener("hashchange", () => { if (recCur) recStop(); if (curAudio) { curAudio.pause(); curAudio = null; } stopSpeak(); closeDry(); stopTimers(); render(); window.scrollTo(0, 0); });
+  window.addEventListener("hashchange", () => { if (recCur) recStop(); stopAudio(); stopSpeak(); closeDry(); stopTimers(); render(); window.scrollTo(0, 0); });
   let timers = [];
   const stopTimers = () => { timers.forEach(clearInterval); timers = []; };
 
@@ -423,7 +423,7 @@
     if (sc.k === "sum") finishLesson();
     save(); stopSpeak(); stopTimers(); render(); window.scrollTo(0, 0);
     if (sc.k === "answer") { const a = ansOf(sc.u); a.ansAt = Date.now(); a.recT0 = null; }
-    if (sc.k === "listen" || sc.k === "nlisten") { const q = QA.find((x) => x.id === sc.q); setTimeout(() => speak(q.en, { rate: 1, onend: () => { if (S.cur && sc.k === "listen") ansOf(sc.u).qEnd = Date.now(); } }), 250); }
+    if (sc.k === "listen" || sc.k === "nlisten") { const q = QA.find((x) => x.id === sc.q); setTimeout(() => speak(q.en, { rate: 1, mark: $('.play.xl[data-act="sayq"]'), onend: () => { if (S.cur && sc.k === "listen") ansOf(sc.u).qEnd = Date.now(); } }), 250); }
     if (sc.k === "dict") setTimeout(() => speak(L.dict[sc.d]), 250);
   }
   function finishLesson() {
@@ -501,54 +501,73 @@
   // Sửa 2026-12-22 (micro lúc nhận lúc không): bấm là phản hồi ngay ("Đang mở micro…") và không nhận bấm trùng;
   // nhận chữ (SpeechRecognition) bật NGAY trong lúc bấm (iPhone đòi đúng thao tác bấm), ghi âm (MediaRecorder) mở sau;
   // hai phần độc lập: một phần lỗi thì phần kia vẫn chạy.
+  // Sửa 2026-12-23 (ghi xong bấm nói lại không được): mỗi lần ghi là một phiên riêng (r). Việc của phiên cũ đến muộn
+  // (máy nhận chữ báo xong, bản ghi xong) chỉ được đụng vào chính phiên đó, không chốt nhầm lần mới.
+  // Bấm nói lại khi lần trước còn đang lưu: bỏ lần đó, ghi lần mới ngay.
+  function recKill(r) {
+    r.dead = true; r.on = false;
+    try { if (r.sr) r.sr.abort(); } catch (_) { /* đã dừng */ }
+    try { if (r.mr && r.mr.state !== "inactive") r.mr.stop(); } catch (_) { /* đã dừng */ }
+    if (r.stream) r.stream.getTracks().forEach((t) => t.stop());
+    if (r.blobRes) r.blobRes(null);
+  }
   function recStart(key) {
     if (recCur && recCur !== key) recStop();
-    stopSpeak();
+    const prev = REC[key];
+    if (prev && !prev.finished && !prev.old) recKill(prev);
+    stopSpeak(); stopAudio();
     const opt = RECOPT[key] || {};
     if (opt.into) { const el = $(opt.into), a = ansOf(opt.u); if (el) a.text = el.value; if (!a.recT0) a.recT0 = Date.now(); }
-    const old = REC[key] || {};
+    const old = prev || {};
     const r = REC[key] = { on: true, starting: true, t0: Date.now(), text: "", done: "", interim: "", url: old.url, srOk: !!SR, mrOk: true, err: "", finished: false, pm: null, restarts: 0 };
     r.blobP = new Promise((res) => { r.blobRes = res; });
     recCur = key;
-    setTimeout(stopBarSync, 0);
     if (SR) {
       try {
         const sr = new SR(); r.sr = sr;
         sr.lang = "en-US"; sr.continuous = true; sr.interimResults = true; sr.maxAlternatives = 1;
         sr.onresult = (e) => {
+          if (r.dead) return;
           let fin = "", inter = "";
           for (let i = 0; i < e.results.length; i++) { const t = e.results[i][0].transcript; if (e.results[i].isFinal) fin += t + " "; else inter += t; }
           r.text = (r.done + " " + fin).trim(); r.interim = inter; r.heard = true; recLive(key);
         };
         sr.onerror = (e) => {
+          if (r.dead) return;
           if (["no-speech", "aborted"].includes(e.error)) return;
           micNote("nhan-chu:" + e.error);
           if (["not-allowed", "service-not-allowed", "audio-capture"].includes(e.error)) r.srOk = false;
         };
         sr.onend = () => {
+          if (r.dead) return;
           r.done = (r.text + " " + (r.interim || "")).trim(); r.text = r.done; r.interim = "";
           if (r.on && r.srOk && r.restarts < 8) { r.restarts++; setTimeout(() => { if (r.on) { try { sr.start(); } catch (_) { /* đang chạy */ } } }, 120); }
-          else if (!r.on) recFinish(key);
+          else if (!r.on) recFinish(key, r);
         };
         sr.start();
       } catch (e) { r.srOk = false; micNote("nhan-chu:start:" + (e.name || e.message)); }
     }
     render(); // phản hồi ngay: nút đỏ, "Đang mở micro…"
     navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }).then((stream) => {
-      if (!r.on) { stream.getTracks().forEach((t) => t.stop()); r.blobRes(null); return; }
+      if (!r.on || r.dead) { stream.getTracks().forEach((t) => t.stop()); r.blobRes(null); return; }
       const chunks = [], mr = new MediaRecorder(stream);
       r.stream = stream; r.mr = mr;
       mr.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
       mr.onstop = () => {
+        stream.getTracks().forEach((t) => t.stop()); // trả micro ngay để giọng mẫu phát to lại
         const blob = new Blob(chunks, { type: mr.mimeType || "audio/mp4" });
-        if (blob.size) { if (old.url) URL.revokeObjectURL(old.url); r.url = URL.createObjectURL(blob); }
+        if (r.dead || REC[key] !== r) { r.blobRes(null); return; }
+        if (blob.size) {
+          const prevUrl = r.url; r.url = URL.createObjectURL(blob);
+          if (prevUrl && prevUrl !== r.url && !(curAudio && curAudio.src === prevUrl)) URL.revokeObjectURL(prevUrl);
+        }
         r.blobRes(blob.size ? blob : null);
-        stream.getTracks().forEach((t) => t.stop());
         if (!r.on && r.finished) render();
       };
       mr.start(250);
       r.starting = false; render();
     }).catch((e) => {
+      if (r.dead) return;
       r.mrOk = false; r.starting = false; r.blobRes(null); micNote("ghi-am:" + (e.name || e.message));
       if (!r.srOk) { r.on = false; recCur = null; r.err = "Chưa mở được micro. Vào Cài đặt iPhone → Safari → Micrô, chọn Cho phép, rồi bấm lại."; }
       render();
@@ -557,17 +576,19 @@
   function recStop() {
     const key = recCur, r = REC[key];
     recCur = null;
-    if (!r) return;
+    if (!r || r.dead) return;
     r.on = false; r.starting = false;
     try { if (r.mr && r.mr.state !== "inactive") r.mr.stop(); else if (!r.mr) r.blobRes(null); } catch (_) { /* đã dừng */ }
-    if (r.sr && r.srOk) { try { r.sr.stop(); } catch (_) { /* đã dừng */ } setTimeout(() => recFinish(key), 1500); } else recFinish(key);
+    // chờ máy nhận chữ trả nốt câu cuối (thường < 0,5 giây), tối đa 1,2 giây
+    if (r.sr && r.srOk) { try { r.sr.stop(); } catch (_) { /* đã dừng */ } render(); setTimeout(() => recFinish(key, r), 1200); } else recFinish(key, r);
   }
-  function recFinish(key) {
-    const r = REC[key];
-    if (!r || r.finished) return;
+  function recFinish(key, r) {
+    r = r || REC[key];
+    if (!r || r.finished || r.dead || REC[key] !== r) return;
     r.finished = true; r.at = new Date().toISOString();
     const said = (r.text || r.interim || "").trim();
     r.said = said; r.interim = "";
+    if (!said && r.srOk) micNote("nhan-chu:rong");
     const opt = RECOPT[key] || {};
     if (opt.u != null && opt.into && said) { const a = ansOf(opt.u); a.text = ((a.text || "").trim() + " " + said).trim(); a.spoken = true; }
     if (opt.target && said) pmCheck(key, opt);
@@ -608,11 +629,12 @@
     if (!canRec()) return "";
     recLoad(key);
     const r = REC[key] || {}, on = recCur === key && r.on, p = opt.target ? r.pm : null;
+    const saving = !on && r.on === false && r.finished === false && !r.dead;
     const btns = [];
     if (!on && r.url) btns.push(`<button class="sbtn" data-act="recplay" data-k="${esc(key)}">${ic("play", 14, 1)}Giọng mình${recWhen(r)}</button>`);
     // Không thêm nút nghe mẫu ở đây: màn nào cũng đã có nút nghe ngay phía trên (góp ý 2026-12-22)
     let h = `<div class="recbox"><button class="recbtn ${on ? "on" : ""}" data-act="rec" data-k="${esc(key)}" aria-label="${on ? "Dừng ghi âm" : "Ghi âm"}">${on ? '<i class="stopsq"></i>' : ic("mic", 26, 2.2)}</button>
-      <div class="grow"><b class="small" style="display:block">${on ? (r.starting ? "Đang mở micro…" : "Đang nghe… nói xong bấm để dừng") : r.url ? (opt.again || "Bấm để nói lại") : opt.label || "Bấm để nói"}</b>
+      <div class="grow"><b class="small" style="display:block">${on ? (r.starting ? "Đang mở micro… bấm lần nữa để hủy" : "Đang nghe… nói xong bấm để dừng") : saving ? "Đang lưu lần vừa nói…" : r.url ? (opt.again || "Bấm để nói lại") : opt.label || "Bấm để nói"}</b>
       ${on ? `<div class="small" id="reclive">${esc(r.text || "")}</div>` : btns.length ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap">${btns.join("")}</div>` : `<span class="xs muted">${opt.hint || "Loomi giữ lần ghi âm cuối trên máy để bạn nghe lại"}</span>`}</div></div>`;
     if (r.err) h += `<div class="small" style="color:var(--vap)">${esc(r.err)}</div>`;
     else if (!on && r.finished && !r.old && r.mrOk === false && r.srOk) h += `<div class="xs muted">Lần này iPhone không cho ghi âm, chỉ nhận chữ. Bấm micro lại nếu muốn nghe lại giọng mình.</div>`;
@@ -2309,6 +2331,10 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122301", items: [
+      ["Ghi âm: dừng xong bấm nói lại được ngay, không còn mất lần nói mới", "them/tu"],
+      ["Mọi nút nghe và Giọng mình: bấm một lần là nghe, bấm lần nữa là ngưng (bỏ thanh Ngưng nổi)", "them/tu"],
+    ] },
     { v: "2026122217", items: [
       ["Nút Ngưng ở góc trên: hiện khi đang đọc mẫu, phát giọng mình hoặc ghi âm; bấm là dừng hết", "them/tu"],
     ] },
@@ -2554,6 +2580,10 @@
     }
     const a = t.dataset.act;
     const L = S.cur, sc = curScreen();
+    if (PLAY_ACTS.test(a)) {
+      if (isPlaying(t)) { stopSpeak(); stopAudio(); return; } // bấm lần nữa là ngưng
+      clickPlay = { el: t, at: Date.now() };
+    }
     switch (a) {
       case "togglemode": S.settings.mode = isDark() ? "light" : "dark"; save(); applyMode(); render(); break;
       case "setmode": S.settings.mode = t.dataset.m; save(); applyMode(); render(); break;
@@ -2573,20 +2603,22 @@
       }
       case "rec": {
         const k = t.dataset.k, r = REC[k];
-        if (recCur === k) { if (r && (r.starting || Date.now() - r.t0 < 600)) break; recStop(); } else recStart(k);
+        if (recCur === k) { if (r && Date.now() - r.t0 < 500) break; recStop(); } else recStart(k);
         break;
       }
       case "recplay": {
         const r = REC[t.dataset.k];
+        clickPlay = null;
         if (r && r.url) {
-          stopSpeak(); if (curAudio) curAudio.pause();
+          stopSpeak(); stopAudio();
           const au = curAudio = new Audio(r.url);
-          au.onended = au.onpause = stopBarSync;
-          au.play().then(stopBarSync).catch(() => toast("Chưa phát được, thử bấm lại"));
+          markPlay(t);
+          const done = () => { if (curAudio === au) curAudio = null; if (playMark && playMark.el === t) unmarkPlay(); };
+          au.onended = done; au.onpause = done;
+          au.play().catch(() => { done(); micNote("phat-lai:loi"); toast("Chưa phát được, thử bấm lại"); });
         }
         break;
       }
-      case "stopall": stopAll(); break;
       case "pmword": {
         const w = t.dataset.w, hit = WORDS.find((x) => x.term.toLowerCase() === w.toLowerCase());
         speak(w, { rate: 0.7 });
