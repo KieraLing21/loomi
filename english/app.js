@@ -1290,7 +1290,7 @@
      (thứ tự tra: từ chính mình thêm S.myDict → từ khóa chặng demo, mục đã nạp → 800 từ cốt lõi D.viDict → hỏi người học)
      F4 ô "Câu đúng" (Hiệu đính của iPhone) · F5 câu mẫu gần ý. Máy không hiểu ý câu: chỉ sửa chỗ chắc chắn, còn lại gợi ý. */
   // Chữ tiếng Việt không dấu hay đi sau một chữ có dấu ("trải qua", "giúp cho"): tính chung vào cụm tiếng Việt
-  const VI_NODIA = new Set("qua cho khi xin anh em con hay nhanh theo trong sau nghe xem mua vui xa nhau chung tim tin sinh ngon".split(" "));
+  const VI_NODIA = new Set("qua cho khi xin anh em con hay nhanh theo trong sau nghe xem mua vui xa nhau chung tim tin sinh ngon quan tra nha nhe thanh kinh xinh tranh canh hanh banh danh tai ma va la".split(" "));
   const VI_RE = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
   const viKey = (s) => String(s || "").normalize("NFC").toLowerCase().replace(/[.,!?;:"“”()]/g, "").replace(/\s+/g, " ").trim();
   let ownDictC = null, coreDictC = null;
@@ -1303,24 +1303,40 @@
     return (ownDictC = m);
   }
   const coreDict = () => coreDictC || (coreDictC = new Map((D.viDict || []).map(([vi, en]) => [viKey(vi), en])));
-  function viLookup(vi) {
-    const k = viKey(vi); if (!k) return null;
+  function viLookup1(k) {
     const core = coreDict().get(k), en = (S.myDict || {})[k] || ownDict().get(k) || core || null;
     return en && core && en.toLowerCase() === core.toLowerCase() ? core : en; // "Invoice" ở từ khóa chặng → "invoice" như từ thường
+  }
+  // Không có nguyên cụm thì hiểu thêm: bỏ chữ đệm trước/sau ("bị mệt lắm rồi" → "mệt"), bỏ lặp ("dài dài" → "dài")
+  const VI_PRE = new Set("bị được đã đang sẽ rất hơi cũng vẫn cái những các mấy thật khá quá".split(" "));
+  const VI_POST = new Set("rồi lắm quá nữa luôn nhé nha nhá ạ á ấy đó thôi ghê lắm_luôn".split(" "));
+  function viLookup(vi) {
+    const k = viKey(vi); if (!k) return null;
+    const hit = viLookup1(k); if (hit) return hit;
+    let w = k.split(" ");
+    if (w.length === 2 && w[0] === w[1]) return viLookup1(w[0]);
+    while (w.length > 1 && VI_PRE.has(w[0])) w = w.slice(1);
+    while (w.length > 1 && VI_POST.has(w[w.length - 1])) w = w.slice(0, -1);
+    return w.join(" ") !== k ? viLookup1(w.join(" ")) : null;
   }
   const whyHtml = (t) => esc(t).replace(/\*([^*]+)\*/g, "<i>$1</i>");
   // Thay các cụm tiếng Việt (chữ có dấu) bằng tiếng Anh: thử cụm dài nhất trước
   function viReplace(words) {
     const out = [], edits = [], missing = [];
     for (let i = 0; i < words.length;) {
-      if (!VI_RE.test(words[i])) { out.push(words[i++]); continue; }
-      let j = i; while (j < words.length && (VI_RE.test(words[j]) || (j > i && VI_NODIA.has(normW(words[j]))))) j++;
+      const viStart = VI_RE.test(words[i]) || (VI_NODIA.has(normW(words[i])) && i + 1 < words.length && VI_RE.test(words[i + 1])); // "thanh toán": chữ đầu không dấu
+      if (!viStart) { out.push(words[i++]); continue; }
+      let j = i; while (j < words.length && (VI_RE.test(words[j]) || ((j > i || !VI_RE.test(words[j])) && VI_NODIA.has(normW(words[j]))))) j++;
       let k = i;
       while (k < j) {
         let hit = null, len = j - k;
         for (; len > 0; len--) { const ph = words.slice(k, k + len).join(" "), en = viLookup(ph); if (en) { hit = { ph, en }; break; } }
         if (hit) { const tail = (words[k + len - 1].match(/[.,!?;:]+$/) || [""])[0]; out.push(hit.en + tail); edits.push({ kind: "vi", from: viKey(hit.ph), to: hit.en, why: "Đổi tiếng Việt sang tiếng Anh." }); k += len; }
-        else { const st = k; while (k < j && !viLookup(words[k])) k++; const ph = words.slice(st, k).join(" "); out.push(ph); missing.push(viKey(ph)); }
+        else {
+          const st = k; while (k < j && !viLookup(words[k])) k++;
+          const rest = words.slice(st, k).filter((x) => !VI_PRE.has(viKey(x)) && !VI_POST.has(viKey(x))); // chữ đệm đứng một mình ("bị", "rồi"): bỏ, không hỏi
+          if (rest.length) { const ph = rest.join(" "); out.push(ph); missing.push(viKey(ph)); }
+        }
       }
       i = j;
     }
@@ -2694,6 +2710,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122306", items: [
+      ["Bí từ biết thêm khoảng 1.000 từ đời thường (trải qua, dài, nhiều việc, mệt lả…) và hiểu cả cách nói đệm như “bị mệt lắm rồi”", "them/tu"],
+    ] },
     { v: "2026122305", items: [
       ["Dưới ô Câu trả lời: Loomi báo từ tiếng Việt nào từ điển trên máy chưa có, kèm cách đổi bằng Dịch của iPhone", "them/tu"],
     ] },

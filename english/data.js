@@ -3515,10 +3515,6 @@ window.DATA = {
    "test"
   ],
   [
-   "sửa",
-   "fix"
-  ],
-  [
    "lỗi phần mềm",
    "bug"
   ],
@@ -3665,10 +3661,6 @@ window.DATA = {
   [
    "ví dụ",
    "example"
-  ],
-  [
-   "vấn đề",
-   "problem"
   ],
   [
    "giải pháp",
@@ -3988,7 +3980,7 @@ window.DATA = {
   ],
   [
    "khỏe",
-   "healthy"
+   "fine"
   ],
   [
    "ngủ",
@@ -4036,10 +4028,6 @@ window.DATA = {
   ],
   [
    "học",
-   "study"
-  ],
-  [
-   "học",
    "learn"
   ],
   [
@@ -4056,7 +4044,7 @@ window.DATA = {
   ],
   [
    "nói",
-   "speak"
+   "say"
   ],
   [
    "trò chuyện",
@@ -4144,7 +4132,7 @@ window.DATA = {
   ],
   [
    "kỳ nghỉ",
-   "holiday"
+   "vacation"
   ],
   [
    "phim",
@@ -4172,11 +4160,11 @@ window.DATA = {
   ],
   [
    "xe đạp",
-   "bike"
+   "bicycle"
   ],
   [
    "xe máy",
-   "bike"
+   "motorbike"
   ],
   [
    "đường phố",
@@ -4196,7 +4184,7 @@ window.DATA = {
   ],
   [
    "công việc",
-   "job"
+   "work"
   ],
   [
    "cuộc sống",
@@ -4248,7 +4236,7 @@ window.DATA = {
   ],
   [
    "thường xuyên",
-   "often"
+   "usually"
   ],
   [
    "thường thường",
@@ -4348,7 +4336,7 @@ window.DATA = {
   ],
   [
    "sau đó",
-   "then"
+   "after that"
   ],
   [
    "với",
@@ -4364,11 +4352,7 @@ window.DATA = {
   ],
   [
    "trong",
-   "for"
-  ],
-  [
-   "đến",
-   "to"
+   "in"
   ],
   [
    "để",
@@ -4377,10 +4361,6 @@ window.DATA = {
   [
    "từ",
    "from"
-  ],
-  [
-   "trong",
-   "in"
   ],
   [
    "trên",
@@ -4396,7 +4376,7 @@ window.DATA = {
   ],
   [
    "lúc",
-   "at"
+   "when"
   ],
   [
    "trước",
@@ -4419,20 +4399,8 @@ window.DATA = {
    "can"
   ],
   [
-   "có thể",
-   "could"
-  ],
-  [
    "sẽ",
    "will"
-  ],
-  [
-   "sẽ",
-   "would"
-  ],
-  [
-   "nên",
-   "should"
   ],
   [
    "phải",
@@ -4444,7 +4412,7 @@ window.DATA = {
   ],
   [
    "đã",
-   "have"
+   "already"
   ],
   [
    "làm",
@@ -4464,10 +4432,6 @@ window.DATA = {
   ],
   [
    "ở đó",
-   "there"
-  ],
-  [
-   "có",
    "there"
   ],
   [
@@ -4587,10 +4551,6 @@ window.DATA = {
    "video"
   ],
   [
-   "lịch",
-   "calendar"
-  ],
-  [
    "lời mời họp",
    "invite"
   ],
@@ -4628,7 +4588,7 @@ window.DATA = {
   ],
   [
    "bàn giao",
-   "handover"
+   "hand over"
   ],
   [
    "làm thay",
@@ -4751,10 +4711,6 @@ window.DATA = {
    "vet"
   ],
   [
-   "khách hàng",
-   "customer"
-  ],
-  [
    "cách xử lý tạm",
    "workaround"
   ],
@@ -4768,19 +4724,11 @@ window.DATA = {
   ],
   [
    "trả lời",
-   "reply"
-  ],
-  [
-   "yêu cầu",
-   "request"
+   "answer"
   ],
   [
    "đúng tiến độ",
    "on track"
-  ],
-  [
-   "trễ",
-   "delay"
   ],
   [
    "tiến độ",
@@ -4792,7 +4740,7 @@ window.DATA = {
   ],
   [
    "quyết định",
-   "decision"
+   "decide"
   ],
   [
    "đồng ý",
@@ -4836,15 +4784,11 @@ window.DATA = {
   ],
   [
    "kẹt xe",
-   "traffic"
+   "traffic jam"
   ],
   [
    "xe buýt",
    "bus"
-  ],
-  [
-   "xe máy",
-   "motorbike"
   ],
   [
    "sân bay",
@@ -4888,7 +4832,7 @@ window.DATA = {
   ],
   [
    "món ăn",
-   "dish"
+   "food"
   ],
   [
    "cơm",
@@ -4920,7 +4864,7 @@ window.DATA = {
   ],
   [
    "rau",
-   "vegetable"
+   "vegetables"
   ],
   [
    "trái cây",
@@ -4968,27 +4912,27 @@ window.DATA = {
   ],
   [
    "anh",
-   "brother"
+   "you"
   ],
   [
    "em trai",
-   "brother"
+   "younger brother"
   ],
   [
    "chị",
-   "sister"
+   "you"
   ],
   [
    "em gái",
-   "sister"
+   "younger sister"
   ],
   [
    "bố",
-   "parent"
+   "father"
   ],
   [
    "mẹ",
-   "parent"
+   "mother"
   ],
   [
    "con",
@@ -4996,7 +4940,7 @@ window.DATA = {
   ],
   [
    "trẻ em",
-   "child"
+   "kids"
   ],
   [
    "anh chị em họ",
@@ -5008,7 +4952,7 @@ window.DATA = {
   ],
   [
    "thể thao",
-   "sport"
+   "sports"
   ],
   [
    "bơi lội",
@@ -5088,11 +5032,7 @@ window.DATA = {
   ],
   [
    "chán",
-   "boring"
-  ],
-  [
-   "vui",
-   "funny"
+   "bored"
   ],
   [
    "buồn cười",
@@ -5116,7 +5056,7 @@ window.DATA = {
   ],
   [
    "thư giãn",
-   "relax"
+   "relaxed"
   ],
   [
    "tận hưởng",
@@ -5125,10 +5065,6 @@ window.DATA = {
   [
    "ở lại",
    "stay"
-  ],
-  [
-   "chuyển",
-   "move"
   ],
   [
    "ăn mừng",
@@ -5235,10 +5171,6 @@ window.DATA = {
    "wrote"
   ],
   [
-   "đã nói",
-   "spoke"
-  ],
-  [
    "đã lái",
    "drove"
   ],
@@ -5268,7 +5200,7 @@ window.DATA = {
   ],
   [
    "chưa",
-   "yet"
+   "not yet"
   ],
   [
    "vừa mới",
@@ -5296,11 +5228,7 @@ window.DATA = {
   ],
   [
    "quá",
-   "too"
-  ],
-  [
-   "cũng",
-   "too"
+   "very"
   ],
   [
    "đủ",
@@ -5309,10 +5237,6 @@ window.DATA = {
   [
    "lại",
    "again"
-  ],
-  [
-   "sớm",
-   "soon"
   ],
   [
    "chẳng bao lâu",
@@ -5345,10 +5269,6 @@ window.DATA = {
   [
    "gần như",
    "almost"
-  ],
-  [
-   "vì",
-   "because of"
   ],
   [
    "nếu không thì",
@@ -5423,20 +5343,12 @@ window.DATA = {
    "prevent"
   ],
   [
-   "yêu cầu",
-   "require"
-  ],
-  [
    "bắt buộc",
    "require"
   ],
   [
    "không bắt buộc",
    "optional"
-  ],
-  [
-   "bắt buộc",
-   "required"
   ],
   [
    "mặc định",
@@ -5447,16 +5359,12 @@ window.DATA = {
    "limit"
   ],
   [
-   "trên",
-   "above"
-  ],
-  [
    "dưới",
-   "below"
+   "under"
   ],
   [
    "tối đa",
-   "up to"
+   "at most"
   ],
   [
    "ít nhất",
@@ -5464,15 +5372,15 @@ window.DATA = {
   ],
   [
    "chính xác",
-   "exactly"
-  ],
-  [
-   "đúng",
    "correct"
   ],
   [
+   "đúng",
+   "right"
+  ],
+  [
    "sai",
-   "incorrect"
+   "wrong"
   ],
   [
    "trống",
@@ -5500,7 +5408,7 @@ window.DATA = {
   ],
   [
    "giống",
-   "same"
+   "the same"
   ],
   [
    "tương tự",
@@ -5512,7 +5420,7 @@ window.DATA = {
   ],
   [
    "phức tạp",
-   "complex"
+   "complicated"
   ],
   [
    "rõ ràng",
@@ -5527,24 +5435,12 @@ window.DATA = {
    "safe"
   ],
   [
-   "rủi ro",
-   "risky"
-  ],
-  [
-   "nhanh",
-   "quick"
-  ],
-  [
    "từng bước",
    "step by step"
   ],
   [
    "tóm lại",
    "in short"
-  ],
-  [
-   "ví dụ",
-   "for example"
   ],
   [
    "điều này nghĩa là",
@@ -5556,7 +5452,7 @@ window.DATA = {
   ],
   [
    "trước hết",
-   "first of all"
+   "first"
   ],
   [
    "cuối cùng",
@@ -5565,10 +5461,6 @@ window.DATA = {
   [
    "ý kiến",
    "opinion"
-  ],
-  [
-   "đề xuất",
-   "suggestion"
   ],
   [
    "ý tưởng",
@@ -5603,10 +5495,6 @@ window.DATA = {
    "important"
   ],
   [
-   "quyết định",
-   "decide"
-  ],
-  [
    "thảo luận",
    "discuss"
   ],
@@ -5628,7 +5516,7 @@ window.DATA = {
   ],
   [
    "tham dự",
-   "attend"
+   "join"
   ],
   [
    "tham gia",
@@ -5720,7 +5608,7 @@ window.DATA = {
   ],
   [
    "thông báo",
-   "notice"
+   "let know"
   ],
   [
    "báo gấp",
@@ -5736,7 +5624,7 @@ window.DATA = {
   ],
   [
    "từ chối",
-   "reject"
+   "refuse"
   ],
   [
    "mong đợi",
@@ -5771,10 +5659,6 @@ window.DATA = {
    "backlog"
   ],
   [
-   "bàn giao",
-   "deliver"
-  ],
-  [
    "việc giao hàng",
    "delivery"
   ],
@@ -5787,12 +5671,8 @@ window.DATA = {
    "patience"
   ],
   [
-   "trân trọng",
-   "appreciate"
-  ],
-  [
    "xin lỗi",
-   "apologize"
+   "sorry"
   ],
   [
    "sự bất tiện",
@@ -5812,7 +5692,7 @@ window.DATA = {
   ],
   [
    "mong chờ",
-   "looking forward to"
+   "look forward to"
   ],
   [
    "thay mặt",
@@ -5955,14 +5835,6 @@ window.DATA = {
    "sync"
   ],
   [
-   "thông báo",
-   "notification"
-  ],
-  [
-   "cảnh báo",
-   "alert"
-  ],
-  [
    "mẫu tin nhắn",
    "message template"
   ],
@@ -5996,11 +5868,11 @@ window.DATA = {
   ],
   [
    "hằng ngày",
-   "daily"
+   "every day"
   ],
   [
    "hằng tuần",
-   "weekly"
+   "every week"
   ],
   [
    "hằng tháng",
@@ -6029,10 +5901,6 @@ window.DATA = {
   [
    "tách",
    "split"
-  ],
-  [
-   "bảng",
-   "board"
   ],
   [
    "lộ trình thời gian",
@@ -6087,10 +5955,6 @@ window.DATA = {
    "vote"
   ],
   [
-   "đề xuất",
-   "proposal"
-  ],
-  [
    "phương án khác",
    "alternative"
   ],
@@ -6120,7 +5984,7 @@ window.DATA = {
   ],
   [
    "làm thêm giờ",
-   "overtime"
+   "work overtime"
   ],
   [
    "đúng lịch",
@@ -6151,10 +6015,6 @@ window.DATA = {
    "take notes"
   ],
   [
-   "việc cần làm sau họp",
-   "action items"
-  ],
-  [
    "giao việc",
    "assign"
   ],
@@ -6164,7 +6024,7 @@ window.DATA = {
   ],
   [
    "phụ trách",
-   "in charge of"
+   "be in charge of"
   ],
   [
    "người đầu mối",
@@ -6239,10 +6099,6 @@ window.DATA = {
    "critical"
   ],
   [
-   "nhỏ",
-   "minor"
-  ],
-  [
    "nguyên nhân gốc",
    "root cause"
   ],
@@ -6307,10 +6163,6 @@ window.DATA = {
    "regression"
   ],
   [
-   "theo dõi",
-   "monitor"
-  ],
-  [
    "ổn định",
    "stable"
   ],
@@ -6357,10 +6209,6 @@ window.DATA = {
   [
    "gia hạn hợp đồng",
    "renewal"
-  ],
-  [
-   "báo giá",
-   "quote"
   ],
   [
    "ngày hóa đơn",
@@ -6424,7 +6272,7 @@ window.DATA = {
   ],
   [
    "giảm",
-   "decrease"
+   "reduce"
   ],
   [
    "giữ nguyên",
@@ -6456,7 +6304,7 @@ window.DATA = {
   ],
   [
    "phàn nàn",
-   "complaint"
+   "complain"
   ],
   [
    "kỳ vọng",
@@ -6469,10 +6317,6 @@ window.DATA = {
   [
    "mối quan hệ",
    "relationship"
-  ],
-  [
-   "lâu dài",
-   "long-term"
   ],
   [
    "ngắn hạn",
@@ -6515,10 +6359,6 @@ window.DATA = {
    "sounds good"
   ],
   [
-   "hợp lý",
-   "makes sense"
-  ],
-  [
    "tôi không chắc",
    "I'm not sure"
   ],
@@ -6551,10 +6391,6 @@ window.DATA = {
    "long story short"
   ],
   [
-   "tạm thời",
-   "for now"
-  ],
-  [
    "cho đến giờ",
    "so far"
   ],
@@ -6572,7 +6408,7 @@ window.DATA = {
   ],
   [
    "cuối ngày",
-   "by the end of the day"
+   "end of the day"
   ],
   [
    "việc đầu tiên sáng mai",
@@ -6580,7 +6416,7 @@ window.DATA = {
   ],
   [
    "chúc một ngày tốt lành",
-   "have a good one"
+   "have a nice day"
   ],
   [
    "khu phố",
@@ -6595,16 +6431,12 @@ window.DATA = {
    "rush hour"
   ],
   [
-   "kẹt xe",
-   "traffic jam"
-  ],
-  [
    "đi uống cà phê",
    "grab a coffee"
   ],
   [
    "đi dạo",
-   "take a walk"
+   "go for a walk"
   ],
   [
    "thức khuya",
@@ -6616,7 +6448,7 @@ window.DATA = {
   ],
   [
    "ngày nghỉ",
-   "day off"
+   "holiday"
   ],
   [
    "cuối tuần dài",
@@ -6708,11 +6540,7 @@ window.DATA = {
   ],
   [
    "căng thẳng",
-   "stress"
-  ],
-  [
-   "thư giãn",
-   "relaxing"
+   "stressed"
   ],
   [
    "yên bình",
@@ -6720,15 +6548,15 @@ window.DATA = {
   ],
   [
    "hào hứng",
-   "exciting"
+   "excited"
   ],
   [
    "mệt mỏi",
-   "tiring"
+   "tired"
   ],
   [
    "tuyệt vời",
-   "amazing"
+   "great"
   ],
   [
    "kinh khủng",
@@ -6749,10 +6577,6 @@ window.DATA = {
   [
    "mưa to",
    "heavy rain"
-  ],
-  [
-   "nắng",
-   "sunshine"
   ],
   [
    "chuyển mùa",
@@ -6801,6 +6625,3942 @@ window.DATA = {
   [
    "nhóm cùng sở thích",
    "hobby group"
+  ],
+  [
+   "bởi vì",
+   "because"
+  ],
+  [
+   "tại vì",
+   "because"
+  ],
+  [
+   "do",
+   "because"
+  ],
+  [
+   "cho nên",
+   "so"
+  ],
+  [
+   "vì vậy",
+   "so"
+  ],
+  [
+   "vì thế",
+   "so"
+  ],
+  [
+   "nhưng mà",
+   "but"
+  ],
+  [
+   "mà",
+   "but"
+  ],
+  [
+   "cùng với",
+   "and"
+  ],
+  [
+   "hay là",
+   "or"
+  ],
+  [
+   "tới khi",
+   "until"
+  ],
+  [
+   "mặc dù",
+   "although"
+  ],
+  [
+   "dù",
+   "although"
+  ],
+  [
+   "thực ra",
+   "actually"
+  ],
+  [
+   "tất nhiên",
+   "of course"
+  ],
+  [
+   "dĩ nhiên",
+   "of course"
+  ],
+  [
+   "chắc là",
+   "maybe"
+  ],
+  [
+   "chắc",
+   "maybe"
+  ],
+  [
+   "hình như",
+   "it seems"
+  ],
+  [
+   "thực sự",
+   "really"
+  ],
+  [
+   "lắm",
+   "very"
+  ],
+  [
+   "hơi",
+   "a bit"
+  ],
+  [
+   "khá",
+   "quite"
+  ],
+  [
+   "nữa",
+   "more"
+  ],
+  [
+   "vẫn còn",
+   "still"
+  ],
+  [
+   "sắp",
+   "soon"
+  ],
+  [
+   "đang",
+   "now"
+  ],
+  [
+   "luôn luôn",
+   "always"
+  ],
+  [
+   "lúc nào cũng",
+   "always"
+  ],
+  [
+   "thường",
+   "usually"
+  ],
+  [
+   "đôi khi",
+   "sometimes"
+  ],
+  [
+   "hiếm khi",
+   "rarely"
+  ],
+  [
+   "không bao giờ",
+   "never"
+  ],
+  [
+   "một lần nữa",
+   "again"
+  ],
+  [
+   "cùng nhau",
+   "together"
+  ],
+  [
+   "một mình",
+   "alone"
+  ],
+  [
+   "chẳng hạn",
+   "for example"
+  ],
+  [
+   "nói chung",
+   "in general"
+  ],
+  [
+   "đặc biệt là",
+   "especially"
+  ],
+  [
+   "ngoài ra",
+   "also"
+  ],
+  [
+   "của bọn tôi",
+   "our"
+  ],
+  [
+   "mình",
+   "I"
+  ],
+  [
+   "em",
+   "I"
+  ],
+  [
+   "bọn tôi",
+   "we"
+  ],
+  [
+   "tụi mình",
+   "we"
+  ],
+  [
+   "bọn họ",
+   "they"
+  ],
+  [
+   "anh ấy",
+   "he"
+  ],
+  [
+   "ông ấy",
+   "he"
+  ],
+  [
+   "cô ấy",
+   "she"
+  ],
+  [
+   "chị ấy",
+   "she"
+  ],
+  [
+   "bà ấy",
+   "she"
+  ],
+  [
+   "ai đó",
+   "someone"
+  ],
+  [
+   "mọi người",
+   "everyone"
+  ],
+  [
+   "điều này",
+   "this"
+  ],
+  [
+   "điều đó",
+   "that"
+  ],
+  [
+   "mọi thứ",
+   "everything"
+  ],
+  [
+   "tất cả mọi thứ",
+   "everything"
+  ],
+  [
+   "không có gì",
+   "nothing"
+  ],
+  [
+   "gì",
+   "what"
+  ],
+  [
+   "tại sao",
+   "why"
+  ],
+  [
+   "sao",
+   "why"
+  ],
+  [
+   "vì sao",
+   "why"
+  ],
+  [
+   "như thế nào",
+   "how"
+  ],
+  [
+   "làm sao",
+   "how"
+  ],
+  [
+   "ở đâu",
+   "where"
+  ],
+  [
+   "đâu",
+   "where"
+  ],
+  [
+   "bao giờ",
+   "when"
+  ],
+  [
+   "khi nào",
+   "when"
+  ],
+  [
+   "lúc nào",
+   "when"
+  ],
+  [
+   "bao nhiêu",
+   "how many"
+  ],
+  [
+   "bao lâu",
+   "how long"
+  ],
+  [
+   "ai",
+   "who"
+  ],
+  [
+   "vâng",
+   "yes"
+  ],
+  [
+   "dạ",
+   "yes"
+  ],
+  [
+   "ừ",
+   "yes"
+  ],
+  [
+   "đúng rồi",
+   "yes"
+  ],
+  [
+   "không phải",
+   "no"
+  ],
+  [
+   "được rồi",
+   "okay"
+  ],
+  [
+   "ok",
+   "okay"
+  ],
+  [
+   "ổn",
+   "okay"
+  ],
+  [
+   "hôm kia",
+   "the day before yesterday"
+  ],
+  [
+   "ngày kia",
+   "the day after tomorrow"
+  ],
+  [
+   "sáng nay",
+   "this morning"
+  ],
+  [
+   "chiều nay",
+   "this afternoon"
+  ],
+  [
+   "tối nay",
+   "tonight"
+  ],
+  [
+   "tối qua",
+   "last night"
+  ],
+  [
+   "đêm qua",
+   "last night"
+  ],
+  [
+   "sáng mai",
+   "tomorrow morning"
+  ],
+  [
+   "tuần này",
+   "this week"
+  ],
+  [
+   "tuần trước",
+   "last week"
+  ],
+  [
+   "tuần rồi",
+   "last week"
+  ],
+  [
+   "tuần sau",
+   "next week"
+  ],
+  [
+   "tuần tới",
+   "next week"
+  ],
+  [
+   "tháng này",
+   "this month"
+  ],
+  [
+   "tháng sau",
+   "next month"
+  ],
+  [
+   "tháng tới",
+   "next month"
+  ],
+  [
+   "năm nay",
+   "this year"
+  ],
+  [
+   "năm ngoái",
+   "last year"
+  ],
+  [
+   "năm trước",
+   "last year"
+  ],
+  [
+   "năm sau",
+   "next year"
+  ],
+  [
+   "năm tới",
+   "next year"
+  ],
+  [
+   "cuối tuần này",
+   "this weekend"
+  ],
+  [
+   "cuối tuần trước",
+   "last weekend"
+  ],
+  [
+   "đầu tuần",
+   "early this week"
+  ],
+  [
+   "cuối tháng",
+   "end of the month"
+  ],
+  [
+   "sáng",
+   "morning"
+  ],
+  [
+   "buổi trưa",
+   "noon"
+  ],
+  [
+   "trưa",
+   "noon"
+  ],
+  [
+   "chiều",
+   "afternoon"
+  ],
+  [
+   "tối",
+   "evening"
+  ],
+  [
+   "đêm",
+   "night"
+  ],
+  [
+   "nửa đêm",
+   "midnight"
+  ],
+  [
+   "giờ ăn trưa",
+   "lunchtime"
+  ],
+  [
+   "bây giờ",
+   "now"
+  ],
+  [
+   "hiện tại",
+   "now"
+  ],
+  [
+   "lúc nãy",
+   "a moment ago"
+  ],
+  [
+   "vừa nãy",
+   "a moment ago"
+  ],
+  [
+   "hồi nãy",
+   "a moment ago"
+  ],
+  [
+   "lát nữa",
+   "later"
+  ],
+  [
+   "chút nữa",
+   "later"
+  ],
+  [
+   "tí nữa",
+   "later"
+  ],
+  [
+   "muộn",
+   "late"
+  ],
+  [
+   "đúng giờ",
+   "on time"
+  ],
+  [
+   "kịp",
+   "in time"
+  ],
+  [
+   "kịp giờ",
+   "in time"
+  ],
+  [
+   "trễ hạn",
+   "late"
+  ],
+  [
+   "deadline",
+   "deadline"
+  ],
+  [
+   "gần đây",
+   "nearby"
+  ],
+  [
+   "dạo này",
+   "recently"
+  ],
+  [
+   "dạo gần đây",
+   "recently"
+  ],
+  [
+   "trước đây",
+   "before"
+  ],
+  [
+   "ngày xưa",
+   "before"
+  ],
+  [
+   "hồi trước",
+   "before"
+  ],
+  [
+   "sau này",
+   "in the future"
+  ],
+  [
+   "trong tương lai",
+   "in the future"
+  ],
+  [
+   "mỗi ngày",
+   "every day"
+  ],
+  [
+   "hàng ngày",
+   "every day"
+  ],
+  [
+   "mỗi tuần",
+   "every week"
+  ],
+  [
+   "mỗi sáng",
+   "every morning"
+  ],
+  [
+   "cả ngày",
+   "all day"
+  ],
+  [
+   "cả tuần",
+   "all week"
+  ],
+  [
+   "nửa ngày",
+   "half a day"
+  ],
+  [
+   "một ngày",
+   "one day"
+  ],
+  [
+   "hai ngày",
+   "two days"
+  ],
+  [
+   "vài ngày",
+   "a few days"
+  ],
+  [
+   "mấy ngày",
+   "a few days"
+  ],
+  [
+   "một tuần",
+   "one week"
+  ],
+  [
+   "một tiếng",
+   "one hour"
+  ],
+  [
+   "nửa tiếng",
+   "half an hour"
+  ],
+  [
+   "mười lăm phút",
+   "fifteen minutes"
+  ],
+  [
+   "vài phút",
+   "a few minutes"
+  ],
+  [
+   "mấy phút",
+   "a few minutes"
+  ],
+  [
+   "một lúc",
+   "a while"
+  ],
+  [
+   "một lát",
+   "a while"
+  ],
+  [
+   "lâu",
+   "long"
+  ],
+  [
+   "lâu rồi",
+   "a long time"
+  ],
+  [
+   "tiếng",
+   "hour"
+  ],
+  [
+   "giây",
+   "second"
+  ],
+  [
+   "thứ hai",
+   "Monday"
+  ],
+  [
+   "thứ ba",
+   "Tuesday"
+  ],
+  [
+   "thứ tư",
+   "Wednesday"
+  ],
+  [
+   "thứ năm",
+   "Thursday"
+  ],
+  [
+   "thứ sáu",
+   "Friday"
+  ],
+  [
+   "thứ bảy",
+   "Saturday"
+  ],
+  [
+   "chủ nhật",
+   "Sunday"
+  ],
+  [
+   "ngày lễ",
+   "holiday"
+  ],
+  [
+   "ngày làm việc",
+   "working day"
+  ],
+  [
+   "tết",
+   "Lunar New Year"
+  ],
+  [
+   "giáng sinh",
+   "Christmas"
+  ],
+  [
+   "noel",
+   "Christmas"
+  ],
+  [
+   "rất mệt",
+   "very tired"
+  ],
+  [
+   "mệt lắm",
+   "very tired"
+  ],
+  [
+   "kiệt sức",
+   "exhausted"
+  ],
+  [
+   "đuối",
+   "exhausted"
+  ],
+  [
+   "buồn ngủ",
+   "sleepy"
+  ],
+  [
+   "khỏe mạnh",
+   "healthy"
+  ],
+  [
+   "bệnh",
+   "sick"
+  ],
+  [
+   "bị bệnh",
+   "sick"
+  ],
+  [
+   "đau đầu",
+   "headache"
+  ],
+  [
+   "nhức đầu",
+   "headache"
+  ],
+  [
+   "đau bụng",
+   "stomachache"
+  ],
+  [
+   "sốt",
+   "fever"
+  ],
+  [
+   "bị sốt",
+   "fever"
+  ],
+  [
+   "cảm",
+   "a cold"
+  ],
+  [
+   "bị cảm",
+   "a cold"
+  ],
+  [
+   "cảm cúm",
+   "a cold"
+  ],
+  [
+   "ho",
+   "cough"
+  ],
+  [
+   "đau",
+   "hurt"
+  ],
+  [
+   "hạnh phúc",
+   "happy"
+  ],
+  [
+   "vui vẻ",
+   "cheerful"
+  ],
+  [
+   "háo hức",
+   "excited"
+  ],
+  [
+   "phấn khích",
+   "excited"
+  ],
+  [
+   "lo",
+   "take care of"
+  ],
+  [
+   "áp lực",
+   "stressed"
+  ],
+  [
+   "stress",
+   "stressed"
+  ],
+  [
+   "bực",
+   "annoyed"
+  ],
+  [
+   "bực mình",
+   "annoyed"
+  ],
+  [
+   "khó chịu",
+   "annoyed"
+  ],
+  [
+   "tức",
+   "angry"
+  ],
+  [
+   "tức giận",
+   "angry"
+  ],
+  [
+   "giận",
+   "angry"
+  ],
+  [
+   "sợ",
+   "afraid"
+  ],
+  [
+   "ngại",
+   "shy"
+  ],
+  [
+   "mắc cỡ",
+   "shy"
+  ],
+  [
+   "xấu hổ",
+   "shy"
+  ],
+  [
+   "buồn chán",
+   "bored"
+  ],
+  [
+   "chán nản",
+   "down"
+  ],
+  [
+   "thất vọng",
+   "disappointed"
+  ],
+  [
+   "ngạc nhiên",
+   "surprised"
+  ],
+  [
+   "bất ngờ",
+   "surprised"
+  ],
+  [
+   "bối rối",
+   "confused"
+  ],
+  [
+   "rối",
+   "confused"
+  ],
+  [
+   "hồi hộp",
+   "nervous"
+  ],
+  [
+   "tự tin",
+   "confident"
+  ],
+  [
+   "bình tĩnh",
+   "calm"
+  ],
+  [
+   "thoải mái",
+   "comfortable"
+  ],
+  [
+   "tự hào",
+   "proud"
+  ],
+  [
+   "biết ơn",
+   "grateful"
+  ],
+  [
+   "cô đơn",
+   "lonely"
+  ],
+  [
+   "bận rộn",
+   "busy"
+  ],
+  [
+   "rảnh rỗi",
+   "free"
+  ],
+  [
+   "đói",
+   "hungry"
+  ],
+  [
+   "đói bụng",
+   "hungry"
+  ],
+  [
+   "khát",
+   "thirsty"
+  ],
+  [
+   "khát nước",
+   "thirsty"
+  ],
+  [
+   "no",
+   "full"
+  ],
+  [
+   "tốt hơn",
+   "better"
+  ],
+  [
+   "đỡ hơn",
+   "better"
+  ],
+  [
+   "tệ hơn",
+   "worse"
+  ],
+  [
+   "bình thường",
+   "normal"
+  ],
+  [
+   "tâm trạng",
+   "mood"
+  ],
+  [
+   "cảm giác",
+   "feeling"
+  ],
+  [
+   "năng lượng",
+   "energy"
+  ],
+  [
+   "có động lực",
+   "motivated"
+  ],
+  [
+   "mất tập trung",
+   "distracted"
+  ],
+  [
+   "tập trung",
+   "focus"
+  ],
+  [
+   "quá tải",
+   "overloaded"
+  ],
+  [
+   "nhẹ nhõm",
+   "relieved"
+  ],
+  [
+   "trải qua",
+   "go through"
+  ],
+  [
+   "ở",
+   "stay"
+  ],
+  [
+   "sống",
+   "live"
+  ],
+  [
+   "tới",
+   "come"
+  ],
+  [
+   "về nhà",
+   "go home"
+  ],
+  [
+   "quay lại",
+   "come back"
+  ],
+  [
+   "trở lại",
+   "come back"
+  ],
+  [
+   "rời",
+   "leave"
+  ],
+  [
+   "rời đi",
+   "leave"
+  ],
+  [
+   "đi làm",
+   "go to work"
+  ],
+  [
+   "tan làm",
+   "finish work"
+  ],
+  [
+   "tan ca",
+   "finish work"
+  ],
+  [
+   "hết giờ làm",
+   "finish work"
+  ],
+  [
+   "đi học",
+   "go to school"
+  ],
+  [
+   "đi ngủ",
+   "go to bed"
+  ],
+  [
+   "dậy",
+   "wake up"
+  ],
+  [
+   "ngủ dậy",
+   "get up"
+  ],
+  [
+   "ăn sáng",
+   "have breakfast"
+  ],
+  [
+   "ăn trưa",
+   "have lunch"
+  ],
+  [
+   "ăn tối",
+   "have dinner"
+  ],
+  [
+   "nấu",
+   "cook"
+  ],
+  [
+   "tắm",
+   "take a shower"
+  ],
+  [
+   "rửa",
+   "wash"
+  ],
+  [
+   "dọn dẹp",
+   "clean"
+  ],
+  [
+   "dọn",
+   "clean"
+  ],
+  [
+   "giặt đồ",
+   "do the laundry"
+  ],
+  [
+   "mặc",
+   "wear"
+  ],
+  [
+   "thay đồ",
+   "get changed"
+  ],
+  [
+   "chạy bộ",
+   "jog"
+  ],
+  [
+   "tập thể dục",
+   "exercise"
+  ],
+  [
+   "tập gym",
+   "exercise"
+  ],
+  [
+   "bơi",
+   "swim"
+  ],
+  [
+   "chạy xe",
+   "ride a motorbike"
+  ],
+  [
+   "đi xe máy",
+   "ride a motorbike"
+  ],
+  [
+   "đi xe buýt",
+   "take the bus"
+  ],
+  [
+   "đặt xe",
+   "book a ride"
+  ],
+  [
+   "gọi xe",
+   "book a ride"
+  ],
+  [
+   "ngồi",
+   "sit"
+  ],
+  [
+   "đứng",
+   "stand"
+  ],
+  [
+   "nằm",
+   "lie down"
+  ],
+  [
+   "nghỉ",
+   "rest"
+  ],
+  [
+   "nghỉ ngơi",
+   "rest"
+  ],
+  [
+   "nghỉ giải lao",
+   "take a break"
+  ],
+  [
+   "xem phim",
+   "watch a movie"
+  ],
+  [
+   "nghe nhạc",
+   "listen to music"
+  ],
+  [
+   "nói chuyện",
+   "talk"
+  ],
+  [
+   "kể",
+   "tell"
+  ],
+  [
+   "hỏi",
+   "ask"
+  ],
+  [
+   "gọi",
+   "call"
+  ],
+  [
+   "nhắn",
+   "text"
+  ],
+  [
+   "nhắn tin",
+   "text"
+  ],
+  [
+   "gửi",
+   "send"
+  ],
+  [
+   "nhận",
+   "receive"
+  ],
+  [
+   "đưa",
+   "give"
+  ],
+  [
+   "lấy",
+   "take"
+  ],
+  [
+   "mang",
+   "bring"
+  ],
+  [
+   "đem",
+   "bring"
+  ],
+  [
+   "cầm",
+   "hold"
+  ],
+  [
+   "giữ",
+   "hold"
+  ],
+  [
+   "bật",
+   "turn on"
+  ],
+  [
+   "tắt",
+   "turn off"
+  ],
+  [
+   "kết thúc",
+   "finish"
+  ],
+  [
+   "dừng",
+   "stop"
+  ],
+  [
+   "ngừng",
+   "stop"
+  ],
+  [
+   "tiếp tục",
+   "continue"
+  ],
+  [
+   "cố",
+   "try hard"
+  ],
+  [
+   "cố gắng",
+   "try hard"
+  ],
+  [
+   "dạy",
+   "teach"
+  ],
+  [
+   "luyện",
+   "practice"
+  ],
+  [
+   "luyện tập",
+   "practice"
+  ],
+  [
+   "ôn",
+   "review"
+  ],
+  [
+   "ôn lại",
+   "review"
+  ],
+  [
+   "không hiểu",
+   "don't understand"
+  ],
+  [
+   "tin",
+   "believe"
+  ],
+  [
+   "thấy",
+   "see"
+  ],
+  [
+   "nhìn thấy",
+   "see"
+  ],
+  [
+   "nhìn",
+   "look"
+  ],
+  [
+   "tìm",
+   "look for"
+  ],
+  [
+   "tìm thấy",
+   "find"
+  ],
+  [
+   "tìm ra",
+   "find"
+  ],
+  [
+   "mất",
+   "lose"
+  ],
+  [
+   "làm mất",
+   "lose"
+  ],
+  [
+   "chờ",
+   "wait"
+  ],
+  [
+   "đợi",
+   "wait"
+  ],
+  [
+   "gặp",
+   "meet"
+  ],
+  [
+   "thăm",
+   "visit"
+  ],
+  [
+   "ghé",
+   "visit"
+  ],
+  [
+   "ghé thăm",
+   "visit"
+  ],
+  [
+   "giúp đỡ",
+   "help"
+  ],
+  [
+   "mê",
+   "love"
+  ],
+  [
+   "ghét",
+   "hate"
+  ],
+  [
+   "hứa",
+   "promise"
+  ],
+  [
+   "cảm ơn",
+   "thank you"
+  ],
+  [
+   "chúc mừng",
+   "congratulations"
+  ],
+  [
+   "bán",
+   "sell"
+  ],
+  [
+   "thanh toán",
+   "pay"
+  ],
+  [
+   "tiêu",
+   "spend"
+  ],
+  [
+   "tiêu tiền",
+   "spend"
+  ],
+  [
+   "xài",
+   "spend"
+  ],
+  [
+   "tiết kiệm",
+   "save money"
+  ],
+  [
+   "mượn",
+   "borrow"
+  ],
+  [
+   "cho mượn",
+   "lend"
+  ],
+  [
+   "thuê",
+   "rent"
+  ],
+  [
+   "sửa chữa",
+   "fix"
+  ],
+  [
+   "làm hỏng",
+   "break"
+  ],
+  [
+   "hỏng",
+   "broken"
+  ],
+  [
+   "chuẩn bị",
+   "prepare"
+  ],
+  [
+   "sắp xếp",
+   "arrange"
+  ],
+  [
+   "lên kế hoạch",
+   "plan"
+  ],
+  [
+   "đặt chỗ",
+   "book"
+  ],
+  [
+   "đặt lịch",
+   "book"
+  ],
+  [
+   "hủy bỏ",
+   "cancel"
+  ],
+  [
+   "dời",
+   "postpone"
+  ],
+  [
+   "lùi lịch",
+   "postpone"
+  ],
+  [
+   "đổi",
+   "change"
+  ],
+  [
+   "thay",
+   "replace"
+  ],
+  [
+   "bớt",
+   "reduce"
+  ],
+  [
+   "check",
+   "check"
+  ],
+  [
+   "nhắc",
+   "remind"
+  ],
+  [
+   "nhắc nhở",
+   "remind"
+  ],
+  [
+   "báo",
+   "let know"
+  ],
+  [
+   "mô tả",
+   "describe"
+  ],
+  [
+   "chỉ cho",
+   "show"
+  ],
+  [
+   "chia sẻ",
+   "share"
+  ],
+  [
+   "bàn",
+   "table"
+  ],
+  [
+   "trao đổi",
+   "discuss"
+  ],
+  [
+   "đề nghị",
+   "suggest"
+  ],
+  [
+   "xử lý",
+   "handle"
+  ],
+  [
+   "giải quyết",
+   "handle"
+  ],
+  [
+   "làm thêm",
+   "work overtime"
+  ],
+  [
+   "tăng ca",
+   "overtime"
+  ],
+  [
+   "làm ở nhà",
+   "work from home"
+  ],
+  [
+   "làm từ xa",
+   "work from home"
+  ],
+  [
+   "xin nghỉ",
+   "take a day off"
+  ],
+  [
+   "đi công tác",
+   "go on a business trip"
+  ],
+  [
+   "họp",
+   "have a meeting"
+  ],
+  [
+   "thuyết trình",
+   "present"
+  ],
+  [
+   "demo",
+   "demo"
+  ],
+  [
+   "lưu lại",
+   "save"
+  ],
+  [
+   "tải về",
+   "download"
+  ],
+  [
+   "đăng xuất",
+   "log out"
+  ],
+  [
+   "cài",
+   "install"
+  ],
+  [
+   "sửa lỗi",
+   "fix the bug"
+  ],
+  [
+   "gặp lỗi",
+   "get an error"
+  ],
+  [
+   "bị lỗi",
+   "get an error"
+  ],
+  [
+   "chạy thử",
+   "test"
+  ],
+  [
+   "test",
+   "test"
+  ],
+  [
+   "hoàn thành",
+   "complete"
+  ],
+  [
+   "giao",
+   "hand over"
+  ],
+  [
+   "nộp",
+   "submit"
+  ],
+  [
+   "phê duyệt",
+   "approve"
+  ],
+  [
+   "từ chối duyệt",
+   "reject"
+  ],
+  [
+   "ưu tiên",
+   "prioritize"
+  ],
+  [
+   "bị trễ",
+   "be late"
+  ],
+  [
+   "kịp làm",
+   "get it done in time"
+  ],
+  [
+   "lo cho",
+   "take care of"
+  ],
+  [
+   "chăm sóc",
+   "take care of"
+  ],
+  [
+   "nuôi",
+   "raise"
+  ],
+  [
+   "đón",
+   "pick up"
+  ],
+  [
+   "đưa đi",
+   "take"
+  ],
+  [
+   "chở",
+   "take"
+  ],
+  [
+   "dẫn",
+   "lead"
+  ],
+  [
+   "di chuyển",
+   "move"
+  ],
+  [
+   "chuyển nhà",
+   "move house"
+  ],
+  [
+   "đi chơi",
+   "go out"
+  ],
+  [
+   "đi mua sắm",
+   "go shopping"
+  ],
+  [
+   "đi chợ",
+   "go shopping"
+  ],
+  [
+   "đi ăn",
+   "eat out"
+  ],
+  [
+   "đi cà phê",
+   "go for coffee"
+  ],
+  [
+   "ở nhà",
+   "stay home"
+  ],
+  [
+   "tắc đường",
+   "traffic jam"
+  ],
+  [
+   "cười",
+   "laugh"
+  ],
+  [
+   "khóc",
+   "cry"
+  ],
+  [
+   "la",
+   "scold"
+  ],
+  [
+   "mắng",
+   "scold"
+  ],
+  [
+   "cãi nhau",
+   "argue"
+  ],
+  [
+   "khen",
+   "praise"
+  ],
+  [
+   "than phiền",
+   "complain"
+  ],
+  [
+   "lo lắng về",
+   "worry about"
+  ],
+  [
+   "quan tâm",
+   "care"
+  ],
+  [
+   "mong",
+   "hope"
+  ],
+  [
+   "hy vọng",
+   "hope"
+  ],
+  [
+   "ước",
+   "wish"
+  ],
+  [
+   "thắng",
+   "win"
+  ],
+  [
+   "thua",
+   "lose"
+  ],
+  [
+   "thành công",
+   "succeed"
+  ],
+  [
+   "thất bại",
+   "fail"
+  ],
+  [
+   "bỏ cuộc",
+   "give up"
+  ],
+  [
+   "hiểu lầm",
+   "misunderstand"
+  ],
+  [
+   "nhầm",
+   "mix up"
+  ],
+  [
+   "nhầm lẫn",
+   "mix up"
+  ],
+  [
+   "đoán",
+   "guess"
+  ],
+  [
+   "nhận ra",
+   "realize"
+  ],
+  [
+   "để ý",
+   "notice"
+  ],
+  [
+   "chú ý",
+   "pay attention"
+  ],
+  [
+   "tránh",
+   "avoid"
+  ],
+  [
+   "thử lại",
+   "try again"
+  ],
+  [
+   "làm lại",
+   "redo"
+  ],
+  [
+   "nói lại",
+   "say again"
+  ],
+  [
+   "nói chậm lại",
+   "speak slowly"
+  ],
+  [
+   "dài",
+   "long"
+  ],
+  [
+   "ngắn",
+   "short"
+  ],
+  [
+   "lớn",
+   "big"
+  ],
+  [
+   "bé",
+   "small"
+  ],
+  [
+   "cao",
+   "tall"
+  ],
+  [
+   "thấp",
+   "short"
+  ],
+  [
+   "nhiều",
+   "a lot of"
+  ],
+  [
+   "ít",
+   "a little"
+  ],
+  [
+   "thiếu",
+   "missing"
+  ],
+  [
+   "dở",
+   "bad"
+  ],
+  [
+   "kém",
+   "bad"
+  ],
+  [
+   "hay",
+   "interesting"
+  ],
+  [
+   "tuyệt",
+   "great"
+  ],
+  [
+   "xấu",
+   "ugly"
+  ],
+  [
+   "trẻ",
+   "young"
+  ],
+  [
+   "già",
+   "old"
+  ],
+  [
+   "rõ",
+   "clear"
+  ],
+  [
+   "cần thiết",
+   "necessary"
+  ],
+  [
+   "gấp",
+   "urgent"
+  ],
+  [
+   "khẩn cấp",
+   "urgent"
+  ],
+  [
+   "hữu ích",
+   "useful"
+  ],
+  [
+   "có ích",
+   "useful"
+  ],
+  [
+   "tiện",
+   "convenient"
+  ],
+  [
+   "tiện lợi",
+   "convenient"
+  ],
+  [
+   "bất tiện",
+   "inconvenient"
+  ],
+  [
+   "mắc",
+   "expensive"
+  ],
+  [
+   "miễn phí",
+   "free"
+  ],
+  [
+   "đông",
+   "crowded"
+  ],
+  [
+   "vắng",
+   "quiet"
+  ],
+  [
+   "ồn ào",
+   "noisy"
+  ],
+  [
+   "bẩn",
+   "dirty"
+  ],
+  [
+   "dơ",
+   "dirty"
+  ],
+  [
+   "gần",
+   "near"
+  ],
+  [
+   "xa",
+   "far"
+  ],
+  [
+   "đầy",
+   "full"
+  ],
+  [
+   "nguy hiểm",
+   "dangerous"
+  ],
+  [
+   "khác",
+   "different"
+  ],
+  [
+   "giống nhau",
+   "similar"
+  ],
+  [
+   "đặc biệt",
+   "special"
+  ],
+  [
+   "phổ biến",
+   "popular"
+  ],
+  [
+   "đầy đủ",
+   "complete"
+  ],
+  [
+   "hiệu quả",
+   "effective"
+  ],
+  [
+   "chuyên nghiệp",
+   "professional"
+  ],
+  [
+   "dễ thương",
+   "cute"
+  ],
+  [
+   "đáng yêu",
+   "cute"
+  ],
+  [
+   "hài hước",
+   "funny"
+  ],
+  [
+   "nghiêm túc",
+   "serious"
+  ],
+  [
+   "chăm chỉ",
+   "hard-working"
+  ],
+  [
+   "lười",
+   "lazy"
+  ],
+  [
+   "cẩn thận",
+   "careful"
+  ],
+  [
+   "kiên nhẫn",
+   "patient"
+  ],
+  [
+   "thông minh",
+   "smart"
+  ],
+  [
+   "giỏi",
+   "good at"
+  ],
+  [
+   "mạnh",
+   "strong"
+  ],
+  [
+   "yếu",
+   "weak"
+  ],
+  [
+   "đắng",
+   "bitter"
+  ],
+  [
+   "nóng bức",
+   "hot and humid"
+  ],
+  [
+   "oi bức",
+   "hot and humid"
+  ],
+  [
+   "mát",
+   "cool"
+  ],
+  [
+   "mát mẻ",
+   "cool"
+  ],
+  [
+   "ấm",
+   "warm"
+  ],
+  [
+   "ấm áp",
+   "warm"
+  ],
+  [
+   "khô",
+   "dry"
+  ],
+  [
+   "sáng sủa",
+   "bright"
+  ],
+  [
+   "tối tăm",
+   "dark"
+  ],
+  [
+   "sẵn có",
+   "available"
+  ],
+  [
+   "hết",
+   "all"
+  ],
+  [
+   "bị hỏng",
+   "broken"
+  ],
+  [
+   "chậm trễ",
+   "delayed"
+  ],
+  [
+   "chính thức",
+   "official"
+  ],
+  [
+   "riêng tư",
+   "private"
+  ],
+  [
+   "công khai",
+   "public"
+  ],
+  [
+   "nhiều việc",
+   "a lot of work"
+  ],
+  [
+   "nhiều người",
+   "many people"
+  ],
+  [
+   "nhiều lần",
+   "many times"
+  ],
+  [
+   "nhiều thứ",
+   "many things"
+  ],
+  [
+   "nhiều thời gian",
+   "a lot of time"
+  ],
+  [
+   "ít thời gian",
+   "little time"
+  ],
+  [
+   "không có thời gian",
+   "no time"
+  ],
+  [
+   "một chút",
+   "a little"
+  ],
+  [
+   "một ít",
+   "a little"
+  ],
+  [
+   "chút xíu",
+   "a little"
+  ],
+  [
+   "tí",
+   "a little"
+  ],
+  [
+   "một vài",
+   "a few"
+  ],
+  [
+   "vài",
+   "a few"
+  ],
+  [
+   "mấy",
+   "a few"
+  ],
+  [
+   "tất cả",
+   "all"
+  ],
+  [
+   "cả hai",
+   "both"
+  ],
+  [
+   "mỗi",
+   "each"
+  ],
+  [
+   "từng",
+   "each"
+  ],
+  [
+   "một nửa",
+   "half"
+  ],
+  [
+   "phần lớn",
+   "most"
+  ],
+  [
+   "hầu hết",
+   "most"
+  ],
+  [
+   "một số",
+   "some"
+  ],
+  [
+   "không ai",
+   "nobody"
+  ],
+  [
+   "hơn",
+   "more than"
+  ],
+  [
+   "ít hơn",
+   "less than"
+  ],
+  [
+   "khoảng",
+   "about"
+  ],
+  [
+   "tầm",
+   "about"
+  ],
+  [
+   "chừng",
+   "about"
+  ],
+  [
+   "nhiều nhất",
+   "at most"
+  ],
+  [
+   "lần đầu",
+   "the first time"
+  ],
+  [
+   "lần đầu tiên",
+   "the first time"
+  ],
+  [
+   "lần cuối",
+   "the last time"
+  ],
+  [
+   "lần sau",
+   "next time"
+  ],
+  [
+   "một lần",
+   "once"
+  ],
+  [
+   "hai lần",
+   "twice"
+  ],
+  [
+   "cái đầu tiên",
+   "first"
+  ],
+  [
+   "đầu tiên",
+   "first"
+  ],
+  [
+   "tiếp theo",
+   "next"
+  ],
+  [
+   "trước tiên",
+   "first"
+  ],
+  [
+   "hai",
+   "two"
+  ],
+  [
+   "ba",
+   "father"
+  ],
+  [
+   "bốn",
+   "four"
+  ],
+  [
+   "sáu",
+   "six"
+  ],
+  [
+   "bảy",
+   "seven"
+  ],
+  [
+   "tám",
+   "eight"
+  ],
+  [
+   "chín",
+   "nine"
+  ],
+  [
+   "mười",
+   "ten"
+  ],
+  [
+   "hai mươi",
+   "twenty"
+  ],
+  [
+   "một trăm",
+   "one hundred"
+  ],
+  [
+   "một nghìn",
+   "one thousand"
+  ],
+  [
+   "một ngàn",
+   "one thousand"
+  ],
+  [
+   "một triệu",
+   "one million"
+  ],
+  [
+   "một ngày dài",
+   "a long day"
+  ],
+  [
+   "ngày bận rộn",
+   "a busy day"
+  ],
+  [
+   "việc",
+   "work"
+  ],
+  [
+   "nhiệm vụ",
+   "task"
+  ],
+  [
+   "đầu việc",
+   "task"
+  ],
+  [
+   "dự án",
+   "project"
+  ],
+  [
+   "buổi họp",
+   "meeting"
+  ],
+  [
+   "họp nhóm",
+   "team meeting"
+  ],
+  [
+   "họp với khách",
+   "client meeting"
+  ],
+  [
+   "họp khách hàng",
+   "client meeting"
+  ],
+  [
+   "họp online",
+   "online meeting"
+  ],
+  [
+   "họp trực tuyến",
+   "online meeting"
+  ],
+  [
+   "lịch làm việc",
+   "schedule"
+  ],
+  [
+   "lịch họp",
+   "meeting schedule"
+  ],
+  [
+   "bài thuyết trình",
+   "presentation"
+  ],
+  [
+   "slide",
+   "presentation"
+  ],
+  [
+   "phản hồi",
+   "feedback"
+  ],
+  [
+   "feedback",
+   "feedback"
+  ],
+  [
+   "bug",
+   "bug"
+  ],
+  [
+   "cách giải quyết",
+   "solution"
+  ],
+  [
+   "ứng dụng",
+   "app"
+  ],
+  [
+   "app",
+   "app"
+  ],
+  [
+   "máy tính",
+   "computer"
+  ],
+  [
+   "mạng",
+   "internet"
+  ],
+  [
+   "internet",
+   "internet"
+  ],
+  [
+   "wifi",
+   "internet"
+  ],
+  [
+   "thư",
+   "email"
+  ],
+  [
+   "cuộc gọi",
+   "call"
+  ],
+  [
+   "sếp",
+   "manager"
+  ],
+  [
+   "team",
+   "team"
+  ],
+  [
+   "khách",
+   "client"
+  ],
+  [
+   "đối tác",
+   "partner"
+  ],
+  [
+   "dev",
+   "developer"
+  ],
+  [
+   "công ty",
+   "company"
+  ],
+  [
+   "phòng họp",
+   "meeting room"
+  ],
+  [
+   "bàn làm việc",
+   "desk"
+  ],
+  [
+   "lương",
+   "salary"
+  ],
+  [
+   "giờ làm việc",
+   "working hours"
+  ],
+  [
+   "ngày phép",
+   "day off"
+  ],
+  [
+   "buổi phỏng vấn",
+   "interview"
+  ],
+  [
+   "kinh nghiệm",
+   "experience"
+  ],
+  [
+   "kỹ năng",
+   "skill"
+  ],
+  [
+   "trách nhiệm",
+   "responsibility"
+  ],
+  [
+   "cơ hội",
+   "opportunity"
+  ],
+  [
+   "chi phí",
+   "cost"
+  ],
+  [
+   "hạn",
+   "deadline"
+  ],
+  [
+   "ưu tiên cao",
+   "high priority"
+  ],
+  [
+   "việc gấp",
+   "urgent task"
+  ],
+  [
+   "xong rồi",
+   "done"
+  ],
+  [
+   "chưa xong",
+   "not done yet"
+  ],
+  [
+   "đang làm",
+   "in progress"
+  ],
+  [
+   "đang chờ",
+   "waiting"
+  ],
+  [
+   "bị chặn",
+   "blocked"
+  ],
+  [
+   "bị kẹt",
+   "blocked"
+  ],
+  [
+   "đúng hạn",
+   "on time"
+  ],
+  [
+   "không kịp",
+   "can't make it in time"
+  ],
+  [
+   "có kịp không",
+   "can we make it in time"
+  ],
+  [
+   "để tôi kiểm tra",
+   "let me check"
+  ],
+  [
+   "để tôi xem lại",
+   "let me take a look"
+  ],
+  [
+   "để tôi hỏi lại",
+   "let me ask again"
+  ],
+  [
+   "tôi sẽ báo lại",
+   "I'll get back to you"
+  ],
+  [
+   "tôi chưa rõ",
+   "I'm not sure"
+  ],
+  [
+   "ý bạn là gì",
+   "what do you mean"
+  ],
+  [
+   "bạn nói lại được không",
+   "could you say that again"
+  ],
+  [
+   "nói chậm lại giúp tôi",
+   "please speak more slowly"
+  ],
+  [
+   "tôi hiểu rồi",
+   "I see"
+  ],
+  [
+   "tôi đồng ý",
+   "I agree"
+  ],
+  [
+   "tôi nghĩ là",
+   "I think"
+  ],
+  [
+   "không vấn đề gì",
+   "no problem"
+  ],
+  [
+   "không sao",
+   "no problem"
+  ],
+  [
+   "chờ một chút",
+   "one moment"
+  ],
+  [
+   "đợi chút",
+   "one moment"
+  ],
+  [
+   "xin lỗi vì đến trễ",
+   "sorry I'm late"
+  ],
+  [
+   "cảm ơn đã chờ",
+   "thanks for waiting"
+  ],
+  [
+   "hẹn gặp lại",
+   "see you"
+  ],
+  [
+   "chúc cuối tuần vui vẻ",
+   "have a nice weekend"
+  ],
+  [
+   "cha",
+   "father"
+  ],
+  [
+   "má",
+   "mother"
+  ],
+  [
+   "bố mẹ",
+   "parents"
+  ],
+  [
+   "ba mẹ",
+   "parents"
+  ],
+  [
+   "anh trai",
+   "older brother"
+  ],
+  [
+   "chị gái",
+   "older sister"
+  ],
+  [
+   "anh chị em",
+   "siblings"
+  ],
+  [
+   "con cái",
+   "child"
+  ],
+  [
+   "con trai",
+   "son"
+  ],
+  [
+   "con gái",
+   "daughter"
+  ],
+  [
+   "chồng",
+   "husband"
+  ],
+  [
+   "vợ",
+   "wife"
+  ],
+  [
+   "ông",
+   "grandfather"
+  ],
+  [
+   "bà",
+   "grandmother"
+  ],
+  [
+   "ông bà",
+   "grandparents"
+  ],
+  [
+   "họ hàng",
+   "relatives"
+  ],
+  [
+   "bạn thân",
+   "best friend"
+  ],
+  [
+   "người yêu",
+   "partner"
+  ],
+  [
+   "người lạ",
+   "stranger"
+  ],
+  [
+   "em bé",
+   "baby"
+  ],
+  [
+   "trẻ con",
+   "kids"
+  ],
+  [
+   "người lớn",
+   "adult"
+  ],
+  [
+   "đàn ông",
+   "man"
+  ],
+  [
+   "phụ nữ",
+   "woman"
+  ],
+  [
+   "con chó",
+   "dog"
+  ],
+  [
+   "chó",
+   "dog"
+  ],
+  [
+   "con mèo",
+   "cat"
+  ],
+  [
+   "mèo",
+   "cat"
+  ],
+  [
+   "bữa ăn",
+   "meal"
+  ],
+  [
+   "phở",
+   "pho"
+  ],
+  [
+   "bún",
+   "rice noodles"
+  ],
+  [
+   "mì",
+   "noodles"
+  ],
+  [
+   "bánh mì",
+   "bread"
+  ],
+  [
+   "thịt",
+   "meat"
+  ],
+  [
+   "thịt gà",
+   "chicken"
+  ],
+  [
+   "thịt bò",
+   "beef"
+  ],
+  [
+   "bò",
+   "beef"
+  ],
+  [
+   "thịt lợn",
+   "pork"
+  ],
+  [
+   "tôm",
+   "shrimp"
+  ],
+  [
+   "trứng",
+   "egg"
+  ],
+  [
+   "hoa quả",
+   "fruit"
+  ],
+  [
+   "đồ ăn vặt",
+   "snack"
+  ],
+  [
+   "bánh ngọt",
+   "cake"
+  ],
+  [
+   "nước lọc",
+   "water"
+  ],
+  [
+   "trà sữa",
+   "milk tea"
+  ],
+  [
+   "bia",
+   "beer"
+  ],
+  [
+   "đá",
+   "ice"
+  ],
+  [
+   "muối",
+   "salt"
+  ],
+  [
+   "quán ăn",
+   "restaurant"
+  ],
+  [
+   "quán cà phê",
+   "coffee shop"
+  ],
+  [
+   "gọi món",
+   "order"
+  ],
+  [
+   "mang về",
+   "take away"
+  ],
+  [
+   "giao đồ ăn",
+   "food delivery"
+  ],
+  [
+   "đặt đồ ăn",
+   "food delivery"
+  ],
+  [
+   "tính tiền",
+   "the bill"
+  ],
+  [
+   "chung cư",
+   "apartment"
+  ],
+  [
+   "phòng",
+   "room"
+  ],
+  [
+   "phòng ngủ",
+   "bedroom"
+  ],
+  [
+   "nhà bếp",
+   "kitchen"
+  ],
+  [
+   "bếp",
+   "kitchen"
+  ],
+  [
+   "phòng tắm",
+   "bathroom"
+  ],
+  [
+   "cửa",
+   "door"
+  ],
+  [
+   "cửa sổ",
+   "window"
+  ],
+  [
+   "giường",
+   "bed"
+  ],
+  [
+   "ghế",
+   "chair"
+  ],
+  [
+   "tủ lạnh",
+   "fridge"
+  ],
+  [
+   "máy lạnh",
+   "air conditioner"
+  ],
+  [
+   "điều hòa",
+   "air conditioner"
+  ],
+  [
+   "quạt",
+   "fan"
+  ],
+  [
+   "đèn",
+   "light"
+  ],
+  [
+   "chìa khóa",
+   "key"
+  ],
+  [
+   "con đường",
+   "road"
+  ],
+  [
+   "ngã tư",
+   "intersection"
+  ],
+  [
+   "quê nhà",
+   "hometown"
+  ],
+  [
+   "nước ngoài",
+   "abroad"
+  ],
+  [
+   "cửa hàng",
+   "shop"
+  ],
+  [
+   "tiệm",
+   "shop"
+  ],
+  [
+   "trung tâm thương mại",
+   "mall"
+  ],
+  [
+   "bệnh viện",
+   "hospital"
+  ],
+  [
+   "nhà thuốc",
+   "pharmacy"
+  ],
+  [
+   "trường",
+   "school"
+  ],
+  [
+   "trường học",
+   "school"
+  ],
+  [
+   "phòng gym",
+   "gym"
+  ],
+  [
+   "ga tàu",
+   "station"
+  ],
+  [
+   "nhà ga",
+   "station"
+  ],
+  [
+   "bến xe",
+   "bus station"
+  ],
+  [
+   "bãi biển",
+   "beach"
+  ],
+  [
+   "xe hơi",
+   "car"
+  ],
+  [
+   "taxi",
+   "taxi"
+  ],
+  [
+   "máy bay",
+   "plane"
+  ],
+  [
+   "tàu",
+   "train"
+  ],
+  [
+   "tàu hỏa",
+   "train"
+  ],
+  [
+   "vé",
+   "ticket"
+  ],
+  [
+   "hành lý",
+   "luggage"
+  ],
+  [
+   "bên trái",
+   "left"
+  ],
+  [
+   "bên phải",
+   "right"
+  ],
+  [
+   "thẳng",
+   "straight"
+  ],
+  [
+   "phía trước",
+   "in front of"
+  ],
+  [
+   "phía sau",
+   "behind"
+  ],
+  [
+   "đằng sau",
+   "behind"
+  ],
+  [
+   "bên cạnh",
+   "next to"
+  ],
+  [
+   "bên trong",
+   "inside"
+  ],
+  [
+   "bên ngoài",
+   "outside"
+  ],
+  [
+   "giữa",
+   "between"
+  ],
+  [
+   "đối diện",
+   "opposite"
+  ],
+  [
+   "thẻ ngân hàng",
+   "card"
+  ],
+  [
+   "chuyển khoản",
+   "bank transfer"
+  ],
+  [
+   "khuyến mãi",
+   "discount"
+  ],
+  [
+   "đồ",
+   "clothes"
+  ],
+  [
+   "áo",
+   "shirt"
+  ],
+  [
+   "quần",
+   "pants"
+  ],
+  [
+   "túi",
+   "bag"
+  ],
+  [
+   "cặp",
+   "bag"
+  ],
+  [
+   "ví",
+   "wallet"
+  ],
+  [
+   "kính",
+   "glasses"
+  ],
+  [
+   "đồng hồ",
+   "watch"
+  ],
+  [
+   "sạc",
+   "charger"
+  ],
+  [
+   "cục sạc",
+   "charger"
+  ],
+  [
+   "tai nghe",
+   "headphones"
+  ],
+  [
+   "món quà",
+   "gift"
+  ],
+  [
+   "đồ dùng",
+   "things"
+  ],
+  [
+   "thuốc",
+   "medicine"
+  ],
+  [
+   "trời mưa",
+   "it's raining"
+  ],
+  [
+   "trời nắng",
+   "sunny"
+  ],
+  [
+   "trời lạnh",
+   "it's cold"
+  ],
+  [
+   "trời nóng",
+   "it's hot"
+  ],
+  [
+   "gió",
+   "wind"
+  ],
+  [
+   "bão",
+   "storm"
+  ],
+  [
+   "mùa mưa",
+   "rainy season"
+  ],
+  [
+   "nhạc",
+   "music"
+  ],
+  [
+   "trò chơi",
+   "game"
+  ],
+  [
+   "game",
+   "game"
+  ],
+  [
+   "bóng đá",
+   "football"
+  ],
+  [
+   "du lịch",
+   "travel"
+  ],
+  [
+   "chụp ảnh",
+   "take photos"
+  ],
+  [
+   "vẽ",
+   "draw"
+  ],
+  [
+   "hát",
+   "sing"
+  ],
+  [
+   "nhảy",
+   "dance"
+  ],
+  [
+   "sức khỏe",
+   "health"
+  ],
+  [
+   "giấc ngủ",
+   "sleep"
+  ],
+  [
+   "tiếng anh",
+   "English"
+  ],
+  [
+   "tiếng việt",
+   "Vietnamese"
+  ],
+  [
+   "từ vựng",
+   "vocabulary"
+  ],
+  [
+   "ngữ pháp",
+   "grammar"
+  ],
+  [
+   "phát âm",
+   "pronunciation"
+  ],
+  [
+   "bài học",
+   "lesson"
+  ],
+  [
+   "bài tập",
+   "exercise"
+  ],
+  [
+   "kỳ thi",
+   "test"
+  ],
+  [
+   "bài kiểm tra",
+   "test"
+  ],
+  [
+   "chứng chỉ",
+   "certificate"
+  ],
+  [
+   "hôm nay tôi mệt",
+   "I'm tired today"
+  ],
+  [
+   "tôi bận quá",
+   "I'm so busy"
+  ],
+  [
+   "tôi khỏe",
+   "I'm fine"
+  ],
+  [
+   "tôi ổn",
+   "I'm okay"
+  ],
+  [
+   "không tệ",
+   "not bad"
+  ],
+  [
+   "cũng được",
+   "not bad"
+  ],
+  [
+   "bình thường thôi",
+   "just normal"
+  ],
+  [
+   "tôi có nhiều việc",
+   "I have a lot of work"
+  ],
+  [
+   "tôi phải làm thêm",
+   "I have to work overtime"
+  ],
+  [
+   "tôi ngủ không đủ",
+   "I didn't sleep enough"
+  ],
+  [
+   "tôi ngủ muộn",
+   "I slept late"
+  ],
+  [
+   "tôi dậy sớm",
+   "I got up early"
+  ],
+  [
+   "tôi đến muộn",
+   "I was late"
+  ],
+  [
+   "tôi có một cuộc họp",
+   "I have a meeting"
+  ],
+  [
+   "tôi vừa họp xong",
+   "I just finished a meeting"
+  ],
+  [
+   "tôi đang làm",
+   "I'm working on it"
+  ],
+  [
+   "tôi sắp xong",
+   "I'm almost done"
+  ],
+  [
+   "tôi xong rồi",
+   "I'm done"
+  ],
+  [
+   "tôi quên mất",
+   "I forgot"
+  ],
+  [
+   "tôi không biết",
+   "I don't know"
+  ],
+  [
+   "tôi nghĩ vậy",
+   "I think so"
+  ],
+  [
+   "tôi hy vọng vậy",
+   "I hope so"
+  ],
+  [
+   "tôi rất vui",
+   "I'm very happy"
+  ],
+  [
+   "tôi hơi lo",
+   "I'm a bit worried"
+  ],
+  [
+   "nghe hay đấy",
+   "sounds good"
+  ],
+  [
+   "nghe hay",
+   "sounds good"
+  ],
+  [
+   "thú vị đấy",
+   "that's interesting"
+  ],
+  [
+   "tiếc quá",
+   "that's a pity"
+  ],
+  [
+   "không may",
+   "unfortunately"
+  ],
+  [
+   "xui là",
+   "unfortunately"
+  ],
+  [
+   "may mắn là",
+   "luckily"
+  ],
+  [
+   "may là",
+   "luckily"
+  ],
+  [
+   "nói thật là",
+   "to be honest"
+  ],
+  [
+   "nói ngắn gọn là",
+   "in short"
+  ],
+  [
+   "như tôi đã nói",
+   "as I said"
+  ],
+  [
+   "lúc đầu",
+   "at first"
+  ],
+  [
+   "rồi sau đó",
+   "then"
+  ],
+  [
+   "cuối cùng thì",
+   "in the end"
+  ],
+  [
+   "trong lúc đó",
+   "meanwhile"
+  ],
+  [
+   "ngay lập tức",
+   "right away"
+  ],
+  [
+   "ngay",
+   "right away"
+  ],
+  [
+   "từ từ",
+   "slowly"
+  ],
+  [
+   "càng sớm càng tốt",
+   "as soon as possible"
+  ],
+  [
+   "tùy vào",
+   "it depends on"
+  ],
+  [
+   "đi thôi",
+   "let's go"
+  ],
+  [
+   "để xem",
+   "let's see"
+  ],
+  [
+   "thế thôi",
+   "that's all"
+  ],
+  [
+   "vậy thôi",
+   "that's all"
+  ],
+  [
+   "mệt lả",
+   "exhausted"
+  ],
+  [
+   "mệt nhoài",
+   "exhausted"
+  ],
+  [
+   "mệt rã rời",
+   "exhausted"
+  ],
+  [
+   "mệt xỉu",
+   "exhausted"
+  ],
+  [
+   "oải",
+   "exhausted"
+  ],
+  [
+   "uể oải",
+   "tired"
+  ],
+  [
+   "lừ đừ",
+   "tired"
+  ],
+  [
+   "vất vả",
+   "difficult"
+  ],
+  [
+   "cực",
+   "difficult"
+  ],
+  [
+   "cực khổ",
+   "difficult"
+  ],
+  [
+   "dài dằng dặc",
+   "long"
+  ],
+  [
+   "lâu lắc",
+   "long"
+  ],
+  [
+   "ngắn gọn",
+   "short"
+  ],
+  [
+   "chóng",
+   "fast"
+  ],
+  [
+   "lẹ",
+   "fast"
+  ],
+  [
+   "mau",
+   "fast"
+  ],
+  [
+   "từ từ thôi",
+   "slow"
+  ],
+  [
+   "thong thả",
+   "slow"
+  ],
+  [
+   "bự",
+   "big"
+  ],
+  [
+   "to lớn",
+   "big"
+  ],
+  [
+   "khổng lồ",
+   "big"
+  ],
+  [
+   "xíu",
+   "small"
+  ],
+  [
+   "tí hon",
+   "small"
+  ],
+  [
+   "ngon lành",
+   "delicious"
+  ],
+  [
+   "ngon tuyệt",
+   "delicious"
+  ],
+  [
+   "đỉnh",
+   "great"
+  ],
+  [
+   "xịn",
+   "great"
+  ],
+  [
+   "tuyệt cú mèo",
+   "great"
+  ],
+  [
+   "dở tệ",
+   "bad"
+  ],
+  [
+   "tệ hại",
+   "bad"
+  ],
+  [
+   "rắc rối",
+   "complicated"
+  ],
+  [
+   "lằng nhằng",
+   "complicated"
+  ],
+  [
+   "dễ dàng",
+   "easy"
+  ],
+  [
+   "dễ ợt",
+   "easy"
+  ],
+  [
+   "khó khăn",
+   "difficult"
+  ],
+  [
+   "gian nan",
+   "difficult"
+  ],
+  [
+   "quan trọng lắm",
+   "important"
+  ],
+  [
+   "hệ trọng",
+   "important"
+  ],
+  [
+   "cấp bách",
+   "urgent"
+  ],
+  [
+   "vui sướng",
+   "happy"
+  ],
+  [
+   "sung sướng",
+   "happy"
+  ],
+  [
+   "buồn bã",
+   "sad"
+  ],
+  [
+   "buồn rầu",
+   "sad"
+  ],
+  [
+   "lo âu",
+   "take care of"
+  ],
+  [
+   "bồn chồn",
+   "take care of"
+  ],
+  [
+   "cáu",
+   "annoyed"
+  ],
+  [
+   "cáu kỉnh",
+   "annoyed"
+  ],
+  [
+   "quạu",
+   "annoyed"
+  ],
+  [
+   "nổi giận",
+   "angry"
+  ],
+  [
+   "nổi điên",
+   "angry"
+  ],
+  [
+   "ngán",
+   "bored"
+  ],
+  [
+   "chán ngấy",
+   "bored"
+  ],
+  [
+   "phát ngán",
+   "bored"
+  ],
+  [
+   "bất ngờ quá",
+   "surprised"
+  ],
+  [
+   "rối trí",
+   "confused"
+  ],
+  [
+   "lú",
+   "confused"
+  ],
+  [
+   "bận bịu",
+   "busy"
+  ],
+  [
+   "bận tối mắt",
+   "busy"
+  ],
+  [
+   "ngập việc",
+   "busy"
+  ],
+  [
+   "rảnh rang",
+   "free"
+  ],
+  [
+   "ốm yếu",
+   "sick"
+  ],
+  [
+   "bệnh hoạn",
+   "sick"
+  ],
+  [
+   "khỏe re",
+   "fine"
+  ],
+  [
+   "khỏe khoắn",
+   "fine"
+  ],
+  [
+   "bắt tay vào",
+   "start"
+  ],
+  [
+   "khởi động",
+   "start"
+  ],
+  [
+   "hoàn tất",
+   "complete"
+  ],
+  [
+   "xong xuôi",
+   "complete"
+  ],
+  [
+   "ngưng lại",
+   "stop"
+  ],
+  [
+   "thôi",
+   "stop"
+  ],
+  [
+   "tiếp tục làm",
+   "continue"
+  ],
+  [
+   "làm tiếp",
+   "continue"
+  ],
+  [
+   "ráng",
+   "try hard"
+  ],
+  [
+   "gắng",
+   "try hard"
+  ],
+  [
+   "cố sức",
+   "try hard"
+  ],
+  [
+   "hiểu ra",
+   "understand"
+  ],
+  [
+   "suy nghĩ",
+   "think"
+  ],
+  [
+   "ngó",
+   "watch"
+  ],
+  [
+   "coi",
+   "watch"
+  ],
+  [
+   "kiếm",
+   "look for"
+  ],
+  [
+   "chờ đợi",
+   "wait"
+  ],
+  [
+   "gặp gỡ",
+   "meet"
+  ],
+  [
+   "gặp mặt",
+   "meet"
+  ],
+  [
+   "phụ",
+   "help"
+  ],
+  [
+   "phụ giúp",
+   "help"
+  ],
+  [
+   "cần phải",
+   "need"
+  ],
+  [
+   "ưng",
+   "like"
+  ],
+  [
+   "khoái",
+   "like"
+  ],
+  [
+   "mê tít",
+   "like"
+  ],
+  [
+   "sắm",
+   "buy"
+  ],
+  [
+   "trả",
+   "pay"
+  ],
+  [
+   "sửa lại",
+   "edit"
+  ],
+  [
+   "chỉnh",
+   "edit"
+  ],
+  [
+   "chỉnh sửa",
+   "edit"
+  ],
+  [
+   "hoãn lại",
+   "postpone"
+  ],
+  [
+   "huỷ",
+   "cancel"
+  ],
+  [
+   "huỷ bỏ",
+   "cancel"
+  ],
+  [
+   "rà lại",
+   "check"
+  ],
+  [
+   "báo cho",
+   "let know"
+  ],
+  [
+   "thông báo cho",
+   "let know"
+  ],
+  [
+   "nhờ",
+   "ask"
+  ],
+  [
+   "bàn bạc",
+   "discuss"
+  ],
+  [
+   "bàn luận",
+   "discuss"
+  ],
+  [
+   "đi ngủ sớm",
+   "go to bed"
+  ],
+  [
+   "về tới nhà",
+   "about"
+  ],
+  [
+   "về đến nhà",
+   "about"
+  ],
+  [
+   "tới nơi",
+   "come"
+  ],
+  [
+   "đến nơi",
+   "come"
+  ],
+  [
+   "đi họp",
+   "have a meeting"
+  ],
+  [
+   "meeting",
+   "meeting"
+  ],
+  [
+   "cuộc meeting",
+   "meeting"
+  ],
+  [
+   "task",
+   "task"
+  ],
+  [
+   "sếp lớn",
+   "manager"
+  ],
+  [
+   "khách hàng lớn",
+   "client"
+  ],
+  [
+   "giờ này",
+   "now"
+  ],
+  [
+   "hiện nay",
+   "now"
+  ],
+  [
+   "ban nãy",
+   "a moment ago"
+  ],
+  [
+   "mai",
+   "tomorrow"
+  ],
+  [
+   "qua",
+   "yesterday"
+  ],
+  [
+   "bữa qua",
+   "yesterday"
+  ],
+  [
+   "bữa nay",
+   "today"
+  ],
+  [
+   "tuần rồi đó",
+   "last week"
+  ],
+  [
+   "đôi lúc",
+   "sometimes"
+  ],
+  [
+   "có lúc",
+   "sometimes"
+  ],
+  [
+   "có khi",
+   "sometimes"
+  ],
+  [
+   "hoặc là",
+   "or"
+  ],
+  [
+   "là vì",
+   "because"
+  ],
+  [
+   "thế nên",
+   "so"
+  ],
+  [
+   "do đó",
+   "so"
+  ],
+  [
+   "vậy nên",
+   "so"
+  ],
+  [
+   "tuy nhiên",
+   "but"
+  ],
+  [
+   "có điều",
+   "but"
+  ],
+  [
+   "tuy",
+   "although"
+  ],
+  [
+   "tuy là",
+   "although"
+  ],
+  [
+   "cực kỳ",
+   "very"
+  ],
+  [
+   "vô cùng",
+   "very"
+  ],
+  [
+   "siêu",
+   "very"
+  ],
+  [
+   "khá là",
+   "quite"
+  ],
+  [
+   "một xíu",
+   "a little"
+  ],
+  [
+   "chút chút",
+   "a little"
+  ],
+  [
+   "tí xíu",
+   "a little"
+  ],
+  [
+   "cả đống",
+   "a lot of"
+  ],
+  [
+   "hàng đống",
+   "a lot of"
+  ],
+  [
+   "bao nhiêu là",
+   "a lot of"
+  ],
+  [
+   "vô số",
+   "a lot of"
+  ],
+  [
+   "nhiều việc quá",
+   "a lot of work"
+  ],
+  [
+   "cả đống việc",
+   "a lot of work"
+  ],
+  [
+   "ngập đầu việc",
+   "a lot of work"
   ]
  ],
  "fixRules": [],
