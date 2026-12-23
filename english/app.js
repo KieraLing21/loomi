@@ -528,6 +528,7 @@
     if (opt.into) {
       const el = $(opt.into), a = ansOf(opt.u), f = opt.field || "text";
       a[f] = opt.replace ? "" : el ? el.value : a[f] || ""; // ô Câu đúng: nói là thay cả câu trong ô
+      if (f === "good") a.goodFor = a.text || "";
       if (f === "text" && !a.recT0) a.recT0 = Date.now();
       if (f === "good") a.goodSaved = false;
     }
@@ -670,7 +671,7 @@
     const r = REC[key];
     const res = diffWords(openShort(opt.target), openShort(r.said));
     const miss = [...new Set(res.marks.filter((m) => !m.ok).map((m) => m.w.replace(/[^\w'-]/g, "")).filter(Boolean))];
-    r.pm = { said: r.said.slice(0, 200), miss, total: res.total, marks: res.marks.map((m) => [m.w, m.ok ? 1 : 0]) };
+    r.pm = { said: r.said.slice(0, 200), miss, total: res.total, marks: res.marks.map((m) => [m.w, m.ok ? 1 : 0]), target: String(opt.target).slice(0, 300) };
     const pm = (ansOf("pm").list = ansOf("pm").list || {});
     pm[key] = r.pm;
     pmNote(opt.step, opt.id, res.total, miss);
@@ -726,7 +727,7 @@
     RECOPT[key] = opt;
     if (!canRec()) return "";
     recLoad(key);
-    const r = REC[key] || {}, on = recCur === key && r.on, p = opt.target ? r.pm : null;
+    const r = REC[key] || {}, on = recCur === key && r.on, p = opt.target && r.pm && (!r.pm.target || r.pm.target === String(opt.target).slice(0, 300)) ? r.pm : null; // câu mẫu đã đổi: không hiện kết quả so với câu cũ
     const saving = !on && r.on === false && r.finished === false && !r.dead;
     const btns = [];
     if (!on && r.url) btns.push(`<button class="sbtn" data-act="recplay" data-k="${esc(key)}">${ic("play", 14, 1)}Giọng mình${recWhen(r)}</button>`);
@@ -1445,10 +1446,19 @@
     (q.levels || []).forEach((l) => { const en = plain(l.en), ws = en.split(/\s+/).map(normW).filter((w) => w && !STOPW.has(w)); const hit = ws.filter((w) => mine.has(w)).length; const sc = hit / Math.max(3, ws.length); if (hit && (!best || sc > best.sc)) best = { en, vi: l.vi, sc }; });
     return best && best.sc >= 0.15 ? best : null;
   }
+  /* Câu đúng gắn với đúng câu trả lời đã sinh ra nó (a.goodFor). Trả lời lại bằng câu khác thì câu đúng cũ, điểm Đúng
+     và lần "Nói lại câu đúng" cũ bỏ đi, làm lại từ câu mới (lỗi người học báo 2026-12-23: câu mới bị so với câu đúng đã lưu). */
+  function goodFresh(q, a) {
+    if (a.good == null && !a.goodSaved) return;
+    if ((a.goodFor ?? "") === (a.text || "")) return;
+    a.good = null; a.goodSaved = false; a.dungL = undefined; a.goodFor = undefined;
+    [`q${q.id}:sua`, `q${q.id}:dung`].forEach((k) => { const r = REC[k]; if (r && r.on) return; delete REC[k]; RECLOAD[k] = 1; }); // không nạp lại bản cũ
+  }
+  const setGood = (a, v) => { a.good = v; a.goodFor = a.text || ""; };
   // Ghi câu đúng: chấm Đúng, cất cặp sửa vào sổ (F2), xếp ôn lỗi lặp từ 2 lượt
   function commitGood(q, a, L) {
     const good = String(a.good || "").trim(); if (!good) return;
-    a.goodSaved = true;
+    a.goodSaved = true; a.goodFor = a.text || "";
     const lf = localFix(a.text), spots = editSpots(a.text, good);
     a.dungL = Math.max(0, 3 - spots);
     S.fixBook = S.fixBook || {};
@@ -1468,7 +1478,7 @@
   // Điểm tự trả lời chấm trên máy: Nhanh 4 · Rõ 3 · Đúng 3 (Rõ lấy từ lần "Nói lại câu đúng"; chưa nói thì theo mức chắc chắn của máy)
   function scorePartsLocal(q, a) {
     const nh = nhanhOf(a), du = a.dungL ?? Math.max(0, 3 - editSpots(a.text, a.good || a.text));
-    const sua = (REC[`q${q.id}:sua`] || {}).pm, r0 = REC[`q${q.id}:tl`] || {};
+    const sua0 = (REC[`q${q.id}:sua`] || {}).pm, sua = sua0 && sua0.target === String(a.good || "").trim().slice(0, 300) ? sua0 : null, r0 = REC[`q${q.id}:tl`] || {};
     let ro = null;
     if (sua && sua.total) ro = Math.round((3 * (sua.total - sua.miss.length)) / sua.total * 2) / 2;
     else if (r0.conf > 0) ro = Math.round(3 * r0.conf * 2) / 2;
@@ -1532,6 +1542,7 @@
   }
   // Màn Đánh giá khi không có Claude: Loomi sửa chỗ chắc chắn, bạn chốt câu đúng (có thể nhờ Hiệu đính của iPhone)
   function evalLocal(q, a, sc, mineBtn) {
+    goodFresh(q, a);
     const lf = localFix(a.text), saved = !!a.goodSaved, good = a.good != null ? a.good : lf.fixed;
     const d = diffHtml(a.text, lf.fixed), changed = lf.edits.length > 0;
     // Màn trả lời đã hiện chỗ Loomi sửa; ở đây chỉ còn câu bạn nói (một dòng) và ô Câu đúng
@@ -2759,6 +2770,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122310", items: [
+      ["Trả lời lại bằng câu khác: Loomi làm câu đúng mới theo câu vừa nói, không so với câu đúng đã lưu lần trước", "them/tu"],
+    ] },
     { v: "2026122309", items: [
       ["Loomi sửa trên máy ngay ở màn trả lời, trong lúc bạn nói; màn Đánh giá chỉ còn câu đã sửa để bạn chốt", "them/tu"],
       ["Ô Câu đúng có micro: nói cả câu đúng là thay chữ trong ô; nút Lưu luôn lưu đúng câu đang nằm trong ô", "them/tu"],
@@ -3054,7 +3068,7 @@
       case "ldrop": if (confirm("Bỏ lượt đang học dở? Lượt này sẽ không được tính.")) { S.cur = null; save(); render(); } break;
       case "lexit": stopSpeak(); stopTimers(); save(); go(L && L.type === "q1" ? `them/hoi/${L.qs[0]}` : ""); break;
       case "lnext": {
-        if (sc && sc.k === "eval") { const x = ansOf(sc.u); if (!x.ai && !x.goodSaved && (x.text || "").trim()) { const el = $("#lgood"); x.good = el ? el.value.trim() || localFix(x.text).fixed : localFix(x.text).fixed; commitGood(qOf(sc.q), x, L); save(); } }
+        if (sc && sc.k === "eval") { const x = ansOf(sc.u); if (!x.ai && !x.goodSaved && (x.text || "").trim()) { const el = $("#lgood"); goodFresh(qOf(sc.q), x); if (!x.goodSaved) { setGood(x, el ? el.value.trim() || localFix(x.text).fixed : localFix(x.text).fixed); commitGood(qOf(sc.q), x, L); save(); } } }
         lgo(1); break;
       }
       case "lback": { if (sc && sc.k === "answer") { const el = $("#lans"); if (el) ansOf(sc.u).text = el.value; } lgo(-1); break; }
@@ -3105,6 +3119,7 @@
       case "tofix": {
         const el = $("#lans"), x = ansOf(sc.u); x.text = el ? el.value : x.text || "";
         if (x.ai && x.aiFor != null && x.aiFor !== x.text) x.ai = null; // trả lời lại: sửa theo câu mới
+        goodFresh(qOf(sc.q), x); // và câu đúng cũ không dùng cho câu mới
         lgo(1);
         if (x.text.trim() && hasAI() && !x.ai) runAiFix(sc.u);
         break;
@@ -3117,10 +3132,10 @@
         break;
       }
       case "clearans": { const x = ansOf(+t.dataset.u); x.text = ""; const el = $("#lans"); if (el) { el.value = ""; el.focus(); } save(); break; }
-      case "cleargood": { const x = ansOf(+t.dataset.u); x.good = ""; x.goodSaved = false; const el = $("#lgood"); if (el) { el.value = ""; el.focus(); } save(); break; }
+      case "cleargood": { const x = ansOf(+t.dataset.u); setGood(x, ""); x.goodSaved = false; const el = $("#lgood"); if (el) { el.value = ""; el.focus(); } save(); break; }
       case "goodsave": case "goodok": {
         const u = +t.dataset.u, x = ansOf(u), el = $("#lgood");
-        x.good = el ? el.value.trim() : (x.good != null ? x.good : localFix(x.text).fixed).trim(); // luôn lưu câu đang nằm trong ô, không lấy câu gốc
+        setGood(x, el ? el.value.trim() : (x.good != null ? x.good : localFix(x.text).fixed).trim()); // luôn lưu câu đang nằm trong ô, không lấy câu gốc
         if (!x.good) { toast("Ô câu đúng đang trống"); break; }
         commitGood(qOf(sc.q), x, L); save(); render();
         toast(x.good === (x.text || "").trim() ? "Đã ghi: câu bạn nói đã đúng" : "Đã lưu câu đúng · giờ nói lại một lần");
@@ -3130,7 +3145,7 @@
         const x = ansOf(+t.dataset.u), el = $("#lgood"), from = t.dataset.from, to = t.dataset.to;
         if (!el && $("#lans")) { const ta = $("#lans"); x.text = ta.value.replace(new RegExp(`(^|[^\\w'])${escRx(from)}(?=$|[^\\w'])`, "i"), (m, p) => p + to); ta.value = x.text; save(); viMissPaint(x.text); break; } // ở màn trả lời: sửa thẳng câu trả lời
         const cur = el ? el.value : x.good != null ? x.good : localFix(x.text).fixed;
-        x.good = cur.replace(new RegExp(`(^|[^\\w'])${escRx(from)}(?=$|[^\\w'])`, "i"), (m, p) => p + to); x.goodSaved = false; save(); render(); break;
+        setGood(x, cur.replace(new RegExp(`(^|[^\\w'])${escRx(from)}(?=$|[^\\w'])`, "i"), (m, p) => p + to)); x.goodSaved = false; save(); render(); break;
       }
       case "vmsave": {
         const el = $("#vm" + t.dataset.k), en = el ? el.value.trim() : "";
@@ -3422,7 +3437,7 @@
     if (t.id === "libq") { libQ = t.value; $("#libres").innerHTML = libResults(); return; }
     if (!S.cur) return;
     if (t.id === "lans") { ansOf(+t.dataset.u).text = t.value; save(); viMissPaint(t.value); }
-    if (t.id === "lgood") { const x = ansOf(+t.dataset.u); x.good = t.value; x.goodSaved = false; save(); }
+    if (t.id === "lgood") { const x = ansOf(+t.dataset.u); setGood(x, t.value); x.goodSaved = false; save(); }
     if (t.id === "ldict") { ansOf("d" + t.dataset.d).text = t.value; save(); }
     if (t.id === "vpaste") { ansOf("v").paste = t.value; save(); }
     if (t.id === "lviet") {
