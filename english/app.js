@@ -154,18 +154,31 @@
   const isDark = () => modeNow() === "dark";
 
   /* ================= Đọc mẫu (giọng Anh–Mỹ của máy, tốc độ 1.0 / 0.75) ================= */
-  let voice = null, speakToken = 0;
-  function pickVoice() {
-    if (!("speechSynthesis" in window)) return;
-    const vs = speechSynthesis.getVoices().filter((v) => /^en[-_]/i.test(v.lang));
-    voice = vs.find((v) => /Samantha|Ava|Google US English|Aria|Jenny/i.test(v.name)) || vs.find((v) => /en[-_]US/i.test(v.lang)) || vs[0] || null;
+  /* Sửa 2026-12-29 (giọng đọc chưa ổn định): iPhone có nhiều giọng en-US "đồ chơi" (Albert, Bad News, Zarvox…):
+     loại hẳn, chỉ dùng giọng người thật en-US, ưu tiên bản Premium/Enhanced. Người học chọn được ở Cài đặt → Giọng đọc
+     (S.settings.voice = voiceURI). Danh sách giọng của iPhone thường trống lúc mở app: mỗi lần đọc chưa có giọng thì tìm lại. */
+  let voice = null, speakToken = 0, curUtt = null;
+  const NOVELTY = /Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Kathy|Organ|Pipe Organ|Princess|Ralph|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley/i;
+  const GOODV = /Ava|Samantha|Allison|Nicky|Susan|Zoe|Evan|Tom|Nathan|Joelle|Noelle|Aaron|Google US English|Aria|Jenny|Guy|Michelle/i;
+  function usVoices() {
+    if (!("speechSynthesis" in window)) return [];
+    return speechSynthesis.getVoices().filter((v) => /^en[-_]US/i.test(v.lang) && !NOVELTY.test(v.name));
   }
-  if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+  function pickVoice() {
+    const vs = usVoices();
+    if (!vs.length) { voice = null; return; }
+    const rank = (v) => (/Premium/i.test(v.name) ? 4 : /Enhanced|Neural|Natural/i.test(v.name) ? 3 : 0) + (GOODV.test(v.name) ? 2 : 0) + (v.localService ? 1 : 0);
+    voice = vs.find((v) => v.voiceURI === S.settings.voice) || [...vs].sort((a, b) => rank(b) - rank(a))[0];
+  }
+  if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; setTimeout(pickVoice, 600); }
+  const voiceName = () => (voice ? voice.name.replace(/\s*\(.*\)\s*$/, "") + (/Premium|Enhanced/i.test(voice.name) ? " (" + voice.name.match(/Premium|Enhanced/i)[0] + ")" : "") : "giọng en-US mặc định của iPhone");
+  // iOS 17+: báo iPhone đang chỉ phát (giọng to, ra loa ngoài) hay đang ghi âm. Máy cũ không có thì bỏ qua.
+  function audioMode(type) { try { if (navigator.audioSession && navigator.audioSession.type !== type) navigator.audioSession.type = type; } catch (_) { /* máy chưa hỗ trợ */ } }
   /* Nghe: bấm một lần là nghe, bấm lần nữa là ngưng (người học yêu cầu 2026-12-23, thay cho thanh Ngưng nổi).
      Áp cho mọi nút đọc mẫu (data-act bắt đầu bằng "say", rplay, rdplay) và nút "Giọng mình" (recplay):
      nút đang phát đổi biểu tượng thành ô vuông dừng. Màn mới chỉ cần dùng speak()/speakSeq()/recplay là tự có. */
   let curAudio = null, speakBusy = false, playMark = null, clickPlay = null;
-  const PLAY_ACTS = /^(say\w*|rplay|rdplay|recplay)$/;
+  const PLAY_ACTS = /^(say\w*|rplay|rdplay|recplay|recbest)$/;
   const playSig = (el) => el.dataset.act + "|" + JSON.stringify(el.dataset);
   function markPlay(el) {
     unmarkPlay();
@@ -188,23 +201,31 @@
     if (!("speechSynthesis" in window)) { toast("Máy này chưa hỗ trợ đọc mẫu"); return; }
     const from = clickPlay && Date.now() - clickPlay.at < 80 ? clickPlay.el : mark || null;
     clickPlay = null;
-    speakToken++; speechSynthesis.cancel(); stopAudio();
+    // Sửa 2026-12-29: iPhone hay bỏ mất câu mới nếu đọc ngay sau khi xóa câu đang đọc → chờ 0,1 giây (chỉ khi có câu đang đọc,
+    // để lần đọc đầu tiên vẫn nằm trong lần bấm như iPhone đòi). Bộ đọc kẹt ở "tạm dừng" (sau khi app vào nền) thì gỡ trước.
+    const ss = speechSynthesis, busy = ss.speaking || ss.pending || ss.paused;
+    speakToken++; if (busy) ss.cancel(); stopAudio();
+    if (ss.paused) { try { ss.resume(); } catch (_) { /* bỏ qua */ } }
+    if (!recCur) audioMode("playback");
+    if (!voice) pickVoice();
     if (from) markPlay(from); // đọc nối tiếp (speakSeq) thì giữ nguyên nút đang dừng
     const my = speakToken;
     const u = new SpeechSynthesisUtterance(plain(text));
+    curUtt = u; // giữ chỗ cho câu đang đọc, để máy luôn báo đọc xong
     u.lang = "en-US"; if (voice) u.voice = voice;
     u.rate = rate || S.settings.rate;
     document.querySelectorAll(".wave,.play.xl").forEach((n) => n.classList.add("on"));
     const end = (ok) => {
       if (my !== speakToken) return;
+      if (curUtt === u) curUtt = null;
       document.querySelectorAll(".wave.on,.play.on").forEach((n) => n.classList.remove("on"));
       if (ok && onend) onend();
       if (my === speakToken) { speakBusy = false; unmarkPlay(); } // onend không đọc tiếp thì nút về như cũ
     };
     u.onend = () => end(true);
-    u.onerror = () => end(false);
-    speechSynthesis.speak(u);
+    u.onerror = (e) => { if (e && e.error && !["interrupted", "canceled"].includes(e.error)) micNote("doc-mau:" + e.error); end(false); };
     speakBusy = true;
+    if (busy) setTimeout(() => { if (my === speakToken) ss.speak(u); }, 100); else ss.speak(u);
   }
   function speakSeq(texts, onEach, onDone) {
     let i = 0;
@@ -471,14 +492,18 @@
   /* ---------- Ghi âm + máy nghe (duyệt 2026-12-22, hoc-english/lo-trinh/de-xuat-thay-doi/2026-12-22-ghi-am-va-phien-am.md)
      iPhone vừa ghi âm (MediaRecorder) vừa nhận chữ en-US (SpeechRecognition, nếu Safari cho).
      Bản ghi LẦN CUỐI của mỗi câu / từ / mục (khóa cố định, vd "q12:tl") được giữ trên iPhone trong IndexedDB "loomi-ghi-am"
-     (tối đa 120 bản, cũ nhất tự xóa) để lần sau nghe lại. Không vào localStorage, file sao lưu, tóm tắt; không gửi đi đâu.
+     (tối đa 200 bản gồm cả bản đúng nhất, cũ nhất tự xóa) để lần sau nghe lại. Không vào localStorage, file sao lưu, tóm tắt; không gửi đi đâu.
      (Người học đổi câu 2 của đề xuất ngày 2026-12-22: muốn nghe lại lần cuối mình nói.)
      Chữ máy nghe được và từ lệch còn ghi vào S.cur.ans và log "p". */
-  const REC = {}, RECOPT = {}, RECLOAD = {};
+  /* Sửa 2026-12-29 (người học: "ghi âm đi ghi âm lại thì vẫn phải lưu lại lần đúng nhất"): mỗi câu/từ/mục giữ HAI bản:
+     lần cuối (khóa "q12:tl") và lần đúng nhất (khóa "q12:tl#best", trong BEST). Có câu mẫu: đúng nhất = nhiều từ khớp mẫu nhất
+     (bằng nhau thì máy nghe chắc hơn, rồi lần mới hơn). Không có câu mẫu (tự trả lời): lần máy nghe ra nhiều chữ rõ nhất.
+     Câu mẫu đổi thì bản đúng nhất của câu cũ không còn tính. Lần bấm nhầm (máy không nghe ra chữ nào) không đè lên bản đã có. */
+  const REC = {}, RECOPT = {}, RECLOAD = {}, BEST = {};
   let recCur = null, recDbP = null;
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const canRec = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
-  const REC_MAX = 120;
+  const REC_MAX = 200;
   function recDb() {
     if (!recDbP) recDbP = new Promise((ok) => {
       try { const q = indexedDB.open("loomi-ghi-am", 1); q.onupgradeneeded = () => q.result.createObjectStore("rec"); q.onsuccess = () => ok(q.result); q.onerror = () => ok(null); } catch (e) { ok(null); }
@@ -498,10 +523,56 @@
     const db = await recDb(); if (!db) return null;
     return new Promise((ok) => { try { const g = db.transaction("rec").objectStore("rec").get(key); g.onsuccess = () => ok(g.result || null); g.onerror = () => ok(null); } catch (e) { ok(null); } });
   }
-  function recLoad(key) { // nạp bản ghi lần trước (nếu có) rồi vẽ lại
-    if (REC[key] || RECLOAD[key]) return;
+  function recLoad(key) { // nạp bản ghi lần trước và lần đúng nhất (nếu có) rồi vẽ lại
+    if (RECLOAD[key]) return;
     RECLOAD[key] = 1;
-    recGet(key).then((v) => { if (v && v.blob && !REC[key]) { REC[key] = { url: URL.createObjectURL(v.blob), said: v.said || "", at: v.at, pm: v.pm || null, finished: true, old: true, srOk: true }; render(); } });
+    const had = !!REC[key];
+    Promise.all([had ? null : recGet(key), recGet(key + "#best")]).then(([v, b]) => {
+      let ch = false;
+      if (v && v.blob && !REC[key]) { REC[key] = { url: URL.createObjectURL(v.blob), said: v.said || "", at: v.at, pm: v.pm || null, finished: true, old: true, srOk: true }; ch = true; }
+      if (b && b.blob && !BEST[key]) {
+        const last = REC[key];
+        const same = last && last.at && last.at === b.at; // lần cuối cũng là lần đúng nhất: dùng chung một bản
+        BEST[key] = { url: same ? last.url : URL.createObjectURL(b.blob), said: b.said || "", at: b.at, pm: b.pm || null, score: b.score || 0, ok: b.ok, total: b.total };
+        ch = true;
+      }
+      if (ch) render();
+    });
+  }
+  // Điểm của một lần nói, để chọn lần đúng nhất
+  function recScore(r, opt) {
+    const said = (r.said || "").trim();
+    if (!said) return -1;
+    if (opt.target && r.pm && r.pm.total) return (r.pm.ok / r.pm.total) * 100 + (r.conf || 0);
+    const n = said.split(/\s+/).filter(Boolean).length;
+    return Math.min(n, 80) * (r.conf || 0.7);
+  }
+  const urlInUse = (u) => !!u && ((curAudio && curAudio.src === u) || Object.values(REC).some((x) => x && x.url === u) || Object.values(BEST).some((x) => x && x.url === u));
+  function urlDrop(u) { if (u && !urlInUse(u)) { try { URL.revokeObjectURL(u); } catch (_) { /* đã bỏ */ } } }
+  // Bản ghi vừa xong: giữ làm "lần cuối" (trừ lần bấm nhầm) và so với lần đúng nhất
+  function recKeep(key, r, blob) {
+    const opt = RECOPT[key] || {}, said = r.said || "";
+    const dur = (r.stopAt || Date.now()) - r.t0;
+    // Bỏ bản này (giữ bản trước) chỉ khi chắc là bấm nhầm: máy không nghe ra chữ VÀ (quá ngắn hoặc bộ đo thấy im lặng).
+    // Máy nghe chữ im lặng mà bạn có nói (độ to có tiếng) thì vẫn giữ: ưu tiên ghi lại được những gì bạn nói.
+    const quiet = r.peak >= 1e-5 && r.peak < 0.02, firstTime = !r.url;
+    const keep = blob && blob.size > 0 && (said || (dur >= 800 && (firstTime || !r.srOk)) || (dur >= 1500 && !quiet));
+    if (!keep) { if (blob && blob.size && r.url) { r.kept = false; micNote("giu-ban-truoc"); } return; }
+    const prevUrl = r.url;
+    r.url = URL.createObjectURL(blob); r.kept = true;
+    urlDrop(prevUrl);
+    const sc = recScore(r, opt), tg = opt.target ? String(opt.target).slice(0, 300) : "";
+    recPut(key, { blob, said, at: r.at, pm: r.pm, score: sc });
+    const b = BEST[key];
+    const valid = b && (!tg || (b.pm && b.pm.target === tg));
+    r.hadBest = !!valid;
+    if (sc >= 0 && (!valid || sc >= b.score)) {
+      const old = b && b.url;
+      BEST[key] = { url: r.url, said, at: r.at, pm: r.pm, score: sc, ok: r.pm ? r.pm.ok : null, total: r.pm ? r.pm.total : null };
+      r.isBest = true;
+      urlDrop(old);
+      recPut(key + "#best", { blob, said, at: r.at, pm: r.pm, score: sc, ok: r.pm ? r.pm.ok : null, total: r.pm ? r.pm.total : null });
+    }
   }
   // Nhật ký micro (15 dòng cuối) để biết vì sao có lần không nhận: đưa vào tóm tắt, mục Khác. Không có âm thanh hay chữ.
   function micNote(ev) { S.micLog = (S.micLog || []).concat([[today(), nowTime(), ev]]).slice(-15); }
@@ -516,6 +587,7 @@
     try { if (r.sr) r.sr.abort(); } catch (_) { /* đã dừng */ }
     try { if (r.mr && r.mr.state !== "inactive") r.mr.stop(); } catch (_) { /* đã dừng */ }
     if (r.stream) r.stream.getTracks().forEach((t) => t.stop());
+    envStop(r);
     if (r.blobRes) r.blobRes(null);
   }
   function recStart(key) {
@@ -524,6 +596,8 @@
     const prev = REC[key];
     if (prev && !prev.finished && !prev.old) recKill(prev);
     stopSpeak(); stopAudio();
+    audioMode("play-and-record");
+    acWake(); // tạo/đánh thức bộ đo độ to NGAY trong lần bấm: iPhone chỉ cho trong lần bấm, ngoài lần bấm nó ngủ và đo toàn 0
     const opt = RECOPT[key] || {};
     if (opt.into) {
       const el = $(opt.into), a = ansOf(opt.u), f = opt.field || "text";
@@ -541,7 +615,7 @@
         const sr = new SR(); r.sr = sr;
         sr.lang = "en-US"; sr.continuous = true; sr.interimResults = true; sr.maxAlternatives = 3; // lấy vài cách nghe, chọn cách khớp từ đang học
         r.lang = "en-US"; r.viLog = []; r.viDone = [];
-        const ready = () => { if (r.dead || r.langReady) return; r.langReady = true; if (r.lang === "vi-VN" || r.afterSw) { r.afterSw = false; render(); recLive(key); } };
+        const ready = () => { r.srT = r.srT || Date.now(); if (r.dead || r.langReady) return; r.langReady = true; if (r.lang === "vi-VN" || r.afterSw) { r.afterSw = false; render(); recLive(key); } };
         sr.onstart = ready; sr.onaudiostart = ready;
         sr.onresult = (e) => {
           if (r.dead) return;
@@ -565,17 +639,22 @@
           if (r.dead) return;
           if (["no-speech", "aborted"].includes(e.error)) return;
           micNote("nhan-chu:" + e.error);
-          if (["not-allowed", "service-not-allowed", "audio-capture"].includes(e.error)) r.srOk = false;
+          if (["not-allowed", "service-not-allowed", "audio-capture"].includes(e.error)) { r.srOk = false; r.srErr = e.error; }
         };
         sr.onend = () => {
           if (r.dead) return;
           r.done = (r.text + " " + (r.interim || "")).trim(); r.text = r.done; r.interim = "";
           r.cfDone = (r.cfDone || []).concat(r.cfCur || []); r.cfCur = [];
           const sw = r.switching; r.switching = false; r.langReady = false; r.afterSw = sw;
-          if (r.on && r.srOk && (sw || r.restarts < 8)) { if (!sw) r.restarts++; sr.lang = r.lang; r.viDone = []; r.altDone = []; setTimeout(() => { if (r.on) { try { sr.start(); } catch (_) { /* đang chạy */ } } }, sw ? 60 : 120); }
+          // Sửa 2026-12-29: iPhone tắt máy nghe sau mỗi chỗ ngừng nói. Trước đây chỉ bật lại 8 lần nên câu dài mất chữ đoạn cuối.
+          // Giờ bật lại mãi trong lúc còn ghi; chỉ dừng khi máy tắt liền 5 lần mà mỗi lần chạy chưa tới 1 giây (đang lỗi lặp).
+          const quick = r.srT && Date.now() - r.srT < 1000; r.srT = 0;
+          r.quick = quick ? (r.quick || 0) + 1 : 0;
+          if (r.on && r.srOk && (sw || r.quick < 5)) { if (!sw) r.restarts++; sr.lang = r.lang; r.viDone = []; r.altDone = []; setTimeout(() => { if (r.on) { try { sr.start(); r.srT = Date.now(); } catch (_) { /* đang chạy */ } } }, sw ? 60 : 120); }
+          else if (r.on && r.srOk) { micNote("nhan-chu:lap"); }
           else if (!r.on) recFinish(key, r);
         };
-        sr.start();
+        sr.start(); r.srT = Date.now();
       } catch (e) { r.srOk = false; micNote("nhan-chu:start:" + (e.name || e.message)); }
     }
     render(); // phản hồi ngay: nút đỏ, "Đang mở micro…"
@@ -588,37 +667,35 @@
         envStop(r); stream.getTracks().forEach((t) => t.stop()); // trả micro ngay để giọng mẫu phát to lại
         const blob = new Blob(chunks, { type: mr.mimeType || "audio/mp4" });
         if (r.dead || REC[key] !== r) { r.blobRes(null); return; }
-        if (blob.size) {
-          const prevUrl = r.url; r.url = URL.createObjectURL(blob);
-          if (prevUrl && prevUrl !== r.url && !(curAudio && curAudio.src === prevUrl)) URL.revokeObjectURL(prevUrl);
-        }
-        r.blobRes(blob.size ? blob : null);
-        if (!r.on && r.finished) render();
+        r.blobRes(blob.size ? blob : null); // giữ hay bỏ bản này: recKeep quyết khi đã biết máy nghe ra chữ gì
       };
       mr.start(250);
       r.starting = false; render();
     }).catch((e) => {
       if (r.dead) return;
       r.mrOk = false; r.starting = false; r.blobRes(null); micNote("ghi-am:" + (e.name || e.message));
-      if (!r.srOk) { r.on = false; recCur = null; r.err = "Chưa mở được micro. Vào Cài đặt iPhone → Safari → Micrô, chọn Cho phép, rồi bấm lại."; }
+      if (!r.srOk) { r.on = false; recCur = null; audioMode("playback"); r.err = e.name === "NotAllowedError" ? "iPhone chưa cho Loomi dùng micro. Vào Cài đặt iPhone → Safari → Micrô, chọn Hỏi hoặc Cho phép, rồi mở lại Loomi và bấm micro." : e.name === "NotReadableError" ? "Micro đang bận (cuộc gọi hoặc app khác đang dùng). Tắt app đó rồi bấm lại." : "Chưa mở được micro. Đóng hẳn Loomi rồi mở lại, bấm micro lần nữa."; }
       render();
     });
   }
   /* Đo giọng trên máy (đề xuất cham-giong-tren-may, Phần A–B): độ to mỗi 50 ms → chỗ ngừng, đoạn nói liền, tốc độ.
      Chỉ để xem, không chấm điểm (B), trừ khi chưa có lần "Nói lại câu đúng" thì Rõ lấy theo độ chắc chắn máy nghe (A). */
   let AC = null;
+  function acWake() { try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state !== "running") AC.resume(); } catch (_) { AC = null; } }
+  // Ghi xong cho bộ đo ngủ: nếu để chạy, iPhone giữ chế độ ghi âm và giọng mẫu, "Giọng mình" phát rất nhỏ (Sửa 2026-12-29)
+  function acSleep() { try { if (AC && AC.state === "running" && !recCur) AC.suspend(); } catch (_) { /* bỏ qua */ } }
   function envStart(r, stream) {
     try {
-      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
-      if (AC.state === "suspended") AC.resume();
+      acWake(); if (!AC) throw new Error("no-ac");
       const src = AC.createMediaStreamSource(stream), an = AC.createAnalyser(); an.fftSize = 1024; src.connect(an);
       const buf = new Float32Array(an.fftSize); r.env = []; r.envSrc = src;
       r.envT = setInterval(() => { an.getFloatTimeDomainData(buf); let x = 0; for (let i = 0; i < buf.length; i++) x += buf[i] * buf[i]; r.env.push(Math.sqrt(x / buf.length)); }, 50);
     } catch (_) { r.env = null; }
   }
-  function envStop(r) { if (r.envT) clearInterval(r.envT); r.envT = null; try { r.envSrc && r.envSrc.disconnect(); } catch (_) { /* đã ngắt */ } }
+  function envStop(r) { if (r.envT) clearInterval(r.envT); r.envT = null; try { r.envSrc && r.envSrc.disconnect(); } catch (_) { /* đã ngắt */ } r.envSrc = null; setTimeout(acSleep, 50); }
   function fluency(r, said, target) {
     const e = r.env; if (!e || e.length < 20) return null;
+    if (Math.max(...e) < 1e-5) return null; // bộ đo không nhận được tiếng (iPhone cho ngủ): không đo, không báo nhầm "giọng nhỏ"
     const sorted = [...e].sort((a, b) => a - b), floor = sorted[Math.floor(e.length * 0.1)], peak = sorted[Math.floor(e.length * 0.95)];
     const th = Math.max(0.01, floor + (peak - floor) * 0.18), on = e.map((x) => x > th);
     let first = on.indexOf(true), last = on.lastIndexOf(true); if (first < 0) return { quiet: true };
@@ -634,7 +711,7 @@
     const key = recCur, r = REC[key];
     recCur = null;
     if (!r || r.dead) return;
-    r.on = false; r.starting = false;
+    r.on = false; r.starting = false; r.stopAt = Date.now();
     try { if (r.mr && r.mr.state !== "inactive") r.mr.stop(); else if (!r.mr) r.blobRes(null); } catch (_) { /* đã dừng */ }
     // chờ máy nhận chữ trả nốt câu cuối (thường < 0,5 giây), tối đa 1,2 giây
     if (r.sr && r.srOk) { try { r.sr.stop(); } catch (_) { /* đã dừng */ } render(); setTimeout(() => recFinish(key, r), 1200); } else recFinish(key, r);
@@ -646,8 +723,10 @@
     const said = (r.text || r.interim || "").trim();
     r.said = said; r.interim = "";
     if (!said && r.srOk) micNote("nhan-chu:rong");
+    if (r.restarts >= 3) micNote("nghe-bat-lai:" + r.restarts);
     const opt = RECOPT[key] || {};
     const cf = (r.cfDone || []).concat(r.cfCur || []); r.conf = cf.length ? +(cf.reduce((n, x) => n + x, 0) / cf.length).toFixed(2) : 0;
+    r.peak = r.env && r.env.length ? Math.max(...r.env) : -1; // độ to lớn nhất (-1: không đo được)
     r.flu = said ? fluency(r, said, opt.target) : null; r.env = null; clearTimeout(r.viT);
     (r.viLog || []).forEach((c) => logEvent("k", "bi-tu", c.vi, c.missing.length ? "" : c.en));
     if (said && (r.flu || r.conf)) { const L = ctx(); logEvent("u", (L.free ? "ht-" : "") + (opt.step || (opt.into ? "tu-tra-loi" : "")), key, r.conf || "", r.flu ? r.flu.sc : "", r.flu ? r.flu.pauses : "", r.flu ? r.flu.longest : "", r.flu ? r.flu.wpm : "", r.flu && r.flu.ratio != null ? r.flu.ratio : "", L.num || 0, r.altN || 0); }
@@ -655,7 +734,14 @@
     if (opt.target && said) pmCheck(key, opt);
     const ms = key.match(/^q(\d+):sua$/), csc = S.cur && S.cur.screens ? S.cur.screens[S.cur.i] : null;
     if (ms && csc && csc.k === "eval") { const a = ansOf(csc.u); if (a.goodSaved && !a.ai) answerScoreLocal(qOf(+ms[1]), a); }
-    if (r.blobP) r.blobP.then((blob) => { if (blob && blob.size) recPut(key, { blob, said, at: r.at, pm: r.pm }); });
+    // Giữ bản ghi: chờ bản ghi xong (tối đa 4 giây, phòng khi iPhone không báo), rồi giữ làm lần cuối và so với lần đúng nhất
+    r.saving = true;
+    Promise.race([r.blobP || Promise.resolve(null), new Promise((ok) => setTimeout(() => ok(null), 4000))]).then((blob) => {
+      r.saving = false;
+      if (REC[key] === r && !r.dead) recKeep(key, r, blob);
+      if (!recCur) audioMode("playback"); // trả iPhone về chế độ phát to
+      render();
+    });
     save(); render();
   }
   // "I'm" và "I am" là một: mở dạng viết tắt ở cả hai bên trước khi so ('s bỏ qua vì có thể là sở hữu)
@@ -675,7 +761,7 @@
     const r = REC[key];
     const res = diffWords(openShort(opt.target), openShort(r.said));
     const miss = [...new Set(res.marks.filter((m) => !m.ok).map((m) => m.w.replace(/[^\w'-]/g, "")).filter(Boolean))];
-    r.pm = { said: r.said.slice(0, 200), miss, total: res.total, marks: res.marks.map((m) => [m.w, m.ok ? 1 : 0]), target: String(opt.target).slice(0, 300) };
+    r.pm = { said: r.said.slice(0, 200), miss, total: res.total, ok: res.ok, marks: res.marks.map((m) => [m.w, m.ok ? 1 : 0]), target: String(opt.target).slice(0, 300) };
     const pm = (ansOf("pm").list = ansOf("pm").list || {});
     pm[key] = r.pm;
     pmNote(opt.step, opt.id, res.total, miss);
@@ -754,6 +840,14 @@
     render(); recLive(key); return true;
   }
   function recViBack(key, r) { clearTimeout(r.viT); r.viMiss = false; setTimeout(() => { if (REC[key] === r && r.on && r.lang === "vi-VN") recViToggle(key); }, 50); }
+  // Nút nghe lần đúng nhất: chỉ hiện khi lần đúng nhất khác lần cuối
+  function bestBtn(key) {
+    const b = BEST[key], r = REC[key] || {}, o = RECOPT[key] || {};
+    if (!b || !b.url || b.url === r.url) return "";
+    if (o.target && b.pm && b.pm.target && b.pm.target !== String(o.target).slice(0, 300)) return ""; // câu mẫu đã đổi
+    const d = b.at ? b.at.slice(0, 10) : "", when = d && d !== today() ? `, ${fmtDay(d).slice(0, 5)}` : "";
+    return `<button class="sbtn" data-act="recbest" data-k="${esc(key)}">${ic("play", 14, 1)}${b.total ? `Lần đúng nhất · ${b.ok}/${b.total} từ` : "Lần nghe rõ nhất"}${when}</button>`;
+  }
   const recWhen = (r) => { if (!r.old || !r.at) return ""; const d = r.at.slice(0, 10); return d === today() ? " (lần trước, hôm nay)" : ` (lần trước, ${fmtDay(d).slice(0, 5)})`; };
   // Nút ghi âm dùng chung. Khóa cố định theo câu/từ/mục để giữ lần cuối.
   // opt: { u, into } điền chữ vào ô trả lời · { target, step, id } so với câu mẫu · label, hint
@@ -762,17 +856,22 @@
     if (!canRec()) return "";
     recLoad(key);
     const r = REC[key] || {}, on = recCur === key && r.on, p = opt.target && r.pm && (!r.pm.target || r.pm.target === String(opt.target).slice(0, 300)) ? r.pm : null; // câu mẫu đã đổi: không hiện kết quả so với câu cũ
-    const saving = !on && r.on === false && r.finished === false && !r.dead;
+    const saving = !on && r.on === false && (r.finished === false || r.saving) && !r.dead;
     const btns = [];
-    if (!on && r.url) btns.push(`<button class="sbtn" data-act="recplay" data-k="${esc(key)}">${ic("play", 14, 1)}Giọng mình${recWhen(r)}</button>`);
+    if (!on && !saving && r.url) btns.push(`<button class="sbtn" data-act="recplay" data-k="${esc(key)}">${ic("play", 14, 1)}Giọng mình${recWhen(r)}${r.kept === false ? " (lần trước)" : ""}</button>`);
+    if (!on && !saving) { const bb = bestBtn(key); if (bb) btns.push(bb); }
     // Không thêm nút nghe mẫu ở đây: màn nào cũng đã có nút nghe ngay phía trên (góp ý 2026-12-22)
     let h = `<div class="recbox"><button class="recbtn ${on ? "on" : ""}" data-act="rec" data-k="${esc(key)}" aria-label="${on ? "Dừng ghi âm" : "Ghi âm"}">${on ? '<i class="stopsq"></i>' : ic("mic", 26, 2.2)}</button>
       <div class="grow"><b class="small" style="display:block">${on ? (r.starting ? "Đang mở micro… bấm lần nữa để hủy" : r.lang === "vi-VN" ? (r.langReady ? "🇻🇳 Đang nghe TIẾNG VIỆT… nói 1–3 từ" : "Đang chuyển sang tiếng Việt… chờ chút") : r.switching ? "Đang quay lại tiếng Anh… chờ chút" : "Đang nghe tiếng Anh… nói xong bấm để dừng") : saving ? "Đang lưu lần vừa nói…" : r.url ? (opt.again || "Bấm để nói lại") : opt.label || "Bấm để nói"}</b>
       ${on ? `<div class="small" id="reclive">${esc(r.text || "")}</div>${opt.into && r.srOk !== false && !r.starting ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap"><button class="sbtn ${r.lang === "vi-VN" ? "vion" : ""}" data-act="recvi" data-k="${esc(key)}">${r.lang === "vi-VN" ? "Quay lại tiếng Anh" : "🇻🇳 Bí từ: nói tiếng Việt"}</button>${r.viLog && r.viLog.length ? `<span class="xs muted">${r.viLog.slice(-1).map((c) => c.missing.length ? `«${esc(c.vi)}»: từ điển chưa có, giữ tiếng Việt (xem dưới ô)` : `«${esc(c.vi)}» → ${esc(c.en)}`)[0]}</span>` : r.viMiss ? `<span class="xs" style="color:var(--vap)">Chưa nghe ra tiếng Việt, đã quay lại tiếng Anh</span>` : ""}</div>` : ""}` : btns.length ? `<div class="row" style="gap:6px;margin-top:6px;flex-wrap:wrap">${btns.join("")}</div>` : `<span class="xs muted">${opt.hint || "Loomi giữ lần ghi âm cuối trên máy để bạn nghe lại"}</span>`}</div></div>`;
     if (r.err) h += `<div class="small" style="color:var(--vap)">${esc(r.err)}</div>`;
     else if (!on && r.finished && !r.old && r.mrOk === false && r.srOk) h += `<div class="xs muted">Lần này iPhone không cho ghi âm, chỉ nhận chữ. Bấm micro lại nếu muốn nghe lại giọng mình.</div>`;
+    else if (!on && r.finished && !r.old && r.srErr === "service-not-allowed") h += `<div class="xs" style="color:var(--vap)">iPhone đang tắt Đọc chính tả nên Loomi chưa nghe ra chữ (vẫn ghi âm được). Bật: Cài đặt iPhone → Chung → Bàn phím → Bật Đọc chính tả, rồi đóng hẳn Loomi và mở lại.</div>`;
+    else if (!on && r.finished && !r.old && r.srErr === "not-allowed") h += `<div class="xs" style="color:var(--vap)">iPhone chưa cho Loomi nhận giọng nói. Vào Cài đặt iPhone → Safari → Micrô → Cho phép, và Cài đặt → Quyền riêng tư → Nhận dạng lời nói → bật cho Safari.</div>`;
     else if (!on && r.finished && !r.old && (!SR || r.srOk === false)) h += `<div class="xs muted">iPhone chưa cho Loomi nghe ra chữ, chỉ ghi âm được. Bạn vẫn nghe lại để tự so${opt.into ? "; chữ thì gõ vào ô" : ""}.</div>`;
+    else if (!on && !saving && r.finished && !r.old && r.kept === false) h += `<div class="xs muted">Lần này ngắn quá hoặc không có tiếng nên Loomi giữ bản ghi trước. Nói to, gần micro hơn rồi bấm lại.</div>`;
     else if (!on && r.finished && !r.old && !r.said) h += `<div class="xs muted">Máy chưa nghe ra chữ nào. Nói to, gần micro hơn rồi thử lại.</div>`;
+    else if (!on && !saving && r.kept && r.isBest && r.hadBest) h += `<div class="xs" style="color:var(--on)">Lần đúng nhất đến giờ: Loomi đã giữ bản này.</div>`;
     if (p && !on) {
       const line = p.marks.map(([w, ok]) => (ok ? esc(w) : `<span class="miss" data-act="pmword" data-w="${esc(w.replace(/[^\w'-]/g, ""))}">${esc(w)}</span>`)).join(" ");
       h += `<div class="card tight col" style="gap:6px"><div class="xs muted" style="font-weight:700">${r.old ? "LẦN TRƯỚC · " : ""}${p.miss.length ? `ĐÚNG ${p.total - p.miss.length}/${p.total} TỪ · CHỖ TÔ ĐỎ CẦN ĐỌC LẠI` : `ĐÚNG CẢ ${p.total} TỪ`}</div>
@@ -1041,7 +1140,7 @@
     // Bước 3 (mới, theo góp ý 2026-12-22): đánh giá đúng câu bạn nói trước, rồi mới học theo mẫu.
     eval(L, sc) {
       const q = qOf(sc.q), a = ansOf(sc.u), r = REC[`q${q.id}:tl`] || {};
-      const mineBtn = r.url ? `<button class="sbtn" data-act="recplay" data-k="q${q.id}:tl">${ic("play", 14, 1)}Giọng mình${recWhen(r)}</button>` : "";
+      const mineBtn = r.url ? `<button class="sbtn" data-act="recplay" data-k="q${q.id}:tl">${ic("play", 14, 1)}Giọng mình${recWhen(r)}</button>${bestBtn(`q${q.id}:tl`)}` : "";
       let body = `<div class="col" style="gap:4px;margin-top:6px"><div class="lab">Bước 3 · Đánh giá câu bạn nói</div><div class="small muted">${esc(q.en)}</div></div>`;
       const foot = `<button class="btn primary big" data-act="lnext">Học theo mẫu ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="lback">Trả lời lại câu này</button>`;
       if (a.aiBusy) {
@@ -1566,7 +1665,7 @@
         logEvent("k", "bi-tu", vi, whole || (vr.missing.length ? "" : en)); save();
         biEnd(whole || !vr.missing.length ? `Nghe được «${vi}» → đã chèn “${en}”` : `!Nghe được «${vi}» nhưng Loomi chưa biết «${vr.missing.join(", ")}»: giữ tiếng Việt, hỏi bạn ở bước đánh giá`);
       };
-      sr.onerror = (e) => { if (biSR !== sr) return; if (e.error !== "no-speech" && e.error !== "aborted") micNote("bi-tu:" + e.error); biEnd(e.error === "not-allowed" || e.error === "service-not-allowed" ? "!iPhone chưa cho dùng micro: Cài đặt → Safari → Micrô → Cho phép" : e.error === "no-speech" ? "!Không nghe thấy gì. Bấm lại, chờ chữ “Đang nghe” rồi nói." : null); };
+      sr.onerror = (e) => { if (biSR !== sr) return; if (e.error !== "no-speech" && e.error !== "aborted") micNote("bi-tu:" + e.error); biEnd(e.error === "service-not-allowed" ? "!iPhone đang tắt Đọc chính tả: Cài đặt → Chung → Bàn phím → Bật Đọc chính tả, rồi mở lại Loomi" : e.error === "not-allowed" ? "!iPhone chưa cho dùng micro: Cài đặt → Safari → Micrô → Cho phép" : e.error === "no-speech" ? "!Không nghe thấy gì. Bấm lại, chờ chữ “Đang nghe” rồi nói." : null); };
       sr.onend = () => { if (biSR === sr) biEnd(got ? null : "!Chưa nghe ra chữ nào. Bấm lại, chờ chữ “Đang nghe” rồi nói to hơn."); };
       try { sr.start(); } catch (_) { biEnd("!Micro đang bận. Chờ 1 giây rồi bấm lại."); }
     };
@@ -2740,7 +2839,7 @@
     }
     const rd = [...new Set(d.ev.filter((e) => e[2] === "o").map((e) => e[3]))], apr = new Set(d.ev.filter((e) => e[2] === "a").map((e) => e[3]));
     const mic = (S.micLog || []).filter((e) => e[0] === day);
-    if (rd.length || apr.size || mic.length) { out.push("", "## Khác"); if (mic.length) out.push(`- Micro lỗi: ${mic.map((e) => `${e[1].slice(0, 5)} ${e[2]}`).join(" · ")}`); if (rd.length) out.push(`- Bài đọc đã mở: ${rd.join(", ")}`); if (apr.size) out.push(`- Mục Nạp đã duyệt trong app: ${apr.size}`); }
+    if (rd.length || apr.size || mic.length) { out.push("", "## Khác"); if (mic.length) out.push(`- Micro lỗi: ${mic.map((e) => `${e[1].slice(0, 5)} ${e[2]}`).join(" · ")}`, `- Giọng đọc mẫu: ${voiceName()}`); if (rd.length) out.push(`- Bài đọc đã mở: ${rd.join(", ")}`); if (apr.size) out.push(`- Mục Nạp đã duyệt trong app: ${apr.size}`); }
     const napN = d.ev.filter((e) => e[2] === "n").length;
     if (napN) out.push("", `## Nạp: ${napN} mục · xem tab Nạp bài`);
     const stepsAll = D.demos.reduce((a, c) => a + c.steps.length, 0), stepsDone = D.demos.reduce((a, c) => a + doneCount(c), 0);
@@ -2779,12 +2878,23 @@
   }
 
   /* ---------- Cài đặt & sao lưu, Kết nối Claude ---------- */
+  // Cài đặt → Giọng đọc (2026-12-29): chỉ giọng người thật en-US có trên iPhone này; "Tự chọn" = giọng tốt nhất Loomi tìm được
+  function voiceRow() {
+    if (!("speechSynthesis" in window)) return "";
+    if (!voice) pickVoice();
+    const vs = usVoices(), cur = S.settings.voice && vs.some((v) => v.voiceURI === S.settings.voice) ? S.settings.voice : "";
+    const opts = [`<option value="">Tự chọn · ${esc(voiceName())}</option>`].concat(vs.map((v) => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === cur ? "selected" : ""}>${esc(v.name)}</option>`)).join("");
+    return `<div class="li" style="flex-wrap:wrap;gap:8px"><span class="grow"><b style="display:block;font-weight:600">Giọng đọc mẫu (Anh–Mỹ)</b><span class="xs muted">${vs.length ? `${vs.length} giọng en-US trên máy · giọng có chữ Premium/Enhanced nghe tự nhiên nhất` : "Chưa thấy giọng en-US: mở lại trang này sau vài giây"}</span></span>
+      <select class="fi inline" id="voicepick" style="max-width:100%">${opts}</select><button class="sbtn" data-act="sayvoice">${ic("play", 14, 1)}Nghe thử</button>
+      <span class="xs muted" style="flex-basis:100%">Muốn giọng hay hơn: Cài đặt iPhone → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Anh (Mỹ) → tải giọng Ava hoặc Zoe (Premium), rồi mở lại Loomi.</span></div>`;
+  }
   function viewSettings() {
     const cfg = aiCfg();
     return subHead("Tiến độ", "tiendo", "Cài đặt &amp; sao lưu", "") +
       `<div class="lab">Giao diện</div><div class="seg">${[["auto", "Theo iPhone"], ["dark", "B · Tối"], ["light", "C · Sáng"]].map(([k, t]) => `<button class="${S.settings.mode === k ? "on" : ""}" data-act="setmode" data-m="${k}">${t}</button>`).join("")}</div>
       <div class="lab">Học</div><div class="card list">
         <div class="li"><span class="grow" style="font-weight:600">Tốc độ mặc định</span>${speedSeg()}</div>
+        ${voiceRow()}
         <div class="li"><span class="grow" style="font-weight:600">Hiện tiếng Việt khi học</span><button class="switch ${S.settings.vi ? "on" : ""}" role="switch" aria-checked="${!!S.settings.vi}" data-act="vi" aria-label="Hiện tiếng Việt"></button></div>
         <button class="li" data-go="tiendo/claude"><span class="grow"><b style="display:block;font-weight:600">Kết nối Claude</b><span class="xs muted">${cfg.key ? `${modelName()} · đã kết nối` : "Chưa kết nối · đang dùng bản mẫu"}</span></span>${ic("chev", 18)}</button>
         <button class="li" data-go="tiendo/github"><span class="grow"><b style="display:block;font-weight:600">Kết nối GitHub</b><span class="xs muted">${hasGH() ? "Đã kết nối · Nạp và sao lưu tự gửi" : "Chưa kết nối · đang copy rồi dán"}</span></span>${ic("chev", 18)}</button>
@@ -2805,6 +2915,11 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122901", items: [
+      ["Ghi âm đi ghi âm lại: Loomi giữ cả lần cuối và lần đúng nhất của mỗi câu, bấm Lần đúng nhất để nghe lại; lần bấm nhầm không còn đè mất bản cũ", "them/tu"],
+      ["Nói dài, ngừng nhiều lần vẫn hiện chữ tới cuối câu; ghi xong giọng mẫu và Giọng mình phát to như thường", "them/tu"],
+      ["Chọn giọng đọc mẫu Anh–Mỹ và nghe thử ở Cài đặt → Giọng đọc mẫu; Loomi không còn lỡ dùng giọng đồ chơi của iPhone", "tiendo/caidat"],
+    ] },
     { v: "2026122311", items: [
       ["Nghe đúng hơn: Loomi xem vài cách iPhone nghe được và chọn cách khớp với từ bạn đang học (vd “in voice” → “invoice”); Bí từ chọn cách nghe tiếng Việt mà từ điển hiểu được", "them/tu"],
     ] },
@@ -3120,11 +3235,11 @@
         if (recCur === k) { if (r && Date.now() - r.t0 < 500) break; recStop(); } else recStart(k);
         break;
       }
-      case "recplay": {
-        const r = REC[t.dataset.k];
+      case "recplay": case "recbest": {
+        const r = a === "recbest" ? BEST[t.dataset.k] : REC[t.dataset.k];
         clickPlay = null;
         if (r && r.url) {
-          stopSpeak(); stopAudio();
+          stopSpeak(); stopAudio(); audioMode("playback");
           const au = curAudio = new Audio(r.url);
           markPlay(t);
           const done = () => { if (curAudio === au) curAudio = null; if (playMark && playMark.el === t) unmarkPlay(); };
@@ -3133,6 +3248,7 @@
         }
         break;
       }
+      case "sayvoice": speak("Hi, I'm your English voice. Let's practice together."); break;
       case "pmword": {
         const w = t.dataset.w, hit = WORDS.find((x) => x.term.toLowerCase() === w.toLowerCase());
         speak(w, { rate: 0.7 });
@@ -3203,7 +3319,7 @@
       case "recvs": { // So với mẫu: nghe giọng mình rồi nghe giọng mẫu
         const r = REC[t.dataset.k], txt = t.dataset.txt;
         if (!r || !r.url) break;
-        stopSpeak(); stopAudio(); curAudio = new Audio(r.url); markPlay(t);
+        stopSpeak(); stopAudio(); audioMode("playback"); curAudio = new Audio(r.url); markPlay(t);
         const done = () => { unmarkPlay(); curAudio = null; };
         curAudio.onended = () => { done(); speak(txt, { mark: t }); };
         curAudio.onpause = () => { if (curAudio && !curAudio.ended) done(); };
@@ -3488,6 +3604,7 @@
   document.addEventListener("change", (e) => {
     const t = e.target;
     if (t.id === "importfile" && t.files && t.files[0]) { importBackup(t.files[0]); t.value = ""; }
+    if (t.id === "voicepick") { S.settings.voice = t.value; save(); pickVoice(); speak("Hi, I'm your English voice. Let's practice together.", { mark: $('[data-act="sayvoice"]') }); }
     if (t.id === "luotbase") { S.luotBase = Math.max(0, parseInt(t.value, 10) || 0); save(); toast("Đã lưu số lượt"); }
     if (t.id === "aimodel" && hasAI()) { const c = aiCfg(); c.model = t.value; setAi(c); toast("Đã đổi model"); }
   });
@@ -3519,6 +3636,14 @@
   }
   document.addEventListener("click", (e) => { if (e.target.closest('[data-act="updreload"]')) { save(); location.reload(); } });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkUpdate(); });
+  // Rời app giữa chừng (Sửa 2026-12-29): dừng ghi (vẫn giữ phần đã nói) và dừng đọc, để micro và bộ đọc không bị treo.
+  // Mở lại: gỡ bộ đọc nếu iPhone để nó kẹt ở "tạm dừng", tìm lại giọng.
+  function appHidden() { if (recCur) recStop(); if (biSR || biState) biEnd(""); stopSpeak(); stopAudio(); }
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") appHidden();
+    else if ("speechSynthesis" in window) { if (speechSynthesis.paused || speechSynthesis.speaking) speechSynthesis.cancel(); if (!voice) pickVoice(); }
+  });
+  window.addEventListener("pagehide", appHidden);
   setTimeout(checkUpdate, 3000);
   setTimeout(() => { ghAutoBackup(); ghLoadDrafts(); retrySummaries(); }, 4000);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") ghLoadDrafts(); });
