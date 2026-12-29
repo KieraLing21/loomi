@@ -1373,7 +1373,10 @@ window.DATA = {
    "follow": "How about you? How is your day **going so far**?",
    "followVi": "Còn bạn thì sao? Ngày hôm nay của bạn thế nào rồi?",
    "quickRead": "`great` [greit] · `pretty well` [PRÍT-ti weo] · `busy` [BI-zi] · `honest` [O-nịst] · `tired` [TAI-ờđ] · `going so far` [GÂU-ing sâu pha]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 2,
@@ -1405,7 +1408,10 @@ window.DATA = {
    "follow": "What about you? Did you **get enough sleep**?",
    "followVi": "Còn bạn thì sao? Bạn có ngủ đủ giấc không?",
    "quickRead": "`slept` [slept] · `stayed up` [steiđ ắp] · `past midnight` [past MÍĐ-nait] · `exhausted` [ig-ZÓS-tịđ] · `refreshed` [rì-FRÉSHT] · `enough` [ì-NẮF]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 3,
@@ -1437,7 +1443,10 @@ window.DATA = {
    "follow": "Do you have a **busy schedule** today?",
    "followVi": "Hôm nay lịch của bạn có bận lắm không?",
    "quickRead": "`special` [SPÉ-shồ] · `usual` [JU-dju-ồ] · `head to` [heđ tu] · `features` [PHI-chờz] · `client` [KLAI-ần] · `schedule` [SKE-dju-ồ]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 4,
@@ -1469,7 +1478,10 @@ window.DATA = {
    "follow": "What's your **go-to breakfast**?",
    "followVi": "Món ăn sáng quen thuộc của bạn là gì?",
    "quickRead": "`bread` [bređ] · `noodles` [NU-đồz] · `grab` [gráp] · `normally` [NO-mờ-li] · `energy` [E-nơ-dji] · `go-to` [GÂU-tu]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "an-uong"
+   ]
   },
   {
    "id": 5,
@@ -1501,7 +1513,10 @@ window.DATA = {
    "follow": "How about yours? Did you **do anything fun** over the weekend?",
    "followVi": "Còn cuối tuần của bạn thì sao? Bạn có làm gì vui không?",
    "quickRead": "`relaxing` [rì-LÁK-sing] · `former colleagues` [PHO-mờ KO-ligz] · `caught up` [ko:t ắp] · `nearby café` [NIA-bai cà-PHÊ]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 6,
@@ -1533,7 +1548,10 @@ window.DATA = {
    "follow": "Is it **different** from where you are? / Are you **planning to go out** soon?",
    "followVi": "Chỗ bạn có khác không? / Bạn sắp ra ngoài à?",
    "quickRead": "`sunny` [SĂN-ni] · `light breeze` [lait bri:z] · `comfortable` [KĂM-phơ-tơ-bồ] · `sunglasses` [SĂN-gla-sịz] · `different` [ĐÍF-rần]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "thoi-tiet"
+   ]
   },
   {
    "id": 7,
@@ -1565,7 +1583,10 @@ window.DATA = {
    "follow": "Are you **free** for 5 minutes right now?",
    "followVi": "Bây giờ bạn có rảnh 5 phút không?",
    "quickRead": "`handle` [HAN-đồ] · `second` [SÉ-cần] · `awesome` [O-sầm] · `double-check` [ĐẮP-bồ chek] · `requirements` [rì-QUAI-ờ-mầnz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "cong-viec-hang-ngay"
+   ]
   },
   {
    "id": 8,
@@ -1597,7 +1618,10 @@ window.DATA = {
    "follow": "Do you have a **call** or **appointment** coming up?",
    "followVi": "Bạn sắp có cuộc gọi hay lịch hẹn nào à?",
    "quickRead": "`almost` [Ô-mâust] · `noon` [nun] · `quarter past two` [QUO-tờ past tu] · `appointment` [ờ-POIN-mần]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "chung"
+   ]
   },
   {
    "id": 9,
@@ -1629,7 +1653,10 @@ window.DATA = {
    "follow": "Why do you ask — do I look **tired**? How are you feeling today?",
    "followVi": "Sao bạn hỏi thế — trông tôi mệt lắm à? Hôm nay bạn thấy thế nào?",
    "quickRead": "`totally fine` [TÂU-tờ-li fain] · `dizzy` [ĐI-zi] · `caught a chill` [ko:t ờ chiu] · `recovering` [rì-KĂ-vơ-ring]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 10,
@@ -1661,7 +1688,10 @@ window.DATA = {
    "follow": "How about you? Did you have a **productive** day yesterday?",
    "followVi": "Còn bạn thì sao? Hôm qua bạn có một ngày năng suất chứ?",
    "quickRead": "`went home` [went hâum] · `productive` [prờ-ĐẮC-tiv] · `discussed` [đì-SKỚST] · `ordered` [O-đờđ] · `wrap up` [ráp ắp]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 11,
@@ -1693,7 +1723,10 @@ window.DATA = {
    "follow": "What about your tasks — are you **done** for today?",
    "followVi": "Còn việc của bạn thì sao — hôm nay xong hết chưa?",
    "quickRead": "`already` [ô-RE-đi] · `almost done` [Ô-mâust đăn] · `complete` [cầm-PLIT] · `flows` [flâuz] · `updating` [ắp-ĐÂY-ting]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "cong-viec-hang-ngay"
+   ]
   },
   {
    "id": 12,
@@ -1725,7 +1758,10 @@ window.DATA = {
    "follow": "Do you have any good **recommendations** for me?",
    "followVi": "Bạn có cuốn nào hay giới thiệu cho tôi không?",
    "quickRead": "`recently` [RI-sần-li] · `interesting` [IN-trờ-sting] · `heavy workload` [HE-vi WỚK-lâuđ] · `documents` [ĐÓK-kju-mầnz] · `recommendations` [re-cờ-men-ĐÂY-shầnz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 13,
@@ -1757,7 +1793,10 @@ window.DATA = {
    "follow": "What kind of **shows** do you like to **watch**?",
    "followVi": "Bạn thích xem thể loại chương trình gì?",
    "quickRead": "`comedy` [KO-mơ-đi] · `traditional` [trờ-ĐI-shơ-nồ] · `series` [SIA-ri:z] · `super entertaining` [SU-pờ en-tờ-TÂY-ning]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 14,
@@ -1789,7 +1828,10 @@ window.DATA = {
    "follow": "Have you **ordered** lunch yet? / What are you **in the mood for**?",
    "followVi": "Bạn đặt cơm trưa chưa? / Nay bạn thèm món gì?",
    "quickRead": "`grilled pork` [griuđ po:k] · `decided` [đì-SAI-địđ] · `light` [lait] · `join me` [djoin mi] · `in the mood for` [in đờ mu:đ pho]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "an-uong"
+   ]
   },
   {
    "id": 15,
@@ -1821,7 +1863,10 @@ window.DATA = {
    "follow": "How about your day? Was it **busy**?",
    "followVi": "Còn ngày của bạn thế nào? Có bận lắm không?",
    "quickRead": "`smoothly` [SMU:TH-li] · `intense` [in-TENS] · `several` [SE-vơ-rồ] · `inventory` [IN-vần-tơ-ri] · `solved` [solvđ]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "cong-viec-hang-ngay"
+   ]
   },
   {
    "id": 16,
@@ -1853,7 +1898,10 @@ window.DATA = {
    "follow": "What do you like to do in your **free time**?",
    "followVi": "Bạn thích làm gì vào thời gian rảnh?",
    "quickRead": "`hobbies` [HO-biz] · `hanging out` [HANG-ing aut] · `cozy` [KÂU-zi] · `stay healthy` [stây HEO-thi] · `balance` [BA-lầnz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 17,
@@ -1885,7 +1933,10 @@ window.DATA = {
    "follow": "How about you? Do you **like Vietnamese food**?",
    "followVi": "Còn bạn thì sao? Bạn có thích đồ ăn Việt Nam không?",
    "quickRead": "`especially` [ì-SPÉ-shờ-li] · `hotpot` [HÓT-pot] · `crispy` [KRÍS-pi] · `beef noodles` [bif NU-đồz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "an-uong"
+   ]
   },
   {
    "id": 18,
@@ -1917,7 +1968,10 @@ window.DATA = {
    "follow": "What about you? Any **fun plans** for tonight?",
    "followVi": "Còn bạn thì sao? Tối nay có kế hoạch gì vui không?",
    "quickRead": "`staying home` [STÂY-ing hâum] · `probably` [PRO-bơ-bli] · `wrap up` [ráp ắp] · `save my energy` [seiv mai E-nơ-dji]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 19,
@@ -1949,7 +2003,10 @@ window.DATA = {
    "follow": "How about you? Are you **going anywhere** this weekend?",
    "followVi": "Còn bạn thì sao? Cuối tuần này bạn có đi đâu chơi không?",
    "quickRead": "`sleep in` [slip in] · `former colleagues` [PHO-mờ KO-ligz] · `prepare` [prì-PE] · `anywhere` [E-ni-we]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 20,
@@ -1981,7 +2038,10 @@ window.DATA = {
    "follow": "What about you? Do you **sleep early**?",
    "followVi": "Còn bạn thì sao? Bạn có ngủ sớm không?",
    "quickRead": "`midnight` [MÍĐ-nait] · `workload` [WỚK-lâuđ] · `earlier` [Ơ-li-ờ]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 21,
@@ -2013,7 +2073,10 @@ window.DATA = {
    "follow": "Which one do you **drink** more often?",
    "followVi": "Bạn hay uống loại nào hơn?",
    "quickRead": "`prefer` [prì-PHƠ] · `definitely` [ĐÉ-phi-nịt-li] · `focused` [PHÂU-cờst] · `switch to` [swítch tu]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "an-uong"
+   ]
   },
   {
    "id": 22,
@@ -2045,7 +2108,10 @@ window.DATA = {
    "follow": "Did you **work out** today? What kind of **exercise** do you do?",
    "followVi": "Hôm nay bạn tập chưa? Bạn hay tập môn gì thế?",
    "quickRead": "`unfortunately` [ăn-PHO-chơ-nịt-li] · `stretch` [strétch] · `work out` [wớk aut] · `exercise` [ÉK-sơ-saiz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 23,
@@ -2077,7 +2143,10 @@ window.DATA = {
    "follow": "Have you **watched** any good **movies** lately?",
    "followVi": "Dạo này bạn có xem phim nào hay không?",
    "quickRead": "`action` [ÁC-shần] · `comedies` [KO-mơ-điz] · `meaningful` [MI-ning-phu] · `sci-fi` [SAI-phai] · `cinema` [SI-nơ-mờ] · `recharge` [ri-CHA:DJ]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 24,
@@ -2109,7 +2178,10 @@ window.DATA = {
    "follow": "Is there any **big news** today?",
    "followVi": "Hôm nay có tin gì lớn à?",
    "quickRead": "`happened` [HA-pầnđ] · `headlines` [HEĐ-lainz] · `social media` [SÂU-shồ MI-đi-ờ] · `talking about` [TÓK-ing ờ-baut]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 25,
@@ -2141,7 +2213,10 @@ window.DATA = {
    "follow": "How about you? Are you a **good cook**?",
    "followVi": "Còn bạn thì sao? Bạn nấu ăn ngon không?",
    "quickRead": "`eat out` [it aut] · `simple meals` [SIM-pồ miuz] · `convenient` [cần-VI-ni-ần] · `cook` [kuk]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "an-uong"
+   ]
   },
   {
    "id": 26,
@@ -2173,7 +2248,10 @@ window.DATA = {
    "follow": "What's your **evening routine** like?",
    "followVi": "Buổi tối của bạn thường diễn ra thế nào?",
    "quickRead": "`practice` [PRÁK-ti-s] · `scrolling` [SKRÂU-ling] · `urgent` [Ơ-djần] · `routine` [ru-TIN]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 27,
@@ -2205,7 +2283,10 @@ window.DATA = {
    "follow": "How about you? Can you **wake up early** easily?",
    "followVi": "Còn bạn thì sao? Bạn dậy sớm có dễ không?",
    "quickRead": "`morning person` [MO-ning PƠ-sần] · `night owl` [nait au-ồ] · `quiet` [QUAI-ợt] · `habit` [HA-bịt] · `health` [heoth]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 28,
@@ -2237,7 +2318,10 @@ window.DATA = {
    "follow": "Which **season** do you **enjoy** the most?",
    "followVi": "Bạn thích mùa nào nhất?",
    "quickRead": "`autumn` [O-tầm] · `spring` [spring] · `breezy` [BRI-zi] · `perfect` [PƠ-phịkt] · `enjoy` [in-DJOI]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "thoi-tiet"
+   ]
   },
   {
    "id": 29,
@@ -2269,7 +2353,10 @@ window.DATA = {
    "follow": "Do you have a **dog** or a **cat** at home?",
    "followVi": "Nhà bạn có nuôi chó hay mèo không?",
    "quickRead": "`pets` [pets] · `veterinary` [VE-tơ-rơ-ne-ri] · `software` [SÓP-we] · `adopt` [ờ-ĐÓPT] · `future` [PHJU-chờ]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 30,
@@ -2301,7 +2388,10 @@ window.DATA = {
    "follow": "Do you **play** any **sports** regularly?",
    "followVi": "Bạn có chơi môn thể thao nào thường xuyên không?",
    "quickRead": "`badminton` [BÁĐ-min-tần] · `shoes` [shu:z] · `clear my mind` [klia mai mainđ] · `matches` [MÁTCH-ịz] · `regularly` [RE-gju-lơ-li]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 31,
@@ -2333,7 +2423,10 @@ window.DATA = {
    "follow": "How often do you **talk to** your **family**?",
    "followVi": "Bạn có hay gọi nói chuyện với gia đình không?",
    "quickRead": "`parents` [PE-rầns] · `check on` [chek on] · `text` [tekst] · `make sure` [meik shua]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "gia-dinh"
+   ]
   },
   {
    "id": 32,
@@ -2365,7 +2458,10 @@ window.DATA = {
    "follow": "What **kind of music** do you **listen to**?",
    "followVi": "Bạn hay nghe thể loại nhạc gì?",
    "quickRead": "`ballads` [BA-lờđz] · `acoustic` [ờ-KU-stịk] · `depends on` [đì-PENZ on] · `mood` [mu:đ] · `upbeat` [ắp-BIT]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 33,
@@ -2397,7 +2493,10 @@ window.DATA = {
    "follow": "Have you **come across** anything **interesting** today?",
    "followVi": "Hôm nay bạn có đọc được gì hay ho không?",
    "quickRead": "`articles` [A-ti-kồz] · `technology` [ték-NO-lơ-dji] · `user flows` [JU-zờ flâuz] · `reminded` [rì-MAIN-địđ] · `come across` [kăm ờ-KROS]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "hoc-tap"
+   ]
   },
   {
    "id": 34,
@@ -2429,7 +2528,10 @@ window.DATA = {
    "follow": "How long does your **commute** take?",
    "followVi": "Bạn đi làm mất bao lâu?",
    "quickRead": "`commute` [cờ-MJU:T] · `motorbike` [MÂU-tơ-baik] · `hybrid model` [HAI-brịđ MO-đồ] · `quite close` [quai-t klâuz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "di-lai-du-lich"
+   ]
   },
   {
    "id": 35,
@@ -2461,7 +2563,10 @@ window.DATA = {
    "follow": "Are you **planning** a trip anytime **soon**?",
    "followVi": "Bạn có sắp đi du lịch đâu không?",
    "quickRead": "`focusing` [PHÂU-cơ-sing] · `short trip` [sho:t trip] · `booked` [bukt] · `phase` [pheiz] · `peaceful` [PIS-phu]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "di-lai-du-lich"
+   ]
   },
   {
    "id": 36,
@@ -2493,7 +2598,10 @@ window.DATA = {
    "follow": "What's your favorite way to **unwind**?",
    "followVi": "Cách xả hơi yêu thích của bạn là gì?",
    "quickRead": "`shower` [SHAU-ờ] · `unwind` [ăn-WAIND] · `step away` [step ờ-WÂY] · `tasty` [TÂY-sti]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 37,
@@ -2525,7 +2633,10 @@ window.DATA = {
    "follow": "Where is your **dream destination**? / Have you **been** to Vietnam's beaches?",
    "followVi": "Điểm đến mơ ước của bạn là đâu? / Bạn đi biển ở Việt Nam bao giờ chưa?",
    "quickRead": "`destination` [đes-ti-NÂY-shần] · `coastal` [KÂU-stồ] · `seafood` [SI-phu:đ] · `escape` [ì-SKEIP]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "di-lai-du-lich"
+   ]
   },
   {
    "id": 38,
@@ -2557,7 +2668,10 @@ window.DATA = {
    "follow": "How about you? Are you **picking up** any new **skills** lately?",
    "followVi": "Còn bạn thì sao? Dạo này bạn có học kỹ năng mới nào không?",
    "quickRead": "`practicing` [PRÁK-ti-sing] · `practical` [PRÁK-ti-kồ] · `confidently` [KON-phi-đần-li] · `improving` [im-PRU-ving]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "hoc-tap"
+   ]
   },
   {
    "id": 39,
@@ -2589,7 +2703,10 @@ window.DATA = {
    "follow": "How about you? Do you have a **workout routine**?",
    "followVi": "Còn bạn thì sao? Bạn có lịch tập đều đặn không?",
    "quickRead": "`mostly` [MÂUST-li] · `once a week` [wăns ờ wik] · `skip` [skip] · `get back on track` [gét bắk on trắc] · `at least` [ắt list]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
   },
   {
    "id": 40,
@@ -2621,7 +2738,10 @@ window.DATA = {
    "follow": "What does your **perfect day off** look like?",
    "followVi": "Một ngày nghỉ hoàn hảo của bạn trông như thế nào?",
    "quickRead": "`waking up slowly` [WÂY-king ắp SLÂU-li] · `ideal` [ai-ĐI-ồ] · `alarm` [ờ-LA:M] · `balance` [BA-lầnz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "so-thich"
+   ]
   },
   {
    "id": 101,
@@ -2674,6 +2794,9 @@ window.DATA = {
      "en": "demanding",
      "vi": "đòi hỏi cao"
     }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
    ]
   },
   {
@@ -2719,6 +2842,9 @@ window.DATA = {
      "en": "share",
      "vi": "chia sẻ"
     }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
    ]
   },
   {
@@ -2764,6 +2890,9 @@ window.DATA = {
      "en": "online meeting",
      "vi": "họp trực tuyến"
     }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
    ]
   },
   {
@@ -2809,6 +2938,9 @@ window.DATA = {
      "en": "prepare a demo",
      "vi": "chuẩn bị buổi demo"
     }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
    ]
   },
   {
@@ -2846,6 +2978,9 @@ window.DATA = {
      "en": "product backlog",
      "vi": "danh sách việc của sản phẩm"
     }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
    ]
   },
   {
@@ -2887,6 +3022,9 @@ window.DATA = {
      "en": "documentation",
      "vi": "tài liệu"
     }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
    ]
   },
   {
@@ -2932,6 +3070,9 @@ window.DATA = {
      "en": "hotspot",
      "vi": "phát Wi-Fi từ điện thoại"
     }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
    ]
   },
   {
@@ -2981,6 +3122,9 @@ window.DATA = {
      "en": "stakeholder",
      "vi": "bên liên quan"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -3026,6 +3170,9 @@ window.DATA = {
      "en": "ask questions early",
      "vi": "hỏi sớm"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -3071,6 +3218,9 @@ window.DATA = {
      "en": "customer",
      "vi": "khách hàng"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -3112,6 +3262,9 @@ window.DATA = {
      "en": "flowchart",
      "vi": "sơ đồ luồng"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -3153,6 +3306,9 @@ window.DATA = {
      "en": "unwind",
      "vi": "xả hơi sau giờ làm"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay"
    ]
   },
   {
@@ -3190,6 +3346,9 @@ window.DATA = {
      "en": "update a ticket",
      "vi": "cập nhật ticket/đầu việc"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay"
    ]
   },
   {
@@ -3235,6 +3394,9 @@ window.DATA = {
      "en": "client question",
      "vi": "câu hỏi của khách"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay"
    ]
   },
   {
@@ -3280,6 +3442,9 @@ window.DATA = {
      "en": "say no",
      "vi": "từ chối"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay"
    ]
   },
   {
@@ -3317,6 +3482,10 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay",
+    "so-thich"
    ]
   },
   {
@@ -3358,6 +3527,10 @@ window.DATA = {
      "en": "scrolling",
      "vi": "lướt màn hình"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay",
+    "so-thich"
    ]
   },
   {
@@ -3407,6 +3580,10 @@ window.DATA = {
      "en": "data",
      "vi": "dữ liệu"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay",
+    "so-thich"
    ]
   },
   {
@@ -3444,6 +3621,10 @@ window.DATA = {
      "en": "problem to solve",
      "vi": "vấn đề cần giải quyết"
     }
+   ],
+   "topics": [
+    "suc-khoe-mot-ngay",
+    "so-thich"
    ]
   },
   {
@@ -3485,6 +3666,9 @@ window.DATA = {
      "en": "role",
      "vi": "vai trò"
     }
+   ],
+   "topics": [
+    "gioi-thieu"
    ]
   },
   {
@@ -3522,6 +3706,9 @@ window.DATA = {
      "en": "chat",
      "vi": "khung chat trong cuộc họp online"
     }
+   ],
+   "topics": [
+    "gioi-thieu"
    ]
   },
   {
@@ -3567,6 +3754,9 @@ window.DATA = {
      "en": "contact list",
      "vi": "danh bạ"
     }
+   ],
+   "topics": [
+    "gioi-thieu"
    ]
   },
   {
@@ -3604,6 +3794,9 @@ window.DATA = {
      "en": "client",
      "vi": "khách hàng"
     }
+   ],
+   "topics": [
+    "gioi-thieu"
    ]
   },
   {
@@ -3649,6 +3842,9 @@ window.DATA = {
      "en": "get promoted",
      "vi": "được thăng chức"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -3686,6 +3882,9 @@ window.DATA = {
      "en": "year-end party",
      "vi": "tiệc tất niên"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -3727,6 +3926,9 @@ window.DATA = {
      "en": "plan",
      "vi": "lên kế hoạch"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -3764,6 +3966,9 @@ window.DATA = {
      "en": "video call",
      "vi": "gọi video"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -3801,6 +4006,9 @@ window.DATA = {
      "en": "field",
      "vi": "ngành"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -3838,6 +4046,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "di-lai-du-lich"
    ]
   },
   {
@@ -3879,6 +4090,9 @@ window.DATA = {
      "en": "workshop",
      "vi": "buổi làm việc với khách"
     }
+   ],
+   "topics": [
+    "di-lai-du-lich"
    ]
   },
   {
@@ -3916,6 +4130,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "di-lai-du-lich"
    ]
   },
   {
@@ -3965,6 +4182,9 @@ window.DATA = {
      "en": "review",
      "vi": "đánh giá"
     }
+   ],
+   "topics": [
+    "di-lai-du-lich"
    ]
   },
   {
@@ -4010,6 +4230,9 @@ window.DATA = {
      "en": "work corner",
      "vi": "góc làm việc"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -4051,6 +4274,9 @@ window.DATA = {
      "en": "home office",
      "vi": "phòng làm việc ở nhà"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -4088,6 +4314,9 @@ window.DATA = {
      "en": "recharge",
      "vi": "nạp lại năng lượng"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -4125,6 +4354,9 @@ window.DATA = {
      "en": "remote work",
      "vi": "làm việc từ xa"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -4162,6 +4394,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -4199,6 +4434,9 @@ window.DATA = {
      "en": "change request",
      "vi": "yêu cầu thay đổi"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -4236,6 +4474,9 @@ window.DATA = {
      "en": "spare",
      "vi": "dự phòng"
     }
+   ],
+   "topics": [
+    "chung"
    ]
   },
   {
@@ -4277,6 +4518,9 @@ window.DATA = {
      "en": "personal data",
      "vi": "dữ liệu cá nhân"
     }
+   ],
+   "topics": [
+    "chung"
    ]
   },
   {
@@ -4322,6 +4566,9 @@ window.DATA = {
      "en": "version history",
      "vi": "lịch sử phiên bản"
     }
+   ],
+   "topics": [
+    "chung"
    ]
   },
   {
@@ -4363,6 +4610,9 @@ window.DATA = {
      "en": "staff",
      "vi": "nhân viên"
     }
+   ],
+   "topics": [
+    "chung"
    ]
   },
   {
@@ -4404,6 +4654,9 @@ window.DATA = {
      "en": "team chat",
      "vi": "nhóm chat của team"
     }
+   ],
+   "topics": [
+    "chung"
    ]
   },
   {
@@ -4449,6 +4702,9 @@ window.DATA = {
      "en": "name files",
      "vi": "đặt tên file"
     }
+   ],
+   "topics": [
+    "so-thich"
    ]
   },
   {
@@ -4486,6 +4742,9 @@ window.DATA = {
      "en": "rule",
      "vi": "quy tắc"
     }
+   ],
+   "topics": [
+    "so-thich"
    ]
   },
   {
@@ -4523,6 +4782,9 @@ window.DATA = {
      "en": "phrase",
      "vi": "cụm từ"
     }
+   ],
+   "topics": [
+    "so-thich"
    ]
   },
   {
@@ -4560,6 +4822,9 @@ window.DATA = {
      "en": "keep it simple",
      "vi": "giữ cho đơn giản"
     }
+   ],
+   "topics": [
+    "so-thich"
    ]
   },
   {
@@ -4597,6 +4862,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -4634,6 +4902,9 @@ window.DATA = {
      "en": "disagree",
      "vi": "không đồng ý"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -4671,6 +4942,9 @@ window.DATA = {
      "en": "reply",
      "vi": "phản hồi"
     }
+   ],
+   "topics": [
+    "ban-be"
    ]
   },
   {
@@ -4703,7 +4977,10 @@ window.DATA = {
    "follow": "Who taught you good manners?",
    "followVi": "Ai dạy bạn cách cư xử?",
    "quickRead": "`parents` [PE-rần-ts] · `teachers` [TI-chờz] · `watching` [QUÓ-ching] · `sorry` [SO-ri] · `notice` [NÂU-tịs] · `manners` [MÉ-nờz]",
-   "terms": []
+   "terms": [],
+   "topics": [
+    "ban-be"
+   ]
   },
   {
    "id": 152,
@@ -4744,6 +5021,9 @@ window.DATA = {
      "en": "calendar",
      "vi": "lịch làm việc"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -4789,6 +5069,9 @@ window.DATA = {
      "en": "business rule",
      "vi": "quy tắc nghiệp vụ"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -4826,6 +5109,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -4863,6 +5149,9 @@ window.DATA = {
      "en": "first day at a new job",
      "vi": "ngày đầu đi làm"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -4904,6 +5193,9 @@ window.DATA = {
      "en": "key points",
      "vi": "ý chính"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -4941,6 +5233,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -4978,6 +5273,9 @@ window.DATA = {
      "en": "goodbye card",
      "vi": "thiệp chia tay"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -5019,6 +5317,9 @@ window.DATA = {
      "en": "sketch",
      "vi": "bản phác"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -5060,6 +5361,9 @@ window.DATA = {
      "en": "workshop",
      "vi": "buổi làm việc nhóm"
     }
+   ],
+   "topics": [
+    "hoc-tap"
    ]
   },
   {
@@ -5097,6 +5401,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "an-uong"
    ]
   },
   {
@@ -5134,6 +5441,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "an-uong"
    ]
   },
   {
@@ -5171,6 +5481,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "an-uong"
    ]
   },
   {
@@ -5208,6 +5521,9 @@ window.DATA = {
      "en": "order online",
      "vi": "đặt hàng trực tuyến"
     }
+   ],
+   "topics": [
+    "an-uong"
    ]
   },
   {
@@ -5245,6 +5561,9 @@ window.DATA = {
      "en": "long meeting",
      "vi": "họp dài"
     }
+   ],
+   "topics": [
+    "an-uong"
    ]
   },
   {
@@ -5282,6 +5601,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -5319,6 +5641,9 @@ window.DATA = {
      "en": "motivation",
      "vi": "động lực"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -5360,6 +5685,9 @@ window.DATA = {
      "en": "online document",
      "vi": "tài liệu trực tuyến"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -5397,6 +5725,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "nha-cua"
    ]
   },
   {
@@ -5442,6 +5773,9 @@ window.DATA = {
      "en": "sign-up flow",
      "vi": "luồng đăng ký"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5487,6 +5821,9 @@ window.DATA = {
      "en": "search",
      "vi": "tìm kiếm"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5524,6 +5861,9 @@ window.DATA = {
      "en": "solve a problem",
      "vi": "giải quyết vấn đề"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5561,6 +5901,9 @@ window.DATA = {
      "en": "timing",
      "vi": "thời điểm"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5598,6 +5941,9 @@ window.DATA = {
      "en": "scan",
      "vi": "quét"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5635,6 +5981,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5672,6 +6021,9 @@ window.DATA = {
      "en": "first impression",
      "vi": "ấn tượng đầu"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5709,6 +6061,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5750,6 +6105,9 @@ window.DATA = {
      "en": "test cases",
      "vi": "trường hợp kiểm thử"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5787,6 +6145,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5824,6 +6185,9 @@ window.DATA = {
      "en": "screen",
      "vi": "màn hình"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5861,6 +6225,9 @@ window.DATA = {
      "en": "",
      "vi": "chủ đề đời sống"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5898,6 +6265,9 @@ window.DATA = {
      "en": "click",
      "vi": "bấm"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   },
   {
@@ -5935,6 +6305,9 @@ window.DATA = {
      "en": "pay by card",
      "vi": "trả bằng thẻ"
     }
+   ],
+   "topics": [
+    "mua-sam"
    ]
   }
  ],
@@ -6662,7 +7035,11 @@ window.DATA = {
      "qr": "tested [TÉS-tịđ] · fixing [FÍK-sing] · bugs [bắgz]",
      "vi": "Hôm qua tôi đã test trang hóa đơn. Hôm nay tôi đang sửa hai lỗi."
     }
-   ]
+   ],
+   "topics": [
+    "chung"
+   ],
+   "ma": "MC001–MC010"
   },
   {
    "g": 2,
@@ -6694,7 +7071,11 @@ window.DATA = {
      "qr": "as you can see [ez ju ken SI] · status [STÂY-tờs] · arrived [ờ-RAIVĐ]",
      "vi": "Như bạn thấy, trạng thái bây giờ là Đã đến."
     }
-   ]
+   ],
+   "topics": [
+    "demo"
+   ],
+   "ma": "MC011–MC020"
   },
   {
    "g": 3,
@@ -6726,7 +7107,11 @@ window.DATA = {
      "qr": "type [taip] · chat [chet]",
      "vi": "Bạn gõ vào khung chat giúp tôi được không?"
     }
-   ]
+   ],
+   "topics": [
+    "chung"
+   ],
+   "ma": "MC021–MC030"
   },
   {
    "g": 4,
@@ -6758,7 +7143,11 @@ window.DATA = {
      "qr": "talk [tók] · soon [sun]",
      "vi": "Chúc bạn một ngày tốt lành. Nói chuyện sau nhé."
     }
-   ]
+   ],
+   "topics": [
+    "chung"
+   ],
+   "ma": "MC031–MC040"
   },
   {
    "g": 5,
@@ -6795,7 +7184,12 @@ window.DATA = {
      "qr": "who will use [hu wiồ JUZ] · most [mâust]",
      "vi": "Ai sẽ dùng tính năng này nhiều nhất?"
     }
-   ]
+   ],
+   "topics": [
+    "khach-hoi",
+    "bao-tien-do"
+   ],
+   "ma": "MC041–MC052"
   },
   {
    "g": 6,
@@ -6832,7 +7226,11 @@ window.DATA = {
      "qr": "there is one problem [đe-ờ iz wăn PRÓ-blầm] · slow [slâu] · takes longer [têiks LONG-gờ]",
      "vi": "Có một vấn đề: trang test chạy chậm nên test lâu hơn."
     }
-   ]
+   ],
+   "topics": [
+    "bao-tien-do"
+   ],
+   "ma": "MC053–MC064"
   },
   {
    "g": 7,
@@ -6869,7 +7267,11 @@ window.DATA = {
      "qr": "this means [đis MINZ] · don't need to [đâunt NIĐ tu] · by hand [bai HÉNĐ]",
      "vi": "Nghĩa là nhân viên không cần kiểm tra bằng tay."
     }
-   ]
+   ],
+   "topics": [
+    "giai-thich-tinh-nang"
+   ],
+   "ma": "MC065–MC076"
   },
   {
    "g": 8,
@@ -6906,7 +7308,11 @@ window.DATA = {
      "qr": "maybe we can [MÂY-bi wi ken] · ask the client [ásk đờ KLAI-ần] · before we decide [bì-PHO wi đì-SAIĐ]",
      "vi": "Có lẽ mình nên hỏi khách trước khi quyết định."
     }
-   ]
+   ],
+   "topics": [
+    "hop"
+   ],
+   "ma": "MC077–MC088"
   }
  ],
  "cueCards": [
@@ -16281,1589 +16687,32992 @@ window.DATA = {
    "Mở đầu buổi Demo",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:0",
    "1. Mở đầu buổi Demo (Opening — 30 giây)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:1",
    "1.1. Nhãn trạng thái bằng chữ trên thẻ lịch (Status Chips)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:2",
    "1.2. Menu thẻ lịch, nút Reschedule & Giữ tính năng Move sang tháng khác (Hover Card, Reschedule & Move — Đã chốt với khách)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:3",
    "1.3. Kiểm tra lịch trực của Bác sĩ (Vet Roster Check)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:4",
    "1.4. Chuông thông báo & Phòng chờ (Notifications & Waiting Room)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:5",
    "2.1 & 2.2. Bố cục Header mới & 5 Thẻ tóm tắt (Header & 5 Summary Cards)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:6",
    "2.3. Thẻ Chỉ số Sinh hiệu (Collapsible Vitals Card)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:7",
    "3.1. Tab History & Results (Bỏ cột Source, bấm cả dòng)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:8",
    "3.2. Tab Rx — Kê lại đơn thuốc 1 chạm (1-Click Prescribe)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:9",
    "3.3. Tab Reminders — Cột Status, Xem ngày gửi & Xóa kèm lý do",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:10",
    "4. Bước 3: Ghi chú khám bệnh & AI (Note & AI Scribe)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:11",
    "5. Bước 4: Tồn kho (ⓘ), Xét nghiệm (Lab), An toàn thuốc & Sơ đồ răng (Dental)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:12",
    "6.1 & 6.4. Câu hỏi Tái khám (Revisit?) & Chuyển thanh toán TRƯỚC khi Ký Note",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:13",
    "6.3. Danh sách 3 việc của Bác sĩ (Personal Task List trên Dashboard)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:14",
    "8.1 & 6.4. Lễ tân Thu tiền trên Topbar & Xác nhận lịch Tái khám",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:15",
    "6.2. Bác sĩ Ký Note sau khi đã thu tiền & Tự sinh Client Summary",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:16",
    "7.1. Nhập thông tin Nội trú TRƯỚC khi tạo Báo giá (Inpatient Stay before Estimate)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:17",
    "7.2. Gửi Báo giá, Chặn chữ ký rỗng & Thu tiền cọc (Send, Signature & Prepayment)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c1:18",
    "7.3. Thêm điều trị lùi giờ trong Nội trú (IPD Past-Time Treatment)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:0",
    "1. Mở đầu phần trình bày (Opening — Giới thiệu đợt Audit Invoice & Payment)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:1",
    "2.1. Nhập \"Tiền khách đưa\" & Tính tiền thối (Cash Tendered & Change) hoặc Giữ làm Credit (Keep as Credit)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:2",
    "2.2. Khách vãng lai (Walk-in Counter Sales) & Bố cục bán lẻ mới",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:3",
    "2.3. Tiền cọc (Prepayment) ghi rõ phương thức & Không làm giảm Doanh thu",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:4",
    "3.1. Đảo thanh toán khi thu nhầm (Reverse Payment)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:5",
    "3.2. Hoàn trả tiền Credit cho khách (Refund Credit)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:6",
    "4. Nhóm B4: Điều chỉnh số dư (Adjust Balance & 500k Approval Limit)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:7",
    "5.1. Tab Lịch sử (History), Gộp dòng như IDEXX & Popup xem nhanh Client/Pet",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:8",
    "5.2. Bản Sao kê (Statement) theo mẫu IDEXX & Trạng thái \"Đã gửi lần cuối\"",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c2:9",
    "5.3. Đối soát Thu chi cuối ngày (Daily Cash Report), Nhật ký kiểm toán (Audit Log) & Cột Nguồn (Origin)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c3:0",
    "3.1. Menu con ở Sidebar & Màn Đặt lịch (Bookings)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c3:1",
    "3.2. Quản lý lưu trú (Stay Management): Dải Pet ngang & Chăm sóc",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c3:2",
    "3.3. Tiền cọc qua Link/QR & Check-out bằng form Billing chuẩn",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c4:0",
    "4.1. Tồn kho (Inventory → Stock) & Đề xuất đặt hàng (Suggested orders)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c4:1",
    "4.2. Duyệt PO bằng Task & Nhận hàng có cảnh báo lệch giá",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c4:2",
    "4.3. Trừ kho theo Invoice & Danh sách \"Chưa trừ kho\" (Not deducted)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c5:0",
    "5.1. Một menu chung Tasks & Reminders & 4 kiểu xem",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c5:1",
    "5.2. Một nút New cho cả Task và Reminder & Cài đặt mẫu tin (Setup)",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c5:2",
    "5.3. Nhắc tái khám giao team CS & Nhắc tự động",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "s:c5:3",
    "5.4. Bảng Kanban, Lịch gửi tin & Khóa việc đã xong",
    "bước demo",
    "1",
-   1
+   1,
+   ""
   ],
   [
    "q:1",
    "How are you today?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:2",
    "Did you sleep well last night?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:3",
    "What are your plans for today?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:4",
    "What do you have for breakfast?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:5",
    "Did you have a good weekend?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:6",
    "How's the weather outside?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "thoi-tiet"
   ],
   [
    "q:7",
    "Do you need any help with that?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:8",
    "What time is it?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "chung"
   ],
   [
    "q:9",
    "Are you feeling okay?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:10",
    "What did you do yesterday?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:11",
    "Have you finished your homework / tasks?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:12",
    "Have you read any good books recently?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:13",
    "What's your favorite TV show?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:14",
    "What are you having for lunch?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:15",
    "How was work / school today?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:16",
    "Do you have any hobbies?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:17",
    "What's your favorite food?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:18",
    "Are you going out tonight?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:19",
    "Do you have any plans for the weekend?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:20",
    "What time do you usually go to bed?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:21",
    "Do you prefer tea or coffee?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:22",
    "Did you exercise today?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:23",
    "What's your favorite movie?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:24",
    "Have you seen the latest news?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:25",
    "Do you like to cook?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:26",
    "How do you usually spend your evenings?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:27",
    "Are you a morning person or a night owl?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:28",
    "What's your favorite season?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "thoi-tiet"
   ],
   [
    "q:29",
    "Do you have any pets?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:30",
    "What's your favorite sport?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:31",
    "Did you call your family recently?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "gia-dinh"
   ],
   [
    "q:32",
    "What's your favorite song?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:33",
    "Are you reading any interesting articles?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:34",
    "How do you commute to work / school?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "di-lai-du-lich"
   ],
   [
    "q:35",
    "Do you have any travel plans?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "di-lai-du-lich"
   ],
   [
    "q:36",
    "How do you relax after a long day?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:37",
    "What's your favorite holiday destination?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "di-lai-du-lich"
   ],
   [
    "q:38",
    "Are you learning anything new?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:39",
    "How often do you exercise?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:40",
    "What's your favorite way to spend a day off?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:101",
    "What do you do, work or study?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:102",
    "Do you prefer studying alone or with others?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:103",
    "Would you like to use a computer or tablet?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:104",
    "In what conditions would you use a computer or tablet?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:105",
    "When was the first time you used a computer or tablet?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:106",
    "What would your life be like without computers or tablets?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:107",
    "In what conditions would it be difficult for you to use a computer or tablet?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "q:108",
    "Do you often get new opportunities?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:109",
    "Do you like taking on new opportunities?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:110",
    "Should people try as many different things as they can?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:111",
    "Did you have any opportunities to take part in new activities as a child?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:112",
    "When you feel tired, do you still go out with your friends?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:113",
    "What do you do when you feel tired?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:114",
    "When would you feel tired?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:115",
    "Do you often feel tired?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay"
   ],
   [
    "q:116",
    "Do you think childhood is boring or adulthood is boring?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay so-thich"
   ],
   [
    "q:117",
    "What do you do when you feel bored?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay so-thich"
   ],
   [
    "q:118",
    "When would you feel bored?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay so-thich"
   ],
   [
    "q:119",
    "Do you often feel bored?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "suc-khoe-mot-ngay so-thich"
   ],
   [
    "q:120",
    "Do you often forget people's names?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "gioi-thieu"
   ],
   [
    "q:121",
    "How do you feel when people can't remember your name?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "gioi-thieu"
   ],
   [
    "q:122",
    "How do you remember people's names?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "gioi-thieu"
   ],
   [
    "q:123",
    "Is it easy for you to remember people's names?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "gioi-thieu"
   ],
   [
    "q:124",
    "How important are friends to you?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:125",
    "Do you prefer to spend time with one friend or with a group of friends?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:126",
    "What do you usually do with your friends?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:127",
    "Where do you often meet each other?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:128",
    "Do you have a friend you have known for a long time?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:129",
    "Do you like to travel?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "di-lai-du-lich"
   ],
   [
    "q:130",
    "Where have you travelled to recently?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "di-lai-du-lich"
   ],
   [
    "q:131",
    "Do you prefer domestic or international travel?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "di-lai-du-lich"
   ],
   [
    "q:132",
    "What do you look for when you travel?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "di-lai-du-lich"
   ],
   [
    "q:133",
    "Do you like where you live?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:134",
    "What kind of home do you want in the future?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:135",
    "Where is your hometown?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:136",
    "Do you want to live in your hometown in the future?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:137",
    "Do you like the area you live in?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:138",
    "What would you change about the area you live in?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:139",
    "Have you ever lost your keys?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "chung"
   ],
   [
    "q:140",
    "Will you post on social media if you lose your item?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "chung"
   ],
   [
    "q:141",
    "Have you ever lost things?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "chung"
   ],
   [
    "q:142",
    "Do you report to the police when finding something lost by others? Why?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "chung"
   ],
   [
    "q:143",
    "What will you do if you find something lost by others?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "chung"
   ],
   [
    "q:144",
    "Where do you usually keep things you need?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:145",
    "Would you keep old things for a long time? Why?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:146",
    "Have you ever collected anything as a hobby?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:147",
    "Do you have a lot of possessions?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "so-thich"
   ],
   [
    "q:148",
    "What did you do to show your politeness as a child?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:149",
    "On what occasions should we be polite?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:150",
    "Do you think being polite is very important?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:151",
    "How did you learn to be polite as a child?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "ban-be"
   ],
   [
    "q:152",
    "Is there anything you miss about your secondary school?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:153",
    "What was your favourite subject at secondary school?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:154",
    "Were there any subjects that you found difficult at secondary school?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:155",
    "Do you remember your first day at secondary school?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:156",
    "Do you carry paper and pens with you when you go out?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:157",
    "Do people still keep handwritten letters today?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:158",
    "Do you still write physical letters?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:159",
    "What did you like to do with paper as a child?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:160",
    "Have you made any crafts with paper?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "q:161",
    "Do people in your country like planting vegetables?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:162",
    "Were there any kind of fruits and vegetables you disliked as a child?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:163",
    "What kind of fruits and vegetables do you dislike?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:164",
    "Where do you usually buy fruit and vegetables?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:165",
    "How often do you eat fruit and vegetables?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "an-uong"
   ],
   [
    "q:166",
    "Did you recycle when you were a kid?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:167",
    "Is waste sorting common in your country?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:168",
    "How do you recycle things like paper and plastic?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:169",
    "What do you do when you see rubbish on the street?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "nha-cua"
   ],
   [
    "q:170",
    "Have you ever bought something because of an advertisement?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:171",
    "Do you often see advertisements when you are on your phone or computer?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:172",
    "What kind of advertising do you like?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:173",
    "Do you like advertisements?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:174",
    "Do you see a lot of advertising on trains or other transport?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:175",
    "Is there an advertisement that made an impression on you when you were a child?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:176",
    "Which do you prefer, fashionable shoes or comfortable shoes?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:177",
    "How much money do you usually spend on shoes?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:178",
    "Have you ever bought shoes online?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:179",
    "Do you like buying shoes? How often?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:180",
    "Do you like street markets?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:181",
    "Have you ever been to a street market?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:182",
    "What do you like about street markets?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "q:183",
    "Do you prefer shopping in street markets or in supermarkets?",
    "thẻ câu hỏi 3 mức",
    "3",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "t:1",
    "Introducing Yourself",
    "chủ đề xã giao",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "t:2",
    "Family",
    "chủ đề xã giao",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "t:3",
    "Friends",
    "chủ đề xã giao",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "t:4",
    "Weather",
    "chủ đề xã giao",
    "3",
-   2
+   2,
+   ""
   ],
   [
    "t:5",
    "Shopping",
    "chủ đề xã giao",
    "3",
-   2
+   2,
+   ""
   ],
   [
    "t:6",
    "Hobbies",
    "chủ đề xã giao",
    "3",
-   2
+   2,
+   ""
   ],
   [
    "t:7",
    "Food & Drinks",
    "chủ đề xã giao",
    "3",
-   2
+   2,
+   ""
   ],
   [
    "w:accuracy",
    "accuracy",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:invoice",
    "invoice",
    "thẻ từ",
    "7",
-   1
+   1,
+   "demo-hoa-don"
   ],
   [
    "w:payment",
    "payment",
    "thẻ từ",
    "7",
-   1
+   1,
+   "demo-hoa-don"
   ],
   [
    "w:compare",
    "compare",
    "thẻ từ",
    "7",
-   1
+   1,
+   "giai-thich-tinh-nang"
   ],
   [
    "w:missing accounting features",
    "missing accounting features",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:delete",
    "delete",
    "thẻ từ",
    "7",
-   1
+   1,
+   "giai-thich-tinh-nang"
   ],
   [
    "w:mistake",
    "mistake",
    "thẻ từ",
    "7",
-   1
+   1,
+   "hoc-tap"
   ],
   [
    "w:reverse",
    "reverse",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:full audit log",
    "full audit log",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:recorded",
    "recorded",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:finish",
    "finish",
    "thẻ từ",
    "7",
-   1
+   1,
+   "bao-tien-do"
   ],
   [
    "w:cash",
    "cash",
    "thẻ từ",
    "7",
-   1
+   1,
+   "demo-hoa-don"
   ],
   [
    "w:before",
    "before",
    "thẻ từ",
    "7",
-   1
+   1,
+   "chung"
   ],
   [
    "w:track",
    "track",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:calculate",
    "calculate",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:registered client",
    "registered client",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:notes",
    "notes",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:unused credit",
    "unused credit",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:back",
    "back",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:period filters",
    "period filters",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:also",
    "also",
    "thẻ từ",
    "7",
-   1
+   1,
+   "chung"
   ],
   [
    "w:note",
    "note",
    "thẻ từ",
    "7",
-   1
+   1,
+   "cong-viec-hang-ngay"
   ],
   [
    "w:panel",
    "panel",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:third",
    "third",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:revenue",
    "revenue",
    "thẻ từ",
    "7",
-   1
+   1,
+   "demo-hoa-don"
   ],
   [
    "w:method",
    "method",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:daily",
    "daily",
    "thẻ từ",
    "7",
-   1
+   1,
+   "giai-thich-tinh-nang"
   ],
   [
    "w:bank transfer",
    "bank transfer",
    "thẻ từ",
    "7",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "w:credit balance",
    "credit balance",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:card",
    "card",
    "thẻ từ",
    "7",
-   1
+   1,
+   "mua-sam"
   ],
   [
    "w:history",
    "history",
    "thẻ từ",
    "7",
-   1
+   1,
+   "demo-lich-hen"
   ],
   [
    "w:screen",
    "screen",
    "thẻ từ",
    "7",
-   1
+   1,
+   "giai-thich-tinh-nang"
   ],
   [
    "w:statement",
    "statement",
    "thẻ từ",
    "7",
-   1
+   1,
+   "demo-hoa-don"
   ],
   [
    "w:generate",
    "generate",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:unpaid invoice",
    "unpaid invoice",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:directly",
    "directly",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:usable",
    "usable",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:open",
    "open",
    "thẻ từ",
    "7",
-   1
+   1,
+   "giai-thich-tinh-nang"
   ],
   [
    "w:suggested",
    "suggested",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "w:due date",
    "due date",
    "thẻ từ",
    "7",
-   1
+   1,
+   "demo-hoa-don"
   ],
   [
    "w:7 days in advance",
    "7 days in advance",
    "thẻ từ",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "p:0",
    "Let me open the Suggested orders screen.",
    "câu ngắn",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "p:1",
    "This task is past its due date.",
    "câu ngắn",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "p:2",
    "The owner gets a reminder 7 days in advance.",
    "câu ngắn",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "p:3",
    "The vet can add a Suggested day for the revisit.",
    "câu ngắn",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "j:2026-11-10-entry-01",
    "Tuần làm việc năng suất & Cân bằng cuộc sống",
    "nhật ký",
    "6",
-   1
+   1,
+   ""
   ],
   [
    "j:2026-11-17-entry-02",
    "Một ngày làm việc Hybrid năng suất & Tiệc nhỏ cùng Team",
    "nhật ký",
    "6",
-   1
+   1,
+   ""
   ],
   [
    "j:2026-12-02-entry-04",
    "Rà soát nghiệp vụ dự án & Chuyện hay quên lịch gần đây",
    "nhật ký",
    "6",
-   1
+   1,
+   ""
   ],
   [
    "r:adlc-phases",
    "ADLC: Build with agents. Lead with intent.",
    "bài đọc",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "n:Yes. You can refund part of the credit.",
    "Yes. You can refund part of the credit.",
    "mục nạp (hỏi-đáp)",
    "2",
-   1
+   1,
+   ""
   ],
   [
    "n:partial refund",
    "partial refund",
    "mục nạp (từ vựng)",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "n:part of the amount",
    "part of the amount",
    "mục nạp (từ vựng)",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "n:follow up",
    "follow up",
    "mục nạp (từ vựng)",
    "7",
-   1
+   1,
+   ""
   ],
   [
    "n:Let me ___ first.",
    "Let me ___ first.",
    "mục nạp (cấu trúc câu)",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "n:I'm still working on ___.",
    "I'm still working on ___.",
    "mục nạp (cấu trúc câu)",
    "3",
-   1
+   1,
+   ""
   ],
   [
    "n:She is married to a doctor",
    "She is married to a doctor",
    "mục nạp (ngữ pháp)",
    "4",
-   1
+   1,
+   ""
   ],
   [
    "n:I'm working on the report now",
    "I'm working on the report now",
    "mục nạp (ngữ pháp)",
    "4",
+   1,
+   ""
+  ]
+ ],
+ "chuDe": [
+  {
+   "id": "gioi-thieu",
+   "name": "Giới thiệu bản thân",
+   "en": "Introducing Yourself",
+   "gd": 1,
+   "nhom": "Giao tiếp",
+   "parent": ""
+  },
+  {
+   "id": "gia-dinh",
+   "name": "Gia đình",
+   "en": "Family",
+   "gd": 1,
+   "nhom": "Giao tiếp",
+   "parent": ""
+  },
+  {
+   "id": "ban-be",
+   "name": "Bạn bè",
+   "en": "Friends",
+   "gd": 1,
+   "nhom": "Giao tiếp",
+   "parent": ""
+  },
+  {
+   "id": "thoi-tiet",
+   "name": "Thời tiết",
+   "en": "Weather",
+   "gd": 1,
+   "nhom": "Giao tiếp",
+   "parent": ""
+  },
+  {
+   "id": "mua-sam",
+   "name": "Mua sắm",
+   "en": "Shopping",
+   "gd": 1,
+   "nhom": "Giao tiếp",
+   "parent": ""
+  },
+  {
+   "id": "so-thich",
+   "name": "Sở thích, giải trí & cuối tuần",
+   "en": "Hobbies, Entertainment & Weekends",
+   "gd": 1,
+   "nhom": "Giao tiếp",
+   "parent": ""
+  },
+  {
+   "id": "an-uong",
+   "name": "Ăn uống",
+   "en": "Food & Drinks",
+   "gd": 1,
+   "nhom": "Giao tiếp",
+   "parent": ""
+  },
+  {
+   "id": "suc-khoe-mot-ngay",
+   "name": "Sức khỏe & một ngày",
+   "en": "Health & My Day",
+   "gd": 1,
+   "nhom": "Hằng ngày",
+   "parent": ""
+  },
+  {
+   "id": "di-lai-du-lich",
+   "name": "Đi lại & du lịch",
+   "en": "Getting Around & Travel",
+   "gd": 2,
+   "nhom": "Hằng ngày",
+   "parent": ""
+  },
+  {
+   "id": "nha-cua",
+   "name": "Nhà cửa & nơi sống",
+   "en": "Home & Where I Live",
+   "gd": 2,
+   "nhom": "Hằng ngày",
+   "parent": ""
+  },
+  {
+   "id": "hoc-tap",
+   "name": "Học tập & phát triển bản thân",
+   "en": "Learning & Self-growth",
+   "gd": 2,
+   "nhom": "Hằng ngày",
+   "parent": ""
+  },
+  {
+   "id": "cong-viec-hang-ngay",
+   "name": "Công việc hằng ngày",
+   "en": "My Workday",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": ""
+  },
+  {
+   "id": "demo",
+   "name": "Demo phần mềm cho khách",
+   "en": "Software Demo",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": ""
+  },
+  {
+   "id": "khach-hoi",
+   "name": "Trả lời câu hỏi của khách",
+   "en": "Customer Questions",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": ""
+  },
+  {
+   "id": "giai-thich-tinh-nang",
+   "name": "Giải thích tính năng",
+   "en": "Explaining a Feature",
+   "gd": 3,
+   "nhom": "Công việc",
+   "parent": ""
+  },
+  {
+   "id": "hop",
+   "name": "Họp & nêu ý kiến",
+   "en": "Meetings",
+   "gd": 3,
+   "nhom": "Công việc",
+   "parent": ""
+  },
+  {
+   "id": "bao-tien-do",
+   "name": "Báo tiến độ & xác nhận yêu cầu",
+   "en": "Progress Updates",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": ""
+  },
+  {
+   "id": "su-co",
+   "name": "Sự cố, báo lỗi & phát hành",
+   "en": "Issues & Releases",
+   "gd": 3,
+   "nhom": "Công việc",
+   "parent": ""
+  },
+  {
+   "id": "chung",
+   "name": "Dùng chung mọi chủ đề",
+   "en": "(any topic)",
+   "gd": 1,
+   "nhom": "Chung",
+   "parent": ""
+  },
+  {
+   "id": "demo-lich-hen",
+   "name": "Demo · Schedule & Consultation",
+   "en": "Schedule & Consultation",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": "demo"
+  },
+  {
+   "id": "demo-hoa-don",
+   "name": "Demo · Invoice & Payment Audit",
+   "en": "Invoice & Payment Audit",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": "demo"
+  },
+  {
+   "id": "demo-luu-tru",
+   "name": "Demo · Boarding",
+   "en": "Boarding",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": "demo"
+  },
+  {
+   "id": "demo-kho",
+   "name": "Demo · Inventory & Purchasing",
+   "en": "Inventory & Purchasing",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": "demo"
+  },
+  {
+   "id": "demo-nhac-viec",
+   "name": "Demo · Tasks & Reminders Audit",
+   "en": "Tasks & Reminders Audit",
+   "gd": 1,
+   "nhom": "Công việc",
+   "parent": "demo"
+  }
+ ],
+ "topicWords": [
+  [
+   "screen",
+   "màn hình",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "click",
+   "bấm",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "button",
+   "nút",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "page",
+   "trang",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "tab",
+   "thẻ (tab)",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "list",
+   "danh sách",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "field",
+   "ô nhập",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "filter",
+   "bộ lọc",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "search",
+   "tìm kiếm",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "save",
+   "lưu",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "cancel",
+   "hủy",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "delete",
+   "xóa",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "edit",
+   "sửa",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "update",
+   "cập nhật",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "create",
+   "tạo",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "open",
+   "mở",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "close",
+   "đóng",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "show",
+   "hiện, cho xem",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "hide",
+   "ẩn",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "select",
+   "chọn",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "add",
+   "thêm",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "remove",
+   "bỏ ra",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "check",
+   "kiểm tra",
+   "su-co",
+   1
+  ],
+  [
+   "test",
+   "kiểm thử",
+   "su-co",
+   1
+  ],
+  [
+   "fix",
+   "sửa (lỗi)",
+   "su-co",
+   1
+  ],
+  [
+   "bug",
+   "lỗi phần mềm",
+   "su-co",
+   1
+  ],
+  [
+   "issue",
+   "vấn đề",
+   "su-co",
+   1
+  ],
+  [
+   "feature",
+   "tính năng",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "release",
+   "bản phát hành",
+   "su-co",
+   1
+  ],
+  [
+   "version",
+   "phiên bản",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "system",
+   "hệ thống",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "user",
+   "người dùng",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "admin",
+   "quản trị viên",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "role",
+   "vai trò",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "permission",
+   "quyền",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "data",
+   "dữ liệu",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "report",
+   "báo cáo",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "dashboard",
+   "bảng điều khiển",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "settings",
+   "cài đặt",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "status",
+   "trạng thái",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "record",
+   "bản ghi, ghi lại",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "log",
+   "nhật ký hệ thống",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "note",
+   "ghi chú",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "task",
+   "việc cần làm",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "deadline",
+   "hạn chót",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "meeting",
+   "cuộc họp",
+   "hop",
+   1
+  ],
+  [
+   "demo",
+   "buổi demo",
+   "demo",
+   1
+  ],
+  [
+   "client",
+   "khách hàng",
+   "khach-hoi",
+   1
+  ],
+  [
+   "team",
+   "nhóm",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "developer",
+   "lập trình viên",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "tester",
+   "người kiểm thử",
+   "su-co",
+   1
+  ],
+  [
+   "requirement",
+   "yêu cầu",
+   "khach-hoi",
+   1
+  ],
+  [
+   "feedback",
+   "góp ý",
+   "khach-hoi",
+   1
+  ],
+  [
+   "question",
+   "câu hỏi",
+   "khach-hoi",
+   1
+  ],
+  [
+   "answer",
+   "câu trả lời",
+   "khach-hoi",
+   1
+  ],
+  [
+   "option",
+   "lựa chọn",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "change",
+   "thay đổi",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "step",
+   "bước",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "flow",
+   "luồng",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "rule",
+   "quy tắc",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "example",
+   "ví dụ",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "problem",
+   "vấn đề",
+   "su-co",
+   1
+  ],
+  [
+   "solution",
+   "giải pháp",
+   "su-co",
+   1
+  ],
+  [
+   "plan",
+   "kế hoạch",
+   "hop",
+   1
+  ],
+  [
+   "schedule",
+   "lịch",
+   "demo-lich-hen",
+   1
+  ],
+  [
+   "appointment",
+   "lịch hẹn",
+   "demo-lich-hen",
+   1
+  ],
+  [
+   "reschedule",
+   "dời lịch",
+   "demo-lich-hen",
+   1
+  ],
+  [
+   "reminder",
+   "lời nhắc",
+   "demo-nhac-viec",
+   1
+  ],
+  [
+   "invoice",
+   "hóa đơn",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "payment",
+   "khoản thanh toán",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "balance",
+   "số dư",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "deposit",
+   "tiền cọc",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "refund",
+   "hoàn tiền",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "cash",
+   "tiền mặt",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "credit",
+   "tiền dư (credit)",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "price",
+   "giá",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "total",
+   "tổng",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "amount",
+   "số tiền",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "reason",
+   "lý do",
+   "demo",
+   1
+  ],
+  [
+   "warning",
+   "cảnh báo",
+   "su-co",
+   1
+  ],
+  [
+   "message",
+   "tin nhắn",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "email",
+   "email",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "confirm",
+   "xác nhận",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "approve",
+   "duyệt",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "review",
+   "xem lại, rà soát",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "finish",
+   "làm xong",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "start",
+   "bắt đầu",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "ready",
+   "sẵn sàng",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "done",
+   "xong",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "late",
+   "trễ",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "urgent",
+   "khẩn",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "priority",
+   "độ ưu tiên",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "sprint",
+   "sprint (chu kỳ làm việc)",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "estimate",
+   "báo giá, ước tính",
+   "demo-hoa-don",
+   1
+  ],
+  [
+   "branch",
+   "chi nhánh",
+   "demo",
+   1
+  ],
+  [
+   "clinic",
+   "phòng khám",
+   "demo",
+   1
+  ],
+  [
+   "staff",
+   "nhân viên",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "owner",
+   "chủ (chủ nuôi, chủ doanh nghiệp)",
+   "demo",
+   1
+  ],
+  [
+   "pet",
+   "thú cưng",
+   "demo",
+   1
+  ],
+  [
+   "visit",
+   "lượt khám",
+   "demo-lich-hen",
+   1
+  ],
+  [
+   "stock",
+   "tồn kho",
+   "demo-kho",
+   1
+  ],
+  [
+   "order",
+   "đơn hàng, đặt hàng",
+   "demo-kho",
+   1
+  ],
+  [
+   "supplier",
+   "nhà cung cấp",
+   "demo-kho",
+   1
+  ],
+  [
+   "morning",
+   "buổi sáng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "afternoon",
+   "buổi chiều",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "evening",
+   "buổi tối",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "night",
+   "ban đêm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "today",
+   "hôm nay",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "tomorrow",
+   "ngày mai",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "yesterday",
+   "hôm qua",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "week",
+   "tuần",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "weekend",
+   "cuối tuần",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "month",
+   "tháng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "year",
+   "năm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "time",
+   "thời gian",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "hour",
+   "giờ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "minute",
+   "phút",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "day",
+   "ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "family",
+   "gia đình",
+   "gia-dinh",
+   1
+  ],
+  [
+   "friend",
+   "bạn bè",
+   "ban-be",
+   1
+  ],
+  [
+   "home",
+   "nhà",
+   "gia-dinh",
+   1
+  ],
+  [
+   "office",
+   "văn phòng",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "coffee",
+   "cà phê",
+   "an-uong",
+   1
+  ],
+  [
+   "food",
+   "đồ ăn",
+   "an-uong",
+   1
+  ],
+  [
+   "breakfast",
+   "bữa sáng",
+   "an-uong",
+   1
+  ],
+  [
+   "lunch",
+   "bữa trưa",
+   "an-uong",
+   1
+  ],
+  [
+   "dinner",
+   "bữa tối",
+   "an-uong",
+   1
+  ],
+  [
+   "water",
+   "nước",
+   "an-uong",
+   1
+  ],
+  [
+   "weather",
+   "thời tiết",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "rain",
+   "mưa",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "hot",
+   "nóng",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "cold",
+   "lạnh",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "tired",
+   "mệt",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "busy",
+   "bận",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "free",
+   "rảnh",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "happy",
+   "vui",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "sad",
+   "buồn",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "sick",
+   "ốm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "healthy",
+   "khỏe",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "sleep",
+   "ngủ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "wake up",
+   "thức dậy",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "eat",
+   "ăn",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "drink",
+   "uống",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "cook",
+   "nấu ăn",
+   "an-uong",
+   1
+  ],
+  [
+   "walk",
+   "đi bộ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "run",
+   "chạy",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "drive",
+   "lái xe",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "go",
+   "đi",
+   "chung",
+   1
+  ],
+  [
+   "come",
+   "đến",
+   "chung",
+   1
+  ],
+  [
+   "work",
+   "làm việc",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "study",
+   "học",
+   "hoc-tap",
+   1
+  ],
+  [
+   "learn",
+   "học (cái mới)",
+   "hoc-tap",
+   1
+  ],
+  [
+   "read",
+   "đọc",
+   "hoc-tap",
+   1
+  ],
+  [
+   "write",
+   "viết",
+   "hoc-tap",
+   1
+  ],
+  [
+   "listen",
+   "nghe",
+   "hoc-tap",
+   1
+  ],
+  [
+   "speak",
+   "nói",
+   "hoc-tap",
+   1
+  ],
+  [
+   "talk",
+   "trò chuyện",
+   "chung",
+   1
+  ],
+  [
+   "call",
+   "gọi điện",
+   "chung",
+   1
+  ],
+  [
+   "watch",
+   "xem",
+   "so-thich",
+   1
+  ],
+  [
+   "play",
+   "chơi",
+   "so-thich",
+   1
+  ],
+  [
+   "like",
+   "thích",
+   "so-thich",
+   1
+  ],
+  [
+   "love",
+   "yêu, rất thích",
+   "so-thich",
+   1
+  ],
+  [
+   "want",
+   "muốn",
+   "chung",
+   1
+  ],
+  [
+   "need",
+   "cần",
+   "chung",
+   1
+  ],
+  [
+   "feel",
+   "cảm thấy",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "think",
+   "nghĩ",
+   "chung",
+   1
+  ],
+  [
+   "know",
+   "biết",
+   "chung",
+   1
+  ],
+  [
+   "understand",
+   "hiểu",
+   "hoc-tap",
+   1
+  ],
+  [
+   "remember",
+   "nhớ",
+   "hoc-tap",
+   1
+  ],
+  [
+   "forget",
+   "quên",
+   "hoc-tap",
+   1
+  ],
+  [
+   "help",
+   "giúp",
+   "chung",
+   1
+  ],
+  [
+   "try",
+   "thử",
+   "hoc-tap",
+   1
+  ],
+  [
+   "buy",
+   "mua",
+   "mua-sam",
+   1
+  ],
+  [
+   "pay",
+   "trả tiền",
+   "mua-sam",
+   1
+  ],
+  [
+   "travel",
+   "đi du lịch",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "trip",
+   "chuyến đi",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "holiday",
+   "kỳ nghỉ",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "movie",
+   "phim",
+   "so-thich",
+   1
+  ],
+  [
+   "music",
+   "âm nhạc",
+   "so-thich",
+   1
+  ],
+  [
+   "book",
+   "sách, đặt (lịch)",
+   "so-thich",
+   1
+  ],
+  [
+   "phone",
+   "điện thoại",
+   "so-thich",
+   1
+  ],
+  [
+   "car",
+   "ô tô",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "bike",
+   "xe đạp, xe máy",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "street",
+   "đường phố",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "city",
+   "thành phố",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "country",
+   "đất nước",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "money",
+   "tiền",
+   "mua-sam",
+   1
+  ],
+  [
+   "job",
+   "công việc",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "life",
+   "cuộc sống",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "good",
+   "tốt",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "bad",
+   "tệ",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "easy",
+   "dễ",
+   "chung",
+   1
+  ],
+  [
+   "difficult",
+   "khó",
+   "chung",
+   1
+  ],
+  [
+   "new",
+   "mới",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "old",
+   "cũ",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "big",
+   "to",
+   "chung",
+   1
+  ],
+  [
+   "small",
+   "nhỏ",
+   "chung",
+   1
+  ],
+  [
+   "fast",
+   "nhanh",
+   "chung",
+   1
+  ],
+  [
+   "slow",
+   "chậm",
+   "chung",
+   1
+  ],
+  [
+   "early",
+   "sớm",
+   "chung",
+   1
+  ],
+  [
+   "often",
+   "thường xuyên",
+   "chung",
+   1
+  ],
+  [
+   "usually",
+   "thường thường",
+   "chung",
+   1
+  ],
+  [
+   "sometimes",
+   "thỉnh thoảng",
+   "chung",
+   1
+  ],
+  [
+   "I",
+   "tôi",
+   "chung",
+   1
+  ],
+  [
+   "you",
+   "bạn",
+   "chung",
+   1
+  ],
+  [
+   "we",
+   "chúng tôi",
+   "chung",
+   1
+  ],
+  [
+   "they",
+   "họ",
+   "chung",
+   1
+  ],
+  [
+   "it",
+   "nó",
+   "chung",
+   1
+  ],
+  [
+   "this",
+   "cái này",
+   "chung",
+   1
+  ],
+  [
+   "that",
+   "cái đó",
+   "chung",
+   1
+  ],
+  [
+   "these",
+   "những cái này",
+   "chung",
+   1
+  ],
+  [
+   "those",
+   "những cái đó",
+   "chung",
+   1
+  ],
+  [
+   "my",
+   "của tôi",
+   "chung",
+   1
+  ],
+  [
+   "your",
+   "của bạn",
+   "chung",
+   1
+  ],
+  [
+   "our",
+   "của chúng tôi",
+   "chung",
+   1
+  ],
+  [
+   "the",
+   "(mạo từ xác định)",
+   "chung",
+   1
+  ],
+  [
+   "a",
+   "một",
+   "chung",
+   1
+  ],
+  [
+   "and",
+   "và",
+   "chung",
+   1
+  ],
+  [
+   "but",
+   "nhưng",
+   "chung",
+   1
+  ],
+  [
+   "or",
+   "hoặc",
+   "chung",
+   1
+  ],
+  [
+   "so",
+   "nên",
+   "chung",
+   1
+  ],
+  [
+   "because",
+   "vì",
+   "chung",
+   1
+  ],
+  [
+   "if",
+   "nếu",
+   "chung",
+   1
+  ],
+  [
+   "when",
+   "khi",
+   "chung",
+   1
+  ],
+  [
+   "after",
+   "sau khi",
+   "chung",
+   1
+  ],
+  [
+   "before",
+   "trước khi",
+   "chung",
+   1
+  ],
+  [
+   "then",
+   "sau đó",
+   "chung",
+   1
+  ],
+  [
+   "with",
+   "với",
+   "chung",
+   1
+  ],
+  [
+   "without",
+   "không có",
+   "chung",
+   1
+  ],
+  [
+   "for",
+   "cho, trong (thời gian)",
+   "chung",
+   1
+  ],
+  [
+   "to",
+   "đến, để",
+   "chung",
+   1
+  ],
+  [
+   "from",
+   "từ",
+   "chung",
+   1
+  ],
+  [
+   "in",
+   "trong",
+   "chung",
+   1
+  ],
+  [
+   "on",
+   "trên, vào (ngày)",
+   "chung",
+   1
+  ],
+  [
+   "at",
+   "tại, lúc",
+   "chung",
+   1
+  ],
+  [
+   "by",
+   "trước (hạn), bởi",
+   "chung",
+   1
+  ],
+  [
+   "about",
+   "về",
+   "chung",
+   1
+  ],
+  [
+   "of",
+   "của",
+   "chung",
+   1
+  ],
+  [
+   "can",
+   "có thể",
+   "chung",
+   1
+  ],
+  [
+   "could",
+   "có thể (lịch sự)",
+   "chung",
+   1
+  ],
+  [
+   "will",
+   "sẽ",
+   "chung",
+   1
+  ],
+  [
+   "would",
+   "sẽ (lịch sự)",
+   "chung",
+   1
+  ],
+  [
+   "should",
+   "nên",
+   "chung",
+   1
+  ],
+  [
+   "must",
+   "phải",
+   "chung",
+   1
+  ],
+  [
+   "have",
+   "có, đã (làm)",
+   "chung",
+   1
+  ],
+  [
+   "do",
+   "làm",
+   "chung",
+   1
+  ],
+  [
+   "be",
+   "là, thì",
+   "chung",
+   1
+  ],
+  [
+   "not",
+   "không",
+   "chung",
+   1
+  ],
+  [
+   "there",
+   "ở đó, có",
+   "chung",
+   1
+  ],
+  [
+   "here",
+   "ở đây",
+   "chung",
+   1
+  ],
+  [
+   "what",
+   "cái gì",
+   "chung",
+   1
+  ],
+  [
+   "which",
+   "cái nào",
+   "chung",
+   1
+  ],
+  [
+   "how",
+   "thế nào",
+   "chung",
+   1
+  ],
+  [
+   "contract",
+   "hợp đồng",
+   "khach-hoi",
+   2
+  ],
+  [
+   "price list",
+   "bảng giá",
+   "khach-hoi",
+   2
+  ],
+  [
+   "discount",
+   "giảm giá",
+   "khach-hoi",
+   2
+  ],
+  [
+   "trial",
+   "dùng thử",
+   "khach-hoi",
+   2
+  ],
+  [
+   "support",
+   "hỗ trợ",
+   "khach-hoi",
+   2
+  ],
+  [
+   "contact",
+   "liên hệ",
+   "khach-hoi",
+   2
+  ],
+  [
+   "account",
+   "tài khoản",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "log in",
+   "đăng nhập",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "password",
+   "mật khẩu",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "error",
+   "lỗi",
+   "su-co",
+   2
+  ],
+  [
+   "screenshot",
+   "ảnh chụp màn hình",
+   "su-co",
+   2
+  ],
+  [
+   "printer",
+   "máy in",
+   "su-co",
+   2
+  ],
+  [
+   "crash",
+   "sập (phần mềm)",
+   "su-co",
+   2
+  ],
+  [
+   "backup",
+   "bản sao lưu",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "security",
+   "bảo mật",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "import",
+   "nhập (dữ liệu)",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "export",
+   "xuất (dữ liệu)",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "file",
+   "tệp",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "format",
+   "định dạng",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "guide",
+   "hướng dẫn",
+   "giai-thich-tinh-nang",
+   2
+  ],
+  [
+   "training",
+   "đào tạo",
+   "cong-viec-hang-ngay",
+   2
+  ],
+  [
+   "session",
+   "buổi",
+   "hop",
+   2
+  ],
+  [
+   "slides",
+   "slide trình bày",
+   "hop",
+   2
+  ],
+  [
+   "recording",
+   "bản ghi hình",
+   "hop",
+   2
+  ],
+  [
+   "video",
+   "video",
+   "cong-viec-hang-ngay",
+   2
+  ],
+  [
+   "calendar",
+   "lịch",
+   "hop",
+   2
+  ],
+  [
+   "invite",
+   "lời mời họp",
+   "hop",
+   2
+  ],
+  [
+   "conflict",
+   "trùng lịch",
+   "hop",
+   2
+  ],
+  [
+   "agenda",
+   "chương trình họp",
+   "hop",
+   2
+  ],
+  [
+   "ticket",
+   "ticket công việc",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "test case",
+   "kịch bản kiểm thử",
+   "su-co",
+   2
+  ],
+  [
+   "user story",
+   "user story",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "scope",
+   "phạm vi",
+   "hop",
+   2
+  ],
+  [
+   "risk",
+   "rủi ro",
+   "hop",
+   2
+  ],
+  [
+   "blocker",
+   "việc đang chặn",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "handover",
+   "bàn giao",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "cover",
+   "làm thay",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "leave",
+   "nghỉ phép",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "vaccine",
+   "vắc-xin",
+   "demo-lich-hen",
+   2
+  ],
+  [
+   "microchip",
+   "chip định danh",
+   "demo-lich-hen",
+   2
+  ],
+  [
+   "cage",
+   "chuồng",
+   "demo-luu-tru",
+   2
+  ],
+  [
+   "ward",
+   "khu nội trú",
+   "demo-luu-tru",
+   2
+  ],
+  [
+   "admission",
+   "nhập viện",
+   "demo-luu-tru",
+   2
+  ],
+  [
+   "discharge",
+   "xuất viện",
+   "demo-luu-tru",
+   2
+  ],
+  [
+   "prescription",
+   "đơn thuốc",
+   "demo-nhac-viec",
+   2
+  ],
+  [
+   "refill",
+   "lượt kê lại",
+   "demo-nhac-viec",
+   2
+  ],
+  [
+   "dose",
+   "liều",
+   "demo-nhac-viec",
+   2
+  ],
+  [
+   "lab",
+   "xét nghiệm",
+   "demo-nhac-viec",
+   2
+  ],
+  [
+   "result",
+   "kết quả",
+   "demo-nhac-viec",
+   2
+  ],
+  [
+   "history",
+   "lịch sử",
+   "demo-lich-hen",
+   2
+  ],
+  [
+   "summary",
+   "bản tóm tắt",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "signature",
+   "chữ ký",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "receipt",
+   "biên lai",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "statement",
+   "bản sao kê",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "revenue",
+   "doanh thu",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "debt",
+   "nợ",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "adjustment",
+   "điều chỉnh",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "transfer",
+   "chuyển",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "bank",
+   "ngân hàng",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "budget",
+   "ngân sách",
+   "demo-hoa-don",
+   2
+  ],
+  [
+   "sales",
+   "kinh doanh, doanh số",
+   "khach-hoi",
+   2
+  ],
+  [
+   "manager",
+   "quản lý",
+   "demo",
+   2
+  ],
+  [
+   "receptionist",
+   "lễ tân",
+   "demo-lich-hen",
+   2
+  ],
+  [
+   "nurse",
+   "điều dưỡng",
+   "demo",
+   2
+  ],
+  [
+   "vet",
+   "bác sĩ thú y",
+   "demo-lich-hen",
+   2
+  ],
+  [
+   "customer",
+   "khách hàng",
+   "khach-hoi",
+   2
+  ],
+  [
+   "workaround",
+   "cách xử lý tạm",
+   "su-co",
+   2
+  ],
+  [
+   "deploy",
+   "triển khai",
+   "su-co",
+   2
+  ],
+  [
+   "server",
+   "máy chủ",
+   "su-co",
+   2
+  ],
+  [
+   "reply",
+   "trả lời",
+   "khach-hoi",
+   2
+  ],
+  [
+   "request",
+   "yêu cầu",
+   "khach-hoi",
+   2
+  ],
+  [
+   "on track",
+   "đúng tiến độ",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "delay",
+   "trễ",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "progress",
+   "tiến độ",
+   "bao-tien-do",
+   2
+  ],
+  [
+   "goal",
+   "mục tiêu",
+   "hop",
+   2
+  ],
+  [
+   "decision",
+   "quyết định",
+   "hop",
+   2
+  ],
+  [
+   "agree",
+   "đồng ý",
+   "hop",
+   2
+  ],
+  [
+   "disagree",
+   "không đồng ý",
+   "hop",
+   2
+  ],
+  [
+   "suggest",
+   "đề xuất",
+   "hop",
+   2
+  ],
+  [
+   "explain",
+   "giải thích",
+   "hop",
+   2
+  ],
+  [
+   "repeat",
+   "nhắc lại",
+   "hop",
+   2
+  ],
+  [
+   "clarify",
+   "làm rõ",
+   "hop",
+   2
+  ],
+  [
+   "hometown",
+   "quê",
+   "nha-cua",
+   2
+  ],
+  [
+   "apartment",
+   "căn hộ",
+   "nha-cua",
+   2
+  ],
+  [
+   "neighbor",
+   "hàng xóm",
+   "nha-cua",
+   2
+  ],
+  [
+   "traffic",
+   "giao thông, kẹt xe",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "bus",
+   "xe buýt",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "motorbike",
+   "xe máy",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "airport",
+   "sân bay",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "hotel",
+   "khách sạn",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "beach",
+   "biển",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "mountain",
+   "núi",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "river",
+   "sông",
+   "di-lai-du-lich",
+   2
+  ],
+  [
+   "park",
+   "công viên",
+   "nha-cua",
+   2
+  ],
+  [
+   "market",
+   "chợ",
+   "mua-sam",
+   2
+  ],
+  [
+   "supermarket",
+   "siêu thị",
+   "mua-sam",
+   2
+  ],
+  [
+   "restaurant",
+   "nhà hàng",
+   "an-uong",
+   2
+  ],
+  [
+   "menu",
+   "thực đơn",
+   "an-uong",
+   2
+  ],
+  [
+   "dish",
+   "món ăn",
+   "an-uong",
+   2
+  ],
+  [
+   "rice",
+   "cơm, gạo",
+   "an-uong",
+   2
+  ],
+  [
+   "soup",
+   "canh, súp",
+   "an-uong",
+   2
+  ],
+  [
+   "chicken",
+   "gà",
+   "an-uong",
+   2
+  ],
+  [
+   "pork",
+   "thịt heo",
+   "an-uong",
+   2
+  ],
+  [
+   "fish",
+   "cá",
+   "an-uong",
+   2
+  ],
+  [
+   "vegetable",
+   "rau",
+   "an-uong",
+   2
+  ],
+  [
+   "fruit",
+   "trái cây",
+   "an-uong",
+   2
+  ],
+  [
+   "dessert",
+   "món tráng miệng",
+   "an-uong",
+   2
+  ],
+  [
+   "sugar",
+   "đường",
+   "an-uong",
+   2
+  ],
+  [
+   "tea",
+   "trà",
+   "an-uong",
+   2
+  ],
+  [
+   "juice",
+   "nước ép",
+   "an-uong",
+   2
+  ],
+  [
+   "milk",
+   "sữa",
+   "an-uong",
+   2
+  ],
+  [
+   "birthday",
+   "sinh nhật",
+   "ban-be",
+   2
+  ],
+  [
+   "party",
+   "bữa tiệc",
+   "ban-be",
+   2
+  ],
+  [
+   "gift",
+   "quà",
+   "mua-sam",
+   2
+  ],
+  [
+   "wedding",
+   "đám cưới",
+   "so-thich",
+   2
+  ],
+  [
+   "festival",
+   "lễ hội",
+   "so-thich",
+   2
+  ],
+  [
+   "brother",
+   "anh/em trai",
+   "gia-dinh",
+   2
+  ],
+  [
+   "sister",
+   "chị/em gái",
+   "gia-dinh",
+   2
+  ],
+  [
+   "parent",
+   "bố/mẹ",
+   "gia-dinh",
+   2
+  ],
+  [
+   "child",
+   "con, trẻ em",
+   "gia-dinh",
+   2
+  ],
+  [
+   "cousin",
+   "anh chị em họ",
+   "gia-dinh",
+   2
+  ],
+  [
+   "hobby",
+   "sở thích",
+   "so-thich",
+   2
+  ],
+  [
+   "sport",
+   "thể thao",
+   "so-thich",
+   2
+  ],
+  [
+   "swimming",
+   "bơi lội",
+   "so-thich",
+   2
+  ],
+  [
+   "gym",
+   "phòng tập",
+   "so-thich",
+   2
+  ],
+  [
+   "song",
+   "bài hát",
+   "so-thich",
+   2
+  ],
+  [
+   "photo",
+   "ảnh",
+   "so-thich",
+   2
+  ],
+  [
+   "clothes",
+   "quần áo",
+   "mua-sam",
+   2
+  ],
+  [
+   "shoes",
+   "giày",
+   "mua-sam",
+   2
+  ],
+  [
+   "season",
+   "mùa",
+   "thoi-tiet",
+   2
+  ],
+  [
+   "summer",
+   "mùa hè",
+   "thoi-tiet",
+   2
+  ],
+  [
+   "winter",
+   "mùa đông",
+   "thoi-tiet",
+   2
+  ],
+  [
+   "sunny",
+   "nắng",
+   "thoi-tiet",
+   2
+  ],
+  [
+   "cloudy",
+   "nhiều mây",
+   "thoi-tiet",
+   2
+  ],
+  [
+   "quiet",
+   "yên tĩnh",
+   "nha-cua",
+   2
+  ],
+  [
+   "noisy",
+   "ồn",
+   "nha-cua",
+   2
+  ],
+  [
+   "crowded",
+   "đông đúc",
+   "nha-cua",
+   2
+  ],
+  [
+   "clean",
+   "sạch",
+   "nha-cua",
+   2
+  ],
+  [
+   "cheap",
+   "rẻ",
+   "mua-sam",
+   2
+  ],
+  [
+   "expensive",
+   "đắt",
+   "mua-sam",
+   2
+  ],
+  [
+   "beautiful",
+   "đẹp",
+   "so-thich",
+   2
+  ],
+  [
+   "interesting",
+   "thú vị",
+   "so-thich",
+   2
+  ],
+  [
+   "boring",
+   "chán",
+   "so-thich",
+   2
+  ],
+  [
+   "funny",
+   "vui, buồn cười",
+   "ban-be",
+   2
+  ],
+  [
+   "kind",
+   "tốt bụng",
+   "ban-be",
+   2
+  ],
+  [
+   "polite",
+   "lịch sự",
+   "ban-be",
+   2
+  ],
+  [
+   "friendly",
+   "thân thiện",
+   "ban-be",
+   2
+  ],
+  [
+   "habit",
+   "thói quen",
+   "hoc-tap",
+   2
+  ],
+  [
+   "relax",
+   "thư giãn",
+   "so-thich",
+   2
+  ],
+  [
+   "enjoy",
+   "tận hưởng",
+   "so-thich",
+   2
+  ],
+  [
+   "stay",
+   "ở lại",
+   "nha-cua",
+   2
+  ],
+  [
+   "move",
+   "chuyển (nhà)",
+   "nha-cua",
+   2
+  ],
+  [
+   "celebrate",
+   "ăn mừng",
+   "ban-be",
+   2
+  ],
+  [
+   "prefer",
+   "thích hơn",
+   "so-thich",
+   2
+  ],
+  [
+   "went",
+   "đã đi (go)",
+   "chung",
+   2
+  ],
+  [
+   "came",
+   "đã đến (come)",
+   "chung",
+   2
+  ],
+  [
+   "had",
+   "đã có (have)",
+   "chung",
+   2
+  ],
+  [
+   "did",
+   "đã làm (do)",
+   "chung",
+   2
+  ],
+  [
+   "made",
+   "đã làm ra (make)",
+   "chung",
+   2
+  ],
+  [
+   "got",
+   "đã nhận (get)",
+   "chung",
+   2
+  ],
+  [
+   "took",
+   "đã lấy (take)",
+   "chung",
+   2
+  ],
+  [
+   "saw",
+   "đã thấy (see)",
+   "chung",
+   2
+  ],
+  [
+   "said",
+   "đã nói (say)",
+   "chung",
+   2
+  ],
+  [
+   "told",
+   "đã kể (tell)",
+   "chung",
+   2
+  ],
+  [
+   "gave",
+   "đã đưa (give)",
+   "chung",
+   2
+  ],
+  [
+   "found",
+   "đã tìm thấy (find)",
+   "chung",
+   2
+  ],
+  [
+   "thought",
+   "đã nghĩ (think)",
+   "chung",
+   2
+  ],
+  [
+   "knew",
+   "đã biết (know)",
+   "chung",
+   2
+  ],
+  [
+   "bought",
+   "đã mua (buy)",
+   "chung",
+   2
+  ],
+  [
+   "brought",
+   "đã mang (bring)",
+   "chung",
+   2
+  ],
+  [
+   "sent",
+   "đã gửi (send)",
+   "chung",
+   2
+  ],
+  [
+   "spent",
+   "đã tiêu (spend)",
+   "chung",
+   2
+  ],
+  [
+   "met",
+   "đã gặp (meet)",
+   "chung",
+   2
+  ],
+  [
+   "left",
+   "đã rời (leave)",
+   "chung",
+   2
+  ],
+  [
+   "kept",
+   "đã giữ (keep)",
+   "chung",
+   2
+  ],
+  [
+   "felt",
+   "đã cảm thấy (feel)",
+   "chung",
+   2
+  ],
+  [
+   "began",
+   "đã bắt đầu (begin)",
+   "chung",
+   2
+  ],
+  [
+   "wrote",
+   "đã viết (write)",
+   "chung",
+   2
+  ],
+  [
+   "spoke",
+   "đã nói (speak)",
+   "chung",
+   2
+  ],
+  [
+   "drove",
+   "đã lái (drive)",
+   "chung",
+   2
+  ],
+  [
+   "ate",
+   "đã ăn (eat)",
+   "chung",
+   2
+  ],
+  [
+   "drank",
+   "đã uống (drink)",
+   "chung",
+   2
+  ],
+  [
+   "slept",
+   "đã ngủ (sleep)",
+   "chung",
+   2
+  ],
+  [
+   "ran",
+   "đã chạy (run)",
+   "chung",
+   2
+  ],
+  [
+   "already",
+   "đã rồi",
+   "chung",
+   2
+  ],
+  [
+   "still",
+   "vẫn",
+   "chung",
+   2
+  ],
+  [
+   "yet",
+   "chưa",
+   "chung",
+   2
+  ],
+  [
+   "just",
+   "vừa mới",
+   "chung",
+   2
+  ],
+  [
+   "also",
+   "cũng",
+   "chung",
+   2
+  ],
+  [
+   "only",
+   "chỉ",
+   "chung",
+   2
+  ],
+  [
+   "maybe",
+   "có lẽ",
+   "chung",
+   2
+  ],
+  [
+   "really",
+   "thật sự",
+   "chung",
+   2
+  ],
+  [
+   "very",
+   "rất",
+   "chung",
+   2
+  ],
+  [
+   "too",
+   "quá, cũng",
+   "chung",
+   2
+  ],
+  [
+   "enough",
+   "đủ",
+   "chung",
+   2
+  ],
+  [
+   "again",
+   "lại",
+   "chung",
+   2
+  ],
+  [
+   "soon",
+   "sớm, chẳng bao lâu",
+   "chung",
+   2
+  ],
+  [
+   "later",
+   "sau",
+   "chung",
+   2
+  ],
+  [
+   "ago",
+   "cách đây",
+   "chung",
+   2
+  ],
+  [
+   "since",
+   "từ khi",
+   "chung",
+   2
+  ],
+  [
+   "until",
+   "cho đến khi",
+   "chung",
+   2
+  ],
+  [
+   "during",
+   "trong suốt",
+   "chung",
+   2
+  ],
+  [
+   "while",
+   "trong khi",
+   "chung",
+   2
+  ],
+  [
+   "almost",
+   "gần như",
+   "chung",
+   2
+  ],
+  [
+   "because of",
+   "vì (danh từ)",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "otherwise",
+   "nếu không thì",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "instead",
+   "thay vào đó",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "instead of",
+   "thay vì",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "automatically",
+   "tự động",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "manually",
+   "bằng tay",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "condition",
+   "điều kiện",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "purpose",
+   "mục đích",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "benefit",
+   "lợi ích",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "difference",
+   "khác biệt",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "compare",
+   "so sánh",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "include",
+   "bao gồm",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "exclude",
+   "loại trừ",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "depend on",
+   "phụ thuộc vào",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "happen",
+   "xảy ra",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "appear",
+   "xuất hiện",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "disappear",
+   "biến mất",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "allow",
+   "cho phép",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "prevent",
+   "ngăn chặn",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "require",
+   "yêu cầu, bắt buộc",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "optional",
+   "không bắt buộc",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "required",
+   "bắt buộc",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "default",
+   "mặc định",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "limit",
+   "giới hạn",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "above",
+   "trên (mức)",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "below",
+   "dưới (mức)",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "up to",
+   "tối đa",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "at least",
+   "ít nhất",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "exactly",
+   "chính xác",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "correct",
+   "đúng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "incorrect",
+   "sai",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "empty",
+   "trống",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "available",
+   "có sẵn",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "locked",
+   "bị khóa",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "visible",
+   "nhìn thấy được",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "hidden",
+   "bị ẩn",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "separate",
+   "riêng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "same",
+   "giống",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "similar",
+   "tương tự",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "simple",
+   "đơn giản",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "complex",
+   "phức tạp",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "clear",
+   "rõ ràng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "confusing",
+   "khó hiểu",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "safe",
+   "an toàn",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "risky",
+   "rủi ro",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "quick",
+   "nhanh",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "step by step",
+   "từng bước",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "in short",
+   "tóm lại",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "for example",
+   "ví dụ",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "this means",
+   "điều này nghĩa là",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "as a result",
+   "kết quả là",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "first of all",
+   "trước hết",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "finally",
+   "cuối cùng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "opinion",
+   "ý kiến",
+   "hop",
+   3
+  ],
+  [
+   "suggestion",
+   "đề xuất",
+   "hop",
+   3
+  ],
+  [
+   "idea",
+   "ý tưởng",
+   "hop",
+   3
+  ],
+  [
+   "point",
+   "ý, luận điểm",
+   "hop",
+   3
+  ],
+  [
+   "concern",
+   "mối lo",
+   "hop",
+   3
+  ],
+  [
+   "worried",
+   "lo lắng",
+   "hop",
+   3
+  ],
+  [
+   "agree with",
+   "đồng ý với",
+   "hop",
+   3
+  ],
+  [
+   "disagree with",
+   "không đồng ý với",
+   "hop",
+   3
+  ],
+  [
+   "important",
+   "quan trọng",
+   "hop",
+   3
+  ],
+  [
+   "decide",
+   "quyết định",
+   "hop",
+   3
+  ],
+  [
+   "discuss",
+   "thảo luận",
+   "hop",
+   3
+  ],
+  [
+   "minutes",
+   "biên bản họp",
+   "hop",
+   3
+  ],
+  [
+   "action item",
+   "việc cần làm sau họp",
+   "hop",
+   3
+  ],
+  [
+   "follow up",
+   "theo dõi",
+   "hop",
+   3
+  ],
+  [
+   "postpone",
+   "hoãn",
+   "hop",
+   3
+  ],
+  [
+   "attend",
+   "tham dự",
+   "hop",
+   3
+  ],
+  [
+   "join",
+   "tham gia",
+   "hop",
+   3
+  ],
+  [
+   "present",
+   "trình bày",
+   "hop",
+   3
+  ],
+  [
+   "share screen",
+   "chia sẻ màn hình",
+   "hop",
+   3
+  ],
+  [
+   "mute",
+   "tắt tiếng",
+   "hop",
+   3
+  ],
+  [
+   "unmute",
+   "bật tiếng",
+   "hop",
+   3
+  ],
+  [
+   "interrupt",
+   "ngắt lời",
+   "hop",
+   3
+  ],
+  [
+   "sorry to interrupt",
+   "xin lỗi ngắt lời",
+   "hop",
+   3
+  ],
+  [
+   "go ahead",
+   "cứ nói đi",
+   "hop",
+   3
+  ],
+  [
+   "by the way",
+   "nhân tiện",
+   "hop",
+   3
+  ],
+  [
+   "anyway",
+   "dù sao",
+   "hop",
+   3
+  ],
+  [
+   "actually",
+   "thật ra",
+   "hop",
+   3
+  ],
+  [
+   "in my opinion",
+   "theo tôi",
+   "hop",
+   3
+  ],
+  [
+   "to be honest",
+   "thật lòng mà nói",
+   "hop",
+   3
+  ],
+  [
+   "that makes sense",
+   "hợp lý",
+   "hop",
+   3
+  ],
+  [
+   "good point",
+   "ý hay",
+   "hop",
+   3
+  ],
+  [
+   "fair enough",
+   "cũng phải",
+   "hop",
+   3
+  ],
+  [
+   "subject",
+   "tiêu đề",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "attach",
+   "đính kèm",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "attachment",
+   "tệp đính kèm",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "forward",
+   "chuyển tiếp",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "reply all",
+   "trả lời tất cả",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "regards",
+   "trân trọng",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "notice",
+   "thông báo",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "short notice",
+   "báo gấp",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "confirmation",
+   "sự xác nhận",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "approval",
+   "sự phê duyệt",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "reject",
+   "từ chối",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "expected",
+   "mong đợi",
+   "su-co",
+   3
+  ],
+  [
+   "actual",
+   "thực tế",
+   "su-co",
+   3
+  ],
+  [
+   "steps",
+   "các bước",
+   "su-co",
+   3
+  ],
+  [
+   "browser",
+   "trình duyệt",
+   "su-co",
+   3
+  ],
+  [
+   "refresh",
+   "tải lại",
+   "su-co",
+   3
+  ],
+  [
+   "cause",
+   "nguyên nhân",
+   "su-co",
+   3
+  ],
+  [
+   "live",
+   "đã đưa lên (bản thật)",
+   "su-co",
+   3
+  ],
+  [
+   "backlog",
+   "danh sách việc chờ",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "deliver",
+   "bàn giao",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "delivery",
+   "việc giao hàng",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "quality",
+   "chất lượng",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "patience",
+   "sự kiên nhẫn",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "appreciate",
+   "trân trọng",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "apologize",
+   "xin lỗi",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "inconvenience",
+   "sự bất tiện",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "as soon as possible",
+   "sớm nhất có thể",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "let me know",
+   "báo tôi biết",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "thanks in advance",
+   "cảm ơn trước",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "looking forward to",
+   "mong chờ",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "on behalf of",
+   "thay mặt",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "according to",
+   "theo như",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "regarding",
+   "về việc",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "detail",
+   "chi tiết",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "overview",
+   "tổng quan",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "document",
+   "tài liệu",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "template",
+   "mẫu",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "checklist",
+   "danh sách kiểm tra",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "policy",
+   "chính sách",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "process",
+   "quy trình",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "responsible",
+   "chịu trách nhiệm",
+   "bao-tien-do",
+   3
+  ],
+  [
+   "screen size",
+   "kích thước màn hình",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "layout",
+   "bố cục",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "column",
+   "cột",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "row",
+   "dòng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "table",
+   "bảng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "chart",
+   "biểu đồ",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "icon",
+   "biểu tượng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "sidebar",
+   "thanh bên",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "header",
+   "đầu trang",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "banner",
+   "thanh thông báo",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "popup",
+   "cửa sổ bật lên",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "form",
+   "biểu mẫu",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "checkbox",
+   "ô đánh dấu",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "dropdown",
+   "danh sách thả xuống",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "toggle",
+   "công tắc bật tắt",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "drag",
+   "kéo",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "drop",
+   "thả",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "scroll",
+   "cuộn",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "hover",
+   "rê chuột",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "tap",
+   "chạm",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "type",
+   "gõ",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "upload",
+   "tải lên",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "download",
+   "tải xuống",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "sync",
+   "đồng bộ",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "notification",
+   "thông báo",
+   "demo-nhac-viec",
+   3
+  ],
+  [
+   "alert",
+   "cảnh báo",
+   "demo-nhac-viec",
+   3
+  ],
+  [
+   "message template",
+   "mẫu tin nhắn",
+   "demo-nhac-viec",
+   3
+  ],
+  [
+   "channel",
+   "kênh",
+   "demo-nhac-viec",
+   3
+  ],
+  [
+   "link",
+   "đường dẫn",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "code",
+   "mã",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "number",
+   "số",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "quantity",
+   "số lượng",
+   "demo-kho",
+   3
+  ],
+  [
+   "unit",
+   "đơn vị",
+   "demo-kho",
+   3
+  ],
+  [
+   "percent",
+   "phần trăm",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "daily",
+   "hằng ngày",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "weekly",
+   "hằng tuần",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "monthly",
+   "hằng tháng",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "yearly",
+   "hằng năm",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "audit log",
+   "nhật ký kiểm soát",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "access",
+   "quyền truy cập",
+   "giai-thich-tinh-nang",
+   3
+  ],
+  [
+   "round the table",
+   "lần lượt từng người",
+   "hop",
+   4
+  ],
+  [
+   "turn",
+   "lượt",
+   "hop",
+   4
+  ],
+  [
+   "split",
+   "tách",
+   "hop",
+   4
+  ],
+  [
+   "board",
+   "bảng (công việc)",
+   "bao-tien-do",
+   4
+  ],
+  [
+   "timeline",
+   "lộ trình thời gian",
+   "bao-tien-do",
+   4
+  ],
+  [
+   "milestone",
+   "mốc",
+   "bao-tien-do",
+   4
+  ],
+  [
+   "kick-off",
+   "buổi khởi động",
+   "hop",
+   4
+  ],
+  [
+   "retrospective",
+   "họp rút kinh nghiệm",
+   "hop",
+   4
+  ],
+  [
+   "went well",
+   "diễn ra tốt",
+   "hop",
+   4
+  ],
+  [
+   "improve",
+   "cải thiện",
+   "hop",
+   4
+  ],
+  [
+   "freeze",
+   "chốt (không đổi nữa)",
+   "hop",
+   4
+  ],
+  [
+   "rushed",
+   "vội vàng",
+   "hop",
+   4
+  ],
+  [
+   "check in",
+   "hỏi thăm tiến độ",
+   "hop",
+   4
+  ],
+  [
+   "catch up",
+   "cập nhật lại với nhau",
+   "hop",
+   4
+  ],
+  [
+   "align",
+   "thống nhất",
+   "hop",
+   4
+  ],
+  [
+   "consensus",
+   "đồng thuận",
+   "hop",
+   4
+  ],
+  [
+   "vote",
+   "biểu quyết",
+   "hop",
+   4
+  ],
+  [
+   "proposal",
+   "đề xuất",
+   "hop",
+   4
+  ],
+  [
+   "alternative",
+   "phương án khác",
+   "hop",
+   4
+  ],
+  [
+   "trade-off",
+   "đánh đổi",
+   "hop",
+   4
+  ],
+  [
+   "pros and cons",
+   "ưu và nhược",
+   "hop",
+   4
+  ],
+  [
+   "impact",
+   "tác động",
+   "hop",
+   4
+  ],
+  [
+   "effort",
+   "công sức",
+   "hop",
+   4
+  ],
+  [
+   "capacity",
+   "năng lực (thời gian) của team",
+   "hop",
+   4
+  ],
+  [
+   "workload",
+   "khối lượng việc",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "overtime",
+   "làm thêm giờ",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "on schedule",
+   "đúng lịch",
+   "bao-tien-do",
+   4
+  ],
+  [
+   "behind schedule",
+   "chậm tiến độ",
+   "bao-tien-do",
+   4
+  ],
+  [
+   "ahead of schedule",
+   "vượt tiến độ",
+   "bao-tien-do",
+   4
+  ],
+  [
+   "out of time",
+   "hết giờ",
+   "hop",
+   4
+  ],
+  [
+   "last question",
+   "câu hỏi cuối",
+   "hop",
+   4
+  ],
+  [
+   "same page",
+   "cùng hiểu một ý",
+   "hop",
+   4
+  ],
+  [
+   "take notes",
+   "ghi chép",
+   "hop",
+   4
+  ],
+  [
+   "action items",
+   "việc cần làm sau họp",
+   "hop",
+   4
+  ],
+  [
+   "assign",
+   "giao việc",
+   "hop",
+   4
+  ],
+  [
+   "volunteer",
+   "xung phong",
+   "hop",
+   4
+  ],
+  [
+   "in charge of",
+   "phụ trách",
+   "hop",
+   4
+  ],
+  [
+   "contact person",
+   "người đầu mối",
+   "hop",
+   4
+  ],
+  [
+   "stakeholder",
+   "bên liên quan",
+   "hop",
+   4
+  ],
+  [
+   "sponsor",
+   "người tài trợ dự án",
+   "hop",
+   4
+  ],
+  [
+   "teammate",
+   "đồng đội",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "colleague",
+   "đồng nghiệp",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "newcomer",
+   "người mới",
+   "gioi-thieu",
+   4
+  ],
+  [
+   "welcome",
+   "chào đón",
+   "gioi-thieu",
+   4
+  ],
+  [
+   "introduce",
+   "giới thiệu",
+   "gioi-thieu",
+   4
+  ],
+  [
+   "onboarding",
+   "hội nhập người mới",
+   "gioi-thieu",
+   4
+  ],
+  [
+   "incident",
+   "sự cố",
+   "su-co",
+   4
+  ],
+  [
+   "outage",
+   "mất dịch vụ",
+   "su-co",
+   4
+  ],
+  [
+   "failing",
+   "đang lỗi",
+   "su-co",
+   4
+  ],
+  [
+   "down",
+   "ngừng chạy",
+   "su-co",
+   4
+  ],
+  [
+   "gateway",
+   "cổng (thanh toán)",
+   "su-co",
+   4
+  ],
+  [
+   "reproduce",
+   "làm lại được (lỗi)",
+   "su-co",
+   4
+  ],
+  [
+   "log a bug",
+   "ghi lỗi",
+   "su-co",
+   4
+  ],
+  [
+   "severity",
+   "mức nghiêm trọng",
+   "su-co",
+   4
+  ],
+  [
+   "critical",
+   "nghiêm trọng",
+   "su-co",
+   4
+  ],
+  [
+   "minor",
+   "nhỏ",
+   "su-co",
+   4
+  ],
+  [
+   "root cause",
+   "nguyên nhân gốc",
+   "su-co",
+   4
+  ],
+  [
+   "hotfix",
+   "bản sửa gấp",
+   "su-co",
+   4
+  ],
+  [
+   "rollback",
+   "quay lại bản cũ",
+   "su-co",
+   4
+  ],
+  [
+   "downtime",
+   "thời gian ngừng",
+   "su-co",
+   4
+  ],
+  [
+   "maintenance",
+   "bảo trì",
+   "su-co",
+   4
+  ],
+  [
+   "go live",
+   "đưa vào dùng thật",
+   "su-co",
+   4
+  ],
+  [
+   "go-live date",
+   "ngày chạy thật",
+   "su-co",
+   4
+  ],
+  [
+   "test site",
+   "trang thử nghiệm",
+   "su-co",
+   4
+  ],
+  [
+   "production",
+   "môi trường thật",
+   "su-co",
+   4
+  ],
+  [
+   "passed",
+   "đạt",
+   "su-co",
+   4
+  ],
+  [
+   "failed",
+   "không đạt",
+   "su-co",
+   4
+  ],
+  [
+   "except",
+   "ngoại trừ",
+   "su-co",
+   4
+  ],
+  [
+   "acceptance",
+   "nghiệm thu",
+   "su-co",
+   4
+  ],
+  [
+   "sign off",
+   "ký duyệt",
+   "su-co",
+   4
+  ],
+  [
+   "ready for testing",
+   "sẵn sàng để test",
+   "su-co",
+   4
+  ],
+  [
+   "regression",
+   "lỗi quay lại",
+   "su-co",
+   4
+  ],
+  [
+   "monitor",
+   "theo dõi",
+   "su-co",
+   4
+  ],
+  [
+   "stable",
+   "ổn định",
+   "su-co",
+   4
+  ],
+  [
+   "temporary",
+   "tạm thời",
+   "su-co",
+   4
+  ],
+  [
+   "permanent",
+   "lâu dài",
+   "su-co",
+   4
+  ],
+  [
+   "affected",
+   "bị ảnh hưởng",
+   "su-co",
+   4
+  ],
+  [
+   "impact on users",
+   "ảnh hưởng tới người dùng",
+   "su-co",
+   4
+  ],
+  [
+   "status page",
+   "trang tình trạng",
+   "su-co",
+   4
+  ],
+  [
+   "estimated time",
+   "thời gian ước tính",
+   "su-co",
+   4
+  ],
+  [
+   "resolved",
+   "đã giải quyết",
+   "su-co",
+   4
+  ],
+  [
+   "post-mortem",
+   "họp phân tích sau sự cố",
+   "su-co",
+   4
+  ],
+  [
+   "chain",
+   "chuỗi",
+   "khach-hoi",
+   4
+  ],
+  [
+   "client success",
+   "chăm sóc khách hàng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "renewal",
+   "gia hạn hợp đồng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "quote",
+   "báo giá",
+   "khach-hoi",
+   4
+  ],
+  [
+   "invoice date",
+   "ngày hóa đơn",
+   "demo-hoa-don",
+   4
+  ],
+  [
+   "due date",
+   "ngày đến hạn",
+   "demo-hoa-don",
+   4
+  ],
+  [
+   "overdue",
+   "quá hạn",
+   "demo-hoa-don",
+   4
+  ],
+  [
+   "payment terms",
+   "điều khoản thanh toán",
+   "demo-hoa-don",
+   4
+  ],
+  [
+   "trial period",
+   "thời gian dùng thử",
+   "khach-hoi",
+   4
+  ],
+  [
+   "subscription",
+   "gói thuê bao",
+   "khach-hoi",
+   4
+  ],
+  [
+   "license",
+   "giấy phép",
+   "khach-hoi",
+   4
+  ],
+  [
+   "feature request",
+   "yêu cầu tính năng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "roadmap",
+   "lộ trình sản phẩm",
+   "khach-hoi",
+   4
+  ],
+  [
+   "competitor",
+   "đối thủ",
+   "khach-hoi",
+   4
+  ],
+  [
+   "growth",
+   "tăng trưởng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "target",
+   "chỉ tiêu",
+   "khach-hoi",
+   4
+  ],
+  [
+   "insight",
+   "thông tin hữu ích",
+   "khach-hoi",
+   4
+  ],
+  [
+   "trend",
+   "xu hướng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "increase",
+   "tăng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "decrease",
+   "giảm",
+   "khach-hoi",
+   4
+  ],
+  [
+   "stay the same",
+   "giữ nguyên",
+   "khach-hoi",
+   4
+  ],
+  [
+   "compared to",
+   "so với",
+   "khach-hoi",
+   4
+  ],
+  [
+   "last month",
+   "tháng trước",
+   "khach-hoi",
+   4
+  ],
+  [
+   "this quarter",
+   "quý này",
+   "khach-hoi",
+   4
+  ],
+  [
+   "per month",
+   "mỗi tháng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "on average",
+   "trung bình",
+   "khach-hoi",
+   4
+  ],
+  [
+   "satisfied",
+   "hài lòng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "complaint",
+   "phàn nàn",
+   "khach-hoi",
+   4
+  ],
+  [
+   "expectation",
+   "kỳ vọng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "trust",
+   "sự tin tưởng",
+   "khach-hoi",
+   4
+  ],
+  [
+   "relationship",
+   "mối quan hệ",
+   "khach-hoi",
+   4
+  ],
+  [
+   "long-term",
+   "lâu dài",
+   "khach-hoi",
+   4
+  ],
+  [
+   "short-term",
+   "ngắn hạn",
+   "khach-hoi",
+   4
+  ],
+  [
+   "win-win",
+   "đôi bên cùng có lợi",
+   "khach-hoi",
+   4
+  ],
+  [
+   "to be fair",
+   "công bằng mà nói",
+   "chung",
+   4
+  ],
+  [
+   "on the other hand",
+   "mặt khác",
+   "chung",
+   4
+  ],
+  [
+   "in other words",
+   "nói cách khác",
+   "chung",
+   4
+  ],
+  [
+   "the thing is",
+   "vấn đề là",
+   "chung",
+   4
+  ],
+  [
+   "let me think",
+   "để tôi nghĩ",
+   "chung",
+   4
+  ],
+  [
+   "good to know",
+   "biết vậy tốt quá",
+   "chung",
+   4
+  ],
+  [
+   "no worries",
+   "không sao đâu",
+   "chung",
+   4
+  ],
+  [
+   "sounds good",
+   "nghe được đó",
+   "chung",
+   4
+  ],
+  [
+   "makes sense",
+   "hợp lý",
+   "chung",
+   4
+  ],
+  [
+   "I'm not sure",
+   "tôi không chắc",
+   "chung",
+   4
+  ],
+  [
+   "I'll find out",
+   "tôi sẽ tìm hiểu",
+   "chung",
+   4
+  ],
+  [
+   "keep me posted",
+   "cứ báo tôi nhé",
+   "chung",
+   4
+  ],
+  [
+   "take your time",
+   "cứ từ từ",
+   "chung",
+   4
+  ],
+  [
+   "just in case",
+   "phòng khi",
+   "chung",
+   4
+  ],
+  [
+   "as far as I know",
+   "theo tôi biết",
+   "chung",
+   4
+  ],
+  [
+   "if I'm not wrong",
+   "nếu tôi không nhầm",
+   "chung",
+   4
+  ],
+  [
+   "long story short",
+   "nói ngắn gọn",
+   "chung",
+   4
+  ],
+  [
+   "for now",
+   "tạm thời",
+   "chung",
+   4
+  ],
+  [
+   "so far",
+   "cho đến giờ",
+   "chung",
+   4
+  ],
+  [
+   "at the moment",
+   "lúc này",
+   "chung",
+   4
+  ],
+  [
+   "it depends",
+   "tùy",
+   "chung",
+   4
+  ],
+  [
+   "either way",
+   "đằng nào cũng được",
+   "chung",
+   4
+  ],
+  [
+   "by the end of the day",
+   "cuối ngày",
+   "chung",
+   4
+  ],
+  [
+   "first thing tomorrow",
+   "việc đầu tiên sáng mai",
+   "chung",
+   4
+  ],
+  [
+   "have a good one",
+   "chúc một ngày tốt lành",
+   "chung",
+   4
+  ],
+  [
+   "neighborhood",
+   "khu phố",
+   "nha-cua",
+   4
+  ],
+  [
+   "commute",
+   "đi lại hằng ngày",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "rush hour",
+   "giờ cao điểm",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "traffic jam",
+   "kẹt xe",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "grab a coffee",
+   "đi uống cà phê",
+   "ban-be",
+   4
+  ],
+  [
+   "take a walk",
+   "đi dạo",
+   "so-thich",
+   4
+  ],
+  [
+   "stay up late",
+   "thức khuya",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "sleep in",
+   "ngủ nướng",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "day off",
+   "ngày nghỉ",
+   "cong-viec-hang-ngay",
+   4
+  ],
+  [
+   "long weekend",
+   "cuối tuần dài",
+   "di-lai-du-lich",
+   4
+  ],
+  [
+   "staycation",
+   "nghỉ ngơi tại chỗ",
+   "di-lai-du-lich",
+   4
+  ],
+  [
+   "sightseeing",
+   "ngắm cảnh",
+   "di-lai-du-lich",
+   4
+  ],
+  [
+   "souvenir",
+   "quà lưu niệm",
+   "mua-sam",
+   4
+  ],
+  [
+   "local food",
+   "món địa phương",
+   "an-uong",
+   4
+  ],
+  [
+   "street food",
+   "đồ ăn đường phố",
+   "an-uong",
+   4
+  ],
+  [
+   "spicy",
+   "cay",
+   "an-uong",
+   4
+  ],
+  [
+   "sweet",
+   "ngọt",
+   "an-uong",
+   4
+  ],
+  [
+   "salty",
+   "mặn",
+   "an-uong",
+   4
+  ],
+  [
+   "sour",
+   "chua",
+   "an-uong",
+   4
+  ],
+  [
+   "delicious",
+   "ngon",
+   "an-uong",
+   4
+  ],
+  [
+   "homemade",
+   "tự làm ở nhà",
+   "an-uong",
+   4
+  ],
+  [
+   "recipe",
+   "công thức nấu ăn",
+   "an-uong",
+   4
+  ],
+  [
+   "ingredient",
+   "nguyên liệu",
+   "an-uong",
+   4
+  ],
+  [
+   "grocery",
+   "đồ tạp hóa",
+   "mua-sam",
+   4
+  ],
+  [
+   "housework",
+   "việc nhà",
+   "nha-cua",
+   4
+  ],
+  [
+   "laundry",
+   "giặt giũ",
+   "nha-cua",
+   4
+  ],
+  [
+   "plant",
+   "cây",
+   "nha-cua",
+   4
+  ],
+  [
+   "garden",
+   "vườn",
+   "nha-cua",
+   4
+  ],
+  [
+   "walk the dog",
+   "dắt chó đi dạo",
+   "nha-cua",
+   4
+  ],
+  [
+   "fitness",
+   "thể lực",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "stretch",
+   "giãn cơ",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "stress",
+   "căng thẳng",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "relaxing",
+   "thư giãn",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "peaceful",
+   "yên bình",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "exciting",
+   "hào hứng",
+   "so-thich",
+   4
+  ],
+  [
+   "tiring",
+   "mệt mỏi",
+   "suc-khoe-mot-ngay",
+   4
+  ],
+  [
+   "amazing",
+   "tuyệt vời",
+   "so-thich",
+   4
+  ],
+  [
+   "terrible",
+   "kinh khủng",
+   "so-thich",
+   4
+  ],
+  [
+   "weather forecast",
+   "dự báo thời tiết",
+   "thoi-tiet",
+   4
+  ],
+  [
+   "humid",
+   "ẩm",
+   "thoi-tiet",
+   4
+  ],
+  [
+   "chilly",
+   "se lạnh",
+   "thoi-tiet",
+   4
+  ],
+  [
+   "heavy rain",
+   "mưa to",
+   "thoi-tiet",
+   4
+  ],
+  [
+   "sunshine",
+   "nắng",
+   "thoi-tiet",
+   4
+  ],
+  [
+   "season change",
+   "chuyển mùa",
+   "thoi-tiet",
+   4
+  ],
+  [
+   "childhood",
+   "tuổi thơ",
+   "gia-dinh",
+   4
+  ],
+  [
+   "memory",
+   "kỷ niệm",
+   "gia-dinh",
+   4
+  ],
+  [
+   "dream",
+   "ước mơ",
+   "hoc-tap",
+   4
+  ],
+  [
+   "plan ahead",
+   "lên kế hoạch trước",
+   "hoc-tap",
+   4
+  ],
+  [
+   "save money",
+   "tiết kiệm tiền",
+   "mua-sam",
+   4
+  ],
+  [
+   "podcast",
+   "podcast",
+   "hoc-tap",
+   4
+  ],
+  [
+   "series",
+   "phim bộ",
+   "so-thich",
+   4
+  ],
+  [
+   "episode",
+   "tập phim",
+   "so-thich",
+   4
+  ],
+  [
+   "social media",
+   "mạng xã hội",
+   "so-thich",
+   4
+  ],
+  [
+   "news",
+   "tin tức",
+   "hoc-tap",
+   4
+  ],
+  [
+   "hobby group",
+   "nhóm cùng sở thích",
+   "so-thich",
+   4
+  ],
+  [
+   "name",
+   "tên",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "age",
+   "tuổi",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "address",
+   "địa chỉ",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "born",
+   "được sinh ra",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "married",
+   "đã kết hôn",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "single",
+   "độc thân",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "personality",
+   "tính cách",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "hello",
+   "xin chào",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "goodbye",
+   "tạm biệt",
+   "gioi-thieu",
+   1
+  ],
+  [
+   "mom",
+   "mẹ",
+   "gia-dinh",
+   1
+  ],
+  [
+   "dad",
+   "bố",
+   "gia-dinh",
+   1
+  ],
+  [
+   "aunt",
+   "cô, dì",
+   "gia-dinh",
+   1
+  ],
+  [
+   "uncle",
+   "chú, bác",
+   "gia-dinh",
+   1
+  ],
+  [
+   "twin",
+   "sinh đôi",
+   "gia-dinh",
+   1
+  ],
+  [
+   "couple",
+   "cặp đôi, vợ chồng",
+   "gia-dinh",
+   1
+  ],
+  [
+   "grandparent",
+   "ông bà",
+   "gia-dinh",
+   1
+  ],
+  [
+   "chat",
+   "tán gẫu",
+   "ban-be",
+   1
+  ],
+  [
+   "joke",
+   "chuyện đùa",
+   "ban-be",
+   1
+  ],
+  [
+   "guest",
+   "khách (mời)",
+   "ban-be",
+   1
+  ],
+  [
+   "invitation",
+   "lời mời",
+   "ban-be",
+   1
+  ],
+  [
+   "greet",
+   "chào hỏi",
+   "ban-be",
+   1
+  ],
+  [
+   "fun",
+   "niềm vui, vui",
+   "ban-be",
+   1
+  ],
+  [
+   "snow",
+   "tuyết",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "cloud",
+   "mây",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "sun",
+   "mặt trời",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "temperature",
+   "nhiệt độ",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "wet",
+   "ướt",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "umbrella",
+   "cái ô",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "spring",
+   "mùa xuân",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "fall",
+   "mùa thu, ngã",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "climate",
+   "khí hậu",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "store",
+   "cửa hàng",
+   "mua-sam",
+   1
+  ],
+  [
+   "sale",
+   "đợt giảm giá",
+   "mua-sam",
+   1
+  ],
+  [
+   "pair",
+   "đôi",
+   "mua-sam",
+   1
+  ],
+  [
+   "jacket",
+   "áo khoác",
+   "mua-sam",
+   1
+  ],
+  [
+   "dress",
+   "váy",
+   "mua-sam",
+   1
+  ],
+  [
+   "jeans",
+   "quần jean",
+   "mua-sam",
+   1
+  ],
+  [
+   "sneaker",
+   "giày thể thao",
+   "mua-sam",
+   1
+  ],
+  [
+   "coat",
+   "áo khoác dài",
+   "mua-sam",
+   1
+  ],
+  [
+   "hat",
+   "mũ",
+   "mua-sam",
+   1
+  ],
+  [
+   "size",
+   "cỡ",
+   "mua-sam",
+   1
+  ],
+  [
+   "concert",
+   "buổi hòa nhạc",
+   "so-thich",
+   1
+  ],
+  [
+   "guitar",
+   "đàn guitar",
+   "so-thich",
+   1
+  ],
+  [
+   "piano",
+   "đàn piano",
+   "so-thich",
+   1
+  ],
+  [
+   "camera",
+   "máy ảnh",
+   "so-thich",
+   1
+  ],
+  [
+   "soccer",
+   "bóng đá",
+   "so-thich",
+   1
+  ],
+  [
+   "tennis",
+   "quần vợt",
+   "so-thich",
+   1
+  ],
+  [
+   "hike",
+   "đi bộ đường dài",
+   "so-thich",
+   1
+  ],
+  [
+   "camping",
+   "cắm trại",
+   "so-thich",
+   1
+  ],
+  [
+   "museum",
+   "bảo tàng",
+   "so-thich",
+   1
+  ],
+  [
+   "painting",
+   "tranh, vẽ tranh",
+   "so-thich",
+   1
+  ],
+  [
+   "cafe",
+   "quán cà phê",
+   "an-uong",
+   1
+  ],
+  [
+   "chef",
+   "đầu bếp",
+   "an-uong",
+   1
+  ],
+  [
+   "salad",
+   "món trộn",
+   "an-uong",
+   1
+  ],
+  [
+   "sandwich",
+   "bánh mì kẹp",
+   "an-uong",
+   1
+  ],
+  [
+   "cheese",
+   "phô mai",
+   "an-uong",
+   1
+  ],
+  [
+   "potato",
+   "khoai tây",
+   "an-uong",
+   1
+  ],
+  [
+   "tomato",
+   "cà chua",
+   "an-uong",
+   1
+  ],
+  [
+   "plate",
+   "đĩa",
+   "an-uong",
+   1
+  ],
+  [
+   "bowl",
+   "bát",
+   "an-uong",
+   1
+  ],
+  [
+   "cup",
+   "cốc, tách",
+   "an-uong",
+   1
+  ],
+  [
+   "spoon",
+   "thìa",
+   "an-uong",
+   1
+  ],
+  [
+   "knife",
+   "dao",
+   "an-uong",
+   1
+  ],
+  [
+   "waiter",
+   "bồi bàn",
+   "an-uong",
+   1
+  ],
+  [
+   "taste",
+   "vị, nếm",
+   "an-uong",
+   1
+  ],
+  [
+   "fresh",
+   "tươi",
+   "an-uong",
+   1
+  ],
+  [
+   "body",
+   "cơ thể",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "head",
+   "đầu",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "eye",
+   "mắt",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "tooth",
+   "răng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "stomach",
+   "bụng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "pain",
+   "cơn đau",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "ill",
+   "ốm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "flu",
+   "cảm cúm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "doctor",
+   "bác sĩ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "dentist",
+   "nha sĩ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "routine",
+   "thói quen hằng ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "asleep",
+   "đang ngủ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "flight",
+   "chuyến bay",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "passport",
+   "hộ chiếu",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "map",
+   "bản đồ",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "tourist",
+   "khách du lịch",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "tour",
+   "chuyến tham quan",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "passenger",
+   "hành khách",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "driver",
+   "tài xế",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "subway",
+   "tàu điện ngầm",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "route",
+   "lộ trình",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "direction",
+   "hướng",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "arrive",
+   "đến nơi",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "island",
+   "hòn đảo",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "lake",
+   "hồ",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "sea",
+   "biển",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "floor",
+   "sàn, tầng",
+   "nha-cua",
+   1
+  ],
+  [
+   "wall",
+   "tường",
+   "nha-cua",
+   1
+  ],
+  [
+   "upstairs",
+   "tầng trên",
+   "nha-cua",
+   1
+  ],
+  [
+   "downstairs",
+   "tầng dưới",
+   "nha-cua",
+   1
+  ],
+  [
+   "furniture",
+   "đồ nội thất",
+   "nha-cua",
+   1
+  ],
+  [
+   "lamp",
+   "đèn bàn",
+   "nha-cua",
+   1
+  ],
+  [
+   "towel",
+   "khăn tắm",
+   "nha-cua",
+   1
+  ],
+  [
+   "building",
+   "tòa nhà",
+   "nha-cua",
+   1
+  ],
+  [
+   "town",
+   "thị trấn",
+   "nha-cua",
+   1
+  ],
+  [
+   "village",
+   "làng",
+   "nha-cua",
+   1
+  ],
+  [
+   "trash",
+   "rác",
+   "nha-cua",
+   1
+  ],
+  [
+   "yard",
+   "sân",
+   "nha-cua",
+   1
+  ],
+  [
+   "class",
+   "lớp học",
+   "hoc-tap",
+   1
+  ],
+  [
+   "teacher",
+   "giáo viên",
+   "hoc-tap",
+   1
+  ],
+  [
+   "student",
+   "học viên",
+   "hoc-tap",
+   1
+  ],
+  [
+   "exam",
+   "kỳ thi",
+   "hoc-tap",
+   1
+  ],
+  [
+   "homework",
+   "bài tập về nhà",
+   "hoc-tap",
+   1
+  ],
+  [
+   "dictionary",
+   "từ điển",
+   "hoc-tap",
+   1
+  ],
+  [
+   "sentence",
+   "câu",
+   "hoc-tap",
+   1
+  ],
+  [
+   "word",
+   "từ",
+   "hoc-tap",
+   1
+  ],
+  [
+   "mistake",
+   "lỗi sai",
+   "hoc-tap",
+   1
+  ],
+  [
+   "spell",
+   "đánh vần",
+   "hoc-tap",
+   1
+  ],
+  [
+   "pronounce",
+   "phát âm",
+   "hoc-tap",
+   1
+  ],
+  [
+   "meaning",
+   "nghĩa",
+   "hoc-tap",
+   1
+  ],
+  [
+   "level",
+   "trình độ",
+   "hoc-tap",
+   1
+  ],
+  [
+   "boss",
+   "sếp",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "employee",
+   "nhân viên",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "career",
+   "sự nghiệp",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "conference",
+   "hội nghị",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "laptop",
+   "máy tính xách tay",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "assistant",
+   "trợ lý",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "department",
+   "phòng ban",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "earn",
+   "kiếm (tiền)",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "business",
+   "kinh doanh",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "device",
+   "thiết bị",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "website",
+   "trang web",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "smartphone",
+   "điện thoại thông minh",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "program",
+   "chương trình",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "profile",
+   "hồ sơ",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "print",
+   "in",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "tablet",
+   "máy tính bảng",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "connect",
+   "kết nối",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "information",
+   "thông tin",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "instruction",
+   "hướng dẫn",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "control",
+   "điều khiển",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "offer",
+   "đề nghị, ưu đãi",
+   "khach-hoi",
+   1
+  ],
+  [
+   "deal",
+   "thỏa thuận",
+   "khach-hoi",
+   1
+  ],
+  [
+   "provide",
+   "cung cấp",
+   "khach-hoi",
+   1
+  ],
+  [
+   "service",
+   "dịch vụ",
+   "khach-hoi",
+   1
+  ],
+  [
+   "product",
+   "sản phẩm",
+   "khach-hoi",
+   1
+  ],
+  [
+   "recommend",
+   "gợi ý",
+   "khach-hoi",
+   1
+  ],
+  [
+   "response",
+   "phản hồi",
+   "khach-hoi",
+   1
+  ],
+  [
+   "discussion",
+   "cuộc thảo luận",
+   "hop",
+   1
+  ],
+  [
+   "mention",
+   "nhắc tới",
+   "hop",
+   1
+  ],
+  [
+   "consider",
+   "cân nhắc",
+   "hop",
+   1
+  ],
+  [
+   "comment",
+   "nhận xét",
+   "hop",
+   1
+  ],
+  [
+   "choice",
+   "sự lựa chọn",
+   "hop",
+   1
+  ],
+  [
+   "chance",
+   "cơ hội",
+   "hop",
+   1
+  ],
+  [
+   "reach",
+   "đạt tới",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "immediately",
+   "ngay lập tức",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "probably",
+   "có lẽ",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "expect",
+   "mong đợi, dự kiến",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "trouble",
+   "rắc rối",
+   "su-co",
+   1
+  ],
+  [
+   "repair",
+   "sửa chữa",
+   "su-co",
+   1
+  ],
+  [
+   "solve",
+   "giải quyết",
+   "su-co",
+   1
+  ],
+  [
+   "lock",
+   "khóa",
+   "su-co",
+   1
+  ],
+  [
+   "lost",
+   "bị mất",
+   "su-co",
+   1
+  ],
+  [
+   "danger",
+   "nguy hiểm",
+   "su-co",
+   1
+  ],
+  [
+   "something",
+   "cái gì đó",
+   "chung",
+   1
+  ],
+  [
+   "anything",
+   "bất cứ thứ gì",
+   "chung",
+   1
+  ],
+  [
+   "everybody",
+   "mọi người",
+   "chung",
+   1
+  ],
+  [
+   "everywhere",
+   "khắp nơi",
+   "chung",
+   1
+  ],
+  [
+   "ever",
+   "từng",
+   "chung",
+   1
+  ],
+  [
+   "even",
+   "thậm chí",
+   "chung",
+   1
+  ],
+  [
+   "however",
+   "tuy nhiên",
+   "chung",
+   1
+  ],
+  [
+   "another",
+   "cái khác",
+   "chung",
+   1
+  ],
+  [
+   "else",
+   "khác",
+   "chung",
+   1
+  ],
+  [
+   "own",
+   "của riêng",
+   "chung",
+   1
+  ],
+  [
+   "might",
+   "có thể (không chắc)",
+   "chung",
+   1
+  ],
+  [
+   "have to",
+   "phải",
+   "chung",
+   1
+  ],
+  [
+   "used to",
+   "đã từng",
+   "chung",
+   1
+  ],
+  [
+   "perhaps",
+   "có lẽ",
+   "chung",
+   1
+  ],
+  [
+   "although",
+   "mặc dù",
+   "chung",
+   1
+  ],
+  [
+   "of course",
+   "tất nhiên",
+   "chung",
+   1
+  ],
+  [
+   "it seems",
+   "hình như",
+   "chung",
+   1
+  ],
+  [
+   "a bit",
+   "hơi",
+   "chung",
+   1
+  ],
+  [
+   "quite",
+   "khá",
+   "chung",
+   1
+  ],
+  [
+   "more",
+   "nữa",
+   "chung",
+   1
+  ],
+  [
+   "not yet",
+   "chưa",
+   "chung",
+   1
+  ],
+  [
+   "now",
+   "đang",
+   "chung",
+   1
+  ],
+  [
+   "always",
+   "luôn luôn",
+   "chung",
+   1
+  ],
+  [
+   "rarely",
+   "hiếm khi",
+   "chung",
+   1
+  ],
+  [
+   "never",
+   "không bao giờ",
+   "chung",
+   1
+  ],
+  [
+   "together",
+   "cùng nhau",
+   "chung",
+   1
+  ],
+  [
+   "alone",
+   "một mình",
+   "chung",
+   1
+  ],
+  [
+   "in general",
+   "nói chung",
+   "chung",
+   1
+  ],
+  [
+   "especially",
+   "đặc biệt là",
+   "chung",
+   1
+  ],
+  [
+   "he",
+   "anh ấy",
+   "chung",
+   1
+  ],
+  [
+   "she",
+   "cô ấy",
+   "chung",
+   1
+  ],
+  [
+   "someone",
+   "ai đó",
+   "chung",
+   1
+  ],
+  [
+   "everyone",
+   "mọi người",
+   "chung",
+   1
+  ],
+  [
+   "everything",
+   "mọi thứ",
+   "chung",
+   1
+  ],
+  [
+   "nothing",
+   "không có gì",
+   "chung",
+   1
+  ],
+  [
+   "why",
+   "tại sao",
+   "chung",
+   1
+  ],
+  [
+   "where",
+   "ở đâu",
+   "chung",
+   1
+  ],
+  [
+   "how many",
+   "bao nhiêu",
+   "chung",
+   1
+  ],
+  [
+   "how long",
+   "bao lâu",
+   "chung",
+   1
+  ],
+  [
+   "who",
+   "ai",
+   "chung",
+   1
+  ],
+  [
+   "yes",
+   "vâng",
+   "chung",
+   1
+  ],
+  [
+   "no",
+   "không phải",
+   "chung",
+   1
+  ],
+  [
+   "okay",
+   "được rồi",
+   "chung",
+   1
+  ],
+  [
+   "right",
+   "đúng",
+   "chung",
+   1
+  ],
+  [
+   "wrong",
+   "sai",
+   "chung",
+   1
+  ],
+  [
+   "the day before yesterday",
+   "hôm kia",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "the day after tomorrow",
+   "ngày kia",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "this morning",
+   "sáng nay",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "this afternoon",
+   "chiều nay",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "tonight",
+   "tối nay",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "last night",
+   "tối qua",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "tomorrow morning",
+   "sáng mai",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "this week",
+   "tuần này",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "last week",
+   "tuần trước",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "next week",
+   "tuần sau",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "this month",
+   "tháng này",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "next month",
+   "tháng sau",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "this year",
+   "năm nay",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "last year",
+   "năm ngoái",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "next year",
+   "năm sau",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "this weekend",
+   "cuối tuần này",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "last weekend",
+   "cuối tuần trước",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "early this week",
+   "đầu tuần",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "end of the day",
+   "cuối ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "end of the month",
+   "cuối tháng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "noon",
+   "buổi trưa",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "midnight",
+   "nửa đêm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "lunchtime",
+   "giờ ăn trưa",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "a moment ago",
+   "lúc nãy",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "on time",
+   "đúng giờ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "in time",
+   "kịp",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "recently",
+   "gần đây",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "in the future",
+   "sau này",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "every day",
+   "mỗi ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "every week",
+   "mỗi tuần",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "every morning",
+   "mỗi sáng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "all day",
+   "cả ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "all week",
+   "cả tuần",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "half a day",
+   "nửa ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "one day",
+   "một ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "two days",
+   "hai ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "a few days",
+   "vài ngày",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "one week",
+   "một tuần",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "one hour",
+   "một tiếng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "half an hour",
+   "nửa tiếng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "fifteen minutes",
+   "mười lăm phút",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "a few minutes",
+   "vài phút",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "a while",
+   "một lúc",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "long",
+   "lâu",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "a long time",
+   "lâu rồi",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "second",
+   "giây",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Monday",
+   "thứ hai",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Tuesday",
+   "thứ ba",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Wednesday",
+   "thứ tư",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Thursday",
+   "thứ năm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Friday",
+   "thứ sáu",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Saturday",
+   "thứ bảy",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Sunday",
+   "chủ nhật",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "working day",
+   "ngày làm việc",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Lunar New Year",
+   "tết",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "Christmas",
+   "giáng sinh",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "vacation",
+   "kỳ nghỉ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "very tired",
+   "rất mệt",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "exhausted",
+   "kiệt sức",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "sleepy",
+   "buồn ngủ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "fine",
+   "khỏe",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "headache",
+   "đau đầu",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "stomachache",
+   "đau bụng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "fever",
+   "sốt",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "a cold",
+   "cảm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "cough",
+   "ho",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "hurt",
+   "đau",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "cheerful",
+   "vui vẻ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "excited",
+   "hào hứng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "stressed",
+   "căng thẳng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "annoyed",
+   "bực",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "angry",
+   "tức",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "afraid",
+   "sợ",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "shy",
+   "ngại",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "bored",
+   "chán",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "disappointed",
+   "thất vọng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "surprised",
+   "ngạc nhiên",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "confused",
+   "bối rối",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "nervous",
+   "hồi hộp",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "confident",
+   "tự tin",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "calm",
+   "bình tĩnh",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "comfortable",
+   "thoải mái",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "relaxed",
+   "thư giãn",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "proud",
+   "tự hào",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "grateful",
+   "biết ơn",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "miss",
+   "nhớ (ai đó)",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "lonely",
+   "cô đơn",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "hungry",
+   "đói",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "thirsty",
+   "khát",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "full",
+   "no",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "better",
+   "tốt hơn",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "worse",
+   "tệ hơn",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "normal",
+   "bình thường",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "mood",
+   "tâm trạng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "feeling",
+   "cảm giác",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "energy",
+   "năng lượng",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "motivated",
+   "có động lực",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "distracted",
+   "mất tập trung",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "focus",
+   "tập trung",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "overloaded",
+   "quá tải",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "relieved",
+   "nhẹ nhõm",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "go through",
+   "trải qua",
+   "chung",
+   1
+  ],
+  [
+   "go home",
+   "về nhà",
+   "chung",
+   1
+  ],
+  [
+   "come back",
+   "quay lại",
+   "chung",
+   1
+  ],
+  [
+   "go to work",
+   "đi làm",
+   "chung",
+   1
+  ],
+  [
+   "finish work",
+   "tan làm",
+   "chung",
+   1
+  ],
+  [
+   "go to school",
+   "đi học",
+   "chung",
+   1
+  ],
+  [
+   "go to bed",
+   "đi ngủ",
+   "chung",
+   1
+  ],
+  [
+   "get up",
+   "ngủ dậy",
+   "chung",
+   1
+  ],
+  [
+   "have breakfast",
+   "ăn sáng",
+   "chung",
+   1
+  ],
+  [
+   "have lunch",
+   "ăn trưa",
+   "chung",
+   1
+  ],
+  [
+   "have dinner",
+   "ăn tối",
+   "chung",
+   1
+  ],
+  [
+   "take a shower",
+   "tắm",
+   "chung",
+   1
+  ],
+  [
+   "wash",
+   "rửa",
+   "chung",
+   1
+  ],
+  [
+   "do the laundry",
+   "giặt đồ",
+   "chung",
+   1
+  ],
+  [
+   "wear",
+   "mặc",
+   "chung",
+   1
+  ],
+  [
+   "get changed",
+   "thay đồ",
+   "chung",
+   1
+  ],
+  [
+   "jog",
+   "chạy bộ",
+   "chung",
+   1
+  ],
+  [
+   "exercise",
+   "tập thể dục",
+   "chung",
+   1
+  ],
+  [
+   "swim",
+   "bơi",
+   "chung",
+   1
+  ],
+  [
+   "ride a motorbike",
+   "chạy xe",
+   "chung",
+   1
+  ],
+  [
+   "take the bus",
+   "đi xe buýt",
+   "chung",
+   1
+  ],
+  [
+   "book a ride",
+   "đặt xe",
+   "chung",
+   1
+  ],
+  [
+   "sit",
+   "ngồi",
+   "chung",
+   1
+  ],
+  [
+   "stand",
+   "đứng",
+   "chung",
+   1
+  ],
+  [
+   "lie down",
+   "nằm",
+   "chung",
+   1
+  ],
+  [
+   "rest",
+   "nghỉ",
+   "chung",
+   1
+  ],
+  [
+   "take a break",
+   "nghỉ giải lao",
+   "chung",
+   1
+  ],
+  [
+   "watch a movie",
+   "xem phim",
+   "chung",
+   1
+  ],
+  [
+   "listen to music",
+   "nghe nhạc",
+   "chung",
+   1
+  ],
+  [
+   "say",
+   "nói",
+   "chung",
+   1
+  ],
+  [
+   "tell",
+   "kể",
+   "chung",
+   1
+  ],
+  [
+   "ask",
+   "hỏi",
+   "chung",
+   1
+  ],
+  [
+   "text",
+   "nhắn",
+   "chung",
+   1
+  ],
+  [
+   "send",
+   "gửi",
+   "chung",
+   1
+  ],
+  [
+   "receive",
+   "nhận",
+   "chung",
+   1
+  ],
+  [
+   "give",
+   "đưa",
+   "chung",
+   1
+  ],
+  [
+   "take",
+   "lấy",
+   "chung",
+   1
+  ],
+  [
+   "bring",
+   "mang",
+   "chung",
+   1
+  ],
+  [
+   "hold",
+   "cầm",
+   "chung",
+   1
+  ],
+  [
+   "put",
+   "đặt",
+   "chung",
+   1
+  ],
+  [
+   "turn on",
+   "bật",
+   "chung",
+   1
+  ],
+  [
+   "turn off",
+   "tắt",
+   "chung",
+   1
+  ],
+  [
+   "stop",
+   "dừng",
+   "chung",
+   1
+  ],
+  [
+   "continue",
+   "tiếp tục",
+   "chung",
+   1
+  ],
+  [
+   "try hard",
+   "cố",
+   "chung",
+   1
+  ],
+  [
+   "teach",
+   "dạy",
+   "chung",
+   1
+  ],
+  [
+   "practice",
+   "luyện",
+   "chung",
+   1
+  ],
+  [
+   "don't understand",
+   "không hiểu",
+   "chung",
+   1
+  ],
+  [
+   "believe",
+   "tin",
+   "chung",
+   1
+  ],
+  [
+   "see",
+   "thấy",
+   "chung",
+   1
+  ],
+  [
+   "look",
+   "nhìn",
+   "chung",
+   1
+  ],
+  [
+   "look for",
+   "tìm",
+   "chung",
+   1
+  ],
+  [
+   "find",
+   "tìm thấy",
+   "chung",
+   1
+  ],
+  [
+   "lose",
+   "mất",
+   "chung",
+   1
+  ],
+  [
+   "wait",
+   "chờ",
+   "chung",
+   1
+  ],
+  [
+   "meet",
+   "gặp",
+   "chung",
+   1
+  ],
+  [
+   "hate",
+   "ghét",
+   "chung",
+   1
+  ],
+  [
+   "refuse",
+   "từ chối",
+   "chung",
+   1
+  ],
+  [
+   "promise",
+   "hứa",
+   "chung",
+   1
+  ],
+  [
+   "sorry",
+   "xin lỗi",
+   "chung",
+   1
+  ],
+  [
+   "thank you",
+   "cảm ơn",
+   "chung",
+   1
+  ],
+  [
+   "congratulations",
+   "chúc mừng",
+   "chung",
+   1
+  ],
+  [
+   "sell",
+   "bán",
+   "chung",
+   1
+  ],
+  [
+   "spend",
+   "tiêu",
+   "chung",
+   1
+  ],
+  [
+   "borrow",
+   "mượn",
+   "chung",
+   1
+  ],
+  [
+   "lend",
+   "cho mượn",
+   "chung",
+   1
+  ],
+  [
+   "rent",
+   "thuê",
+   "chung",
+   1
+  ],
+  [
+   "break",
+   "làm hỏng",
+   "chung",
+   1
+  ],
+  [
+   "prepare",
+   "chuẩn bị",
+   "chung",
+   1
+  ],
+  [
+   "arrange",
+   "sắp xếp",
+   "chung",
+   1
+  ],
+  [
+   "replace",
+   "thay",
+   "chung",
+   1
+  ],
+  [
+   "reduce",
+   "bớt",
+   "chung",
+   1
+  ],
+  [
+   "remind",
+   "nhắc",
+   "chung",
+   1
+  ],
+  [
+   "let know",
+   "báo",
+   "chung",
+   1
+  ],
+  [
+   "describe",
+   "mô tả",
+   "chung",
+   1
+  ],
+  [
+   "share",
+   "chia sẻ",
+   "chung",
+   1
+  ],
+  [
+   "give feedback",
+   "góp ý",
+   "chung",
+   1
+  ],
+  [
+   "handle",
+   "xử lý",
+   "chung",
+   1
+  ],
+  [
+   "work overtime",
+   "làm thêm",
+   "chung",
+   1
+  ],
+  [
+   "work from home",
+   "làm ở nhà",
+   "chung",
+   1
+  ],
+  [
+   "take a day off",
+   "xin nghỉ",
+   "chung",
+   1
+  ],
+  [
+   "go on a business trip",
+   "đi công tác",
+   "chung",
+   1
+  ],
+  [
+   "have a meeting",
+   "họp",
+   "chung",
+   1
+  ],
+  [
+   "log out",
+   "đăng xuất",
+   "chung",
+   1
+  ],
+  [
+   "install",
+   "cài",
+   "chung",
+   1
+  ],
+  [
+   "fix the bug",
+   "sửa lỗi",
+   "chung",
+   1
+  ],
+  [
+   "get an error",
+   "gặp lỗi",
+   "chung",
+   1
+  ],
+  [
+   "complete",
+   "hoàn thành",
+   "chung",
+   1
+  ],
+  [
+   "hand over",
+   "giao",
+   "chung",
+   1
+  ],
+  [
+   "submit",
+   "nộp",
+   "chung",
+   1
+  ],
+  [
+   "manage",
+   "quản lý",
+   "chung",
+   1
+  ],
+  [
+   "be in charge of",
+   "phụ trách",
+   "chung",
+   1
+  ],
+  [
+   "prioritize",
+   "ưu tiên",
+   "chung",
+   1
+  ],
+  [
+   "be late",
+   "bị trễ",
+   "chung",
+   1
+  ],
+  [
+   "get it done in time",
+   "kịp làm",
+   "chung",
+   1
+  ],
+  [
+   "take care of",
+   "lo",
+   "chung",
+   1
+  ],
+  [
+   "raise",
+   "nuôi",
+   "chung",
+   1
+  ],
+  [
+   "pick up",
+   "đón",
+   "chung",
+   1
+  ],
+  [
+   "lead",
+   "dẫn",
+   "chung",
+   1
+  ],
+  [
+   "move house",
+   "chuyển nhà",
+   "chung",
+   1
+  ],
+  [
+   "go out",
+   "đi chơi",
+   "chung",
+   1
+  ],
+  [
+   "go for a walk",
+   "đi dạo",
+   "chung",
+   1
+  ],
+  [
+   "go shopping",
+   "đi mua sắm",
+   "chung",
+   1
+  ],
+  [
+   "eat out",
+   "đi ăn",
+   "chung",
+   1
+  ],
+  [
+   "go for coffee",
+   "đi cà phê",
+   "chung",
+   1
+  ],
+  [
+   "stay home",
+   "ở nhà",
+   "chung",
+   1
+  ],
+  [
+   "laugh",
+   "cười",
+   "chung",
+   1
+  ],
+  [
+   "cry",
+   "khóc",
+   "chung",
+   1
+  ],
+  [
+   "scold",
+   "la",
+   "chung",
+   1
+  ],
+  [
+   "argue",
+   "cãi nhau",
+   "chung",
+   1
+  ],
+  [
+   "praise",
+   "khen",
+   "chung",
+   1
+  ],
+  [
+   "complain",
+   "phàn nàn",
+   "chung",
+   1
+  ],
+  [
+   "worry about",
+   "lo lắng về",
+   "chung",
+   1
+  ],
+  [
+   "care",
+   "quan tâm",
+   "chung",
+   1
+  ],
+  [
+   "hope",
+   "mong",
+   "chung",
+   1
+  ],
+  [
+   "look forward to",
+   "mong chờ",
+   "chung",
+   1
+  ],
+  [
+   "wish",
+   "ước",
+   "chung",
+   1
+  ],
+  [
+   "win",
+   "thắng",
+   "chung",
+   1
+  ],
+  [
+   "succeed",
+   "thành công",
+   "chung",
+   1
+  ],
+  [
+   "fail",
+   "thất bại",
+   "chung",
+   1
+  ],
+  [
+   "give up",
+   "bỏ cuộc",
+   "chung",
+   1
+  ],
+  [
+   "misunderstand",
+   "hiểu lầm",
+   "chung",
+   1
+  ],
+  [
+   "mix up",
+   "nhầm",
+   "chung",
+   1
+  ],
+  [
+   "guess",
+   "đoán",
+   "chung",
+   1
+  ],
+  [
+   "realize",
+   "nhận ra",
+   "chung",
+   1
+  ],
+  [
+   "pay attention",
+   "chú ý",
+   "chung",
+   1
+  ],
+  [
+   "avoid",
+   "tránh",
+   "chung",
+   1
+  ],
+  [
+   "try again",
+   "thử lại",
+   "chung",
+   1
+  ],
+  [
+   "redo",
+   "làm lại",
+   "chung",
+   1
+  ],
+  [
+   "say again",
+   "nói lại",
+   "chung",
+   1
+  ],
+  [
+   "speak slowly",
+   "nói chậm lại",
+   "chung",
+   1
+  ],
+  [
+   "short",
+   "ngắn",
+   "chung",
+   1
+  ],
+  [
+   "tall",
+   "cao",
+   "chung",
+   1
+  ],
+  [
+   "a lot of",
+   "nhiều",
+   "chung",
+   1
+  ],
+  [
+   "a little",
+   "ít",
+   "chung",
+   1
+  ],
+  [
+   "missing",
+   "thiếu",
+   "chung",
+   1
+  ],
+  [
+   "great",
+   "tuyệt",
+   "chung",
+   1
+  ],
+  [
+   "ugly",
+   "xấu",
+   "chung",
+   1
+  ],
+  [
+   "young",
+   "trẻ",
+   "chung",
+   1
+  ],
+  [
+   "complicated",
+   "phức tạp",
+   "chung",
+   1
+  ],
+  [
+   "necessary",
+   "cần thiết",
+   "chung",
+   1
+  ],
+  [
+   "useful",
+   "hữu ích",
+   "chung",
+   1
+  ],
+  [
+   "convenient",
+   "tiện",
+   "chung",
+   1
+  ],
+  [
+   "inconvenient",
+   "bất tiện",
+   "chung",
+   1
+  ],
+  [
+   "dirty",
+   "bẩn",
+   "chung",
+   1
+  ],
+  [
+   "near",
+   "gần",
+   "chung",
+   1
+  ],
+  [
+   "far",
+   "xa",
+   "chung",
+   1
+  ],
+  [
+   "dangerous",
+   "nguy hiểm",
+   "chung",
+   1
+  ],
+  [
+   "the same",
+   "giống",
+   "chung",
+   1
+  ],
+  [
+   "different",
+   "khác",
+   "chung",
+   1
+  ],
+  [
+   "special",
+   "đặc biệt",
+   "chung",
+   1
+  ],
+  [
+   "popular",
+   "phổ biến",
+   "chung",
+   1
+  ],
+  [
+   "effective",
+   "hiệu quả",
+   "chung",
+   1
+  ],
+  [
+   "professional",
+   "chuyên nghiệp",
+   "chung",
+   1
+  ],
+  [
+   "cute",
+   "dễ thương",
+   "chung",
+   1
+  ],
+  [
+   "serious",
+   "nghiêm túc",
+   "chung",
+   1
+  ],
+  [
+   "hard-working",
+   "chăm chỉ",
+   "chung",
+   1
+  ],
+  [
+   "lazy",
+   "lười",
+   "chung",
+   1
+  ],
+  [
+   "careful",
+   "cẩn thận",
+   "chung",
+   1
+  ],
+  [
+   "patient",
+   "kiên nhẫn",
+   "chung",
+   1
+  ],
+  [
+   "smart",
+   "thông minh",
+   "chung",
+   1
+  ],
+  [
+   "good at",
+   "giỏi",
+   "chung",
+   1
+  ],
+  [
+   "strong",
+   "mạnh",
+   "chung",
+   1
+  ],
+  [
+   "weak",
+   "yếu",
+   "chung",
+   1
+  ],
+  [
+   "bitter",
+   "đắng",
+   "chung",
+   1
+  ],
+  [
+   "hot and humid",
+   "nóng bức",
+   "chung",
+   1
+  ],
+  [
+   "cool",
+   "mát",
+   "chung",
+   1
+  ],
+  [
+   "warm",
+   "ấm",
+   "chung",
+   1
+  ],
+  [
+   "dry",
+   "khô",
+   "chung",
+   1
+  ],
+  [
+   "bright",
+   "sáng sủa",
+   "chung",
+   1
+  ],
+  [
+   "dark",
+   "tối tăm",
+   "chung",
+   1
+  ],
+  [
+   "out of",
+   "hết",
+   "chung",
+   1
+  ],
+  [
+   "broken",
+   "hỏng",
+   "chung",
+   1
+  ],
+  [
+   "delayed",
+   "chậm trễ",
+   "chung",
+   1
+  ],
+  [
+   "official",
+   "chính thức",
+   "chung",
+   1
+  ],
+  [
+   "private",
+   "riêng tư",
+   "chung",
+   1
+  ],
+  [
+   "public",
+   "công khai",
+   "chung",
+   1
+  ],
+  [
+   "a lot of work",
+   "nhiều việc",
+   "chung",
+   1
+  ],
+  [
+   "many people",
+   "nhiều người",
+   "chung",
+   1
+  ],
+  [
+   "many times",
+   "nhiều lần",
+   "chung",
+   1
+  ],
+  [
+   "many things",
+   "nhiều thứ",
+   "chung",
+   1
+  ],
+  [
+   "a lot of time",
+   "nhiều thời gian",
+   "chung",
+   1
+  ],
+  [
+   "little time",
+   "ít thời gian",
+   "chung",
+   1
+  ],
+  [
+   "no time",
+   "không có thời gian",
+   "chung",
+   1
+  ],
+  [
+   "a few",
+   "một vài",
+   "chung",
+   1
+  ],
+  [
+   "all",
+   "tất cả",
+   "chung",
+   1
+  ],
+  [
+   "both",
+   "cả hai",
+   "chung",
+   1
+  ],
+  [
+   "each",
+   "mỗi",
+   "chung",
+   1
+  ],
+  [
+   "half",
+   "một nửa",
+   "chung",
+   1
+  ],
+  [
+   "most",
+   "phần lớn",
+   "chung",
+   1
+  ],
+  [
+   "some",
+   "một số",
+   "chung",
+   1
+  ],
+  [
+   "nobody",
+   "không ai",
+   "chung",
+   1
+  ],
+  [
+   "more than",
+   "hơn",
+   "chung",
+   1
+  ],
+  [
+   "less than",
+   "ít hơn",
+   "chung",
+   1
+  ],
+  [
+   "at most",
+   "nhiều nhất",
+   "chung",
+   1
+  ],
+  [
+   "the first time",
+   "lần đầu",
+   "chung",
+   1
+  ],
+  [
+   "the last time",
+   "lần cuối",
+   "chung",
+   1
+  ],
+  [
+   "next time",
+   "lần sau",
+   "chung",
+   1
+  ],
+  [
+   "once",
+   "một lần",
+   "chung",
+   1
+  ],
+  [
+   "twice",
+   "hai lần",
+   "chung",
+   1
+  ],
+  [
+   "first",
+   "cái đầu tiên",
+   "chung",
+   1
+  ],
+  [
+   "next",
+   "tiếp theo",
+   "chung",
+   1
+  ],
+  [
+   "two",
+   "hai",
+   "chung",
+   1
+  ],
+  [
+   "three",
+   "ba",
+   "chung",
+   1
+  ],
+  [
+   "four",
+   "bốn",
+   "chung",
+   1
+  ],
+  [
+   "six",
+   "sáu",
+   "chung",
+   1
+  ],
+  [
+   "seven",
+   "bảy",
+   "chung",
+   1
+  ],
+  [
+   "eight",
+   "tám",
+   "chung",
+   1
+  ],
+  [
+   "nine",
+   "chín",
+   "chung",
+   1
+  ],
+  [
+   "ten",
+   "mười",
+   "chung",
+   1
+  ],
+  [
+   "twenty",
+   "hai mươi",
+   "chung",
+   1
+  ],
+  [
+   "one hundred",
+   "một trăm",
+   "chung",
+   1
+  ],
+  [
+   "one thousand",
+   "một nghìn",
+   "chung",
+   1
+  ],
+  [
+   "one million",
+   "một triệu",
+   "chung",
+   1
+  ],
+  [
+   "a long day",
+   "một ngày dài",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "a busy day",
+   "ngày bận rộn",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "project",
+   "dự án",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "team meeting",
+   "họp nhóm",
+   "hop",
+   1
+  ],
+  [
+   "client meeting",
+   "họp với khách",
+   "hop",
+   1
+  ],
+  [
+   "online meeting",
+   "họp online",
+   "hop",
+   1
+  ],
+  [
+   "meeting schedule",
+   "lịch họp",
+   "hop",
+   1
+  ],
+  [
+   "presentation",
+   "bài thuyết trình",
+   "hop",
+   1
+  ],
+  [
+   "app",
+   "ứng dụng",
+   "giai-thich-tinh-nang",
+   1
+  ],
+  [
+   "computer",
+   "máy tính",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "internet",
+   "mạng",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "partner",
+   "đối tác",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "company",
+   "công ty",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "meeting room",
+   "phòng họp",
+   "hop",
+   1
+  ],
+  [
+   "desk",
+   "bàn làm việc",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "salary",
+   "lương",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "working hours",
+   "giờ làm việc",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "interview",
+   "buổi phỏng vấn",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "experience",
+   "kinh nghiệm",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "skill",
+   "kỹ năng",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "responsibility",
+   "trách nhiệm",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "opportunity",
+   "cơ hội",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "cost",
+   "chi phí",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "high priority",
+   "ưu tiên cao",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "urgent task",
+   "việc gấp",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "not done yet",
+   "chưa xong",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "in progress",
+   "đang làm",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "waiting",
+   "đang chờ",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "blocked",
+   "bị chặn",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "can't make it in time",
+   "không kịp",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "can we make it in time",
+   "có kịp không",
+   "bao-tien-do",
+   1
+  ],
+  [
+   "let me check",
+   "để tôi kiểm tra",
+   "khach-hoi",
+   1
+  ],
+  [
+   "let me take a look",
+   "để tôi xem lại",
+   "khach-hoi",
+   1
+  ],
+  [
+   "let me ask again",
+   "để tôi hỏi lại",
+   "khach-hoi",
+   1
+  ],
+  [
+   "I'll get back to you",
+   "tôi sẽ báo lại",
+   "khach-hoi",
+   1
+  ],
+  [
+   "what do you mean",
+   "ý bạn là gì",
+   "khach-hoi",
+   1
+  ],
+  [
+   "could you say that again",
+   "bạn nói lại được không",
+   "khach-hoi",
+   1
+  ],
+  [
+   "please speak more slowly",
+   "nói chậm lại giúp tôi",
+   "khach-hoi",
+   1
+  ],
+  [
+   "I see",
+   "tôi hiểu rồi",
+   "khach-hoi",
+   1
+  ],
+  [
+   "I agree",
+   "tôi đồng ý",
+   "hop",
+   1
+  ],
+  [
+   "I think",
+   "tôi nghĩ là",
+   "hop",
+   1
+  ],
+  [
+   "no problem",
+   "không vấn đề gì",
+   "khach-hoi",
+   1
+  ],
+  [
+   "one moment",
+   "chờ một chút",
+   "khach-hoi",
+   1
+  ],
+  [
+   "sorry I'm late",
+   "xin lỗi vì đến trễ",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "thanks for waiting",
+   "cảm ơn đã chờ",
+   "khach-hoi",
+   1
+  ],
+  [
+   "see you",
+   "hẹn gặp lại",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "have a nice weekend",
+   "chúc cuối tuần vui vẻ",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "have a nice day",
+   "chúc một ngày tốt lành",
+   "cong-viec-hang-ngay",
+   1
+  ],
+  [
+   "father",
+   "bố",
+   "gia-dinh",
+   1
+  ],
+  [
+   "mother",
+   "mẹ",
+   "gia-dinh",
+   1
+  ],
+  [
+   "parents",
+   "bố mẹ",
+   "gia-dinh",
+   1
+  ],
+  [
+   "older brother",
+   "anh trai",
+   "gia-dinh",
+   1
+  ],
+  [
+   "older sister",
+   "chị gái",
+   "gia-dinh",
+   1
+  ],
+  [
+   "younger brother",
+   "em trai",
+   "gia-dinh",
+   1
+  ],
+  [
+   "younger sister",
+   "em gái",
+   "gia-dinh",
+   1
+  ],
+  [
+   "siblings",
+   "anh chị em",
+   "gia-dinh",
+   1
+  ],
+  [
+   "son",
+   "con trai",
+   "gia-dinh",
+   1
+  ],
+  [
+   "daughter",
+   "con gái",
+   "gia-dinh",
+   1
+  ],
+  [
+   "husband",
+   "chồng",
+   "gia-dinh",
+   1
+  ],
+  [
+   "wife",
+   "vợ",
+   "gia-dinh",
+   1
+  ],
+  [
+   "grandfather",
+   "ông",
+   "gia-dinh",
+   1
+  ],
+  [
+   "grandmother",
+   "bà",
+   "gia-dinh",
+   1
+  ],
+  [
+   "grandparents",
+   "ông bà",
+   "gia-dinh",
+   1
+  ],
+  [
+   "relatives",
+   "họ hàng",
+   "gia-dinh",
+   1
+  ],
+  [
+   "best friend",
+   "bạn thân",
+   "gia-dinh",
+   1
+  ],
+  [
+   "stranger",
+   "người lạ",
+   "gia-dinh",
+   1
+  ],
+  [
+   "baby",
+   "em bé",
+   "gia-dinh",
+   1
+  ],
+  [
+   "kids",
+   "trẻ con",
+   "gia-dinh",
+   1
+  ],
+  [
+   "adult",
+   "người lớn",
+   "gia-dinh",
+   1
+  ],
+  [
+   "man",
+   "đàn ông",
+   "gia-dinh",
+   1
+  ],
+  [
+   "woman",
+   "phụ nữ",
+   "gia-dinh",
+   1
+  ],
+  [
+   "dog",
+   "con chó",
+   "gia-dinh",
+   1
+  ],
+  [
+   "cat",
+   "con mèo",
+   "gia-dinh",
+   1
+  ],
+  [
+   "meal",
+   "bữa ăn",
+   "an-uong",
+   1
+  ],
+  [
+   "pho",
+   "phở",
+   "an-uong",
+   1
+  ],
+  [
+   "rice noodles",
+   "bún",
+   "an-uong",
+   1
+  ],
+  [
+   "noodles",
+   "mì",
+   "an-uong",
+   1
+  ],
+  [
+   "bread",
+   "bánh mì",
+   "an-uong",
+   1
+  ],
+  [
+   "meat",
+   "thịt",
+   "an-uong",
+   1
+  ],
+  [
+   "beef",
+   "thịt bò",
+   "an-uong",
+   1
+  ],
+  [
+   "shrimp",
+   "tôm",
+   "an-uong",
+   1
+  ],
+  [
+   "egg",
+   "trứng",
+   "an-uong",
+   1
+  ],
+  [
+   "vegetables",
+   "rau",
+   "an-uong",
+   1
+  ],
+  [
+   "snack",
+   "đồ ăn vặt",
+   "an-uong",
+   1
+  ],
+  [
+   "cake",
+   "bánh ngọt",
+   "an-uong",
+   1
+  ],
+  [
+   "milk tea",
+   "trà sữa",
+   "an-uong",
+   1
+  ],
+  [
+   "beer",
+   "bia",
+   "an-uong",
+   1
+  ],
+  [
+   "ice",
+   "đá",
+   "an-uong",
+   1
+  ],
+  [
+   "salt",
+   "muối",
+   "an-uong",
+   1
+  ],
+  [
+   "coffee shop",
+   "quán cà phê",
+   "an-uong",
+   1
+  ],
+  [
+   "take away",
+   "mang về",
+   "an-uong",
+   1
+  ],
+  [
+   "food delivery",
+   "giao đồ ăn",
+   "an-uong",
+   1
+  ],
+  [
+   "the bill",
+   "tính tiền",
+   "an-uong",
+   1
+  ],
+  [
+   "room",
+   "phòng",
+   "nha-cua",
+   1
+  ],
+  [
+   "bedroom",
+   "phòng ngủ",
+   "nha-cua",
+   1
+  ],
+  [
+   "kitchen",
+   "nhà bếp",
+   "nha-cua",
+   1
+  ],
+  [
+   "bathroom",
+   "phòng tắm",
+   "nha-cua",
+   1
+  ],
+  [
+   "door",
+   "cửa",
+   "nha-cua",
+   1
+  ],
+  [
+   "window",
+   "cửa sổ",
+   "nha-cua",
+   1
+  ],
+  [
+   "bed",
+   "giường",
+   "nha-cua",
+   1
+  ],
+  [
+   "chair",
+   "ghế",
+   "nha-cua",
+   1
+  ],
+  [
+   "fridge",
+   "tủ lạnh",
+   "nha-cua",
+   1
+  ],
+  [
+   "air conditioner",
+   "máy lạnh",
+   "nha-cua",
+   1
+  ],
+  [
+   "fan",
+   "quạt",
+   "nha-cua",
+   1
+  ],
+  [
+   "light",
+   "đèn",
+   "nha-cua",
+   1
+  ],
+  [
+   "key",
+   "chìa khóa",
+   "nha-cua",
+   1
+  ],
+  [
+   "road",
+   "con đường",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "intersection",
+   "ngã tư",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "abroad",
+   "nước ngoài",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "shop",
+   "cửa hàng",
+   "mua-sam",
+   1
+  ],
+  [
+   "mall",
+   "trung tâm thương mại",
+   "mua-sam",
+   1
+  ],
+  [
+   "hospital",
+   "bệnh viện",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "pharmacy",
+   "nhà thuốc",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "school",
+   "trường",
+   "hoc-tap",
+   1
+  ],
+  [
+   "station",
+   "ga tàu",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "bus station",
+   "bến xe",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "bicycle",
+   "xe đạp",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "taxi",
+   "taxi",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "plane",
+   "máy bay",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "train",
+   "tàu",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "luggage",
+   "hành lý",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "straight",
+   "thẳng",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "in front of",
+   "phía trước",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "behind",
+   "phía sau",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "next to",
+   "bên cạnh",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "inside",
+   "bên trong",
+   "nha-cua",
+   1
+  ],
+  [
+   "outside",
+   "bên ngoài",
+   "nha-cua",
+   1
+  ],
+  [
+   "under",
+   "dưới",
+   "nha-cua",
+   1
+  ],
+  [
+   "between",
+   "giữa",
+   "nha-cua",
+   1
+  ],
+  [
+   "opposite",
+   "đối diện",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "nearby",
+   "gần đây (nơi chốn)",
+   "di-lai-du-lich",
+   1
+  ],
+  [
+   "card",
+   "thẻ ngân hàng",
+   "mua-sam",
+   1
+  ],
+  [
+   "bank transfer",
+   "chuyển khoản",
+   "mua-sam",
+   1
+  ],
+  [
+   "shirt",
+   "áo",
+   "mua-sam",
+   1
+  ],
+  [
+   "pants",
+   "quần",
+   "mua-sam",
+   1
+  ],
+  [
+   "bag",
+   "túi",
+   "mua-sam",
+   1
+  ],
+  [
+   "wallet",
+   "ví",
+   "mua-sam",
+   1
+  ],
+  [
+   "glasses",
+   "kính",
+   "mua-sam",
+   1
+  ],
+  [
+   "charger",
+   "sạc",
+   "mua-sam",
+   1
+  ],
+  [
+   "headphones",
+   "tai nghe",
+   "mua-sam",
+   1
+  ],
+  [
+   "things",
+   "đồ dùng",
+   "mua-sam",
+   1
+  ],
+  [
+   "medicine",
+   "thuốc",
+   "mua-sam",
+   1
+  ],
+  [
+   "it's raining",
+   "trời mưa",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "it's cold",
+   "trời lạnh",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "it's hot",
+   "trời nóng",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "wind",
+   "gió",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "storm",
+   "bão",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "rainy season",
+   "mùa mưa",
+   "thoi-tiet",
+   1
+  ],
+  [
+   "game",
+   "trò chơi",
+   "so-thich",
+   1
+  ],
+  [
+   "sports",
+   "thể thao",
+   "so-thich",
+   1
+  ],
+  [
+   "football",
+   "bóng đá",
+   "so-thich",
+   1
+  ],
+  [
+   "take photos",
+   "chụp ảnh",
+   "so-thich",
+   1
+  ],
+  [
+   "draw",
+   "vẽ",
+   "so-thich",
+   1
+  ],
+  [
+   "sing",
+   "hát",
+   "so-thich",
+   1
+  ],
+  [
+   "dance",
+   "nhảy",
+   "so-thich",
+   1
+  ],
+  [
+   "health",
+   "sức khỏe",
+   "suc-khoe-mot-ngay",
+   1
+  ],
+  [
+   "English",
+   "tiếng anh",
+   "hoc-tap",
+   1
+  ],
+  [
+   "Vietnamese",
+   "tiếng việt",
+   "hoc-tap",
+   1
+  ],
+  [
+   "vocabulary",
+   "từ vựng",
+   "hoc-tap",
+   1
+  ],
+  [
+   "grammar",
+   "ngữ pháp",
+   "hoc-tap",
+   1
+  ],
+  [
+   "pronunciation",
+   "phát âm",
+   "hoc-tap",
+   1
+  ],
+  [
+   "lesson",
+   "bài học",
+   "hoc-tap",
+   1
+  ],
+  [
+   "certificate",
+   "chứng chỉ",
+   "hoc-tap",
+   1
+  ],
+  [
+   "I'm tired today",
+   "hôm nay tôi mệt",
+   "chung",
+   1
+  ],
+  [
+   "I'm so busy",
+   "tôi bận quá",
+   "chung",
+   1
+  ],
+  [
+   "I'm fine",
+   "tôi khỏe",
+   "chung",
+   1
+  ],
+  [
+   "I'm okay",
+   "tôi ổn",
+   "chung",
+   1
+  ],
+  [
+   "not bad",
+   "không tệ",
+   "chung",
+   1
+  ],
+  [
+   "just normal",
+   "bình thường thôi",
+   "chung",
+   1
+  ],
+  [
+   "I have a lot of work",
+   "tôi có nhiều việc",
+   "chung",
+   1
+  ],
+  [
+   "I have to work overtime",
+   "tôi phải làm thêm",
+   "chung",
+   1
+  ],
+  [
+   "I didn't sleep enough",
+   "tôi ngủ không đủ",
+   "chung",
+   1
+  ],
+  [
+   "I slept late",
+   "tôi ngủ muộn",
+   "chung",
+   1
+  ],
+  [
+   "I got up early",
+   "tôi dậy sớm",
+   "chung",
+   1
+  ],
+  [
+   "I was late",
+   "tôi đến muộn",
+   "chung",
+   1
+  ],
+  [
+   "I have a meeting",
+   "tôi có một cuộc họp",
+   "chung",
+   1
+  ],
+  [
+   "I just finished a meeting",
+   "tôi vừa họp xong",
+   "chung",
+   1
+  ],
+  [
+   "I'm working on it",
+   "tôi đang làm",
+   "chung",
+   1
+  ],
+  [
+   "I'm almost done",
+   "tôi sắp xong",
+   "chung",
+   1
+  ],
+  [
+   "I'm done",
+   "tôi xong rồi",
+   "chung",
+   1
+  ],
+  [
+   "I forgot",
+   "tôi quên mất",
+   "chung",
+   1
+  ],
+  [
+   "I don't know",
+   "tôi không biết",
+   "chung",
+   1
+  ],
+  [
+   "I think so",
+   "tôi nghĩ vậy",
+   "chung",
+   1
+  ],
+  [
+   "I hope so",
+   "tôi hy vọng vậy",
+   "chung",
+   1
+  ],
+  [
+   "I'm very happy",
+   "tôi rất vui",
+   "chung",
+   1
+  ],
+  [
+   "I'm a bit worried",
+   "tôi hơi lo",
+   "chung",
+   1
+  ],
+  [
+   "that's interesting",
+   "thú vị đấy",
+   "chung",
+   1
+  ],
+  [
+   "that's a pity",
+   "tiếc quá",
+   "chung",
+   1
+  ],
+  [
+   "unfortunately",
+   "không may",
+   "chung",
+   1
+  ],
+  [
+   "luckily",
+   "may mắn là",
+   "chung",
+   1
+  ],
+  [
+   "as I said",
+   "như tôi đã nói",
+   "chung",
+   1
+  ],
+  [
+   "at first",
+   "lúc đầu",
+   "chung",
+   1
+  ],
+  [
+   "after that",
+   "sau đó",
+   "chung",
+   1
+  ],
+  [
+   "in the end",
+   "cuối cùng thì",
+   "chung",
+   1
+  ],
+  [
+   "meanwhile",
+   "trong lúc đó",
+   "chung",
+   1
+  ],
+  [
+   "right away",
+   "ngay lập tức",
+   "chung",
+   1
+  ],
+  [
+   "slowly",
+   "từ từ",
+   "chung",
+   1
+  ],
+  [
+   "it depends on",
+   "tùy vào",
+   "chung",
+   1
+  ],
+  [
+   "let's go",
+   "đi thôi",
+   "chung",
+   1
+  ],
+  [
+   "let's see",
+   "để xem",
+   "chung",
+   1
+  ],
+  [
+   "that's all",
+   "thế thôi",
+   "chung",
    1
   ]
+ ],
+ "wordInfo": {
+  "screen": {
+   "pos": "n, v",
+   "ipa": "/skriːn/",
+   "collo": [
+    "on the screen",
+    "home screen",
+    "main screen"
+   ],
+   "fam": [
+    "screenshot"
+   ]
+  },
+  "click": {
+   "pos": "v, n",
+   "ipa": "/klɪk/",
+   "collo": [
+    "click on",
+    "click the button",
+    "double-click"
+   ],
+   "diff": "click = chuột · tap = chạm trên điện thoại"
+  },
+  "button": {
+   "pos": "n",
+   "ipa": "/ˈbʌtn/",
+   "collo": [
+    "click the button",
+    "Save button",
+    "press a button"
+   ]
+  },
+  "page": {
+   "pos": "n",
+   "ipa": "/peɪdʒ/",
+   "collo": [
+    "home page",
+    "next page",
+    "on this page"
+   ],
+   "diff": "page = trang trên web/app · screen = cả màn hình"
+  },
+  "tab": {
+   "pos": "n",
+   "ipa": "/tæb/",
+   "collo": [
+    "open a tab",
+    "switch tabs",
+    "the Payment tab"
+   ]
+  },
+  "list": {
+   "pos": "n, v",
+   "ipa": "/lɪst/",
+   "collo": [
+    "a list of",
+    "client list",
+    "on the list"
+   ]
+  },
+  "field": {
+   "pos": "n",
+   "ipa": "/fiːld/",
+   "collo": [
+    "required field",
+    "fill in a field",
+    "empty field"
+   ]
+  },
+  "filter": {
+   "pos": "n, v",
+   "ipa": "/ˈfɪltər/",
+   "collo": [
+    "filter by date",
+    "use a filter",
+    "clear the filter"
+   ],
+   "diff": "filter = lọc bớt · search = tìm một thứ"
+  },
+  "search": {
+   "pos": "n, v",
+   "ipa": "/sɜːrtʃ/",
+   "collo": [
+    "search for",
+    "search bar",
+    "search by name"
+   ],
+   "diff": "search = thao tác tìm · find = tìm thấy",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "look for",
+     "vi": "tìm",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "look for = đang tìm · find = tìm thấy",
+     "collo": "look for a job · look for my keys"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "find",
+     "vi": "tìm thấy",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/faɪnd/",
+     "diff": "search = thao tác tìm · find = tìm thấy",
+     "collo": "find a bug · find out"
+    }
+   ]
+  },
+  "save": {
+   "pos": "v",
+   "ipa": "/seɪv/",
+   "collo": [
+    "save changes",
+    "save a file",
+    "save time"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "lose",
+     "vi": "mất",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/luːz/",
+     "collo": "lose my phone · lose time"
+    }
+   ]
+  },
+  "cancel": {
+   "pos": "v",
+   "ipa": "/ˈkænsl/",
+   "collo": [
+    "cancel an appointment",
+    "cancel the order",
+    "cancel button"
+   ],
+   "fam": [
+    "cancellation"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "confirm",
+     "vi": "xác nhận",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/kənˈfɜːrm/",
+     "collo": "confirm the date · confirm by email · please confirm"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "book",
+     "vi": "sách, đặt (lịch)",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/bʊk/",
+     "collo": "read a book · book an appointment"
+    }
+   ]
+  },
+  "delete": {
+   "pos": "v",
+   "ipa": "/dɪˈliːt/",
+   "collo": [
+    "delete a record",
+    "delete a file",
+    "can't delete"
+   ],
+   "fam": [
+    "deletion"
+   ],
+   "diff": "delete = xóa hẳn · remove = bỏ ra (có thể còn ở chỗ khác)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "remove",
+     "vi": "bỏ ra",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/rɪˈmuːv/",
+     "diff": "delete = xóa hẳn · remove = bỏ ra (có thể còn ở chỗ khác)",
+     "collo": "remove an item · remove from the list"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "add",
+     "vi": "thêm",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/æd/",
+     "collo": "add a note · add to the list · add a new line"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "create",
+     "vi": "tạo",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/kriˈeɪt/",
+     "collo": "create an account · create an invoice · create a new record"
+    }
+   ]
+  },
+  "edit": {
+   "pos": "v",
+   "ipa": "/ˈedɪt/",
+   "collo": [
+    "edit a record",
+    "edit the price",
+    "edit mode"
+   ],
+   "fam": [
+    "editor",
+    "edition"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "change",
+     "vi": "thay đổi",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃeɪndʒ/",
+     "collo": "make a change · change the date · small change"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "update",
+     "vi": "cập nhật",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/ʌpˈdeɪt/ (v) · /ˈʌpdeɪt/ (n)",
+     "collo": "update the status · latest update · send an update"
+    }
+   ]
+  },
+  "update": {
+   "pos": "v, n",
+   "ipa": "/ʌpˈdeɪt/ (v) · /ˈʌpdeɪt/ (n)",
+   "collo": [
+    "update the status",
+    "latest update",
+    "send an update"
+   ],
+   "fam": [
+    "updated"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "change",
+     "vi": "thay đổi",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃeɪndʒ/",
+     "collo": "make a change · change the date · small change"
+    }
+   ]
+  },
+  "create": {
+   "pos": "v",
+   "ipa": "/kriˈeɪt/",
+   "collo": [
+    "create an account",
+    "create an invoice",
+    "create a new record"
+   ],
+   "fam": [
+    "creation",
+    "creative"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "add",
+     "vi": "thêm",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/æd/",
+     "collo": "add a note · add to the list · add a new line"
+    }
+   ]
+  },
+  "open": {
+   "pos": "adj, v",
+   "ipa": "/ˈoʊpən/",
+   "collo": [
+    "open a file",
+    "open the app",
+    "open a tab"
+   ],
+   "fam": [
+    "opening"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "close",
+     "vi": "đóng",
+     "dir": "vi-en",
+     "pos": "v, n, adj, adv",
+     "ipa": "/kloʊz/",
+     "collo": "close the window · close a ticket · close the app"
+    }
+   ]
+  },
+  "close": {
+   "pos": "v, n, adj, adv",
+   "ipa": "/kloʊz/",
+   "collo": [
+    "close the window",
+    "close a ticket",
+    "close the app"
+   ],
+   "fam": [
+    "closed"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "open",
+     "vi": "mở",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/ˈoʊpən/",
+     "collo": "open a file · open the app · open a tab"
+    }
+   ]
+  },
+  "show": {
+   "pos": "v, n",
+   "ipa": "/ʃoʊ/",
+   "collo": [
+    "show you",
+    "show the details",
+    "show a message"
+   ],
+   "diff": "show = cho xem · see = tự nhìn thấy",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "hide",
+     "vi": "ẩn",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/haɪd/",
+     "collo": "hide a column · hide the details"
+    }
+   ]
+  },
+  "hide": {
+   "pos": "v",
+   "ipa": "/haɪd/",
+   "collo": [
+    "hide a column",
+    "hide the details"
+   ],
+   "fam": [
+    "hidden"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "show",
+     "vi": "hiện, cho xem",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ʃoʊ/",
+     "diff": "show = cho xem · see = tự nhìn thấy",
+     "collo": "show you · show the details · show a message"
+    }
+   ]
+  },
+  "select": {
+   "pos": "v",
+   "ipa": "/sɪˈlekt/",
+   "collo": [
+    "select a client",
+    "select all",
+    "select from the list"
+   ],
+   "fam": [
+    "selection"
+   ],
+   "diff": "select = chọn trên màn hình · choose = chọn nói chung"
+  },
+  "add": {
+   "pos": "v",
+   "ipa": "/æd/",
+   "collo": [
+    "add a note",
+    "add to the list",
+    "add a new line"
+   ],
+   "fam": [
+    "addition"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "remove",
+     "vi": "bỏ ra",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/rɪˈmuːv/",
+     "collo": "remove an item · remove from the list"
+    }
+   ]
+  },
+  "remove": {
+   "pos": "v",
+   "ipa": "/rɪˈmuːv/",
+   "collo": [
+    "remove an item",
+    "remove from the list"
+   ],
+   "fam": [
+    "removal"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "add",
+     "vi": "thêm",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/æd/",
+     "collo": "add a note · add to the list · add a new line"
+    }
+   ]
+  },
+  "check": {
+   "pos": "v, n",
+   "ipa": "/tʃek/",
+   "collo": [
+    "check the data",
+    "double-check",
+    "check again"
+   ],
+   "fam": [
+    "checklist"
+   ],
+   "diff": "check = xem nhanh · test = chạy thử có kịch bản",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "review",
+     "vi": "xem lại, rà soát",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/rɪˈvjuː/",
+     "collo": "review the data · code review · review again"
+    }
+   ]
+  },
+  "test": {
+   "pos": "n, v",
+   "ipa": "/test/",
+   "collo": [
+    "test a feature",
+    "run a test",
+    "test case"
+   ],
+   "fam": [
+    "tester",
+    "testing"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "try",
+     "vi": "thử",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/traɪ/",
+     "collo": "try to · try again · give it a try"
+    }
+   ]
+  },
+  "fix": {
+   "pos": "v, n",
+   "ipa": "/fɪks/",
+   "collo": [
+    "fix a bug",
+    "fix the problem",
+    "quick fix"
+   ],
+   "diff": "fix = sửa lỗi · edit = sửa nội dung",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "repair",
+     "vi": "sửa chữa",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈper/",
+     "collo": "repair the printer"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "solve",
+     "vi": "giải quyết",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/sɑːlv/",
+     "collo": "solve a problem"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "break",
+     "vi": "làm hỏng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/breɪk/",
+     "collo": "break the rules · take a break"
+    }
+   ]
+  },
+  "bug": {
+   "pos": "n",
+   "ipa": "/bʌɡ/",
+   "collo": [
+    "find a bug",
+    "fix a bug",
+    "report a bug"
+   ],
+   "diff": "bug = lỗi phần mềm · error = thông báo lỗi",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "error",
+     "vi": "lỗi",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈerər/",
+     "diff": "bug = lỗi phần mềm · error = thông báo lỗi",
+     "collo": "error message · get an error · system error"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "issue",
+     "vi": "vấn đề",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/ˈɪʃuː/",
+     "diff": "issue = nhẹ, lịch sự hơn problem",
+     "collo": "have an issue · small issue · fix the issue"
+    }
+   ]
+  },
+  "issue": {
+   "pos": "n, v",
+   "ipa": "/ˈɪʃuː/",
+   "collo": [
+    "have an issue",
+    "small issue",
+    "fix the issue"
+   ],
+   "diff": "issue = nhẹ, lịch sự hơn problem",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "problem",
+     "vi": "vấn đề",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈprɑːbləm/",
+     "diff": "issue = nhẹ, lịch sự hơn problem",
+     "collo": "have a problem · no problem · solve a problem"
+    }
+   ]
+  },
+  "feature": {
+   "pos": "n, v",
+   "ipa": "/ˈfiːtʃər/",
+   "collo": [
+    "new feature",
+    "main feature",
+    "feature request"
+   ]
+  },
+  "release": {
+   "pos": "v, n",
+   "ipa": "/rɪˈliːs/",
+   "collo": [
+    "new release",
+    "release date",
+    "release notes"
+   ]
+  },
+  "version": {
+   "pos": "n",
+   "ipa": "/ˈvɜːrʒn/",
+   "collo": [
+    "new version",
+    "latest version",
+    "old version"
+   ]
+  },
+  "system": {
+   "pos": "n",
+   "ipa": "/ˈsɪstəm/",
+   "collo": [
+    "the system",
+    "in the system",
+    "system error"
+   ]
+  },
+  "user": {
+   "pos": "n",
+   "ipa": "/ˈjuːzər/",
+   "collo": [
+    "new user",
+    "user account",
+    "end user"
+   ],
+   "fam": [
+    "use",
+    "useful"
+   ],
+   "diff": "user = người dùng app · customer = khách mua"
+  },
+  "admin": {
+   "pos": "n",
+   "ipa": "/ˈædmɪn/",
+   "collo": [
+    "admin account",
+    "admin role",
+    "ask the admin"
+   ]
+  },
+  "role": {
+   "pos": "n",
+   "ipa": "/roʊl/",
+   "collo": [
+    "user role",
+    "admin role",
+    "change the role"
+   ]
+  },
+  "permission": {
+   "pos": "n",
+   "ipa": "/pərˈmɪʃn/",
+   "collo": [
+    "have permission",
+    "give permission",
+    "no permission"
+   ],
+   "fam": [
+    "permit"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "access",
+     "vi": "quyền truy cập",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈækses/",
+     "collo": "have access · give access · no access"
+    }
+   ]
+  },
+  "data": {
+   "pos": "n",
+   "ipa": "/ˈdeɪtə/",
+   "collo": [
+    "enter data",
+    "client data",
+    "data is saved"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "information",
+     "vi": "thông tin",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˌɪnfərˈmeɪʃn/",
+     "diff": "information không đếm được",
+     "collo": "more information"
+    }
+   ]
+  },
+  "report": {
+   "pos": "n, v",
+   "ipa": "/rɪˈpɔːrt/",
+   "collo": [
+    "monthly report",
+    "run a report",
+    "send a report"
+   ],
+   "fam": [
+    "reporter"
+   ]
+  },
+  "dashboard": {
+   "pos": "n",
+   "ipa": "/ˈdæʃbɔːrd/",
+   "collo": [
+    "on the dashboard",
+    "main dashboard"
+   ]
+  },
+  "settings": {
+   "pos": "n (số nhiều của setting)",
+   "ipa": "/ˈsetɪŋz/",
+   "collo": [
+    "go to Settings",
+    "change the settings",
+    "default settings"
+   ],
+   "fam": [
+    "set",
+    "setting"
+   ]
+  },
+  "status": {
+   "pos": "n",
+   "ipa": "/ˈsteɪtəs/",
+   "collo": [
+    "check the status",
+    "change the status",
+    "status is Paid"
+   ]
+  },
+  "record": {
+   "pos": "n, v",
+   "ipa": "/ˈrekərd/ (n) · /rɪˈkɔːrd/ (v)",
+   "collo": [
+    "a client record",
+    "create a record",
+    "record a payment"
+   ],
+   "fam": [
+    "recording"
+   ]
+  },
+  "log": {
+   "pos": "n, v",
+   "ipa": "/lɔːɡ/",
+   "collo": [
+    "check the log",
+    "log in",
+    "audit log"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "record",
+     "vi": "bản ghi, ghi lại",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈrekərd/ (n) · /rɪˈkɔːrd/ (v)",
+     "collo": "a client record · create a record · record a payment"
+    }
+   ]
+  },
+  "note": {
+   "pos": "n, v",
+   "ipa": "/noʊt/",
+   "collo": [
+    "add a note",
+    "take notes",
+    "a short note"
+   ]
+  },
+  "task": {
+   "pos": "n",
+   "ipa": "/tæsk/",
+   "collo": [
+    "a task",
+    "daily task",
+    "finish a task"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "job",
+     "vi": "công việc",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/dʒɑːb/",
+     "collo": "my job · new job · good job"
+    }
+   ]
+  },
+  "deadline": {
+   "pos": "n",
+   "ipa": "/ˈdedlaɪn/",
+   "collo": [
+    "meet the deadline",
+    "miss the deadline",
+    "tight deadline"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "due date",
+     "vi": "ngày đến hạn",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/duː deɪt/",
+     "collo": "the due date · before the due date"
+    }
+   ]
+  },
+  "meeting": {
+   "pos": "n",
+   "ipa": "/ˈmiːtɪŋ/",
+   "collo": [
+    "have a meeting",
+    "team meeting",
+    "in a meeting"
+   ],
+   "fam": [
+    "meet"
+   ]
+  },
+  "demo": {
+   "pos": "n, v",
+   "ipa": "/ˈdemoʊ/",
+   "collo": [
+    "give a demo",
+    "product demo",
+    "demo day"
+   ],
+   "fam": [
+    "demonstrate"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "presentation",
+     "vi": "bài thuyết trình",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˌpriːzenˈteɪʃn/",
+     "collo": "give a presentation · prepare a presentation"
+    }
+   ]
+  },
+  "client": {
+   "pos": "n",
+   "ipa": "/ˈklaɪənt/",
+   "collo": [
+    "new client",
+    "client meeting",
+    "meet the client"
+   ],
+   "diff": "client = khách dùng dịch vụ lâu dài · customer = người mua",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "customer",
+     "vi": "khách hàng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈkʌstəmər/",
+     "diff": "client = khách dùng dịch vụ lâu dài · customer = người mua",
+     "collo": "new customer · customer service · happy customer"
+    }
+   ]
+  },
+  "team": {
+   "pos": "n",
+   "ipa": "/tiːm/",
+   "collo": [
+    "my team",
+    "team meeting",
+    "on the team"
+   ],
+   "fam": [
+    "teammate",
+    "teamwork"
+   ]
+  },
+  "developer": {
+   "pos": "n",
+   "ipa": "/dɪˈveləpər/",
+   "collo": [
+    "ask the developer",
+    "senior developer"
+   ],
+   "fam": [
+    "develop",
+    "development"
+   ]
+  },
+  "tester": {
+   "pos": "n",
+   "ipa": "/ˈtestər/",
+   "collo": [
+    "the tester",
+    "ask the tester"
+   ],
+   "fam": [
+    "test"
+   ]
+  },
+  "requirement": {
+   "pos": "n",
+   "ipa": "/rɪˈkwaɪərmənt/",
+   "collo": [
+    "new requirement",
+    "meet the requirements"
+   ],
+   "fam": [
+    "require",
+    "required"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "need",
+     "vi": "cần",
+     "dir": "vi-en",
+     "pos": "v, n, modal v",
+     "ipa": "/niːd/",
+     "collo": "need to · need help · I need"
+    }
+   ]
+  },
+  "feedback": {
+   "pos": "n",
+   "ipa": "/ˈfiːdbæk/",
+   "collo": [
+    "give feedback",
+    "get feedback",
+    "good feedback"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "comment",
+     "vi": "nhận xét",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈkɑːment/",
+     "collo": "leave a comment · any comments?"
+    }
+   ]
+  },
+  "question": {
+   "pos": "n, v",
+   "ipa": "/ˈkwestʃən/",
+   "collo": [
+    "ask a question",
+    "good question",
+    "any questions"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "answer",
+     "vi": "câu trả lời",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈænsər/",
+     "diff": "answer = trả lời câu hỏi · reply = trả lời tin nhắn",
+     "collo": "answer a question · the answer is"
+    }
+   ]
+  },
+  "answer": {
+   "pos": "n, v",
+   "ipa": "/ˈænsər/",
+   "collo": [
+    "answer a question",
+    "the answer is"
+   ],
+   "diff": "answer = trả lời câu hỏi · reply = trả lời tin nhắn",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "reply",
+     "vi": "trả lời",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈplaɪ/",
+     "diff": "answer = trả lời câu hỏi · reply = trả lời tin nhắn",
+     "collo": "reply to an email · quick reply · no reply"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "question",
+     "vi": "câu hỏi",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/ˈkwestʃən/",
+     "collo": "ask a question · good question · any questions"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "ask",
+     "vi": "hỏi",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/æsk/",
+     "collo": "ask a question · ask for help"
+    }
+   ]
+  },
+  "option": {
+   "pos": "n",
+   "ipa": "/ˈɑːpʃn/",
+   "collo": [
+    "an option",
+    "choose an option",
+    "another option"
+   ],
+   "fam": [
+    "optional"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "choice",
+     "vi": "sự lựa chọn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/tʃɔɪs/",
+     "collo": "make a choice · good choice"
+    }
+   ]
+  },
+  "change": {
+   "pos": "v, n",
+   "ipa": "/tʃeɪndʒ/",
+   "collo": [
+    "make a change",
+    "change the date",
+    "small change"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "update",
+     "vi": "cập nhật",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ʌpˈdeɪt/ (v) · /ˈʌpdeɪt/ (n)",
+     "collo": "update the status · latest update · send an update"
+    }
+   ]
+  },
+  "step": {
+   "pos": "n, v",
+   "ipa": "/step/",
+   "collo": [
+    "first step",
+    "next step",
+    "step by step"
+   ]
+  },
+  "flow": {
+   "pos": "v, n",
+   "ipa": "/floʊ/",
+   "collo": [
+    "user flow",
+    "the flow",
+    "payment flow"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "process",
+     "vi": "quy trình",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈprɑːses/",
+     "diff": "process = quy trình · flow = luồng trên màn hình",
+     "collo": "the process · payment process · process an order"
+    }
+   ]
+  },
+  "rule": {
+   "pos": "n, v",
+   "ipa": "/ruːl/",
+   "collo": [
+    "a rule",
+    "follow the rule",
+    "business rule"
+   ]
+  },
+  "example": {
+   "pos": "n",
+   "ipa": "/ɪɡˈzæmpl/",
+   "collo": [
+    "for example",
+    "give an example",
+    "a good example"
+   ]
+  },
+  "problem": {
+   "pos": "n",
+   "ipa": "/ˈprɑːbləm/",
+   "collo": [
+    "have a problem",
+    "no problem",
+    "solve a problem"
+   ],
+   "diff": "problem = nặng hơn issue",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "issue",
+     "vi": "vấn đề",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈɪʃuː/",
+     "diff": "problem = nặng hơn issue",
+     "collo": "have an issue · small issue · fix the issue"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "solution",
+     "vi": "giải pháp",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/səˈluːʃn/",
+     "collo": "find a solution · a good solution"
+    }
+   ]
+  },
+  "solution": {
+   "pos": "n",
+   "ipa": "/səˈluːʃn/",
+   "collo": [
+    "find a solution",
+    "a good solution"
+   ],
+   "fam": [
+    "solve"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "answer",
+     "vi": "câu trả lời",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈænsər/",
+     "diff": "answer = trả lời câu hỏi · reply = trả lời tin nhắn",
+     "collo": "answer a question · the answer is"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "fix",
+     "vi": "sửa (lỗi)",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/fɪks/",
+     "diff": "fix = sửa lỗi · edit = sửa nội dung",
+     "collo": "fix a bug · fix the problem · quick fix"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "problem",
+     "vi": "vấn đề",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈprɑːbləm/",
+     "diff": "problem = nặng hơn issue",
+     "collo": "have a problem · no problem · solve a problem"
+    }
+   ]
+  },
+  "plan": {
+   "pos": "n, v",
+   "ipa": "/plæn/",
+   "collo": [
+    "make a plan",
+    "the plan is",
+    "plan to"
+   ],
+   "fam": [
+    "planning"
+   ]
+  },
+  "schedule": {
+   "pos": "n, v",
+   "ipa": "/ˈskedʒuːl/",
+   "collo": [
+    "on schedule",
+    "busy schedule",
+    "schedule a meeting"
+   ]
+  },
+  "appointment": {
+   "pos": "n",
+   "ipa": "/əˈpɔɪntmənt/",
+   "collo": [
+    "make an appointment",
+    "book an appointment",
+    "cancel an appointment"
+   ],
+   "fam": [
+    "appoint"
+   ],
+   "diff": "appointment = lịch hẹn có giờ · meeting = cuộc họp"
+  },
+  "reschedule": {
+   "pos": "v",
+   "ipa": "/ˌriːˈskedʒuːl/",
+   "collo": [
+    "reschedule a meeting",
+    "reschedule the appointment"
+   ],
+   "fam": [
+    "schedule"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "move",
+     "vi": "chuyển (nhà)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/muːv/",
+     "collo": "move to a new house · move the meeting"
+    }
+   ]
+  },
+  "reminder": {
+   "pos": "n",
+   "ipa": "/rɪˈmaɪndər/",
+   "collo": [
+    "send a reminder",
+    "set a reminder",
+    "a quick reminder"
+   ],
+   "fam": [
+    "remind"
+   ]
+  },
+  "invoice": {
+   "pos": "n, v",
+   "ipa": "/ˈɪnvɔɪs/",
+   "collo": [
+    "create an invoice",
+    "send an invoice",
+    "pay an invoice"
+   ],
+   "diff": "invoice = hóa đơn công ty · bill = hóa đơn đời thường"
+  },
+  "payment": {
+   "pos": "n",
+   "ipa": "/ˈpeɪmənt/",
+   "collo": [
+    "make a payment",
+    "take a payment",
+    "payment method"
+   ],
+   "fam": [
+    "pay"
+   ]
+  },
+  "balance": {
+   "pos": "n, v",
+   "ipa": "/ˈbæləns/",
+   "collo": [
+    "check the balance",
+    "the balance is"
+   ]
+  },
+  "deposit": {
+   "pos": "n, v",
+   "ipa": "/dɪˈpɑːzɪt/",
+   "collo": [
+    "pay a deposit",
+    "take a deposit"
+   ]
+  },
+  "refund": {
+   "pos": "n, v",
+   "ipa": "/ˈriːfʌnd/ (n) · /rɪˈfʌnd/ (v)",
+   "collo": [
+    "get a refund",
+    "give a refund",
+    "full refund"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "payment",
+     "vi": "khoản thanh toán",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈpeɪmənt/",
+     "collo": "make a payment · take a payment · payment method"
+    }
+   ]
+  },
+  "cash": {
+   "pos": "n",
+   "ipa": "/kæʃ/",
+   "collo": [
+    "pay in cash",
+    "cash payment"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "card",
+     "vi": "thẻ ngân hàng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/kɑːrd/",
+     "collo": "pay by card · credit card"
+    }
+   ]
+  },
+  "credit": {
+   "pos": "n, v",
+   "ipa": "/ˈkredɪt/",
+   "collo": [
+    "account credit",
+    "use the credit"
+   ]
+  },
+  "price": {
+   "pos": "n, v",
+   "ipa": "/praɪs/",
+   "collo": [
+    "the price is",
+    "price list",
+    "low price"
+   ],
+   "diff": "price = giá bán · cost = chi phí bỏ ra",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cost",
+     "vi": "chi phí",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/kɔːst/",
+     "diff": "price = giá bán · cost = chi phí bỏ ra",
+     "collo": "the cost of · low cost"
+    }
+   ]
+  },
+  "total": {
+   "pos": "adj, n, v",
+   "ipa": "/ˈtoʊtl/",
+   "collo": [
+    "the total is",
+    "in total",
+    "total amount"
+   ]
+  },
+  "amount": {
+   "pos": "n, v",
+   "ipa": "/əˈmaʊnt/",
+   "collo": [
+    "the amount",
+    "a small amount",
+    "total amount"
+   ],
+   "diff": "amount = số lượng không đếm được · number = đếm được"
+  },
+  "reason": {
+   "pos": "n",
+   "ipa": "/ˈriːzn/",
+   "collo": [
+    "the reason is",
+    "for this reason",
+    "a good reason"
+   ],
+   "fam": [
+    "reasonable"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cause",
+     "vi": "nguyên nhân",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/kɔːz/",
+     "diff": "cause = gây ra (sự cố) · reason = lý do (giải thích)",
+     "collo": "the cause of · root cause · cause a problem"
+    }
+   ]
+  },
+  "warning": {
+   "pos": "n",
+   "ipa": "/ˈwɔːrnɪŋ/",
+   "collo": [
+    "show a warning",
+    "warning message"
+   ],
+   "fam": [
+    "warn"
+   ]
+  },
+  "message": {
+   "pos": "n",
+   "ipa": "/ˈmesɪdʒ/",
+   "collo": [
+    "send a message",
+    "error message",
+    "get a message"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "text",
+     "vi": "nhắn",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/tekst/",
+     "collo": "text me · send a text"
+    }
+   ]
+  },
+  "email": {
+   "pos": "n, v",
+   "ipa": "/ˈiːmeɪl/",
+   "collo": [
+    "send an email",
+    "reply to an email",
+    "by email"
+   ]
+  },
+  "confirm": {
+   "pos": "v",
+   "ipa": "/kənˈfɜːrm/",
+   "collo": [
+    "confirm the date",
+    "confirm by email",
+    "please confirm"
+   ],
+   "fam": [
+    "confirmation"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "check",
+     "vi": "kiểm tra",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃek/",
+     "diff": "check = xem nhanh · test = chạy thử có kịch bản",
+     "collo": "check the data · double-check · check again"
+    }
+   ]
+  },
+  "approve": {
+   "pos": "v",
+   "ipa": "/əˈpruːv/",
+   "collo": [
+    "approve a request",
+    "approve the invoice"
+   ],
+   "fam": [
+    "approval"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "reject",
+     "vi": "từ chối",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/rɪˈdʒekt/",
+     "collo": "reject a request · rejected by"
+    }
+   ]
+  },
+  "review": {
+   "pos": "n, v",
+   "ipa": "/rɪˈvjuː/",
+   "collo": [
+    "review the data",
+    "code review",
+    "review again"
+   ],
+   "fam": [
+    "reviewer"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "check",
+     "vi": "kiểm tra",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃek/",
+     "diff": "check = xem nhanh · test = chạy thử có kịch bản",
+     "collo": "check the data · double-check · check again"
+    }
+   ]
+  },
+  "finish": {
+   "pos": "v, n",
+   "ipa": "/ˈfɪnɪʃ/",
+   "collo": [
+    "finish a task",
+    "finish work",
+    "finish on time"
+   ],
+   "fam": [
+    "finished"
+   ],
+   "diff": "finish = làm xong · end = kết thúc",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "complete",
+     "vi": "hoàn thành",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kəmˈpliːt/",
+     "collo": "complete a task · complete the form"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "start",
+     "vi": "bắt đầu",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/stɑːrt/",
+     "diff": "start = thường dùng hơn begin",
+     "collo": "start a meeting · start work · start on Monday"
+    }
+   ]
+  },
+  "start": {
+   "pos": "v, n",
+   "ipa": "/stɑːrt/",
+   "collo": [
+    "start a meeting",
+    "start work",
+    "start on Monday"
+   ],
+   "diff": "start = thường dùng hơn begin",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "finish",
+     "vi": "làm xong",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈfɪnɪʃ/",
+     "diff": "finish = làm xong · end = kết thúc",
+     "collo": "finish a task · finish work · finish on time"
+    }
+   ]
+  },
+  "ready": {
+   "pos": "adj",
+   "ipa": "/ˈredi/",
+   "collo": [
+    "be ready",
+    "get ready",
+    "ready for testing"
+   ]
+  },
+  "done": {
+   "pos": "adj",
+   "ipa": "/dʌn/",
+   "collo": [
+    "I'm done",
+    "get it done",
+    "almost done"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "complete",
+     "vi": "hoàn thành",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kəmˈpliːt/",
+     "collo": "complete a task · complete the form"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "not done yet",
+     "vi": "chưa xong",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "collo": "it's not done yet"
+    }
+   ]
+  },
+  "late": {
+   "pos": "adj, adv",
+   "ipa": "/leɪt/",
+   "collo": [
+    "be late",
+    "late payment",
+    "too late"
+   ],
+   "fam": [
+    "lately"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "delayed",
+     "vi": "chậm trễ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/dɪˈleɪd/",
+     "collo": "delayed flight · the release is delayed"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "early",
+     "vi": "sớm",
+     "dir": "en-vi",
+     "pos": "adj, adv",
+     "ipa": "/ˈɜːrli/",
+     "collo": "early morning · get up early · too early"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "on time",
+     "vi": "đúng giờ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "on time = đúng giờ · in time = kịp lúc",
+     "collo": "arrive on time · finish on time"
+    }
+   ]
+  },
+  "urgent": {
+   "pos": "adj",
+   "ipa": "/ˈɜːrdʒənt/",
+   "collo": [
+    "urgent task",
+    "it's urgent",
+    "urgent issue"
+   ],
+   "fam": [
+    "urgency"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "important",
+     "vi": "quan trọng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɪmˈpɔːrtnt/",
+     "collo": "very important · it's important to"
+    }
+   ]
+  },
+  "priority": {
+   "pos": "n",
+   "ipa": "/praɪˈɔːrəti/",
+   "collo": [
+    "high priority",
+    "top priority",
+    "low priority"
+   ],
+   "fam": [
+    "prioritize"
+   ]
+  },
+  "sprint": {
+   "pos": "n",
+   "ipa": "/sprɪnt/",
+   "collo": [
+    "this sprint",
+    "next sprint",
+    "sprint planning"
+   ]
+  },
+  "estimate": {
+   "pos": "v, n",
+   "ipa": "/ˈestɪmət/ (n) · /ˈestɪmeɪt/ (v)",
+   "collo": [
+    "give an estimate",
+    "cost estimate",
+    "estimate the time"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "quote",
+     "vi": "báo giá",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/kwoʊt/",
+     "diff": "quote = báo giá chính thức · estimate = ước tính",
+     "collo": "send a quote · price quote"
+    }
+   ]
+  },
+  "branch": {
+   "pos": "n",
+   "ipa": "/bræntʃ/",
+   "collo": [
+    "main branch",
+    "each branch",
+    "new branch"
+   ]
+  },
+  "clinic": {
+   "pos": "n",
+   "ipa": "/ˈklɪnɪk/",
+   "collo": [
+    "vet clinic",
+    "at the clinic",
+    "clinic staff"
+   ],
+   "fam": [
+    "clinical"
+   ]
+  },
+  "staff": {
+   "pos": "n",
+   "ipa": "/stæf/",
+   "collo": [
+    "clinic staff",
+    "staff member",
+    "new staff"
+   ]
+  },
+  "owner": {
+   "pos": "n",
+   "ipa": "/ˈoʊnər/",
+   "collo": [
+    "pet owner",
+    "the owner",
+    "business owner"
+   ],
+   "fam": [
+    "own"
+   ]
+  },
+  "pet": {
+   "pos": "n",
+   "ipa": "/pet/",
+   "collo": [
+    "pet owner",
+    "my pet",
+    "pet name"
+   ]
+  },
+  "visit": {
+   "pos": "v, n",
+   "ipa": "/ˈvɪzɪt/",
+   "collo": [
+    "a visit",
+    "first visit",
+    "visit the clinic"
+   ],
+   "fam": [
+    "visitor"
+   ]
+  },
+  "stock": {
+   "pos": "n",
+   "ipa": "/stɑːk/",
+   "collo": [
+    "in stock",
+    "out of stock",
+    "low stock"
+   ]
+  },
+  "order": {
+   "pos": "n, v",
+   "ipa": "/ˈɔːrdər/",
+   "collo": [
+    "place an order",
+    "new order",
+    "in order"
+   ]
+  },
+  "supplier": {
+   "pos": "n",
+   "ipa": "/səˈplaɪər/",
+   "collo": [
+    "main supplier",
+    "contact the supplier"
+   ],
+   "fam": [
+    "supply"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "customer",
+     "vi": "khách hàng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈkʌstəmər/",
+     "collo": "new customer · customer service · happy customer"
+    }
+   ]
+  },
+  "morning": {
+   "pos": "n",
+   "ipa": "/ˈmɔːrnɪŋ/",
+   "collo": [
+    "in the morning",
+    "this morning",
+    "good morning"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "evening",
+     "vi": "buổi tối",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈiːvnɪŋ/",
+     "diff": "evening = chiều tối, còn thức · night = đêm, đi ngủ",
+     "collo": "in the evening · this evening · good evening"
+    }
+   ]
+  },
+  "afternoon": {
+   "pos": "n",
+   "ipa": "/ˌæftərˈnuːn/",
+   "collo": [
+    "in the afternoon",
+    "this afternoon",
+    "good afternoon"
+   ]
+  },
+  "evening": {
+   "pos": "n",
+   "ipa": "/ˈiːvnɪŋ/",
+   "collo": [
+    "in the evening",
+    "this evening",
+    "good evening"
+   ],
+   "diff": "evening = chiều tối, còn thức · night = đêm, đi ngủ",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "morning",
+     "vi": "buổi sáng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈmɔːrnɪŋ/",
+     "collo": "in the morning · this morning · good morning"
+    }
+   ]
+  },
+  "night": {
+   "pos": "n",
+   "ipa": "/naɪt/",
+   "collo": [
+    "at night",
+    "last night",
+    "good night"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "day",
+     "vi": "ngày",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/deɪ/",
+     "collo": "every day · a long day · day off"
+    }
+   ]
+  },
+  "today": {
+   "pos": "adv, n",
+   "ipa": "/təˈdeɪ/",
+   "collo": [
+    "today is",
+    "later today",
+    "today's meeting"
+   ]
+  },
+  "tomorrow": {
+   "pos": "adv, n",
+   "ipa": "/təˈmɑːroʊ/",
+   "collo": [
+    "see you tomorrow",
+    "tomorrow morning"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "yesterday",
+     "vi": "hôm qua",
+     "dir": "vi-en",
+     "pos": "adv, n",
+     "ipa": "/ˈjestərdeɪ/",
+     "collo": "yesterday morning · since yesterday"
+    }
+   ]
+  },
+  "yesterday": {
+   "pos": "adv, n",
+   "ipa": "/ˈjestərdeɪ/",
+   "collo": [
+    "yesterday morning",
+    "since yesterday"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "tomorrow",
+     "vi": "ngày mai",
+     "dir": "vi-en",
+     "pos": "adv, n",
+     "ipa": "/təˈmɑːroʊ/",
+     "collo": "see you tomorrow · tomorrow morning"
+    }
+   ]
+  },
+  "week": {
+   "pos": "n",
+   "ipa": "/wiːk/",
+   "collo": [
+    "this week",
+    "next week",
+    "last week"
+   ],
+   "fam": [
+    "weekly"
+   ]
+  },
+  "weekend": {
+   "pos": "n",
+   "ipa": "/ˈwiːkend/",
+   "collo": [
+    "on the weekend",
+    "this weekend",
+    "have a nice weekend"
+   ]
+  },
+  "month": {
+   "pos": "n",
+   "ipa": "/mʌnθ/",
+   "collo": [
+    "this month",
+    "next month",
+    "per month"
+   ],
+   "fam": [
+    "monthly"
+   ]
+  },
+  "year": {
+   "pos": "n",
+   "ipa": "/jɪr/",
+   "collo": [
+    "this year",
+    "last year",
+    "every year"
+   ],
+   "fam": [
+    "yearly"
+   ]
+  },
+  "time": {
+   "pos": "n, v",
+   "ipa": "/taɪm/",
+   "collo": [
+    "on time",
+    "free time",
+    "have time"
+   ]
+  },
+  "hour": {
+   "pos": "n",
+   "ipa": "/ˈaʊər/",
+   "collo": [
+    "an hour",
+    "two hours",
+    "working hours"
+   ]
+  },
+  "minute": {
+   "pos": "n, adj",
+   "ipa": "/ˈmɪnɪt/",
+   "collo": [
+    "a few minutes",
+    "one minute",
+    "wait a minute"
+   ]
+  },
+  "day": {
+   "pos": "n",
+   "ipa": "/deɪ/",
+   "collo": [
+    "every day",
+    "a long day",
+    "day off"
+   ],
+   "fam": [
+    "daily"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "night",
+     "vi": "ban đêm",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/naɪt/",
+     "collo": "at night · last night · good night"
+    }
+   ]
+  },
+  "family": {
+   "pos": "n, adj",
+   "ipa": "/ˈfæməli/",
+   "collo": [
+    "my family",
+    "family dinner",
+    "big family"
+   ]
+  },
+  "friend": {
+   "pos": "n",
+   "ipa": "/frend/",
+   "collo": [
+    "my friend",
+    "best friend",
+    "make friends"
+   ],
+   "fam": [
+    "friendly"
+   ]
+  },
+  "home": {
+   "pos": "n, adv, adj",
+   "ipa": "/hoʊm/",
+   "collo": [
+    "at home",
+    "go home",
+    "work from home"
+   ],
+   "diff": "home = nơi mình sống · house = căn nhà"
+  },
+  "office": {
+   "pos": "n",
+   "ipa": "/ˈɔːfɪs/",
+   "collo": [
+    "at the office",
+    "go to the office"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "home",
+     "vi": "nhà",
+     "dir": "vi-en",
+     "pos": "n, adv, adj",
+     "ipa": "/hoʊm/",
+     "diff": "home = nơi mình sống · house = căn nhà",
+     "collo": "at home · go home · work from home"
+    }
+   ]
+  },
+  "coffee": {
+   "pos": "n",
+   "ipa": "/ˈkɔːfi/",
+   "collo": [
+    "a cup of coffee",
+    "drink coffee",
+    "iced coffee"
+   ]
+  },
+  "food": {
+   "pos": "n",
+   "ipa": "/fuːd/",
+   "collo": [
+    "good food",
+    "street food",
+    "Vietnamese food"
+   ]
+  },
+  "breakfast": {
+   "pos": "n",
+   "ipa": "/ˈbrekfəst/",
+   "collo": [
+    "have breakfast",
+    "eat breakfast"
+   ]
+  },
+  "lunch": {
+   "pos": "n",
+   "ipa": "/lʌntʃ/",
+   "collo": [
+    "have lunch",
+    "lunch break",
+    "after lunch"
+   ]
+  },
+  "dinner": {
+   "pos": "n",
+   "ipa": "/ˈdɪnər/",
+   "collo": [
+    "have dinner",
+    "family dinner"
+   ]
+  },
+  "water": {
+   "pos": "n, v",
+   "ipa": "/ˈwɔːtər/",
+   "collo": [
+    "drink water",
+    "a glass of water"
+   ]
+  },
+  "weather": {
+   "pos": "n",
+   "ipa": "/ˈweðər/",
+   "collo": [
+    "the weather is",
+    "good weather",
+    "bad weather"
+   ]
+  },
+  "rain": {
+   "pos": "n, v",
+   "ipa": "/reɪn/",
+   "collo": [
+    "heavy rain",
+    "in the rain",
+    "it rains"
+   ],
+   "fam": [
+    "rainy"
+   ]
+  },
+  "hot": {
+   "pos": "adj",
+   "ipa": "/hɑːt/",
+   "collo": [
+    "very hot",
+    "hot weather",
+    "hot coffee"
+   ],
+   "fam": [
+    "heat"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "warm",
+     "vi": "ấm",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/wɔːrm/",
+     "collo": "warm weather · warm water"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "cold",
+     "vi": "lạnh",
+     "dir": "en-vi",
+     "pos": "adj, n",
+     "ipa": "/koʊld/",
+     "collo": "very cold · a cold · cold water"
+    }
+   ]
+  },
+  "cold": {
+   "pos": "adj, n",
+   "ipa": "/koʊld/",
+   "collo": [
+    "very cold",
+    "a cold",
+    "cold water"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cool",
+     "vi": "mát",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kuːl/",
+     "collo": "cool weather · that's cool"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "chilly",
+     "vi": "se lạnh",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈtʃɪli/",
+     "collo": "a chilly morning"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "hot",
+     "vi": "nóng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/hɑːt/",
+     "collo": "very hot · hot weather · hot coffee"
+    }
+   ]
+  },
+  "tired": {
+   "pos": "adj",
+   "ipa": "/ˈtaɪərd/",
+   "collo": [
+    "feel tired",
+    "tired of",
+    "get tired"
+   ],
+   "fam": [
+    "tiredness",
+    "tiring"
+   ],
+   "diff": "tired = mệt · sleepy = buồn ngủ · exhausted = rất mệt",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "sleepy",
+     "vi": "buồn ngủ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈsliːpi/",
+     "diff": "tired = mệt · sleepy = buồn ngủ · exhausted = rất mệt",
+     "collo": "feel sleepy · a bit sleepy"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "exhausted",
+     "vi": "kiệt sức",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ɪɡˈzɑːstɪd/",
+     "diff": "tired = mệt · sleepy = buồn ngủ · exhausted = rất mệt",
+     "collo": "feel exhausted · exhausted after work"
+    }
+   ]
+  },
+  "busy": {
+   "pos": "adj",
+   "ipa": "/ˈbɪzi/",
+   "collo": [
+    "very busy",
+    "busy day",
+    "busy with"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "free",
+     "vi": "rảnh",
+     "dir": "vi-en",
+     "pos": "adj, adv, v",
+     "ipa": "/friː/",
+     "collo": "free time · I'm free · free of charge"
+    }
+   ]
+  },
+  "free": {
+   "pos": "adj, adv, v",
+   "ipa": "/friː/",
+   "collo": [
+    "free time",
+    "I'm free",
+    "free of charge"
+   ],
+   "fam": [
+    "freedom"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "available",
+     "vi": "có sẵn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/əˈveɪləbl/",
+     "collo": "available now · not available · available slots"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "busy",
+     "vi": "bận",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈbɪzi/",
+     "collo": "very busy · busy day · busy with"
+    }
+   ]
+  },
+  "happy": {
+   "pos": "adj",
+   "ipa": "/ˈhæpi/",
+   "collo": [
+    "feel happy",
+    "happy with",
+    "happy birthday"
+   ],
+   "fam": [
+    "happiness",
+    "happily"
+   ],
+   "diff": "happy = vui lâu · glad = mừng vì một việc",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cheerful",
+     "vi": "vui vẻ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈtʃɪrfl/",
+     "collo": "always cheerful"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "sad",
+     "vi": "buồn",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/sæd/",
+     "collo": "feel sad · a sad story"
+    }
+   ]
+  },
+  "sad": {
+   "pos": "adj",
+   "ipa": "/sæd/",
+   "collo": [
+    "feel sad",
+    "a sad story"
+   ],
+   "fam": [
+    "sadness",
+    "sadly"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "down",
+     "vi": "ngừng chạy",
+     "dir": "vi-en",
+     "pos": "adv, prep",
+     "ipa": "/daʊn/",
+     "collo": "the system is down · go down"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "happy",
+     "vi": "vui",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈhæpi/",
+     "diff": "happy = vui lâu · glad = mừng vì một việc",
+     "collo": "feel happy · happy with · happy birthday"
+    }
+   ]
+  },
+  "sick": {
+   "pos": "adj",
+   "ipa": "/sɪk/",
+   "collo": [
+    "feel sick",
+    "be sick",
+    "sick leave"
+   ],
+   "fam": [
+    "sickness"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "ill",
+     "vi": "ốm",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɪl/",
+     "collo": "feel ill"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "healthy",
+     "vi": "khỏe",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈhelθi/",
+     "collo": "stay healthy · healthy food"
+    }
+   ]
+  },
+  "healthy": {
+   "pos": "adj",
+   "ipa": "/ˈhelθi/",
+   "collo": [
+    "stay healthy",
+    "healthy food"
+   ],
+   "fam": [
+    "health"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sick",
+     "vi": "ốm",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/sɪk/",
+     "collo": "feel sick · be sick · sick leave"
+    }
+   ]
+  },
+  "sleep": {
+   "pos": "v, n",
+   "ipa": "/sliːp/",
+   "collo": [
+    "go to sleep",
+    "sleep well",
+    "get enough sleep"
+   ],
+   "fam": [
+    "sleepy",
+    "asleep"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "wake up",
+     "vi": "thức dậy",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/weɪk ʌp/",
+     "diff": "wake up = mở mắt · get up = ra khỏi giường",
+     "collo": "wake up early · wake up at 6"
+    }
+   ]
+  },
+  "wake up": {
+   "pos": "cụm",
+   "ipa": "/weɪk ʌp/",
+   "collo": [
+    "wake up early",
+    "wake up at 6"
+   ],
+   "diff": "wake up = mở mắt · get up = ra khỏi giường",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "get up",
+     "vi": "ngủ dậy",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "wake up = mở mắt · get up = ra khỏi giường",
+     "collo": "get up early · get up at 6"
+    }
+   ]
+  },
+  "eat": {
+   "pos": "v",
+   "ipa": "/iːt/",
+   "collo": [
+    "eat breakfast",
+    "eat out",
+    "eat healthy"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "have",
+     "vi": "có, đã (làm)",
+     "dir": "vi-en",
+     "pos": "v, auxiliary v"
+    }
+   ]
+  },
+  "drink": {
+   "pos": "n, v",
+   "ipa": "/drɪŋk/",
+   "collo": [
+    "drink water",
+    "drink coffee",
+    "a drink"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "have",
+     "vi": "có, đã (làm)",
+     "dir": "vi-en",
+     "pos": "v, auxiliary v"
+    }
+   ]
+  },
+  "cook": {
+   "pos": "v, n",
+   "ipa": "/kʊk/",
+   "collo": [
+    "cook dinner",
+    "cook rice",
+    "good cook"
+   ],
+   "fam": [
+    "cooking"
+   ]
+  },
+  "walk": {
+   "pos": "v, n",
+   "ipa": "/wɔːk/",
+   "collo": [
+    "go for a walk",
+    "walk to work",
+    "take a walk"
+   ]
+  },
+  "run": {
+   "pos": "v, n",
+   "ipa": "/rʌn/",
+   "collo": [
+    "go for a run",
+    "run late",
+    "run the app"
+   ],
+   "fam": [
+    "runner",
+    "running"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "jog",
+     "vi": "chạy bộ",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/dʒɑːɡ/",
+     "collo": "go jogging · jog in the park"
+    }
+   ]
+  },
+  "drive": {
+   "pos": "v, n",
+   "ipa": "/draɪv/",
+   "collo": [
+    "drive to work",
+    "drive a car"
+   ],
+   "fam": [
+    "driver"
+   ],
+   "diff": "drive = lái ô tô · ride = đi xe máy, xe đạp"
+  },
+  "go": {
+   "pos": "v, n",
+   "ipa": "/ɡoʊ/",
+   "collo": [
+    "go to work",
+    "go home",
+    "go out"
+   ],
+   "diff": "go = đi xa chỗ người nói · come = đến chỗ người nói",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "come",
+     "vi": "đến",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/kʌm/",
+     "diff": "go = đi xa chỗ người nói · come = đến chỗ người nói",
+     "collo": "come in · come back · come to the office"
+    }
+   ]
+  },
+  "come": {
+   "pos": "v",
+   "ipa": "/kʌm/",
+   "collo": [
+    "come in",
+    "come back",
+    "come to the office"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "arrive",
+     "vi": "đến nơi",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/əˈraɪv/",
+     "diff": "arrive at + nơi nhỏ · arrive in + thành phố",
+     "collo": "arrive at · arrive in"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "go",
+     "vi": "đi",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/ɡoʊ/",
+     "diff": "go = đi xa chỗ người nói · come = đến chỗ người nói",
+     "collo": "go to work · go home · go out"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "leave",
+     "vi": "nghỉ phép",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/liːv/",
+     "diff": "leave = nghỉ phép (danh từ) · day off = một ngày nghỉ",
+     "collo": "on leave · annual leave · sick leave"
+    }
+   ]
+  },
+  "work": {
+   "pos": "v, n",
+   "ipa": "/wɜːrk/",
+   "collo": [
+    "go to work",
+    "work from home",
+    "at work"
+   ],
+   "fam": [
+    "worker"
+   ],
+   "diff": "work = việc nói chung · job = một công việc",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "job",
+     "vi": "công việc",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/dʒɑːb/",
+     "diff": "work = việc nói chung · job = một công việc",
+     "collo": "my job · new job · good job"
+    }
+   ]
+  },
+  "study": {
+   "pos": "n, v",
+   "ipa": "/ˈstʌdi/",
+   "collo": [
+    "study English",
+    "study hard"
+   ],
+   "fam": [
+    "student"
+   ],
+   "diff": "study = ngồi học · learn = học được",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "learn",
+     "vi": "học (cái mới)",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/lɜːrn/",
+     "diff": "study = ngồi học · learn = học được",
+     "collo": "learn English · learn new words · learn from"
+    }
+   ]
+  },
+  "learn": {
+   "pos": "v",
+   "ipa": "/lɜːrn/",
+   "collo": [
+    "learn English",
+    "learn new words",
+    "learn from"
+   ],
+   "fam": [
+    "learner"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "study",
+     "vi": "học",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈstʌdi/",
+     "diff": "study = ngồi học · learn = học được",
+     "collo": "study English · study hard"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "forget",
+     "vi": "quên",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/fərˈɡet/",
+     "collo": "forget to · don't forget"
+    }
+   ]
+  },
+  "read": {
+   "pos": "v",
+   "ipa": "/riːd/",
+   "collo": [
+    "read a book",
+    "read an email",
+    "read the news"
+   ],
+   "fam": [
+    "reader",
+    "reading"
+   ]
+  },
+  "write": {
+   "pos": "v",
+   "ipa": "/raɪt/",
+   "collo": [
+    "write an email",
+    "write down",
+    "write a note"
+   ],
+   "fam": [
+    "writer",
+    "writing"
+   ]
+  },
+  "listen": {
+   "pos": "v",
+   "ipa": "/ˈlɪsn/",
+   "collo": [
+    "listen to",
+    "listen to music",
+    "listen carefully"
+   ],
+   "fam": [
+    "listener"
+   ],
+   "diff": "listen = chú ý nghe · hear = nghe thấy"
+  },
+  "speak": {
+   "pos": "v",
+   "ipa": "/spiːk/",
+   "collo": [
+    "speak English",
+    "speak slowly",
+    "speak to"
+   ],
+   "fam": [
+    "speaker",
+    "speech"
+   ],
+   "diff": "speak = nói (một ngôn ngữ) · talk = trò chuyện",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "talk",
+     "vi": "trò chuyện",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tɔːk/",
+     "diff": "speak = nói (một ngôn ngữ) · talk = trò chuyện",
+     "collo": "talk to · talk about · have a talk"
+    }
+   ]
+  },
+  "talk": {
+   "pos": "v, n",
+   "ipa": "/tɔːk/",
+   "collo": [
+    "talk to",
+    "talk about",
+    "have a talk"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "chat",
+     "vi": "tán gẫu",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃæt/",
+     "collo": "have a chat · chat with"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "speak",
+     "vi": "nói",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/spiːk/",
+     "diff": "speak = nói (một ngôn ngữ) · talk = trò chuyện",
+     "collo": "speak English · speak slowly · speak to"
+    }
+   ]
+  },
+  "call": {
+   "pos": "v, n",
+   "ipa": "/kɔːl/",
+   "collo": [
+    "call me",
+    "make a call",
+    "phone call"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "phone",
+     "vi": "điện thoại",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/foʊn/",
+     "collo": "on the phone · phone number · mobile phone"
+    }
+   ]
+  },
+  "watch": {
+   "pos": "v, n",
+   "ipa": "/wɑːtʃ/",
+   "collo": [
+    "watch TV",
+    "watch a movie"
+   ],
+   "diff": "watch = xem lâu, chú ý · see = thấy",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "see",
+     "vi": "thấy",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/siː/",
+     "diff": "watch = xem lâu, chú ý · see = thấy",
+     "collo": "see you · I see · see a doctor"
+    }
+   ]
+  },
+  "play": {
+   "pos": "v, n",
+   "ipa": "/pleɪ/",
+   "collo": [
+    "play games",
+    "play football",
+    "play music"
+   ],
+   "fam": [
+    "player"
+   ]
+  },
+  "like": {
+   "pos": "prep, v, n",
+   "ipa": "/laɪk/",
+   "collo": [
+    "like doing",
+    "would like",
+    "I like it"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "enjoy",
+     "vi": "tận hưởng",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɪnˈdʒɔɪ/",
+     "collo": "enjoy your meal · enjoy doing"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "hate",
+     "vi": "ghét",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/heɪt/",
+     "collo": "I hate waiting"
+    }
+   ]
+  },
+  "love": {
+   "pos": "n, v",
+   "ipa": "/lʌv/",
+   "collo": [
+    "love doing",
+    "I love it",
+    "in love"
+   ],
+   "fam": [
+    "lovely"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "hate",
+     "vi": "ghét",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/heɪt/",
+     "collo": "I hate waiting"
+    }
+   ]
+  },
+  "want": {
+   "pos": "v",
+   "ipa": "/wɑːnt/",
+   "collo": [
+    "want to",
+    "I want"
+   ],
+   "diff": "want = muốn · would like = muốn (lịch sự)"
+  },
+  "need": {
+   "pos": "v, n, modal v",
+   "ipa": "/niːd/",
+   "collo": [
+    "need to",
+    "need help",
+    "I need"
+   ]
+  },
+  "feel": {
+   "pos": "v, n",
+   "ipa": "/fiːl/",
+   "collo": [
+    "feel tired",
+    "feel better",
+    "feel like"
+   ],
+   "fam": [
+    "feeling"
+   ]
+  },
+  "think": {
+   "pos": "v",
+   "ipa": "/θɪŋk/",
+   "collo": [
+    "I think",
+    "think about",
+    "think so"
+   ],
+   "fam": [
+    "thought"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "believe",
+     "vi": "tin",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/bɪˈliːv/",
+     "collo": "I believe · believe in"
+    }
+   ]
+  },
+  "know": {
+   "pos": "v",
+   "ipa": "/noʊ/",
+   "collo": [
+    "I know",
+    "let me know",
+    "get to know"
+   ],
+   "fam": [
+    "knowledge"
+   ]
+  },
+  "understand": {
+   "pos": "v",
+   "ipa": "/ˌʌndərˈstænd/",
+   "collo": [
+    "I understand",
+    "understand English"
+   ],
+   "fam": [
+    "understanding"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "misunderstand",
+     "vi": "hiểu lầm",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˌmɪsʌndərˈstænd/",
+     "collo": "sorry, I misunderstood"
+    }
+   ]
+  },
+  "remember": {
+   "pos": "v",
+   "ipa": "/rɪˈmembər/",
+   "collo": [
+    "remember to",
+    "I remember"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "forget",
+     "vi": "quên",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/fərˈɡet/",
+     "collo": "forget to · don't forget"
+    }
+   ]
+  },
+  "forget": {
+   "pos": "v",
+   "ipa": "/fərˈɡet/",
+   "collo": [
+    "forget to",
+    "don't forget"
+   ],
+   "fam": [
+    "forgetful"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "remember",
+     "vi": "nhớ",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/rɪˈmembər/",
+     "collo": "remember to · I remember"
+    }
+   ]
+  },
+  "help": {
+   "pos": "v, n",
+   "ipa": "/help/",
+   "collo": [
+    "help me",
+    "ask for help",
+    "need help"
+   ],
+   "fam": [
+    "helpful"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "support",
+     "vi": "hỗ trợ",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/səˈpɔːrt/",
+     "collo": "contact support · support team · technical support"
+    }
+   ]
+  },
+  "try": {
+   "pos": "v, n",
+   "ipa": "/traɪ/",
+   "collo": [
+    "try to",
+    "try again",
+    "give it a try"
+   ]
+  },
+  "buy": {
+   "pos": "v",
+   "ipa": "/baɪ/",
+   "collo": [
+    "buy food",
+    "buy online"
+   ],
+   "fam": [
+    "buyer"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sell",
+     "vi": "bán",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/sel/",
+     "collo": "sell online · sell well"
+    }
+   ]
+  },
+  "pay": {
+   "pos": "v, n",
+   "ipa": "/peɪ/",
+   "collo": [
+    "pay for",
+    "pay in cash",
+    "pay by card"
+   ],
+   "fam": [
+    "payment"
+   ]
+  },
+  "travel": {
+   "pos": "v, n",
+   "ipa": "/ˈtrævl/",
+   "collo": [
+    "travel to",
+    "travel abroad",
+    "like to travel"
+   ],
+   "fam": [
+    "traveler"
+   ],
+   "diff": "travel = đi du lịch nói chung · trip = một chuyến"
+  },
+  "trip": {
+   "pos": "n, v",
+   "ipa": "/trɪp/",
+   "collo": [
+    "a trip to",
+    "business trip",
+    "day trip"
+   ]
+  },
+  "holiday": {
+   "pos": "n",
+   "ipa": "/ˈhɑːlədeɪ/",
+   "collo": [
+    "on holiday",
+    "public holiday",
+    "summer holiday"
+   ],
+   "diff": "holiday (Anh) = vacation (Mỹ) cho kỳ nghỉ dài",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "vacation",
+     "vi": "kỳ nghỉ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/veɪˈkeɪʃn/",
+     "diff": "holiday (Anh) = vacation (Mỹ) cho kỳ nghỉ dài",
+     "collo": "on vacation · summer vacation"
+    }
+   ]
+  },
+  "movie": {
+   "pos": "n",
+   "ipa": "/ˈmuːvi/",
+   "collo": [
+    "watch a movie",
+    "go to the movies"
+   ]
+  },
+  "music": {
+   "pos": "n",
+   "ipa": "/ˈmjuːzɪk/",
+   "collo": [
+    "listen to music",
+    "play music"
+   ],
+   "fam": [
+    "musician",
+    "musical"
+   ]
+  },
+  "book": {
+   "pos": "n, v",
+   "ipa": "/bʊk/",
+   "collo": [
+    "read a book",
+    "book an appointment"
+   ],
+   "fam": [
+    "booking"
+   ]
+  },
+  "phone": {
+   "pos": "n, v",
+   "ipa": "/foʊn/",
+   "collo": [
+    "on the phone",
+    "phone number",
+    "mobile phone"
+   ]
+  },
+  "car": {
+   "pos": "n",
+   "ipa": "/kɑːr/",
+   "collo": [
+    "by car",
+    "drive a car"
+   ]
+  },
+  "bike": {
+   "pos": "n",
+   "ipa": "/baɪk/",
+   "collo": [
+    "ride a bike",
+    "by bike"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "bicycle",
+     "vi": "xe đạp",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈbaɪsɪkl/",
+     "collo": "ride a bicycle"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "motorbike",
+     "vi": "xe máy",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/ˈmoʊtərbaɪk/",
+     "collo": "ride a motorbike · by motorbike"
+    }
+   ]
+  },
+  "street": {
+   "pos": "n",
+   "ipa": "/striːt/",
+   "collo": [
+    "on the street",
+    "street food",
+    "main street"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "road",
+     "vi": "con đường",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/roʊd/",
+     "diff": "road = đường đi giữa nơi này nơi khác · street = phố có nhà",
+     "collo": "on the road · main road"
+    }
+   ]
+  },
+  "city": {
+   "pos": "n",
+   "ipa": "/ˈsɪti/",
+   "collo": [
+    "big city",
+    "in the city",
+    "city center"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "town",
+     "vi": "thị trấn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/taʊn/",
+     "collo": "a small town"
+    }
+   ]
+  },
+  "country": {
+   "pos": "n",
+   "ipa": "/ˈkʌntri/",
+   "collo": [
+    "my country",
+    "in the country",
+    "countryside"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "city",
+     "vi": "thành phố",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsɪti/",
+     "collo": "big city · in the city · city center"
+    }
+   ]
+  },
+  "money": {
+   "pos": "n",
+   "ipa": "/ˈmʌni/",
+   "collo": [
+    "save money",
+    "spend money",
+    "make money"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cash",
+     "vi": "tiền mặt",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/kæʃ/",
+     "collo": "pay in cash · cash payment"
+    }
+   ]
+  },
+  "job": {
+   "pos": "n",
+   "ipa": "/dʒɑːb/",
+   "collo": [
+    "my job",
+    "new job",
+    "good job"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "work",
+     "vi": "làm việc",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/wɜːrk/",
+     "diff": "work = việc nói chung · job = một công việc",
+     "collo": "go to work · work from home · at work"
+    }
+   ]
+  },
+  "life": {
+   "pos": "n",
+   "ipa": "/laɪf/",
+   "collo": [
+    "daily life",
+    "my life",
+    "work-life balance"
+   ],
+   "fam": [
+    "live",
+    "alive"
+   ]
+  },
+  "good": {
+   "pos": "adj, n",
+   "ipa": "/ɡʊd/",
+   "collo": [
+    "good at",
+    "good for",
+    "good job"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "great",
+     "vi": "tuyệt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɡreɪt/",
+     "collo": "great job · sounds great"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "bad",
+     "vi": "tệ",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/bæd/",
+     "collo": "bad at · not bad · bad news"
+    }
+   ]
+  },
+  "bad": {
+   "pos": "adj",
+   "ipa": "/bæd/",
+   "collo": [
+    "bad at",
+    "not bad",
+    "bad news"
+   ],
+   "fam": [
+    "badly"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "terrible",
+     "vi": "kinh khủng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈterəbl/",
+     "collo": "terrible traffic · feel terrible"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "good",
+     "vi": "tốt",
+     "dir": "en-vi",
+     "pos": "adj, n",
+     "ipa": "/ɡʊd/",
+     "collo": "good at · good for · good job"
+    }
+   ]
+  },
+  "easy": {
+   "pos": "adj",
+   "ipa": "/ˈiːzi/",
+   "collo": [
+    "easy to",
+    "very easy",
+    "take it easy"
+   ],
+   "fam": [
+    "easily"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "simple",
+     "vi": "đơn giản",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈsɪmpl/",
+     "collo": "simple way · keep it simple"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "difficult",
+     "vi": "khó",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈdɪfɪkəlt/",
+     "collo": "difficult to · a difficult question"
+    }
+   ]
+  },
+  "difficult": {
+   "pos": "adj",
+   "ipa": "/ˈdɪfɪkəlt/",
+   "collo": [
+    "difficult to",
+    "a difficult question"
+   ],
+   "fam": [
+    "difficulty"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "easy",
+     "vi": "dễ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈiːzi/",
+     "collo": "easy to · very easy · take it easy"
+    }
+   ]
+  },
+  "new": {
+   "pos": "adj",
+   "ipa": "/nuː/",
+   "collo": [
+    "new job",
+    "new feature",
+    "brand new"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "old",
+     "vi": "cũ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/oʊld/",
+     "collo": "old version · how old"
+    }
+   ]
+  },
+  "old": {
+   "pos": "adj",
+   "ipa": "/oʊld/",
+   "collo": [
+    "old version",
+    "how old"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "new",
+     "vi": "mới",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/nuː/",
+     "collo": "new job · new feature · brand new"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "young",
+     "vi": "trẻ",
+     "dir": "en-vi",
+     "pos": "adj, n",
+     "ipa": "/jʌŋ/",
+     "collo": "young people · when I was young"
+    }
+   ]
+  },
+  "big": {
+   "pos": "adj",
+   "ipa": "/bɪɡ/",
+   "collo": [
+    "big city",
+    "big problem"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "small",
+     "vi": "nhỏ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/smɔːl/",
+     "collo": "small change · small issue"
+    }
+   ]
+  },
+  "small": {
+   "pos": "adj",
+   "ipa": "/smɔːl/",
+   "collo": [
+    "small change",
+    "small issue"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "big",
+     "vi": "to",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/bɪɡ/",
+     "collo": "big city · big problem"
+    }
+   ]
+  },
+  "fast": {
+   "pos": "adj, adv",
+   "ipa": "/fæst/",
+   "collo": [
+    "very fast",
+    "fast internet"
+   ],
+   "diff": "fast = tốc độ · quick = mất ít thời gian",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "quick",
+     "vi": "nhanh",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/kwɪk/",
+     "diff": "fast = tốc độ · quick = mất ít thời gian",
+     "collo": "quick question · a quick look"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "slow",
+     "vi": "chậm",
+     "dir": "en-vi",
+     "pos": "adj, v",
+     "ipa": "/sloʊ/",
+     "collo": "very slow · slow down"
+    }
+   ]
+  },
+  "slow": {
+   "pos": "adj, v",
+   "ipa": "/sloʊ/",
+   "collo": [
+    "very slow",
+    "slow down"
+   ],
+   "fam": [
+    "slowly"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "fast",
+     "vi": "nhanh",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/fæst/",
+     "diff": "fast = tốc độ · quick = mất ít thời gian",
+     "collo": "very fast · fast internet"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "quick",
+     "vi": "nhanh",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/kwɪk/",
+     "collo": "quick question · a quick look"
+    }
+   ]
+  },
+  "early": {
+   "pos": "adj, adv",
+   "ipa": "/ˈɜːrli/",
+   "collo": [
+    "early morning",
+    "get up early",
+    "too early"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "late",
+     "vi": "trễ",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/leɪt/",
+     "collo": "be late · late payment · too late"
+    }
+   ]
+  },
+  "often": {
+   "pos": "adv",
+   "ipa": "/ˈɔːfn/",
+   "collo": [
+    "very often",
+    "how often"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "rarely",
+     "vi": "hiếm khi",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈrerli/",
+     "collo": "I rarely cook"
+    }
+   ]
+  },
+  "usually": {
+   "pos": "adv",
+   "ipa": "/ˈjuːʒuəli/",
+   "collo": [
+    "I usually",
+    "usually on Monday"
+   ],
+   "fam": [
+    "usual"
+   ]
+  },
+  "sometimes": {
+   "pos": "adv",
+   "ipa": "/ˈsʌmtaɪmz/",
+   "collo": [
+    "sometimes I",
+    "only sometimes"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "always",
+     "vi": "luôn luôn",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈɔːlweɪz/",
+     "collo": "always busy · as always"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "never",
+     "vi": "không bao giờ",
+     "dir": "en-vi",
+     "pos": "adv",
+     "ipa": "/ˈnevər/",
+     "collo": "never late · I've never been"
+    }
+   ]
+  },
+  "i": {
+   "pos": "pron"
+  },
+  "you": {
+   "pos": "pron"
+  },
+  "we": {
+   "pos": "pron"
+  },
+  "they": {
+   "pos": "pron"
+  },
+  "it": {
+   "pos": "n, pron"
+  },
+  "this": {
+   "pos": "det/pron, adv"
+  },
+  "that": {
+   "pos": "det, pron, conj, adv"
+  },
+  "these": {
+   "pos": "det/pron (số nhiều của this)"
+  },
+  "those": {
+   "pos": "det/pron (số nhiều của that)"
+  },
+  "my": {
+   "pos": "det"
+  },
+  "your": {
+   "pos": "det"
+  },
+  "our": {
+   "pos": "det"
+  },
+  "the": {
+   "pos": "definite article"
+  },
+  "a": {
+   "pos": "indefinite article"
+  },
+  "and": {
+   "pos": "conj"
+  },
+  "but": {
+   "pos": "conj, prep"
+  },
+  "or": {
+   "pos": "conj"
+  },
+  "so": {
+   "pos": "adv, conj"
+  },
+  "because": {
+   "pos": "conj"
+  },
+  "if": {
+   "pos": "conj"
+  },
+  "when": {
+   "pos": "adv, pron, conj"
+  },
+  "after": {
+   "pos": "prep, conj, adv"
+  },
+  "before": {
+   "pos": "prep, conj, adv"
+  },
+  "then": {
+   "pos": "adv"
+  },
+  "with": {
+   "pos": "prep"
+  },
+  "without": {
+   "pos": "prep"
+  },
+  "for": {
+   "pos": "prep"
+  },
+  "to": {
+   "pos": "prep"
+  },
+  "from": {
+   "pos": "prep"
+  },
+  "in": {
+   "pos": "prep, adv"
+  },
+  "on": {
+   "pos": "prep, adv"
+  },
+  "at": {
+   "pos": "prep"
+  },
+  "by": {
+   "pos": "prep, adv"
+  },
+  "about": {
+   "pos": "prep, adv, adj"
+  },
+  "of": {
+   "pos": "prep"
+  },
+  "can": {
+   "pos": "modal v, n"
+  },
+  "could": {
+   "pos": "modal v"
+  },
+  "will": {
+   "pos": "modal v, n"
+  },
+  "would": {
+   "pos": "modal v"
+  },
+  "should": {
+   "pos": "modal v"
+  },
+  "must": {
+   "pos": "modal v"
+  },
+  "have": {
+   "pos": "v, auxiliary v"
+  },
+  "do": {
+   "pos": "v, auxiliary v"
+  },
+  "be": {
+   "pos": "v, auxiliary v"
+  },
+  "not": {
+   "pos": "adv"
+  },
+  "there": {
+   "pos": "adv"
+  },
+  "here": {
+   "pos": "adv"
+  },
+  "what": {
+   "pos": "pron/det"
+  },
+  "which": {
+   "pos": "pron/det"
+  },
+  "how": {
+   "pos": "adv"
+  },
+  "contract": {
+   "pos": "n, v",
+   "ipa": "/ˈkɑːntrækt/",
+   "collo": [
+    "sign a contract",
+    "renew the contract",
+    "one-year contract"
+   ],
+   "fam": [
+    "contractor"
+   ]
+  },
+  "price list": {
+   "pos": "cụm",
+   "ipa": "/praɪs lɪst/",
+   "collo": [
+    "send the price list",
+    "new price list"
+   ]
+  },
+  "discount": {
+   "pos": "n, v",
+   "ipa": "/ˈdɪskaʊnt/",
+   "collo": [
+    "give a discount",
+    "10% discount",
+    "get a discount"
+   ],
+   "fam": [
+    "discounted"
+   ]
+  },
+  "trial": {
+   "pos": "n",
+   "ipa": "/ˈtraɪəl/",
+   "collo": [
+    "free trial",
+    "30-day trial",
+    "start a trial"
+   ],
+   "fam": [
+    "try"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "test",
+     "vi": "kiểm thử",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/test/",
+     "collo": "test a feature · run a test · test case"
+    }
+   ]
+  },
+  "support": {
+   "pos": "v, n",
+   "ipa": "/səˈpɔːrt/",
+   "collo": [
+    "contact support",
+    "support team",
+    "technical support"
+   ],
+   "fam": [
+    "supportive"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "help",
+     "vi": "giúp",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/help/",
+     "collo": "help me · ask for help · need help"
+    }
+   ]
+  },
+  "contact": {
+   "pos": "n, v",
+   "ipa": "/ˈkɑːntækt/",
+   "collo": [
+    "contact us",
+    "contact person",
+    "contact details"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "reach",
+     "vi": "đạt tới",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/riːtʃ/",
+     "collo": "reach a goal · reach me"
+    }
+   ]
+  },
+  "account": {
+   "pos": "n, v",
+   "ipa": "/əˈkaʊnt/",
+   "collo": [
+    "create an account",
+    "log in to your account",
+    "user account"
+   ]
+  },
+  "log in": {
+   "pos": "cụm",
+   "ipa": "/lɔːɡ ɪn/",
+   "collo": [
+    "log in to the app",
+    "can't log in"
+   ],
+   "fam": [
+    "login"
+   ],
+   "diff": "log in (động từ) · login (danh từ: trang login)",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "log out",
+     "vi": "đăng xuất",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "log out of the app"
+    }
+   ]
+  },
+  "password": {
+   "pos": "n",
+   "ipa": "/ˈpæswɜːrd/",
+   "collo": [
+    "enter your password",
+    "forget your password",
+    "change the password"
+   ]
+  },
+  "error": {
+   "pos": "n",
+   "ipa": "/ˈerər/",
+   "collo": [
+    "error message",
+    "get an error",
+    "system error"
+   ],
+   "diff": "error = lỗi máy báo · mistake = người làm sai",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "mistake",
+     "vi": "lỗi sai",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/mɪˈsteɪk/",
+     "diff": "error = lỗi máy báo · mistake = người làm sai",
+     "collo": "make a mistake · by mistake"
+    }
+   ]
+  },
+  "screenshot": {
+   "pos": "n",
+   "ipa": "/ˈskriːnʃɑːt/",
+   "collo": [
+    "take a screenshot",
+    "send me a screenshot"
+   ]
+  },
+  "printer": {
+   "pos": "n",
+   "ipa": "/ˈprɪntər/",
+   "collo": [
+    "the printer",
+    "printer doesn't work",
+    "connect the printer"
+   ],
+   "fam": [
+    "print"
+   ]
+  },
+  "crash": {
+   "pos": "n, v",
+   "ipa": "/kræʃ/",
+   "collo": [
+    "the app crashed",
+    "system crash"
+   ],
+   "diff": "crash = sập đột ngột · freeze = đứng hình"
+  },
+  "backup": {
+   "pos": "n",
+   "ipa": "/ˈbækʌp/",
+   "collo": [
+    "make a backup",
+    "daily backup",
+    "restore from backup"
+   ],
+   "fam": [
+    "back up (v)"
+   ],
+   "diff": "backup (n) · back up (v)"
+  },
+  "security": {
+   "pos": "n",
+   "ipa": "/sɪˈkjʊrəti/",
+   "collo": [
+    "data security",
+    "security reasons",
+    "security check"
+   ],
+   "fam": [
+    "secure"
+   ]
+  },
+  "import": {
+   "pos": "n, v",
+   "ipa": "/ɪmˈpɔːrt/",
+   "collo": [
+    "import data",
+    "import a file",
+    "import from Excel"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "upload",
+     "vi": "tải lên",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈʌploʊd/ (n) · /ʌpˈloʊd/ (v)",
+     "collo": "upload a file · upload a photo"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "export",
+     "vi": "xuất (dữ liệu)",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/ɪkˈspɔːrt/",
+     "collo": "export to Excel · export a report · export data"
+    }
+   ]
+  },
+  "export": {
+   "pos": "n, v",
+   "ipa": "/ɪkˈspɔːrt/",
+   "collo": [
+    "export to Excel",
+    "export a report",
+    "export data"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "download",
+     "vi": "tải xuống",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈdaʊnloʊd/",
+     "collo": "download the report · download the app"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "import",
+     "vi": "nhập (dữ liệu)",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/ɪmˈpɔːrt/",
+     "collo": "import data · import a file · import from Excel"
+    }
+   ]
+  },
+  "file": {
+   "pos": "n, v",
+   "ipa": "/faɪl/",
+   "collo": [
+    "open a file",
+    "save the file",
+    "upload a file"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "document",
+     "vi": "tài liệu",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈdɑːkjumənt/",
+     "collo": "share the document · sign a document"
+    }
+   ]
+  },
+  "format": {
+   "pos": "n",
+   "ipa": "/ˈfɔːrmæt/",
+   "collo": [
+    "file format",
+    "date format",
+    "wrong format"
+   ]
+  },
+  "guide": {
+   "pos": "n, v",
+   "ipa": "/ɡaɪd/",
+   "collo": [
+    "user guide",
+    "step-by-step guide",
+    "quick guide"
+   ]
+  },
+  "training": {
+   "pos": "n",
+   "ipa": "/ˈtreɪnɪŋ/",
+   "collo": [
+    "training session",
+    "staff training",
+    "give training"
+   ],
+   "fam": [
+    "train",
+    "trainer"
+   ]
+  },
+  "session": {
+   "pos": "n",
+   "ipa": "/ˈseʃn/",
+   "collo": [
+    "training session",
+    "Q&A session",
+    "a short session"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "meeting",
+     "vi": "cuộc họp",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈmiːtɪŋ/",
+     "collo": "have a meeting · team meeting · in a meeting"
+    }
+   ]
+  },
+  "slides": {
+   "pos": "v, n (số nhiều của slide)",
+   "ipa": "/slaɪdz/",
+   "collo": [
+    "share the slides",
+    "first slide",
+    "slide deck"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "presentation",
+     "vi": "bài thuyết trình",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˌpriːzenˈteɪʃn/",
+     "collo": "give a presentation · prepare a presentation"
+    }
+   ]
+  },
+  "recording": {
+   "pos": "n",
+   "ipa": "/rɪˈkɔːrdɪŋ/",
+   "collo": [
+    "meeting recording",
+    "send the recording",
+    "watch the recording"
+   ],
+   "fam": [
+    "record"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "video",
+     "vi": "video",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈvɪdioʊ/",
+     "collo": "watch the video · video call · short video"
+    }
+   ]
+  },
+  "video": {
+   "pos": "n",
+   "ipa": "/ˈvɪdioʊ/",
+   "collo": [
+    "watch the video",
+    "video call",
+    "short video"
+   ]
+  },
+  "calendar": {
+   "pos": "n",
+   "ipa": "/ˈkælɪndər/",
+   "collo": [
+    "check my calendar",
+    "calendar invite",
+    "in the calendar"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "schedule",
+     "vi": "lịch",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈskedʒuːl/",
+     "collo": "on schedule · busy schedule · schedule a meeting"
+    }
+   ]
+  },
+  "invite": {
+   "pos": "v",
+   "ipa": "/ˈɪnvaɪt/ (n) · /ɪnˈvaɪt/ (v)",
+   "collo": [
+    "send an invite",
+    "calendar invite",
+    "invite someone to"
+   ],
+   "fam": [
+    "invitation"
+   ],
+   "diff": "invite (n, nói) · invitation (trang trọng)"
+  },
+  "conflict": {
+   "pos": "n, v",
+   "ipa": "/ˈkɑːnflɪkt/",
+   "collo": [
+    "schedule conflict",
+    "have a conflict"
+   ]
+  },
+  "agenda": {
+   "pos": "n",
+   "ipa": "/əˈdʒendə/",
+   "collo": [
+    "meeting agenda",
+    "on the agenda",
+    "send the agenda"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "plan",
+     "vi": "kế hoạch",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/plæn/",
+     "collo": "make a plan · the plan is · plan to"
+    }
+   ]
+  },
+  "ticket": {
+   "pos": "n",
+   "ipa": "/ˈtɪkɪt/",
+   "collo": [
+    "create a ticket",
+    "close the ticket",
+    "support ticket"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "task",
+     "vi": "việc cần làm",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/tæsk/",
+     "collo": "a task · daily task · finish a task"
+    }
+   ]
+  },
+  "test case": {
+   "pos": "cụm",
+   "ipa": "/test keɪs/",
+   "collo": [
+    "write a test case",
+    "test case failed"
+   ]
+  },
+  "user story": {
+   "pos": "cụm",
+   "ipa": "/ˈjuːzər ˈstɔːri/",
+   "collo": [
+    "write a user story",
+    "in the user story"
+   ]
+  },
+  "scope": {
+   "pos": "n",
+   "ipa": "/skoʊp/",
+   "collo": [
+    "in scope",
+    "out of scope",
+    "project scope"
+   ]
+  },
+  "risk": {
+   "pos": "n, v",
+   "ipa": "/rɪsk/",
+   "collo": [
+    "high risk",
+    "take a risk",
+    "at risk"
+   ],
+   "fam": [
+    "risky"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "danger",
+     "vi": "nguy hiểm",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈdeɪndʒər/",
+     "collo": "in danger"
+    }
+   ]
+  },
+  "blocker": {
+   "pos": "n",
+   "ipa": "/ˈblɑːkər/",
+   "collo": [
+    "a blocker",
+    "remove the blocker",
+    "any blockers"
+   ],
+   "fam": [
+    "block",
+    "blocked"
+   ]
+  },
+  "handover": {
+   "pos": "n",
+   "ipa": "/ˈhændoʊvər/",
+   "collo": [
+    "do a handover",
+    "handover notes"
+   ],
+   "fam": [
+    "hand over (v)"
+   ]
+  },
+  "cover": {
+   "pos": "v, n",
+   "ipa": "/ˈkʌvər/",
+   "collo": [
+    "cover for someone",
+    "cover the meeting"
+   ]
+  },
+  "leave": {
+   "pos": "v, n",
+   "ipa": "/liːv/",
+   "collo": [
+    "on leave",
+    "annual leave",
+    "sick leave"
+   ],
+   "diff": "leave = nghỉ phép (danh từ) · day off = một ngày nghỉ",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "day off",
+     "vi": "ngày nghỉ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/deɪ ɔːf/",
+     "diff": "leave = nghỉ phép (danh từ) · day off = một ngày nghỉ",
+     "collo": "take a day off · on my day off"
+    }
+   ]
+  },
+  "vaccine": {
+   "pos": "n",
+   "ipa": "/vækˈsiːn/",
+   "collo": [
+    "get a vaccine",
+    "vaccine record",
+    "due for a vaccine"
+   ],
+   "fam": [
+    "vaccinate"
+   ]
+  },
+  "microchip": {
+   "pos": "n",
+   "ipa": "/ˈmaɪkroʊtʃɪp/",
+   "collo": [
+    "scan the microchip",
+    "microchip number"
+   ]
+  },
+  "cage": {
+   "pos": "n",
+   "ipa": "/keɪdʒ/",
+   "collo": [
+    "in the cage",
+    "clean the cage"
+   ]
+  },
+  "ward": {
+   "pos": "n",
+   "ipa": "/wɔːrd/",
+   "collo": [
+    "in the ward",
+    "move to the ward"
+   ]
+  },
+  "admission": {
+   "pos": "n",
+   "ipa": "/ədˈmɪʃn/",
+   "collo": [
+    "admission form",
+    "on admission"
+   ],
+   "fam": [
+    "admit"
+   ]
+  },
+  "discharge": {
+   "pos": "v",
+   "ipa": "/dɪsˈtʃɑːrdʒ/ (v) · /ˈdɪstʃɑːrdʒ/ (n)",
+   "collo": [
+    "discharge the patient",
+    "discharge notes",
+    "discharge date"
+   ]
+  },
+  "prescription": {
+   "pos": "n",
+   "ipa": "/prɪˈskrɪpʃn/",
+   "collo": [
+    "write a prescription",
+    "prescription history"
+   ],
+   "fam": [
+    "prescribe"
+   ]
+  },
+  "refill": {
+   "pos": "n, v",
+   "ipa": "/ˈriːfɪl/ (n) · /ˌriːˈfɪl/ (v)",
+   "collo": [
+    "ask for a refill",
+    "refill the medicine"
+   ]
+  },
+  "dose": {
+   "pos": "n",
+   "ipa": "/doʊs/",
+   "collo": [
+    "daily dose",
+    "the right dose",
+    "one dose"
+   ],
+   "fam": [
+    "dosage"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "amount",
+     "vi": "số tiền",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/əˈmaʊnt/",
+     "diff": "amount = số lượng không đếm được · number = đếm được",
+     "collo": "the amount · a small amount · total amount"
+    }
+   ]
+  },
+  "lab": {
+   "pos": "n",
+   "ipa": "/læb/",
+   "collo": [
+    "lab test",
+    "lab results",
+    "send to the lab"
+   ]
+  },
+  "result": {
+   "pos": "n, v",
+   "ipa": "/rɪˈzʌlt/",
+   "collo": [
+    "test result",
+    "the result is",
+    "get the results"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "cause",
+     "vi": "nguyên nhân",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/kɔːz/",
+     "diff": "cause = gây ra (sự cố) · reason = lý do (giải thích)",
+     "collo": "the cause of · root cause · cause a problem"
+    }
+   ]
+  },
+  "history": {
+   "pos": "n",
+   "ipa": "/ˈhɪstri/",
+   "collo": [
+    "medical history",
+    "payment history",
+    "order history"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "record",
+     "vi": "bản ghi, ghi lại",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈrekərd/ (n) · /rɪˈkɔːrd/ (v)",
+     "collo": "a client record · create a record · record a payment"
+    }
+   ]
+  },
+  "summary": {
+   "pos": "n",
+   "ipa": "/ˈsʌməri/",
+   "collo": [
+    "a short summary",
+    "visit summary",
+    "in summary"
+   ],
+   "fam": [
+    "summarize"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "overview",
+     "vi": "tổng quan",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈoʊvərvjuː/",
+     "collo": "a quick overview · give an overview"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "detail",
+     "vi": "chi tiết",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/ˈdiːteɪl/",
+     "collo": "more details · in detail · contact details"
+    }
+   ]
+  },
+  "signature": {
+   "pos": "n",
+   "ipa": "/ˈsɪɡnətʃər/",
+   "collo": [
+    "add a signature",
+    "client signature",
+    "sign here"
+   ],
+   "fam": [
+    "sign"
+   ]
+  },
+  "receipt": {
+   "pos": "n",
+   "ipa": "/rɪˈsiːt/",
+   "collo": [
+    "print a receipt",
+    "email the receipt"
+   ],
+   "fam": [
+    "receive"
+   ],
+   "diff": "receipt = biên lai sau khi trả · invoice = hóa đơn trước khi trả"
+  },
+  "statement": {
+   "pos": "n",
+   "ipa": "/ˈsteɪtmənt/",
+   "collo": [
+    "monthly statement",
+    "account statement"
+   ],
+   "fam": [
+    "state"
+   ]
+  },
+  "revenue": {
+   "pos": "n",
+   "ipa": "/ˈrevənuː/",
+   "collo": [
+    "total revenue",
+    "monthly revenue",
+    "revenue report"
+   ],
+   "diff": "revenue = doanh thu · profit = lợi nhuận",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "sales",
+     "vi": "kinh doanh, doanh số",
+     "dir": "vi-en",
+     "pos": "n (số nhiều của sale)",
+     "ipa": "/seɪlz/",
+     "collo": "sales team · sales report · sales are up"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "cost",
+     "vi": "chi phí",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/kɔːst/",
+     "collo": "the cost of · low cost"
+    }
+   ]
+  },
+  "debt": {
+   "pos": "n",
+   "ipa": "/det/",
+   "collo": [
+    "pay the debt",
+    "in debt",
+    "client debt"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "credit",
+     "vi": "tiền dư (credit)",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈkredɪt/",
+     "collo": "account credit · use the credit"
+    }
+   ]
+  },
+  "adjustment": {
+   "pos": "n",
+   "ipa": "/əˈdʒʌstmənt/",
+   "collo": [
+    "make an adjustment",
+    "price adjustment"
+   ],
+   "fam": [
+    "adjust"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "change",
+     "vi": "thay đổi",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃeɪndʒ/",
+     "collo": "make a change · change the date · small change"
+    }
+   ]
+  },
+  "transfer": {
+   "pos": "v, n",
+   "ipa": "/ˈtrænsfɜːr/ (n) · /trænsˈfɜːr/ (v)",
+   "collo": [
+    "bank transfer",
+    "transfer money",
+    "transfer a pet"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "move",
+     "vi": "chuyển (nhà)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/muːv/",
+     "collo": "move to a new house · move the meeting"
+    }
+   ]
+  },
+  "bank": {
+   "pos": "n",
+   "ipa": "/bæŋk/",
+   "collo": [
+    "bank account",
+    "bank transfer",
+    "at the bank"
+   ],
+   "fam": [
+    "banking"
+   ]
+  },
+  "budget": {
+   "pos": "n",
+   "ipa": "/ˈbʌdʒɪt/",
+   "collo": [
+    "on budget",
+    "over budget",
+    "small budget"
+   ]
+  },
+  "sales": {
+   "pos": "n (số nhiều của sale)",
+   "ipa": "/seɪlz/",
+   "collo": [
+    "sales team",
+    "sales report",
+    "sales are up"
+   ],
+   "fam": [
+    "sell",
+    "sale"
+   ]
+  },
+  "manager": {
+   "pos": "n",
+   "ipa": "/ˈmænɪdʒər/",
+   "collo": [
+    "clinic manager",
+    "project manager",
+    "ask the manager"
+   ],
+   "fam": [
+    "manage"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "boss",
+     "vi": "sếp",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/bɔːs/",
+     "collo": "my boss"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "staff",
+     "vi": "nhân viên",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/stæf/",
+     "collo": "clinic staff · staff member · new staff"
+    }
+   ]
+  },
+  "receptionist": {
+   "pos": "n",
+   "ipa": "/rɪˈsepʃənɪst/",
+   "collo": [
+    "the receptionist",
+    "ask the receptionist"
+   ],
+   "fam": [
+    "reception"
+   ]
+  },
+  "nurse": {
+   "pos": "n",
+   "ipa": "/nɜːrs/",
+   "collo": [
+    "vet nurse",
+    "the nurse"
+   ],
+   "fam": [
+    "nursing"
+   ]
+  },
+  "vet": {
+   "pos": "n",
+   "ipa": "/vet/",
+   "collo": [
+    "see the vet",
+    "vet clinic"
+   ]
+  },
+  "customer": {
+   "pos": "n",
+   "ipa": "/ˈkʌstəmər/",
+   "collo": [
+    "new customer",
+    "customer service",
+    "happy customer"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "client",
+     "vi": "khách hàng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈklaɪənt/",
+     "diff": "client = khách dùng dịch vụ lâu dài · customer = người mua",
+     "collo": "new client · client meeting · meet the client"
+    }
+   ]
+  },
+  "workaround": {
+   "pos": "n",
+   "ipa": "/ˈwɜːrkəraʊnd/",
+   "collo": [
+    "a quick workaround",
+    "use a workaround"
+   ]
+  },
+  "deploy": {
+   "pos": "v",
+   "ipa": "/dɪˈplɔɪ/",
+   "collo": [
+    "deploy a fix",
+    "deploy to production"
+   ],
+   "fam": [
+    "deployment"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "release",
+     "vi": "bản phát hành",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈliːs/",
+     "collo": "new release · release date · release notes"
+    }
+   ]
+  },
+  "server": {
+   "pos": "n",
+   "ipa": "/ˈsɜːrvər/",
+   "collo": [
+    "the server",
+    "server is down",
+    "main server"
+   ],
+   "fam": [
+    "serve"
+   ]
+  },
+  "reply": {
+   "pos": "v, n",
+   "ipa": "/rɪˈplaɪ/",
+   "collo": [
+    "reply to an email",
+    "quick reply",
+    "no reply"
+   ],
+   "diff": "reply = trả lời tin nhắn · answer = trả lời câu hỏi",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "answer",
+     "vi": "câu trả lời",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈænsər/",
+     "diff": "reply = trả lời tin nhắn · answer = trả lời câu hỏi",
+     "collo": "answer a question · the answer is"
+    }
+   ]
+  },
+  "request": {
+   "pos": "n, v",
+   "ipa": "/rɪˈkwest/",
+   "collo": [
+    "send a request",
+    "feature request",
+    "on request"
+   ],
+   "diff": "request = trang trọng hơn ask",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "ask",
+     "vi": "hỏi",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/æsk/",
+     "diff": "request = trang trọng hơn ask",
+     "collo": "ask a question · ask for help"
+    }
+   ]
+  },
+  "on track": {
+   "pos": "cụm",
+   "ipa": "/ɑːn træk/",
+   "collo": [
+    "be on track",
+    "keep on track"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "on schedule",
+     "vi": "đúng lịch",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ɑːn ˈskedʒuːl/",
+     "collo": "we're on schedule · keep on schedule"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "behind schedule",
+     "vi": "chậm tiến độ",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+     "collo": "a bit behind schedule · fall behind schedule"
+    }
+   ]
+  },
+  "delay": {
+   "pos": "v, n",
+   "ipa": "/dɪˈleɪ/",
+   "collo": [
+    "a short delay",
+    "delay the release",
+    "without delay"
+   ],
+   "fam": [
+    "delayed"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "on time",
+     "vi": "đúng giờ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "on time = đúng giờ · in time = kịp lúc",
+     "collo": "arrive on time · finish on time"
+    }
+   ]
+  },
+  "progress": {
+   "pos": "n, v",
+   "ipa": "/ˈprɑːɡres/",
+   "collo": [
+    "make progress",
+    "in progress",
+    "progress update"
+   ]
+  },
+  "goal": {
+   "pos": "n",
+   "ipa": "/ɡoʊl/",
+   "collo": [
+    "main goal",
+    "reach a goal",
+    "set a goal"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "target",
+     "vi": "chỉ tiêu",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈtɑːrɡɪt/",
+     "collo": "sales target · reach the target"
+    }
+   ]
+  },
+  "decision": {
+   "pos": "n",
+   "ipa": "/dɪˈsɪʒn/",
+   "collo": [
+    "make a decision",
+    "final decision"
+   ],
+   "fam": [
+    "decide"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "choice",
+     "vi": "sự lựa chọn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/tʃɔɪs/",
+     "collo": "make a choice · good choice"
+    }
+   ]
+  },
+  "agree": {
+   "pos": "v",
+   "ipa": "/əˈɡriː/",
+   "collo": [
+    "I agree",
+    "agree with",
+    "agree to"
+   ],
+   "fam": [
+    "agreement"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "disagree",
+     "vi": "không đồng ý",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˌdɪsəˈɡriː/",
+     "collo": "I disagree · disagree with"
+    }
+   ]
+  },
+  "disagree": {
+   "pos": "v",
+   "ipa": "/ˌdɪsəˈɡriː/",
+   "collo": [
+    "I disagree",
+    "disagree with"
+   ],
+   "fam": [
+    "disagreement"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "agree",
+     "vi": "đồng ý",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/əˈɡriː/",
+     "collo": "I agree · agree with · agree to"
+    }
+   ]
+  },
+  "suggest": {
+   "pos": "v",
+   "ipa": "/səˈdʒest/",
+   "collo": [
+    "I suggest",
+    "suggest that",
+    "suggest an idea"
+   ],
+   "fam": [
+    "suggestion"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "recommend",
+     "vi": "gợi ý",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˌrekəˈmend/",
+     "collo": "I recommend · highly recommend"
+    }
+   ]
+  },
+  "explain": {
+   "pos": "v",
+   "ipa": "/ɪkˈspleɪn/",
+   "collo": [
+    "explain the flow",
+    "let me explain",
+    "explain why"
+   ],
+   "fam": [
+    "explanation"
+   ]
+  },
+  "repeat": {
+   "pos": "v, n",
+   "ipa": "/rɪˈpiːt/",
+   "collo": [
+    "repeat that",
+    "repeat the question"
+   ],
+   "fam": [
+    "repetition"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "say again",
+     "vi": "nói lại",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "could you say that again?"
+    }
+   ]
+  },
+  "clarify": {
+   "pos": "v",
+   "ipa": "/ˈklærəfaɪ/",
+   "collo": [
+    "clarify the requirement",
+    "let me clarify"
+   ],
+   "fam": [
+    "clarification",
+    "clear"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "explain",
+     "vi": "giải thích",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɪkˈspleɪn/",
+     "collo": "explain the flow · let me explain · explain why"
+    }
+   ]
+  },
+  "hometown": {
+   "pos": "n",
+   "ipa": "/ˈhoʊmtaʊn/",
+   "collo": [
+    "my hometown",
+    "go back to my hometown"
+   ]
+  },
+  "apartment": {
+   "pos": "n",
+   "ipa": "/əˈpɑːrtmənt/",
+   "collo": [
+    "live in an apartment",
+    "small apartment"
+   ]
+  },
+  "neighbor": {
+   "pos": "n",
+   "ipa": "/ˈneɪbər/",
+   "collo": [
+    "my neighbor",
+    "next-door neighbor"
+   ],
+   "fam": [
+    "neighborhood"
+   ]
+  },
+  "traffic": {
+   "pos": "n",
+   "ipa": "/ˈtræfɪk/",
+   "collo": [
+    "heavy traffic",
+    "stuck in traffic",
+    "traffic jam"
+   ]
+  },
+  "bus": {
+   "pos": "n",
+   "ipa": "/bʌs/",
+   "collo": [
+    "take the bus",
+    "by bus",
+    "bus stop"
+   ]
+  },
+  "motorbike": {
+   "pos": "n",
+   "ipa": "/ˈmoʊtərbaɪk/",
+   "collo": [
+    "ride a motorbike",
+    "by motorbike"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "bike",
+     "vi": "xe đạp, xe máy",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/baɪk/",
+     "collo": "ride a bike · by bike"
+    }
+   ]
+  },
+  "airport": {
+   "pos": "n",
+   "ipa": "/ˈerpɔːrt/",
+   "collo": [
+    "at the airport",
+    "go to the airport"
+   ]
+  },
+  "hotel": {
+   "pos": "n",
+   "ipa": "/hoʊˈtel/",
+   "collo": [
+    "stay at a hotel",
+    "book a hotel"
+   ]
+  },
+  "beach": {
+   "pos": "n",
+   "ipa": "/biːtʃ/",
+   "collo": [
+    "go to the beach",
+    "on the beach"
+   ]
+  },
+  "mountain": {
+   "pos": "n",
+   "ipa": "/ˈmaʊntn/",
+   "collo": [
+    "climb a mountain",
+    "in the mountains"
+   ]
+  },
+  "river": {
+   "pos": "n",
+   "ipa": "/ˈrɪvər/",
+   "collo": [
+    "along the river",
+    "by the river"
+   ]
+  },
+  "park": {
+   "pos": "n, v",
+   "ipa": "/pɑːrk/",
+   "collo": [
+    "in the park",
+    "go to the park"
+   ]
+  },
+  "market": {
+   "pos": "n, v",
+   "ipa": "/ˈmɑːrkɪt/",
+   "collo": [
+    "go to the market",
+    "local market",
+    "night market"
+   ]
+  },
+  "supermarket": {
+   "pos": "n",
+   "ipa": "/ˈsuːpərmɑːrkɪt/",
+   "collo": [
+    "at the supermarket",
+    "go to the supermarket"
+   ]
+  },
+  "restaurant": {
+   "pos": "n",
+   "ipa": "/ˈrestərɑːnt/",
+   "collo": [
+    "go to a restaurant",
+    "good restaurant"
+   ]
+  },
+  "menu": {
+   "pos": "n",
+   "ipa": "/ˈmenjuː/",
+   "collo": [
+    "look at the menu",
+    "on the menu"
+   ]
+  },
+  "dish": {
+   "pos": "n",
+   "ipa": "/dɪʃ/",
+   "collo": [
+    "my favorite dish",
+    "main dish",
+    "wash the dishes"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "food",
+     "vi": "đồ ăn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/fuːd/",
+     "collo": "good food · street food · Vietnamese food"
+    }
+   ]
+  },
+  "rice": {
+   "pos": "n",
+   "ipa": "/raɪs/",
+   "collo": [
+    "a bowl of rice",
+    "fried rice",
+    "cook rice"
+   ]
+  },
+  "soup": {
+   "pos": "n",
+   "ipa": "/suːp/",
+   "collo": [
+    "hot soup",
+    "chicken soup"
+   ]
+  },
+  "chicken": {
+   "pos": "n",
+   "ipa": "/ˈtʃɪkɪn/",
+   "collo": [
+    "fried chicken",
+    "chicken rice"
+   ]
+  },
+  "pork": {
+   "pos": "n",
+   "ipa": "/pɔːrk/",
+   "collo": [
+    "grilled pork",
+    "pork and rice"
+   ]
+  },
+  "fish": {
+   "pos": "n, v",
+   "ipa": "/fɪʃ/",
+   "collo": [
+    "fresh fish",
+    "eat fish"
+   ]
+  },
+  "vegetable": {
+   "pos": "n",
+   "ipa": "/ˈvedʒtəbl/",
+   "collo": [
+    "eat vegetables",
+    "fresh vegetables"
+   ]
+  },
+  "fruit": {
+   "pos": "n",
+   "ipa": "/fruːt/",
+   "collo": [
+    "fresh fruit",
+    "eat fruit"
+   ]
+  },
+  "dessert": {
+   "pos": "n",
+   "ipa": "/dɪˈzɜːrt/",
+   "collo": [
+    "for dessert",
+    "sweet dessert"
+   ]
+  },
+  "sugar": {
+   "pos": "n",
+   "ipa": "/ˈʃʊɡər/",
+   "collo": [
+    "no sugar",
+    "less sugar"
+   ],
+   "fam": [
+    "sugary"
+   ]
+  },
+  "tea": {
+   "pos": "n",
+   "ipa": "/tiː/",
+   "collo": [
+    "a cup of tea",
+    "green tea",
+    "iced tea"
+   ]
+  },
+  "juice": {
+   "pos": "n",
+   "ipa": "/dʒuːs/",
+   "collo": [
+    "orange juice",
+    "fresh juice"
+   ]
+  },
+  "milk": {
+   "pos": "n",
+   "ipa": "/mɪlk/",
+   "collo": [
+    "coffee with milk",
+    "a glass of milk"
+   ]
+  },
+  "birthday": {
+   "pos": "n",
+   "ipa": "/ˈbɜːrθdeɪ/",
+   "collo": [
+    "happy birthday",
+    "birthday party"
+   ]
+  },
+  "party": {
+   "pos": "n",
+   "ipa": "/ˈpɑːrti/",
+   "collo": [
+    "have a party",
+    "birthday party",
+    "go to a party"
+   ]
+  },
+  "gift": {
+   "pos": "n",
+   "ipa": "/ɡɪft/",
+   "collo": [
+    "give a gift",
+    "birthday gift"
+   ],
+   "diff": "gift = present (cùng nghĩa, gift trang trọng hơn)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "present",
+     "vi": "trình bày",
+     "dir": "vi-en",
+     "pos": "adj, n, v",
+     "ipa": "/prɪˈzent/",
+     "diff": "gift = present (cùng nghĩa, gift trang trọng hơn)",
+     "collo": "present the demo · present the results"
+    }
+   ]
+  },
+  "wedding": {
+   "pos": "n",
+   "ipa": "/ˈwedɪŋ/",
+   "collo": [
+    "go to a wedding",
+    "wedding party"
+   ],
+   "fam": [
+    "wed"
+   ]
+  },
+  "festival": {
+   "pos": "n",
+   "ipa": "/ˈfestɪvl/",
+   "collo": [
+    "music festival",
+    "Tet festival"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "holiday",
+     "vi": "kỳ nghỉ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈhɑːlədeɪ/",
+     "diff": "holiday (Anh) = vacation (Mỹ) cho kỳ nghỉ dài",
+     "collo": "on holiday · public holiday · summer holiday"
+    }
+   ]
+  },
+  "brother": {
+   "pos": "n",
+   "ipa": "/ˈbrʌðər/",
+   "collo": [
+    "older brother",
+    "younger brother"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sister",
+     "vi": "chị/em gái",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsɪstər/",
+     "collo": "older sister · younger sister"
+    }
+   ]
+  },
+  "sister": {
+   "pos": "n",
+   "ipa": "/ˈsɪstər/",
+   "collo": [
+    "older sister",
+    "younger sister"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "brother",
+     "vi": "anh/em trai",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈbrʌðər/",
+     "collo": "older brother · younger brother"
+    }
+   ]
+  },
+  "parent": {
+   "pos": "n",
+   "ipa": "/ˈperənt/",
+   "collo": [
+    "my parents",
+    "live with my parents"
+   ],
+   "fam": [
+    "parenting"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "child",
+     "vi": "con, trẻ em",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/tʃaɪld/",
+     "diff": "child = trang trọng · kid = thân mật",
+     "collo": "a child · two children · as a child"
+    }
+   ]
+  },
+  "child": {
+   "pos": "n",
+   "ipa": "/tʃaɪld/",
+   "collo": [
+    "a child",
+    "two children",
+    "as a child"
+   ],
+   "fam": [
+    "childhood"
+   ],
+   "diff": "child = trang trọng · kid = thân mật",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "adult",
+     "vi": "người lớn",
+     "dir": "vi-en",
+     "pos": "n, adj",
+     "ipa": "/əˈdʌlt/",
+     "collo": "for adults"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "parent",
+     "vi": "bố/mẹ",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/ˈperənt/",
+     "collo": "my parents · live with my parents"
+    }
+   ]
+  },
+  "cousin": {
+   "pos": "n",
+   "ipa": "/ˈkʌzn/",
+   "collo": [
+    "my cousin",
+    "visit my cousin"
+   ]
+  },
+  "hobby": {
+   "pos": "n",
+   "ipa": "/ˈhɑːbi/",
+   "collo": [
+    "my hobby",
+    "have a hobby"
+   ]
+  },
+  "sport": {
+   "pos": "n",
+   "ipa": "/spɔːrt/",
+   "collo": [
+    "play sports",
+    "favorite sport"
+   ],
+   "fam": [
+    "sporty"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "exercise",
+     "vi": "tập thể dục",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈeksərsaɪz/",
+     "collo": "do exercise · exercise every day"
+    }
+   ]
+  },
+  "swimming": {
+   "pos": "n",
+   "ipa": "/ˈswɪmɪŋ/",
+   "collo": [
+    "go swimming",
+    "swimming pool"
+   ],
+   "fam": [
+    "swim"
+   ]
+  },
+  "gym": {
+   "pos": "n",
+   "ipa": "/dʒɪm/",
+   "collo": [
+    "go to the gym",
+    "at the gym"
+   ]
+  },
+  "song": {
+   "pos": "n",
+   "ipa": "/sɔːŋ/",
+   "collo": [
+    "sing a song",
+    "favorite song"
+   ],
+   "fam": [
+    "sing"
+   ]
+  },
+  "photo": {
+   "pos": "n",
+   "ipa": "/ˈfoʊtoʊ/",
+   "collo": [
+    "take a photo",
+    "in the photo"
+   ],
+   "fam": [
+    "photographer"
+   ]
+  },
+  "clothes": {
+   "pos": "n",
+   "ipa": "/kloʊz/",
+   "collo": [
+    "wear clothes",
+    "buy new clothes"
+   ],
+   "fam": [
+    "clothing"
+   ]
+  },
+  "shoes": {
+   "pos": "n (số nhiều của shoe)",
+   "ipa": "/ʃuːz/",
+   "collo": [
+    "a pair of shoes",
+    "new shoes"
+   ]
+  },
+  "season": {
+   "pos": "n",
+   "ipa": "/ˈsiːzn/",
+   "collo": [
+    "rainy season",
+    "dry season",
+    "favorite season"
+   ]
+  },
+  "summer": {
+   "pos": "n",
+   "ipa": "/ˈsʌmər/",
+   "collo": [
+    "in summer",
+    "this summer",
+    "summer vacation"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "winter",
+     "vi": "mùa đông",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈwɪntər/",
+     "collo": "in winter · cold winter"
+    }
+   ]
+  },
+  "winter": {
+   "pos": "n",
+   "ipa": "/ˈwɪntər/",
+   "collo": [
+    "in winter",
+    "cold winter"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "summer",
+     "vi": "mùa hè",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsʌmər/",
+     "collo": "in summer · this summer · summer vacation"
+    }
+   ]
+  },
+  "sunny": {
+   "pos": "adj",
+   "ipa": "/ˈsʌni/",
+   "collo": [
+    "a sunny day",
+    "sunny weather"
+   ],
+   "fam": [
+    "sun"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "bright",
+     "vi": "sáng sủa",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/braɪt/",
+     "collo": "bright room · bright color"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "cloudy",
+     "vi": "nhiều mây",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈklaʊdi/",
+     "collo": "a cloudy day · cloudy sky"
+    }
+   ]
+  },
+  "cloudy": {
+   "pos": "adj",
+   "ipa": "/ˈklaʊdi/",
+   "collo": [
+    "a cloudy day",
+    "cloudy sky"
+   ],
+   "fam": [
+    "cloud"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sunny",
+     "vi": "nắng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈsʌni/",
+     "collo": "a sunny day · sunny weather"
+    }
+   ]
+  },
+  "quiet": {
+   "pos": "adj",
+   "ipa": "/ˈkwaɪət/",
+   "collo": [
+    "a quiet place",
+    "keep quiet"
+   ],
+   "fam": [
+    "quietly"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "peaceful",
+     "vi": "yên bình",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈpiːsfl/",
+     "collo": "a peaceful place"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "calm",
+     "vi": "bình tĩnh",
+     "dir": "en-vi",
+     "pos": "adj, v, n",
+     "ipa": "/kɑːm/",
+     "collo": "stay calm · keep calm"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "noisy",
+     "vi": "ồn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈnɔɪzi/",
+     "collo": "very noisy · noisy street"
+    }
+   ]
+  },
+  "noisy": {
+   "pos": "adj",
+   "ipa": "/ˈnɔɪzi/",
+   "collo": [
+    "very noisy",
+    "noisy street"
+   ],
+   "fam": [
+    "noise"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "quiet",
+     "vi": "yên tĩnh",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈkwaɪət/",
+     "collo": "a quiet place · keep quiet"
+    }
+   ]
+  },
+  "crowded": {
+   "pos": "adj",
+   "ipa": "/ˈkraʊdɪd/",
+   "collo": [
+    "very crowded",
+    "crowded street"
+   ],
+   "fam": [
+    "crowd"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "busy",
+     "vi": "bận",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈbɪzi/",
+     "collo": "very busy · busy day · busy with"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "full",
+     "vi": "no",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/fʊl/",
+     "collo": "I'm full · full of"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "empty",
+     "vi": "trống",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/ˈempti/",
+     "collo": "empty field · empty list"
+    }
+   ]
+  },
+  "clean": {
+   "pos": "adj, v",
+   "ipa": "/kliːn/",
+   "collo": [
+    "keep it clean",
+    "clean the house"
+   ],
+   "fam": [
+    "cleaner"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "dirty",
+     "vi": "bẩn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈdɜːrti/",
+     "collo": "dirty clothes"
+    }
+   ]
+  },
+  "cheap": {
+   "pos": "adj, adv",
+   "ipa": "/tʃiːp/",
+   "collo": [
+    "very cheap",
+    "cheap price"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "expensive",
+     "vi": "đắt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɪkˈspensɪv/",
+     "collo": "too expensive · expensive restaurant"
+    }
+   ]
+  },
+  "expensive": {
+   "pos": "adj",
+   "ipa": "/ɪkˈspensɪv/",
+   "collo": [
+    "too expensive",
+    "expensive restaurant"
+   ],
+   "fam": [
+    "expense"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "cheap",
+     "vi": "rẻ",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/tʃiːp/",
+     "collo": "very cheap · cheap price"
+    }
+   ]
+  },
+  "beautiful": {
+   "pos": "adj",
+   "ipa": "/ˈbjuːtɪfl/",
+   "collo": [
+    "beautiful view",
+    "beautiful city"
+   ],
+   "fam": [
+    "beauty"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "ugly",
+     "vi": "xấu",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈʌɡli/",
+     "collo": "really ugly"
+    }
+   ]
+  },
+  "interesting": {
+   "pos": "adj",
+   "ipa": "/ˈɪntrəstɪŋ/",
+   "collo": [
+    "very interesting",
+    "interesting idea"
+   ],
+   "fam": [
+    "interest",
+    "interested"
+   ],
+   "diff": "interesting = điều gì thú vị · interested = mình thấy thích",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "boring",
+     "vi": "chán",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈbɔːrɪŋ/",
+     "diff": "boring = việc gì đó chán · bored = mình thấy chán",
+     "collo": "very boring · a boring job"
+    }
+   ]
+  },
+  "boring": {
+   "pos": "adj",
+   "ipa": "/ˈbɔːrɪŋ/",
+   "collo": [
+    "very boring",
+    "a boring job"
+   ],
+   "fam": [
+    "bore",
+    "bored"
+   ],
+   "diff": "boring = việc gì đó chán · bored = mình thấy chán",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "interesting",
+     "vi": "thú vị",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈɪntrəstɪŋ/",
+     "diff": "interesting = điều gì thú vị · interested = mình thấy thích",
+     "collo": "very interesting · interesting idea"
+    }
+   ]
+  },
+  "funny": {
+   "pos": "adj",
+   "ipa": "/ˈfʌni/",
+   "collo": [
+    "a funny story",
+    "very funny"
+   ],
+   "fam": [
+    "fun"
+   ],
+   "diff": "funny = buồn cười · fun = vui",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "serious",
+     "vi": "nghiêm túc",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈsɪriəs/",
+     "collo": "serious problem · are you serious?"
+    }
+   ]
+  },
+  "kind": {
+   "pos": "n, adj",
+   "ipa": "/kaɪnd/",
+   "collo": [
+    "very kind",
+    "kind of you"
+   ],
+   "fam": [
+    "kindness"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "friendly",
+     "vi": "thân thiện",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈfrendli/",
+     "collo": "very friendly · friendly staff"
+    }
+   ]
+  },
+  "polite": {
+   "pos": "adj",
+   "ipa": "/pəˈlaɪt/",
+   "collo": [
+    "be polite",
+    "polite way"
+   ],
+   "fam": [
+    "politely"
+   ]
+  },
+  "friendly": {
+   "pos": "adj",
+   "ipa": "/ˈfrendli/",
+   "collo": [
+    "very friendly",
+    "friendly staff"
+   ],
+   "fam": [
+    "friend"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "kind",
+     "vi": "tốt bụng",
+     "dir": "vi-en",
+     "pos": "n, adj",
+     "ipa": "/kaɪnd/",
+     "collo": "very kind · kind of you"
+    }
+   ]
+  },
+  "habit": {
+   "pos": "n",
+   "ipa": "/ˈhæbɪt/",
+   "collo": [
+    "good habit",
+    "bad habit",
+    "daily habit"
+   ],
+   "diff": "habit = thói quen một việc · routine = chuỗi việc mỗi ngày",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "routine",
+     "vi": "thói quen hằng ngày",
+     "dir": "vi-en",
+     "pos": "n, adj",
+     "ipa": "/ruːˈtiːn/",
+     "diff": "habit = thói quen một việc · routine = chuỗi việc mỗi ngày",
+     "collo": "daily routine · morning routine"
+    }
+   ]
+  },
+  "relax": {
+   "pos": "v",
+   "ipa": "/rɪˈlæks/",
+   "collo": [
+    "relax at home",
+    "try to relax"
+   ],
+   "fam": [
+    "relaxing",
+    "relaxed"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "rest",
+     "vi": "nghỉ",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/rest/",
+     "collo": "take a rest · rest at home"
+    }
+   ]
+  },
+  "enjoy": {
+   "pos": "v",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "collo": [
+    "enjoy your meal",
+    "enjoy doing"
+   ],
+   "fam": [
+    "enjoyable"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "like",
+     "vi": "thích",
+     "dir": "vi-en",
+     "pos": "prep, v, n",
+     "ipa": "/laɪk/",
+     "collo": "like doing · would like · I like it"
+    }
+   ]
+  },
+  "stay": {
+   "pos": "v, n",
+   "ipa": "/steɪ/",
+   "collo": [
+    "stay at home",
+    "stay in a hotel",
+    "stay late"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "leave",
+     "vi": "nghỉ phép",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/liːv/",
+     "diff": "leave = nghỉ phép (danh từ) · day off = một ngày nghỉ",
+     "collo": "on leave · annual leave · sick leave"
+    }
+   ]
+  },
+  "move": {
+   "pos": "v, n",
+   "ipa": "/muːv/",
+   "collo": [
+    "move to a new house",
+    "move the meeting"
+   ],
+   "fam": [
+    "movement"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "stay",
+     "vi": "ở lại",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/steɪ/",
+     "collo": "stay at home · stay in a hotel · stay late"
+    }
+   ]
+  },
+  "celebrate": {
+   "pos": "v",
+   "ipa": "/ˈselɪbreɪt/",
+   "collo": [
+    "celebrate a birthday",
+    "celebrate Tet"
+   ],
+   "fam": [
+    "celebration"
+   ]
+  },
+  "prefer": {
+   "pos": "v",
+   "ipa": "/prɪˈfɜːr/",
+   "collo": [
+    "I prefer",
+    "prefer A to B"
+   ],
+   "fam": [
+    "preference"
+   ]
+  },
+  "went": {
+   "pos": "v (quá khứ của go)"
+  },
+  "came": {
+   "pos": "v (quá khứ của come)"
+  },
+  "had": {
+   "pos": "v (quá khứ của have)"
+  },
+  "did": {
+   "pos": "v (quá khứ của do)"
+  },
+  "made": {
+   "pos": "v (quá khứ của make)"
+  },
+  "got": {
+   "pos": "v (quá khứ của get)"
+  },
+  "took": {
+   "pos": "v (quá khứ của take)"
+  },
+  "saw": {
+   "pos": "v (quá khứ của see)"
+  },
+  "said": {
+   "pos": "v (quá khứ của say)"
+  },
+  "told": {
+   "pos": "v (quá khứ của tell)"
+  },
+  "gave": {
+   "pos": "v (quá khứ của give)"
+  },
+  "found": {
+   "pos": "v"
+  },
+  "thought": {
+   "pos": "n"
+  },
+  "knew": {
+   "pos": "v (quá khứ của know)"
+  },
+  "bought": {
+   "pos": "v (quá khứ của buy)"
+  },
+  "brought": {
+   "pos": "v (quá khứ của bring)"
+  },
+  "sent": {
+   "pos": "v (quá khứ của send)"
+  },
+  "spent": {
+   "pos": "v (quá khứ của spend)"
+  },
+  "met": {
+   "pos": "v (quá khứ của meet)"
+  },
+  "left": {
+   "pos": "adj, adv, n"
+  },
+  "kept": {
+   "pos": "v (quá khứ của keep)"
+  },
+  "felt": {
+   "pos": "v (quá khứ của feel)"
+  },
+  "began": {
+   "pos": "v (quá khứ của begin)"
+  },
+  "wrote": {
+   "pos": "v (quá khứ của write)"
+  },
+  "spoke": {
+   "pos": "v (quá khứ của speak)"
+  },
+  "drove": {
+   "pos": "v (quá khứ của drive)"
+  },
+  "ate": {
+   "pos": "v (quá khứ của eat)"
+  },
+  "drank": {
+   "pos": "v (quá khứ của drink)"
+  },
+  "slept": {
+   "pos": "v (quá khứ của sleep)"
+  },
+  "ran": {
+   "pos": "v (quá khứ của run)"
+  },
+  "already": {
+   "pos": "adv",
+   "ipa": "/ɔːlˈredi/",
+   "collo": [
+    "already done",
+    "I've already sent it"
+   ],
+   "diff": "already = đã rồi (câu khẳng định) · yet = chưa (câu phủ định, hỏi)",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "not yet",
+     "vi": "chưa",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/nɑːt jet/",
+     "collo": "not yet done · I haven't finished yet"
+    }
+   ]
+  },
+  "still": {
+   "pos": "adv, adj",
+   "ipa": "/stɪl/",
+   "collo": [
+    "still working",
+    "still waiting"
+   ],
+   "diff": "still = vẫn còn · yet = chưa · already = rồi"
+  },
+  "yet": {
+   "pos": "adv, conj",
+   "ipa": "/jet/",
+   "collo": [
+    "not yet",
+    "have you finished yet?"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "already",
+     "vi": "đã rồi",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ɔːlˈredi/",
+     "diff": "already = đã rồi (câu khẳng định) · yet = chưa (câu phủ định, hỏi)",
+     "collo": "already done · I've already sent it"
+    }
+   ]
+  },
+  "just": {
+   "pos": "adv, adj",
+   "ipa": "/dʒʌst/",
+   "collo": [
+    "just finished",
+    "just a moment"
+   ]
+  },
+  "also": {
+   "pos": "adv",
+   "ipa": "/ˈɔːlsoʊ/",
+   "collo": [
+    "I also think",
+    "also need"
+   ],
+   "diff": "also = đứng giữa câu · too = đứng cuối câu",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "too",
+     "vi": "quá, cũng",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/tuː/",
+     "diff": "also = đứng giữa câu · too = đứng cuối câu",
+     "collo": "too late · too much · me too"
+    }
+   ]
+  },
+  "only": {
+   "pos": "adj, adv",
+   "ipa": "/ˈoʊnli/",
+   "collo": [
+    "only one",
+    "only five minutes"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "just",
+     "vi": "vừa mới",
+     "dir": "vi-en",
+     "pos": "adv, adj",
+     "ipa": "/dʒʌst/",
+     "collo": "just finished · just a moment"
+    }
+   ]
+  },
+  "maybe": {
+   "pos": "adv",
+   "ipa": "/ˈmeɪbi/",
+   "collo": [
+    "maybe tomorrow",
+    "maybe not"
+   ],
+   "diff": "maybe = thân mật · perhaps = trang trọng hơn",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "perhaps",
+     "vi": "có lẽ",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/pərˈhæps/",
+     "diff": "maybe = thân mật · perhaps = trang trọng hơn",
+     "collo": "perhaps tomorrow"
+    }
+   ]
+  },
+  "really": {
+   "pos": "adv",
+   "ipa": "/ˈriːəli/",
+   "collo": [
+    "really good",
+    "really?"
+   ],
+   "fam": [
+    "real"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "very",
+     "vi": "rất",
+     "dir": "vi-en",
+     "pos": "adv, adj",
+     "ipa": "/ˈveri/",
+     "collo": "very good · very busy"
+    }
+   ]
+  },
+  "very": {
+   "pos": "adv, adj",
+   "ipa": "/ˈveri/",
+   "collo": [
+    "very good",
+    "very busy"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "really",
+     "vi": "thật sự",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈriːəli/",
+     "collo": "really good · really?"
+    }
+   ]
+  },
+  "too": {
+   "pos": "adv",
+   "ipa": "/tuː/",
+   "collo": [
+    "too late",
+    "too much",
+    "me too"
+   ],
+   "diff": "too = quá (tiêu cực) · very = rất"
+  },
+  "enough": {
+   "pos": "det, pron, adv",
+   "ipa": "/ɪˈnʌf/",
+   "collo": [
+    "good enough",
+    "enough time",
+    "not enough"
+   ]
+  },
+  "again": {
+   "pos": "adv",
+   "ipa": "/əˈɡen/",
+   "collo": [
+    "try again",
+    "say it again"
+   ]
+  },
+  "soon": {
+   "pos": "adv",
+   "ipa": "/suːn/",
+   "collo": [
+    "see you soon",
+    "as soon as possible"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "later",
+     "vi": "sau",
+     "dir": "vi-en",
+     "pos": "adv, adj",
+     "ipa": "/ˈleɪtər/",
+     "collo": "see you later · talk later"
+    }
+   ]
+  },
+  "later": {
+   "pos": "adv, adj",
+   "ipa": "/ˈleɪtər/",
+   "collo": [
+    "see you later",
+    "talk later"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "now",
+     "vi": "đang",
+     "dir": "vi-en",
+     "pos": "adv, conj",
+     "ipa": "/naʊ/",
+     "collo": "right now · for now · from now on"
+    }
+   ]
+  },
+  "ago": {
+   "pos": "adv",
+   "ipa": "/əˈɡoʊ/",
+   "collo": [
+    "two days ago",
+    "a long time ago"
+   ],
+   "diff": "ago = mốc quá khứ tính từ bây giờ · before = trước một mốc khác"
+  },
+  "since": {
+   "pos": "prep, conj, adv",
+   "ipa": "/sɪns/",
+   "collo": [
+    "since Monday",
+    "since 2020"
+   ],
+   "diff": "since + mốc · for + khoảng thời gian"
+  },
+  "until": {
+   "pos": "conj/prep",
+   "ipa": "/ənˈtɪl/",
+   "collo": [
+    "until Friday",
+    "wait until"
+   ]
+  },
+  "during": {
+   "pos": "prep",
+   "ipa": "/ˈdʊrɪŋ/",
+   "collo": [
+    "during the meeting",
+    "during lunch"
+   ],
+   "diff": "during + danh từ · while + mệnh đề"
+  },
+  "while": {
+   "pos": "conj, n",
+   "ipa": "/waɪl/",
+   "collo": [
+    "while I was working"
+   ]
+  },
+  "almost": {
+   "pos": "adv",
+   "ipa": "/ˈɔːlmoʊst/",
+   "collo": [
+    "almost done",
+    "almost ready"
+   ]
+  },
+  "because of": {
+   "pos": "prep",
+   "ipa": "/bɪˈkɔːz əv/",
+   "collo": [
+    "because of the rain",
+    "because of a bug"
+   ],
+   "diff": "because of + danh từ · because + mệnh đề"
+  },
+  "otherwise": {
+   "pos": "adv",
+   "ipa": "/ˈʌðərwaɪz/",
+   "collo": [
+    "otherwise it fails",
+    "or otherwise"
+   ]
+  },
+  "instead": {
+   "pos": "adv",
+   "ipa": "/ɪnˈsted/",
+   "collo": [
+    "use this instead",
+    "do it instead"
+   ],
+   "diff": "instead đứng cuối câu · instead of + danh từ"
+  },
+  "instead of": {
+   "pos": "prep",
+   "ipa": "/ɪnˈsted əv/",
+   "collo": [
+    "instead of email",
+    "instead of waiting"
+   ]
+  },
+  "automatically": {
+   "pos": "adv",
+   "ipa": "/ˌɔːtəˈmætɪkli/",
+   "collo": [
+    "update automatically",
+    "send automatically"
+   ],
+   "fam": [
+    "automatic"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "manually",
+     "vi": "bằng tay",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈmænjuəli/",
+     "collo": "enter manually · update manually"
+    }
+   ]
+  },
+  "manually": {
+   "pos": "adv",
+   "ipa": "/ˈmænjuəli/",
+   "collo": [
+    "enter manually",
+    "update manually"
+   ],
+   "fam": [
+    "manual"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "automatically",
+     "vi": "tự động",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˌɔːtəˈmætɪkli/",
+     "collo": "update automatically · send automatically"
+    }
+   ]
+  },
+  "condition": {
+   "pos": "n",
+   "ipa": "/kənˈdɪʃn/",
+   "collo": [
+    "on one condition",
+    "if this condition is true"
+   ],
+   "fam": [
+    "conditional"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "rule",
+     "vi": "quy tắc",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ruːl/",
+     "collo": "a rule · follow the rule · business rule"
+    }
+   ]
+  },
+  "purpose": {
+   "pos": "n",
+   "ipa": "/ˈpɜːrpəs/",
+   "collo": [
+    "the purpose of",
+    "main purpose",
+    "on purpose"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "goal",
+     "vi": "mục tiêu",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ɡoʊl/",
+     "collo": "main goal · reach a goal · set a goal"
+    }
+   ]
+  },
+  "benefit": {
+   "pos": "n, v",
+   "ipa": "/ˈbenɪfɪt/",
+   "collo": [
+    "the main benefit",
+    "benefit from"
+   ],
+   "fam": [
+    "beneficial"
+   ]
+  },
+  "difference": {
+   "pos": "n",
+   "ipa": "/ˈdɪfrəns/",
+   "collo": [
+    "the difference between",
+    "make a difference"
+   ],
+   "fam": [
+    "different",
+    "differ"
+   ]
+  },
+  "compare": {
+   "pos": "v",
+   "ipa": "/kəmˈper/",
+   "collo": [
+    "compare A with B",
+    "compared to"
+   ],
+   "fam": [
+    "comparison"
+   ]
+  },
+  "include": {
+   "pos": "v",
+   "ipa": "/ɪnˈkluːd/",
+   "collo": [
+    "include tax",
+    "included in the price"
+   ],
+   "fam": [
+    "including",
+    "inclusive"
+   ]
+  },
+  "exclude": {
+   "pos": "v",
+   "ipa": "/ɪkˈskluːd/",
+   "collo": [
+    "exclude tax",
+    "excluded from the report"
+   ],
+   "fam": [
+    "excluding"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "include",
+     "vi": "bao gồm",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɪnˈkluːd/",
+     "collo": "include tax · included in the price"
+    }
+   ]
+  },
+  "depend on": {
+   "pos": "cụm",
+   "ipa": "/dɪˈpend ɑːn/",
+   "collo": [
+    "it depends on",
+    "depend on the client"
+   ],
+   "fam": [
+    "dependent"
+   ]
+  },
+  "happen": {
+   "pos": "v",
+   "ipa": "/ˈhæpən/",
+   "collo": [
+    "what happened?",
+    "happen again",
+    "it happens when"
+   ],
+   "fam": [
+    "happening"
+   ]
+  },
+  "appear": {
+   "pos": "v",
+   "ipa": "/əˈpɪr/",
+   "collo": [
+    "appear on the screen",
+    "a message appears"
+   ],
+   "fam": [
+    "appearance"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "disappear",
+     "vi": "biến mất",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˌdɪsəˈpɪr/",
+     "collo": "disappear from the list · the button disappears"
+    }
+   ]
+  },
+  "disappear": {
+   "pos": "v",
+   "ipa": "/ˌdɪsəˈpɪr/",
+   "collo": [
+    "disappear from the list",
+    "the button disappears"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "appear",
+     "vi": "xuất hiện",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/əˈpɪr/",
+     "collo": "appear on the screen · a message appears"
+    }
+   ]
+  },
+  "allow": {
+   "pos": "v",
+   "ipa": "/əˈlaʊ/",
+   "collo": [
+    "allow users to",
+    "not allowed"
+   ],
+   "fam": [
+    "allowed"
+   ],
+   "diff": "allow sb to do · let sb do",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "prevent",
+     "vi": "ngăn chặn",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/prɪˈvent/",
+     "collo": "prevent errors · prevent users from"
+    }
+   ]
+  },
+  "prevent": {
+   "pos": "v",
+   "ipa": "/prɪˈvent/",
+   "collo": [
+    "prevent errors",
+    "prevent users from"
+   ],
+   "fam": [
+    "prevention"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "stop",
+     "vi": "dừng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/stɑːp/",
+     "collo": "stop working · stop the music"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "allow",
+     "vi": "cho phép",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/əˈlaʊ/",
+     "diff": "allow sb to do · let sb do",
+     "collo": "allow users to · not allowed"
+    }
+   ]
+  },
+  "require": {
+   "pos": "v",
+   "ipa": "/rɪˈkwaɪər/",
+   "collo": [
+    "require a password",
+    "required field"
+   ],
+   "fam": [
+    "requirement"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "need",
+     "vi": "cần",
+     "dir": "vi-en",
+     "pos": "v, n, modal v",
+     "ipa": "/niːd/",
+     "collo": "need to · need help · I need"
+    }
+   ]
+  },
+  "optional": {
+   "pos": "adj",
+   "ipa": "/ˈɑːpʃənl/",
+   "collo": [
+    "optional field",
+    "it's optional"
+   ],
+   "fam": [
+    "option"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "required",
+     "vi": "bắt buộc",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/rɪˈkwaɪərd/",
+     "collo": "required field · this is required"
+    }
+   ]
+  },
+  "required": {
+   "pos": "adj",
+   "ipa": "/rɪˈkwaɪərd/",
+   "collo": [
+    "required field",
+    "this is required"
+   ],
+   "fam": [
+    "require"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "optional",
+     "vi": "không bắt buộc",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈɑːpʃənl/",
+     "collo": "optional field · it's optional"
+    }
+   ]
+  },
+  "default": {
+   "pos": "n",
+   "ipa": "/ˈdiːfɔːlt/",
+   "collo": [
+    "by default",
+    "default setting",
+    "default value"
+   ]
+  },
+  "limit": {
+   "pos": "n, v",
+   "ipa": "/ˈlɪmɪt/",
+   "collo": [
+    "time limit",
+    "up to the limit",
+    "no limit"
+   ],
+   "fam": [
+    "limited"
+   ]
+  },
+  "above": {
+   "pos": "prep, adv",
+   "ipa": "/əˈbʌv/",
+   "collo": [
+    "above 100",
+    "above the line"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "below",
+     "vi": "dưới (mức)",
+     "dir": "vi-en",
+     "pos": "adv, prep",
+     "ipa": "/bɪˈloʊ/",
+     "collo": "below 50 · see below"
+    }
+   ]
+  },
+  "below": {
+   "pos": "adv, prep",
+   "ipa": "/bɪˈloʊ/",
+   "collo": [
+    "below 50",
+    "see below"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "under",
+     "vi": "dưới",
+     "dir": "vi-en",
+     "pos": "prep, adv",
+     "ipa": "/ˈʌndər/",
+     "collo": "under the table · under 18"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "above",
+     "vi": "trên (mức)",
+     "dir": "en-vi",
+     "pos": "prep, adv",
+     "ipa": "/əˈbʌv/",
+     "collo": "above 100 · above the line"
+    }
+   ]
+  },
+  "up to": {
+   "pos": "cụm",
+   "ipa": "/ʌp tuː/",
+   "collo": [
+    "up to 5 users",
+    "up to you"
+   ],
+   "diff": "up to = tối đa · at least = tối thiểu",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "at least",
+     "vi": "ít nhất",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/æt liːst/",
+     "diff": "up to = tối đa · at least = tối thiểu",
+     "collo": "at least once · at least two days"
+    }
+   ]
+  },
+  "at least": {
+   "pos": "cụm",
+   "ipa": "/æt liːst/",
+   "collo": [
+    "at least once",
+    "at least two days"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "up to",
+     "vi": "tối đa",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ʌp tuː/",
+     "diff": "up to = tối đa · at least = tối thiểu",
+     "collo": "up to 5 users · up to you"
+    }
+   ]
+  },
+  "exactly": {
+   "pos": "adv",
+   "ipa": "/ɪɡˈzæktli/",
+   "collo": [
+    "exactly the same",
+    "exactly right"
+   ],
+   "fam": [
+    "exact"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "about",
+     "vi": "về",
+     "dir": "vi-en",
+     "pos": "prep, adv, adj"
+    }
+   ]
+  },
+  "correct": {
+   "pos": "adj, v",
+   "ipa": "/kəˈrekt/",
+   "collo": [
+    "correct answer",
+    "that's correct"
+   ],
+   "fam": [
+    "correctly"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "right",
+     "vi": "đúng",
+     "dir": "vi-en",
+     "pos": "adj, adv, n",
+     "ipa": "/raɪt/",
+     "collo": "that's right · right now · on the right"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "wrong",
+     "vi": "sai",
+     "dir": "en-vi",
+     "pos": "adj, adv, n",
+     "ipa": "/rɔːŋ/",
+     "collo": "something is wrong · wrong number"
+    }
+   ]
+  },
+  "incorrect": {
+   "pos": "adj",
+   "ipa": "/ˌɪnkəˈrekt/",
+   "collo": [
+    "incorrect data",
+    "incorrect password"
+   ],
+   "fam": [
+    "incorrectly"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "wrong",
+     "vi": "sai",
+     "dir": "vi-en",
+     "pos": "adj, adv, n",
+     "ipa": "/rɔːŋ/",
+     "collo": "something is wrong · wrong number"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "correct",
+     "vi": "đúng",
+     "dir": "en-vi",
+     "pos": "adj, v",
+     "ipa": "/kəˈrekt/",
+     "collo": "correct answer · that's correct"
+    }
+   ]
+  },
+  "empty": {
+   "pos": "adj, v",
+   "ipa": "/ˈempti/",
+   "collo": [
+    "empty field",
+    "empty list"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "full",
+     "vi": "no",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/fʊl/",
+     "collo": "I'm full · full of"
+    }
+   ]
+  },
+  "available": {
+   "pos": "adj",
+   "ipa": "/əˈveɪləbl/",
+   "collo": [
+    "available now",
+    "not available",
+    "available slots"
+   ],
+   "fam": [
+    "availability"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "free",
+     "vi": "rảnh",
+     "dir": "vi-en",
+     "pos": "adj, adv, v",
+     "ipa": "/friː/",
+     "collo": "free time · I'm free · free of charge"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "busy",
+     "vi": "bận",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈbɪzi/",
+     "collo": "very busy · busy day · busy with"
+    }
+   ]
+  },
+  "locked": {
+   "pos": "adj",
+   "ipa": "/lɑːkt/",
+   "collo": [
+    "locked account",
+    "the record is locked"
+   ],
+   "fam": [
+    "lock"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "open",
+     "vi": "mở",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/ˈoʊpən/",
+     "collo": "open a file · open the app · open a tab"
+    }
+   ]
+  },
+  "visible": {
+   "pos": "adj",
+   "ipa": "/ˈvɪzəbl/",
+   "collo": [
+    "visible to all",
+    "not visible"
+   ],
+   "fam": [
+    "visibility"
+   ]
+  },
+  "hidden": {
+   "pos": "adj",
+   "ipa": "/ˈhɪdn/",
+   "collo": [
+    "hidden column",
+    "hidden by default"
+   ],
+   "fam": [
+    "hide"
+   ]
+  },
+  "separate": {
+   "pos": "adj, v",
+   "ipa": "/ˈseprət/ (adj) · /ˈsepəreɪt/ (v)",
+   "collo": [
+    "separate invoice",
+    "keep separate"
+   ],
+   "fam": [
+    "separately"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "different",
+     "vi": "khác",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈdɪfrənt/",
+     "collo": "different from · a different way"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "same",
+     "vi": "giống",
+     "dir": "en-vi",
+     "pos": "adj, pron, adv",
+     "ipa": "/seɪm/",
+     "collo": "the same as · at the same time"
+    }
+   ]
+  },
+  "same": {
+   "pos": "adj, pron, adv",
+   "ipa": "/seɪm/",
+   "collo": [
+    "the same as",
+    "at the same time"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "different",
+     "vi": "khác",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈdɪfrənt/",
+     "collo": "different from · a different way"
+    }
+   ]
+  },
+  "similar": {
+   "pos": "adj",
+   "ipa": "/ˈsɪmələr/",
+   "collo": [
+    "similar to",
+    "very similar"
+   ],
+   "fam": [
+    "similarity"
+   ],
+   "diff": "similar = gần giống · same = giống hệt",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "different",
+     "vi": "khác",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈdɪfrənt/",
+     "collo": "different from · a different way"
+    }
+   ]
+  },
+  "simple": {
+   "pos": "adj",
+   "ipa": "/ˈsɪmpl/",
+   "collo": [
+    "simple way",
+    "keep it simple"
+   ],
+   "fam": [
+    "simply"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "easy",
+     "vi": "dễ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈiːzi/",
+     "collo": "easy to · very easy · take it easy"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "complex",
+     "vi": "phức tạp",
+     "dir": "en-vi",
+     "pos": "adj, n",
+     "ipa": "/ˈkɑːmpleks/",
+     "collo": "complex flow · too complex"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "difficult",
+     "vi": "khó",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈdɪfɪkəlt/",
+     "collo": "difficult to · a difficult question"
+    }
+   ]
+  },
+  "complex": {
+   "pos": "adj, n",
+   "ipa": "/ˈkɑːmpleks/",
+   "collo": [
+    "complex flow",
+    "too complex"
+   ],
+   "fam": [
+    "complexity"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "simple",
+     "vi": "đơn giản",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈsɪmpl/",
+     "collo": "simple way · keep it simple"
+    }
+   ]
+  },
+  "clear": {
+   "pos": "adj, v",
+   "ipa": "/klɪr/",
+   "collo": [
+    "clear message",
+    "is that clear?"
+   ],
+   "fam": [
+    "clearly",
+    "clarify"
+   ]
+  },
+  "confusing": {
+   "pos": "adj",
+   "ipa": "/kənˈfjuːzɪŋ/",
+   "collo": [
+    "a bit confusing",
+    "confusing screen"
+   ],
+   "fam": [
+    "confuse",
+    "confused"
+   ],
+   "diff": "confusing = việc gây rối · confused = mình bị rối",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "clear",
+     "vi": "rõ ràng",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/klɪr/",
+     "collo": "clear message · is that clear?"
+    }
+   ]
+  },
+  "safe": {
+   "pos": "adj",
+   "ipa": "/seɪf/",
+   "collo": [
+    "safe to use",
+    "keep it safe"
+   ],
+   "fam": [
+    "safety"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "dangerous",
+     "vi": "nguy hiểm",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈdeɪndʒərəs/",
+     "collo": "very dangerous"
+    }
+   ]
+  },
+  "risky": {
+   "pos": "adj",
+   "ipa": "/ˈrɪski/",
+   "collo": [
+    "too risky",
+    "a risky change"
+   ],
+   "fam": [
+    "risk"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "safe",
+     "vi": "an toàn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/seɪf/",
+     "collo": "safe to use · keep it safe"
+    }
+   ]
+  },
+  "quick": {
+   "pos": "adj",
+   "ipa": "/kwɪk/",
+   "collo": [
+    "quick question",
+    "a quick look"
+   ],
+   "fam": [
+    "quickly"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "fast",
+     "vi": "nhanh",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/fæst/",
+     "diff": "fast = tốc độ · quick = mất ít thời gian",
+     "collo": "very fast · fast internet"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "slow",
+     "vi": "chậm",
+     "dir": "en-vi",
+     "pos": "adj, v",
+     "ipa": "/sloʊ/",
+     "collo": "very slow · slow down"
+    }
+   ]
+  },
+  "step by step": {
+   "pos": "cụm",
+   "ipa": "/step baɪ step/",
+   "collo": [
+    "explain step by step",
+    "go step by step"
+   ]
+  },
+  "in short": {
+   "pos": "cụm",
+   "ipa": "/ɪn ʃɔːrt/",
+   "collo": [
+    "in short, it works"
+   ]
+  },
+  "for example": {
+   "pos": "cụm",
+   "ipa": "/fər ɪɡˈzæmpl/",
+   "collo": [
+    "for example, a client…"
+   ]
+  },
+  "this means": {
+   "pos": "cụm",
+   "ipa": "/ðɪs miːnz/",
+   "collo": [
+    "this means that"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "so",
+     "vi": "nên",
+     "dir": "vi-en",
+     "pos": "adv, conj"
+    }
+   ]
+  },
+  "as a result": {
+   "pos": "cụm",
+   "ipa": "/æz ə rɪˈzʌlt/",
+   "collo": [
+    "as a result, we…"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "so",
+     "vi": "nên",
+     "dir": "vi-en",
+     "pos": "adv, conj"
+    }
+   ]
+  },
+  "first of all": {
+   "pos": "cụm",
+   "ipa": "/fɜːrst əv ɔːl/",
+   "collo": [
+    "first of all, let me…"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "first",
+     "vi": "cái đầu tiên",
+     "dir": "vi-en",
+     "pos": "det, number, adv, n",
+     "ipa": "/fɜːrst/",
+     "collo": "first of all · at first"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "finally",
+     "vi": "cuối cùng",
+     "dir": "en-vi",
+     "pos": "adv",
+     "ipa": "/ˈfaɪnəli/",
+     "collo": "finally, we… · finally done"
+    }
+   ]
+  },
+  "finally": {
+   "pos": "adv",
+   "ipa": "/ˈfaɪnəli/",
+   "collo": [
+    "finally, we…",
+    "finally done"
+   ],
+   "fam": [
+    "final"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "first of all",
+     "vi": "trước hết",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/fɜːrst əv ɔːl/",
+     "collo": "first of all, let me…"
+    }
+   ]
+  },
+  "opinion": {
+   "pos": "n",
+   "ipa": "/əˈpɪnjən/",
+   "collo": [
+    "in my opinion",
+    "your opinion",
+    "share an opinion"
+   ]
+  },
+  "suggestion": {
+   "pos": "n",
+   "ipa": "/səˈdʒestʃən/",
+   "collo": [
+    "make a suggestion",
+    "any suggestions?"
+   ],
+   "fam": [
+    "suggest"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "idea",
+     "vi": "ý tưởng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/aɪˈdiːə/",
+     "collo": "good idea · I have an idea · no idea"
+    }
+   ]
+  },
+  "idea": {
+   "pos": "n",
+   "ipa": "/aɪˈdiːə/",
+   "collo": [
+    "good idea",
+    "I have an idea",
+    "no idea"
+   ]
+  },
+  "point": {
+   "pos": "n, v",
+   "ipa": "/pɔɪnt/",
+   "collo": [
+    "good point",
+    "my point is",
+    "the main point"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "idea",
+     "vi": "ý tưởng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/aɪˈdiːə/",
+     "collo": "good idea · I have an idea · no idea"
+    }
+   ]
+  },
+  "concern": {
+   "pos": "n, v",
+   "ipa": "/kənˈsɜːrn/",
+   "collo": [
+    "my concern is",
+    "raise a concern",
+    "main concern"
+   ],
+   "fam": [
+    "concerned"
+   ]
+  },
+  "worried": {
+   "pos": "adj",
+   "ipa": "/ˈwɜːrid/",
+   "collo": [
+    "worried about",
+    "a bit worried"
+   ],
+   "fam": [
+    "worry"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "nervous",
+     "vi": "hồi hộp",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈnɜːrvəs/",
+     "collo": "nervous about · feel nervous"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "calm",
+     "vi": "bình tĩnh",
+     "dir": "en-vi",
+     "pos": "adj, v, n",
+     "ipa": "/kɑːm/",
+     "collo": "stay calm · keep calm"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "relaxed",
+     "vi": "thư giãn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/rɪˈlækst/",
+     "collo": "feel relaxed"
+    }
+   ]
+  },
+  "agree with": {
+   "pos": "cụm",
+   "ipa": "/əˈɡriː wɪð/",
+   "collo": [
+    "agree with you",
+    "agree with the plan"
+   ],
+   "diff": "agree with + người/ý · agree to + việc",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "disagree with",
+     "vi": "không đồng ý với",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ˌdɪsəˈɡriː wɪð/",
+     "collo": "I disagree with that"
+    }
+   ]
+  },
+  "disagree with": {
+   "pos": "cụm",
+   "ipa": "/ˌdɪsəˈɡriː wɪð/",
+   "collo": [
+    "I disagree with that"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "agree with",
+     "vi": "đồng ý với",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/əˈɡriː wɪð/",
+     "diff": "agree with + người/ý · agree to + việc",
+     "collo": "agree with you · agree with the plan"
+    }
+   ]
+  },
+  "important": {
+   "pos": "adj",
+   "ipa": "/ɪmˈpɔːrtnt/",
+   "collo": [
+    "very important",
+    "it's important to"
+   ],
+   "fam": [
+    "importance"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "key",
+     "vi": "chìa khóa",
+     "dir": "vi-en",
+     "pos": "n, adj, v",
+     "ipa": "/kiː/",
+     "collo": "lose my key · car key"
+    }
+   ]
+  },
+  "decide": {
+   "pos": "v",
+   "ipa": "/dɪˈsaɪd/",
+   "collo": [
+    "decide to",
+    "decide on",
+    "let's decide"
+   ],
+   "fam": [
+    "decision"
+   ]
+  },
+  "discuss": {
+   "pos": "v",
+   "ipa": "/dɪˈskʌs/",
+   "collo": [
+    "discuss the plan",
+    "let's discuss"
+   ],
+   "fam": [
+    "discussion"
+   ],
+   "diff": "discuss + điều (không có about)"
+  },
+  "minutes": {
+   "pos": "n, adj (số nhiều của minute)",
+   "ipa": "/ˈmɪnɪts/",
+   "collo": [
+    "meeting minutes",
+    "take minutes"
+   ]
+  },
+  "action item": {
+   "pos": "cụm",
+   "ipa": "/ˈækʃn ˈaɪtəm/",
+   "collo": [
+    "action items",
+    "my action item"
+   ]
+  },
+  "follow up": {
+   "pos": "cụm",
+   "ipa": "/ˈfɑːloʊ ʌp/",
+   "collo": [
+    "follow up on",
+    "follow up with the client"
+   ],
+   "fam": [
+    "follow-up (n)"
+   ]
+  },
+  "postpone": {
+   "pos": "v",
+   "ipa": "/poʊˈspoʊn/",
+   "collo": [
+    "postpone the meeting",
+    "postpone to Friday"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "move",
+     "vi": "chuyển (nhà)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/muːv/",
+     "collo": "move to a new house · move the meeting"
+    }
+   ]
+  },
+  "attend": {
+   "pos": "v",
+   "ipa": "/əˈtend/",
+   "collo": [
+    "attend a meeting",
+    "attend the demo"
+   ],
+   "fam": [
+    "attendance"
+   ],
+   "diff": "attend + nơi (không có to)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "join",
+     "vi": "tham gia",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/dʒɔɪn/",
+     "collo": "join the meeting · join the team"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "miss",
+     "vi": "nhớ (ai đó)",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/mɪs/",
+     "diff": "miss = nhớ (người) hoặc lỡ (xe, họp)",
+     "collo": "I miss you · miss the bus · miss a meeting"
+    }
+   ]
+  },
+  "join": {
+   "pos": "v",
+   "ipa": "/dʒɔɪn/",
+   "collo": [
+    "join the meeting",
+    "join the team"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "attend",
+     "vi": "tham dự",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/əˈtend/",
+     "diff": "attend + nơi (không có to)",
+     "collo": "attend a meeting · attend the demo"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "leave",
+     "vi": "nghỉ phép",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/liːv/",
+     "diff": "leave = nghỉ phép (danh từ) · day off = một ngày nghỉ",
+     "collo": "on leave · annual leave · sick leave"
+    }
+   ]
+  },
+  "present": {
+   "pos": "adj, n, v",
+   "ipa": "/prɪˈzent/",
+   "collo": [
+    "present the demo",
+    "present the results"
+   ],
+   "fam": [
+    "presentation",
+    "presenter"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "show",
+     "vi": "hiện, cho xem",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ʃoʊ/",
+     "diff": "show = cho xem · see = tự nhìn thấy",
+     "collo": "show you · show the details · show a message"
+    }
+   ]
+  },
+  "share screen": {
+   "pos": "cụm",
+   "ipa": "/ʃer skriːn/",
+   "collo": [
+    "share my screen",
+    "can you share your screen?"
+   ]
+  },
+  "mute": {
+   "pos": "v",
+   "ipa": "/mjuːt/",
+   "collo": [
+    "you're on mute",
+    "mute yourself"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "unmute",
+     "vi": "bật tiếng",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ʌnˈmjuːt/",
+     "collo": "please unmute · unmute yourself"
+    }
+   ]
+  },
+  "unmute": {
+   "pos": "v",
+   "ipa": "/ʌnˈmjuːt/",
+   "collo": [
+    "please unmute",
+    "unmute yourself"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "mute",
+     "vi": "tắt tiếng",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/mjuːt/",
+     "collo": "you're on mute · mute yourself"
+    }
+   ]
+  },
+  "interrupt": {
+   "pos": "v",
+   "ipa": "/ˌɪntəˈrʌpt/",
+   "collo": [
+    "sorry to interrupt",
+    "don't interrupt"
+   ],
+   "fam": [
+    "interruption"
+   ]
+  },
+  "sorry to interrupt": {
+   "pos": "cụm",
+   "ipa": "/ˈsɑːri tuː ˌɪntəˈrʌpt/",
+   "collo": [
+    "sorry to interrupt, but…"
+   ]
+  },
+  "go ahead": {
+   "pos": "cụm",
+   "ipa": "/ɡoʊ əˈhed/",
+   "collo": [
+    "please go ahead",
+    "go ahead with"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "continue",
+     "vi": "tiếp tục",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/kənˈtɪnjuː/",
+     "collo": "continue the meeting · please continue"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "wait",
+     "vi": "chờ",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/weɪt/",
+     "collo": "wait for · wait a minute"
+    }
+   ]
+  },
+  "by the way": {
+   "pos": "cụm",
+   "ipa": "/baɪ ðə weɪ/",
+   "collo": [
+    "by the way, …"
+   ]
+  },
+  "anyway": {
+   "pos": "adv",
+   "ipa": "/ˈeniweɪ/",
+   "collo": [
+    "anyway, let's…"
+   ]
+  },
+  "actually": {
+   "pos": "adv",
+   "ipa": "/ˈæktʃuəli/",
+   "collo": [
+    "actually, I think…"
+   ],
+   "fam": [
+    "actual"
+   ],
+   "diff": "actually = thật ra (không phải \"hiện tại\")",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "really",
+     "vi": "thật sự",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈriːəli/",
+     "collo": "really good · really?"
+    }
+   ]
+  },
+  "in my opinion": {
+   "pos": "cụm",
+   "ipa": "/ɪn maɪ əˈpɪnjən/",
+   "collo": [
+    "in my opinion, …"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "I think",
+     "vi": "tôi nghĩ là",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I think so · I think it's OK"
+    }
+   ]
+  },
+  "to be honest": {
+   "pos": "cụm",
+   "ipa": "/tə bi ˈɑːnɪst/",
+   "collo": [
+    "to be honest, …"
+   ]
+  },
+  "that makes sense": {
+   "pos": "cụm",
+   "ipa": "/ðæt meɪks sens/",
+   "collo": [
+    "that makes sense",
+    "does that make sense?"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "I see",
+     "vi": "tôi hiểu rồi",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I see, thanks"
+    }
+   ]
+  },
+  "good point": {
+   "pos": "cụm",
+   "ipa": "/ɡʊd pɔɪnt/",
+   "collo": [
+    "that's a good point"
+   ]
+  },
+  "fair enough": {
+   "pos": "cụm",
+   "ipa": "/fer ɪˈnʌf/",
+   "collo": [
+    "fair enough"
+   ]
+  },
+  "subject": {
+   "pos": "n, adj",
+   "ipa": "/ˈsʌbdʒɪkt/",
+   "collo": [
+    "email subject",
+    "subject line"
+   ]
+  },
+  "attach": {
+   "pos": "v",
+   "ipa": "/əˈtætʃ/",
+   "collo": [
+    "attach a file",
+    "please find attached"
+   ],
+   "fam": [
+    "attachment"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "add",
+     "vi": "thêm",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/æd/",
+     "collo": "add a note · add to the list · add a new line"
+    }
+   ]
+  },
+  "attachment": {
+   "pos": "n",
+   "ipa": "/əˈtætʃmənt/",
+   "collo": [
+    "open the attachment",
+    "see the attachment"
+   ],
+   "fam": [
+    "attach"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "file",
+     "vi": "tệp",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/faɪl/",
+     "collo": "open a file · save the file · upload a file"
+    }
+   ]
+  },
+  "forward": {
+   "pos": "adv, adj",
+   "ipa": "/ˈfɔːrwərd/",
+   "collo": [
+    "forward an email",
+    "forward to"
+   ]
+  },
+  "reply all": {
+   "pos": "cụm",
+   "ipa": "/rɪˈplaɪ ɔːl/",
+   "collo": [
+    "hit reply all",
+    "don't reply all"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "reply",
+     "vi": "trả lời",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈplaɪ/",
+     "diff": "reply = trả lời tin nhắn · answer = trả lời câu hỏi",
+     "collo": "reply to an email · quick reply · no reply"
+    }
+   ]
+  },
+  "regards": {
+   "pos": "n",
+   "ipa": "/rɪˈɡɑːrdz/",
+   "collo": [
+    "best regards",
+    "kind regards"
+   ]
+  },
+  "notice": {
+   "pos": "v, n",
+   "ipa": "/ˈnoʊtɪs/",
+   "collo": [
+    "short notice",
+    "until further notice"
+   ],
+   "fam": [
+    "notify"
+   ]
+  },
+  "short notice": {
+   "pos": "cụm",
+   "ipa": "/ʃɔːrt ˈnoʊtɪs/",
+   "collo": [
+    "at short notice",
+    "sorry for the short notice"
+   ]
+  },
+  "confirmation": {
+   "pos": "n",
+   "ipa": "/ˌkɑːnfərˈmeɪʃn/",
+   "collo": [
+    "send a confirmation",
+    "booking confirmation"
+   ],
+   "fam": [
+    "confirm"
+   ]
+  },
+  "approval": {
+   "pos": "n",
+   "ipa": "/əˈpruːvl/",
+   "collo": [
+    "need approval",
+    "get approval"
+   ],
+   "fam": [
+    "approve"
+   ]
+  },
+  "reject": {
+   "pos": "v",
+   "ipa": "/rɪˈdʒekt/",
+   "collo": [
+    "reject a request",
+    "rejected by"
+   ],
+   "fam": [
+    "rejection"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "refuse",
+     "vi": "từ chối",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/rɪˈfjuːz/",
+     "collo": "refuse to · refuse a request"
+    }
+   ]
+  },
+  "expected": {
+   "pos": "adj",
+   "ipa": "/ɪkˈspektɪd/",
+   "collo": [
+    "expected result",
+    "as expected"
+   ],
+   "fam": [
+    "expect"
+   ]
+  },
+  "actual": {
+   "pos": "adj",
+   "ipa": "/ˈæktʃuəl/",
+   "collo": [
+    "actual result",
+    "the actual date"
+   ],
+   "fam": [
+    "actually"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "expected",
+     "vi": "mong đợi",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɪkˈspektɪd/",
+     "collo": "expected result · as expected"
+    }
+   ]
+  },
+  "steps": {
+   "pos": "n, v (số nhiều của step)",
+   "ipa": "/steps/",
+   "collo": [
+    "steps to reproduce",
+    "follow the steps"
+   ],
+   "fam": [
+    "step"
+   ]
+  },
+  "browser": {
+   "pos": "n",
+   "ipa": "/ˈbraʊzər/",
+   "collo": [
+    "which browser?",
+    "open in the browser"
+   ],
+   "fam": [
+    "browse"
+   ]
+  },
+  "refresh": {
+   "pos": "v",
+   "ipa": "/rɪˈfreʃ/",
+   "collo": [
+    "refresh the page",
+    "please refresh"
+   ]
+  },
+  "cause": {
+   "pos": "n, v",
+   "ipa": "/kɔːz/",
+   "collo": [
+    "the cause of",
+    "root cause",
+    "cause a problem"
+   ],
+   "diff": "cause = gây ra (sự cố) · reason = lý do (giải thích)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "reason",
+     "vi": "lý do",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈriːzn/",
+     "diff": "cause = gây ra (sự cố) · reason = lý do (giải thích)",
+     "collo": "the reason is · for this reason · a good reason"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "result",
+     "vi": "kết quả",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/rɪˈzʌlt/",
+     "collo": "test result · the result is · get the results"
+    }
+   ]
+  },
+  "live": {
+   "pos": "v, adj, adv",
+   "ipa": "/laɪv/",
+   "collo": [
+    "go live",
+    "live now",
+    "the live site"
+   ],
+   "diff": "live (adj) đọc /laɪv/"
+  },
+  "backlog": {
+   "pos": "n",
+   "ipa": "/ˈbæklɔːɡ/",
+   "collo": [
+    "in the backlog",
+    "add to the backlog"
+   ]
+  },
+  "deliver": {
+   "pos": "v",
+   "ipa": "/dɪˈlɪvər/",
+   "collo": [
+    "deliver on time",
+    "deliver the feature"
+   ],
+   "fam": [
+    "delivery"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "hand over",
+     "vi": "giao",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "hand over the work"
+    }
+   ]
+  },
+  "delivery": {
+   "pos": "n",
+   "ipa": "/dɪˈlɪvəri/",
+   "collo": [
+    "on-time delivery",
+    "delivery date"
+   ],
+   "fam": [
+    "deliver"
+   ]
+  },
+  "quality": {
+   "pos": "n",
+   "ipa": "/ˈkwɑːləti/",
+   "collo": [
+    "high quality",
+    "quality check"
+   ]
+  },
+  "patience": {
+   "pos": "n",
+   "ipa": "/ˈpeɪʃns/",
+   "collo": [
+    "thank you for your patience"
+   ],
+   "fam": [
+    "patient"
+   ]
+  },
+  "appreciate": {
+   "pos": "v",
+   "ipa": "/əˈpriːʃieɪt/",
+   "collo": [
+    "I appreciate it",
+    "appreciate your help"
+   ],
+   "fam": [
+    "appreciation"
+   ]
+  },
+  "apologize": {
+   "pos": "v",
+   "ipa": "/əˈpɑːlədʒaɪz/",
+   "collo": [
+    "apologize for",
+    "we apologize"
+   ],
+   "fam": [
+    "apology"
+   ]
+  },
+  "inconvenience": {
+   "pos": "n",
+   "ipa": "/ˌɪnkənˈviːniəns/",
+   "collo": [
+    "sorry for the inconvenience"
+   ],
+   "fam": [
+    "inconvenient"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "trouble",
+     "vi": "rắc rối",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈtrʌbl/",
+     "collo": "have trouble with · in trouble"
+    }
+   ]
+  },
+  "as soon as possible": {
+   "pos": "cụm",
+   "ipa": "/æz suːn æz ˈpɑːsəbl/",
+   "collo": [
+    "reply as soon as possible"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "soon",
+     "vi": "sớm, chẳng bao lâu",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/suːn/",
+     "collo": "see you soon · as soon as possible"
+    }
+   ]
+  },
+  "let me know": {
+   "pos": "cụm",
+   "ipa": "/let mi noʊ/",
+   "collo": [
+    "let me know if",
+    "please let me know"
+   ]
+  },
+  "thanks in advance": {
+   "pos": "cụm",
+   "ipa": "/θæŋks ɪn ədˈvæns/",
+   "collo": [
+    "thanks in advance for your help"
+   ]
+  },
+  "looking forward to": {
+   "pos": "cụm",
+   "ipa": "/ˈlʊkɪŋ ˈfɔːrwərd tuː/",
+   "collo": [
+    "looking forward to hearing from you",
+    "looking forward to it"
+   ],
+   "diff": "looking forward to + V-ing"
+  },
+  "on behalf of": {
+   "pos": "cụm",
+   "ipa": "/ɑːn bɪˈhæf əv/",
+   "collo": [
+    "on behalf of the team"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "for",
+     "vi": "cho, trong (thời gian)",
+     "dir": "vi-en",
+     "pos": "prep"
+    }
+   ]
+  },
+  "according to": {
+   "pos": "prep",
+   "ipa": "/əˈkɔːrdɪŋ tuː/",
+   "collo": [
+    "according to the report",
+    "according to the plan"
+   ]
+  },
+  "regarding": {
+   "pos": "prep",
+   "ipa": "/rɪˈɡɑːrdɪŋ/",
+   "collo": [
+    "regarding your email",
+    "regarding the invoice"
+   ],
+   "diff": "regarding = trang trọng hơn about",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "about",
+     "vi": "về",
+     "dir": "vi-en",
+     "pos": "prep, adv, adj",
+     "diff": "regarding = trang trọng hơn about"
+    }
+   ]
+  },
+  "detail": {
+   "pos": "n, v",
+   "ipa": "/ˈdiːteɪl/",
+   "collo": [
+    "more details",
+    "in detail",
+    "contact details"
+   ],
+   "fam": [
+    "detailed"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "information",
+     "vi": "thông tin",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˌɪnfərˈmeɪʃn/",
+     "diff": "information không đếm được",
+     "collo": "more information"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "overview",
+     "vi": "tổng quan",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/ˈoʊvərvjuː/",
+     "collo": "a quick overview · give an overview"
+    }
+   ]
+  },
+  "overview": {
+   "pos": "n",
+   "ipa": "/ˈoʊvərvjuː/",
+   "collo": [
+    "a quick overview",
+    "give an overview"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "summary",
+     "vi": "bản tóm tắt",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsʌməri/",
+     "collo": "a short summary · visit summary · in summary"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "detail",
+     "vi": "chi tiết",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/ˈdiːteɪl/",
+     "collo": "more details · in detail · contact details"
+    }
+   ]
+  },
+  "document": {
+   "pos": "n, v",
+   "ipa": "/ˈdɑːkjumənt/",
+   "collo": [
+    "share the document",
+    "sign a document"
+   ],
+   "fam": [
+    "documentation"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "file",
+     "vi": "tệp",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/faɪl/",
+     "collo": "open a file · save the file · upload a file"
+    }
+   ]
+  },
+  "template": {
+   "pos": "n",
+   "ipa": "/ˈtemplæt/",
+   "collo": [
+    "email template",
+    "use a template"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "form",
+     "vi": "biểu mẫu",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/fɔːrm/",
+     "collo": "fill in the form · submit the form"
+    }
+   ]
+  },
+  "checklist": {
+   "pos": "n",
+   "ipa": "/ˈtʃeklɪst/",
+   "collo": [
+    "go through the checklist",
+    "release checklist"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "list",
+     "vi": "danh sách",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/lɪst/",
+     "collo": "a list of · client list · on the list"
+    }
+   ]
+  },
+  "policy": {
+   "pos": "n",
+   "ipa": "/ˈpɑːləsi/",
+   "collo": [
+    "company policy",
+    "refund policy"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "rule",
+     "vi": "quy tắc",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ruːl/",
+     "collo": "a rule · follow the rule · business rule"
+    }
+   ]
+  },
+  "process": {
+   "pos": "n, v",
+   "ipa": "/ˈprɑːses/",
+   "collo": [
+    "the process",
+    "payment process",
+    "process an order"
+   ],
+   "diff": "process = quy trình · flow = luồng trên màn hình",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "flow",
+     "vi": "luồng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/floʊ/",
+     "diff": "process = quy trình · flow = luồng trên màn hình",
+     "collo": "user flow · the flow · payment flow"
+    }
+   ]
+  },
+  "responsible": {
+   "pos": "adj",
+   "ipa": "/rɪˈspɑːnsəbl/",
+   "collo": [
+    "responsible for",
+    "who is responsible?"
+   ],
+   "fam": [
+    "responsibility"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "in charge of",
+     "vi": "phụ trách",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ɪn tʃɑːrdʒ əv/",
+     "collo": "in charge of the release"
+    }
+   ]
+  },
+  "screen size": {
+   "pos": "cụm",
+   "ipa": "/skriːn saɪz/",
+   "collo": [
+    "small screen size",
+    "different screen sizes"
+   ]
+  },
+  "layout": {
+   "pos": "n",
+   "ipa": "/ˈleɪaʊt/",
+   "collo": [
+    "page layout",
+    "new layout"
+   ]
+  },
+  "column": {
+   "pos": "n",
+   "ipa": "/ˈkɑːləm/",
+   "collo": [
+    "add a column",
+    "in this column"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "row",
+     "vi": "dòng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/roʊ/",
+     "collo": "first row · add a row · in a row"
+    }
+   ]
+  },
+  "row": {
+   "pos": "n",
+   "ipa": "/roʊ/",
+   "collo": [
+    "first row",
+    "add a row",
+    "in a row"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "column",
+     "vi": "cột",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈkɑːləm/",
+     "collo": "add a column · in this column"
+    }
+   ]
+  },
+  "table": {
+   "pos": "n",
+   "ipa": "/ˈteɪbl/",
+   "collo": [
+    "in the table",
+    "data table"
+   ]
+  },
+  "chart": {
+   "pos": "n, v",
+   "ipa": "/tʃɑːrt/",
+   "collo": [
+    "bar chart",
+    "in the chart"
+   ]
+  },
+  "icon": {
+   "pos": "n",
+   "ipa": "/ˈaɪkɑːn/",
+   "collo": [
+    "click the icon",
+    "bell icon"
+   ]
+  },
+  "sidebar": {
+   "pos": "n",
+   "ipa": "/ˈsaɪdbɑːr/",
+   "collo": [
+    "in the sidebar",
+    "left sidebar"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "menu",
+     "vi": "thực đơn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈmenjuː/",
+     "collo": "look at the menu · on the menu"
+    }
+   ]
+  },
+  "header": {
+   "pos": "n",
+   "ipa": "/ˈhedər/",
+   "collo": [
+    "in the header",
+    "page header"
+   ]
+  },
+  "banner": {
+   "pos": "n",
+   "ipa": "/ˈbænər/",
+   "collo": [
+    "a banner shows",
+    "warning banner"
+   ]
+  },
+  "popup": {
+   "pos": "n",
+   "ipa": "/ˈpɑːpʌp/",
+   "collo": [
+    "a popup appears",
+    "close the popup"
+   ],
+   "fam": [
+    "pop up (v)"
+   ]
+  },
+  "form": {
+   "pos": "n, v",
+   "ipa": "/fɔːrm/",
+   "collo": [
+    "fill in the form",
+    "submit the form"
+   ]
+  },
+  "checkbox": {
+   "pos": "n",
+   "ipa": "/ˈtʃekbɑːks/",
+   "collo": [
+    "tick the checkbox",
+    "check the box"
+   ]
+  },
+  "dropdown": {
+   "pos": "n",
+   "ipa": "/ˈdrɑːpdaʊn/",
+   "collo": [
+    "select from the dropdown",
+    "dropdown list"
+   ]
+  },
+  "toggle": {
+   "pos": "n, v",
+   "ipa": "/ˈtɑːɡl/",
+   "collo": [
+    "turn on the toggle",
+    "toggle on/off"
+   ]
+  },
+  "drag": {
+   "pos": "v",
+   "ipa": "/dræɡ/",
+   "collo": [
+    "drag and drop",
+    "drag the file"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "move",
+     "vi": "chuyển (nhà)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/muːv/",
+     "collo": "move to a new house · move the meeting"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "drop",
+     "vi": "thả",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/drɑːp/",
+     "collo": "drag and drop · drop it here"
+    }
+   ]
+  },
+  "drop": {
+   "pos": "v, n",
+   "ipa": "/drɑːp/",
+   "collo": [
+    "drag and drop",
+    "drop it here"
+   ]
+  },
+  "scroll": {
+   "pos": "v",
+   "ipa": "/skroʊl/",
+   "collo": [
+    "scroll down",
+    "scroll up"
+   ]
+  },
+  "hover": {
+   "pos": "v",
+   "ipa": "/ˈhʌvər/",
+   "collo": [
+    "hover over",
+    "hover the mouse"
+   ]
+  },
+  "tap": {
+   "pos": "v, n",
+   "ipa": "/tæp/",
+   "collo": [
+    "tap the button",
+    "tap here"
+   ],
+   "diff": "tap = chạm trên điện thoại · click = bấm chuột"
+  },
+  "type": {
+   "pos": "n, v",
+   "ipa": "/taɪp/",
+   "collo": [
+    "type your name",
+    "type here"
+   ],
+   "fam": [
+    "typing"
+   ]
+  },
+  "upload": {
+   "pos": "v, n",
+   "ipa": "/ˈʌploʊd/ (n) · /ʌpˈloʊd/ (v)",
+   "collo": [
+    "upload a file",
+    "upload a photo"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "download",
+     "vi": "tải xuống",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈdaʊnloʊd/",
+     "collo": "download the report · download the app"
+    }
+   ]
+  },
+  "download": {
+   "pos": "v, n",
+   "ipa": "/ˈdaʊnloʊd/",
+   "collo": [
+    "download the report",
+    "download the app"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "upload",
+     "vi": "tải lên",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈʌploʊd/ (n) · /ʌpˈloʊd/ (v)",
+     "collo": "upload a file · upload a photo"
+    }
+   ]
+  },
+  "sync": {
+   "pos": "v",
+   "ipa": "/sɪŋk/",
+   "collo": [
+    "sync data",
+    "in sync",
+    "out of sync"
+   ],
+   "fam": [
+    "synchronize"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "update",
+     "vi": "cập nhật",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ʌpˈdeɪt/ (v) · /ˈʌpdeɪt/ (n)",
+     "collo": "update the status · latest update · send an update"
+    }
+   ]
+  },
+  "notification": {
+   "pos": "n",
+   "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/",
+   "collo": [
+    "get a notification",
+    "push notification",
+    "turn off notifications"
+   ],
+   "fam": [
+    "notify"
+   ]
+  },
+  "alert": {
+   "pos": "v, n, adj",
+   "ipa": "/əˈlɜːrt/",
+   "collo": [
+    "send an alert",
+    "stock alert"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "warning",
+     "vi": "cảnh báo",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈwɔːrnɪŋ/",
+     "collo": "show a warning · warning message"
+    }
+   ]
+  },
+  "message template": {
+   "pos": "cụm",
+   "ipa": "/ˈmesɪdʒ ˈtemplæt/",
+   "collo": [
+    "use a message template",
+    "edit the template"
+   ]
+  },
+  "channel": {
+   "pos": "n",
+   "ipa": "/ˈtʃænl/",
+   "collo": [
+    "Slack channel",
+    "send by channel",
+    "SMS channel"
+   ]
+  },
+  "link": {
+   "pos": "n, v",
+   "ipa": "/lɪŋk/",
+   "collo": [
+    "click the link",
+    "send a link",
+    "the link doesn't work"
+   ]
+  },
+  "code": {
+   "pos": "n",
+   "ipa": "/koʊd/",
+   "collo": [
+    "enter the code",
+    "discount code",
+    "product code"
+   ]
+  },
+  "number": {
+   "pos": "n, v",
+   "ipa": "/ˈnʌmbər/",
+   "collo": [
+    "phone number",
+    "invoice number",
+    "a number of"
+   ]
+  },
+  "quantity": {
+   "pos": "n",
+   "ipa": "/ˈkwɑːntəti/",
+   "collo": [
+    "enter the quantity",
+    "large quantity"
+   ],
+   "diff": "quantity = số lượng (đếm được) · amount = số tiền, lượng",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "amount",
+     "vi": "số tiền",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/əˈmaʊnt/",
+     "diff": "quantity = số lượng (đếm được) · amount = số tiền, lượng",
+     "collo": "the amount · a small amount · total amount"
+    }
+   ]
+  },
+  "unit": {
+   "pos": "n",
+   "ipa": "/ˈjuːnɪt/",
+   "collo": [
+    "per unit",
+    "unit price"
+   ]
+  },
+  "percent": {
+   "pos": "n, adj/adv",
+   "ipa": "/pərˈsent/",
+   "collo": [
+    "10 percent",
+    "percent off"
+   ],
+   "fam": [
+    "percentage"
+   ]
+  },
+  "daily": {
+   "pos": "adj, adv",
+   "ipa": "/ˈdeɪli/",
+   "collo": [
+    "daily report",
+    "daily task"
+   ],
+   "fam": [
+    "day"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "every day",
+     "vi": "mỗi ngày",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "every day (2 chữ, trạng từ) · everyday (tính từ: everyday life)",
+     "collo": "I study every day"
+    }
+   ]
+  },
+  "weekly": {
+   "pos": "adj",
+   "ipa": "/ˈwiːkli/",
+   "collo": [
+    "weekly meeting",
+    "weekly report"
+   ],
+   "fam": [
+    "week"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "every week",
+     "vi": "mỗi tuần",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "we meet every week"
+    }
+   ]
+  },
+  "monthly": {
+   "pos": "adj",
+   "ipa": "/ˈmʌnθli/",
+   "collo": [
+    "monthly report",
+    "monthly fee"
+   ],
+   "fam": [
+    "month"
+   ]
+  },
+  "yearly": {
+   "pos": "adj, adv",
+   "ipa": "/ˈjɪrli/",
+   "collo": [
+    "yearly plan",
+    "yearly fee"
+   ],
+   "fam": [
+    "year"
+   ]
+  },
+  "audit log": {
+   "pos": "cụm",
+   "ipa": "/ˈɔːdɪt lɔːɡ/",
+   "collo": [
+    "check the audit log",
+    "in the audit log"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "history",
+     "vi": "lịch sử",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈhɪstri/",
+     "collo": "medical history · payment history · order history"
+    }
+   ]
+  },
+  "access": {
+   "pos": "n, v",
+   "ipa": "/ˈækses/",
+   "collo": [
+    "have access",
+    "give access",
+    "no access"
+   ],
+   "fam": [
+    "accessible"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "permission",
+     "vi": "quyền",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/pərˈmɪʃn/",
+     "collo": "have permission · give permission · no permission"
+    }
+   ]
+  },
+  "round the table": {
+   "pos": "cụm",
+   "ipa": "/raʊnd ðə ˈteɪbl/",
+   "collo": [
+    "go round the table",
+    "let's go round the table"
+   ]
+  },
+  "turn": {
+   "pos": "v, n",
+   "ipa": "/tɜːrn/",
+   "collo": [
+    "your turn",
+    "take turns",
+    "my turn"
+   ]
+  },
+  "split": {
+   "pos": "v, n",
+   "ipa": "/splɪt/",
+   "collo": [
+    "split the task",
+    "split into two"
+   ]
+  },
+  "board": {
+   "pos": "n, v",
+   "ipa": "/bɔːrd/",
+   "collo": [
+    "on the board",
+    "task board",
+    "update the board"
+   ]
+  },
+  "timeline": {
+   "pos": "n",
+   "ipa": "/ˈtaɪmlaɪn/",
+   "collo": [
+    "project timeline",
+    "tight timeline"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "schedule",
+     "vi": "lịch",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈskedʒuːl/",
+     "collo": "on schedule · busy schedule · schedule a meeting"
+    }
+   ]
+  },
+  "milestone": {
+   "pos": "n",
+   "ipa": "/ˈmaɪlstoʊn/",
+   "collo": [
+    "reach a milestone",
+    "next milestone"
+   ],
+   "diff": "milestone = mốc lớn · deadline = hạn chót"
+  },
+  "kick-off": {
+   "pos": "cụm",
+   "ipa": "/ˈkɪk ɔːf/",
+   "collo": [
+    "kick-off meeting",
+    "project kick-off"
+   ],
+   "fam": [
+    "kick off (v)"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "start",
+     "vi": "bắt đầu",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/stɑːrt/",
+     "diff": "start = thường dùng hơn begin",
+     "collo": "start a meeting · start work · start on Monday"
+    }
+   ]
+  },
+  "retrospective": {
+   "pos": "n",
+   "ipa": "/ˌretrəˈspektɪv/",
+   "collo": [
+    "sprint retrospective",
+    "in the retro"
+   ]
+  },
+  "went well": {
+   "pos": "cụm",
+   "ipa": "/went wel/",
+   "collo": [
+    "what went well",
+    "it went well"
+   ]
+  },
+  "improve": {
+   "pos": "v",
+   "ipa": "/ɪmˈpruːv/",
+   "collo": [
+    "improve the process",
+    "need to improve"
+   ],
+   "fam": [
+    "improvement"
+   ]
+  },
+  "freeze": {
+   "pos": "v",
+   "ipa": "/friːz/",
+   "collo": [
+    "code freeze",
+    "freeze the scope"
+   ],
+   "fam": [
+    "frozen"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "lock",
+     "vi": "khóa",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/lɑːk/",
+     "collo": "lock the door · lock the account"
+    }
+   ]
+  },
+  "rushed": {
+   "pos": "adj",
+   "ipa": "/rʌʃt/",
+   "collo": [
+    "feel rushed",
+    "a rushed release"
+   ],
+   "fam": [
+    "rush"
+   ]
+  },
+  "check in": {
+   "pos": "cụm",
+   "ipa": "/tʃek ɪn/",
+   "collo": [
+    "quick check-in",
+    "check in with the team"
+   ],
+   "fam": [
+    "check-in (n)"
+   ]
+  },
+  "catch up": {
+   "pos": "cụm",
+   "ipa": "/kætʃ ʌp/",
+   "collo": [
+    "catch up on",
+    "quick catch-up"
+   ],
+   "fam": [
+    "catch-up (n)"
+   ]
+  },
+  "align": {
+   "pos": "v",
+   "ipa": "/əˈlaɪn/",
+   "collo": [
+    "align on",
+    "align with the team"
+   ],
+   "fam": [
+    "alignment"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "agree",
+     "vi": "đồng ý",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/əˈɡriː/",
+     "collo": "I agree · agree with · agree to"
+    }
+   ]
+  },
+  "consensus": {
+   "pos": "n",
+   "ipa": "/kənˈsensəs/",
+   "collo": [
+    "reach a consensus",
+    "no consensus"
+   ]
+  },
+  "vote": {
+   "pos": "n, v",
+   "ipa": "/voʊt/",
+   "collo": [
+    "vote on",
+    "take a vote"
+   ],
+   "fam": [
+    "voter"
+   ]
+  },
+  "proposal": {
+   "pos": "n",
+   "ipa": "/prəˈpoʊzl/",
+   "collo": [
+    "a proposal",
+    "send a proposal",
+    "new proposal"
+   ],
+   "fam": [
+    "propose"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "suggestion",
+     "vi": "đề xuất",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/səˈdʒestʃən/",
+     "collo": "make a suggestion · any suggestions?"
+    }
+   ]
+  },
+  "alternative": {
+   "pos": "n, adj",
+   "ipa": "/ɔːlˈtɜːrnətɪv/",
+   "collo": [
+    "an alternative",
+    "alternative solution"
+   ],
+   "fam": [
+    "alternatively"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "option",
+     "vi": "lựa chọn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈɑːpʃn/",
+     "collo": "an option · choose an option · another option"
+    }
+   ]
+  },
+  "trade-off": {
+   "pos": "cụm",
+   "ipa": "/ˈtreɪd ɔːf/",
+   "collo": [
+    "a trade-off",
+    "the trade-off is"
+   ]
+  },
+  "pros and cons": {
+   "pos": "cụm",
+   "ipa": "/proʊz ənd kɑːnz/",
+   "collo": [
+    "the pros and cons of",
+    "weigh the pros and cons"
+   ]
+  },
+  "impact": {
+   "pos": "n, v",
+   "ipa": "/ˈɪmpækt/",
+   "collo": [
+    "big impact",
+    "impact on users",
+    "low impact"
+   ]
+  },
+  "effort": {
+   "pos": "n",
+   "ipa": "/ˈefərt/",
+   "collo": [
+    "a lot of effort",
+    "low effort",
+    "make an effort"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "work",
+     "vi": "làm việc",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/wɜːrk/",
+     "diff": "work = việc nói chung · job = một công việc",
+     "collo": "go to work · work from home · at work"
+    }
+   ]
+  },
+  "capacity": {
+   "pos": "n",
+   "ipa": "/kəˈpæsəti/",
+   "collo": [
+    "no capacity",
+    "team capacity"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "time",
+     "vi": "thời gian",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/taɪm/",
+     "collo": "on time · free time · have time"
+    }
+   ]
+  },
+  "workload": {
+   "pos": "n",
+   "ipa": "/ˈwɜːrkloʊd/",
+   "collo": [
+    "heavy workload",
+    "reduce the workload"
+   ]
+  },
+  "overtime": {
+   "pos": "n",
+   "ipa": "/ˈoʊvərtaɪm/",
+   "collo": [
+    "work overtime",
+    "do overtime"
+   ]
+  },
+  "on schedule": {
+   "pos": "cụm",
+   "ipa": "/ɑːn ˈskedʒuːl/",
+   "collo": [
+    "we're on schedule",
+    "keep on schedule"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "on track",
+     "vi": "đúng tiến độ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ɑːn træk/",
+     "collo": "be on track · keep on track"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "behind schedule",
+     "vi": "chậm tiến độ",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+     "collo": "a bit behind schedule · fall behind schedule"
+    }
+   ]
+  },
+  "behind schedule": {
+   "pos": "cụm",
+   "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+   "collo": [
+    "a bit behind schedule",
+    "fall behind schedule"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "late",
+     "vi": "trễ",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/leɪt/",
+     "collo": "be late · late payment · too late"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "delayed",
+     "vi": "chậm trễ",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/dɪˈleɪd/",
+     "collo": "delayed flight · the release is delayed"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "ahead of schedule",
+     "vi": "vượt tiến độ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/əˈhed əv ˈskedʒuːl/",
+     "collo": "finish ahead of schedule"
+    }
+   ]
+  },
+  "ahead of schedule": {
+   "pos": "cụm",
+   "ipa": "/əˈhed əv ˈskedʒuːl/",
+   "collo": [
+    "finish ahead of schedule"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "early",
+     "vi": "sớm",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/ˈɜːrli/",
+     "collo": "early morning · get up early · too early"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "behind schedule",
+     "vi": "chậm tiến độ",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+     "collo": "a bit behind schedule · fall behind schedule"
+    }
+   ]
+  },
+  "out of time": {
+   "pos": "cụm",
+   "ipa": "/aʊt əv taɪm/",
+   "collo": [
+    "we're out of time",
+    "run out of time"
+   ]
+  },
+  "last question": {
+   "pos": "cụm",
+   "ipa": "/læst ˈkwestʃən/",
+   "collo": [
+    "one last question",
+    "the last question"
+   ]
+  },
+  "same page": {
+   "pos": "cụm",
+   "ipa": "/seɪm peɪdʒ/",
+   "collo": [
+    "on the same page",
+    "get on the same page"
+   ]
+  },
+  "take notes": {
+   "pos": "cụm",
+   "ipa": "/teɪk noʊts/",
+   "collo": [
+    "take notes",
+    "I'll take notes"
+   ],
+   "fam": [
+    "note"
+   ]
+  },
+  "action items": {
+   "pos": "cụm",
+   "ipa": "/ˈækʃn ˈaɪtəmz/",
+   "collo": [
+    "list the action items",
+    "follow up on action items"
+   ]
+  },
+  "assign": {
+   "pos": "v",
+   "ipa": "/əˈsaɪn/",
+   "collo": [
+    "assign a task",
+    "assign to"
+   ],
+   "fam": [
+    "assignment"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "give",
+     "vi": "đưa",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɡɪv/",
+     "collo": "give me · give feedback"
+    }
+   ]
+  },
+  "volunteer": {
+   "pos": "n, v",
+   "ipa": "/ˌvɑːlənˈtɪr/",
+   "collo": [
+    "volunteer to",
+    "any volunteers?"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "offer",
+     "vi": "đề nghị, ưu đãi",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈɔːfər/",
+     "collo": "offer a discount · special offer"
+    }
+   ]
+  },
+  "in charge of": {
+   "pos": "cụm",
+   "ipa": "/ɪn tʃɑːrdʒ əv/",
+   "collo": [
+    "in charge of the release"
+   ]
+  },
+  "contact person": {
+   "pos": "cụm",
+   "ipa": "/ˈkɑːntækt ˈpɜːrsn/",
+   "collo": [
+    "the contact person",
+    "main contact person"
+   ]
+  },
+  "stakeholder": {
+   "pos": "n",
+   "ipa": "/ˈsteɪkhoʊldər/",
+   "collo": [
+    "key stakeholders",
+    "update the stakeholders"
+   ]
+  },
+  "sponsor": {
+   "pos": "v, n",
+   "ipa": "/ˈspɑːnsər/",
+   "collo": [
+    "project sponsor"
+   ]
+  },
+  "teammate": {
+   "pos": "n",
+   "ipa": "/ˈtiːmmeɪt/",
+   "collo": [
+    "my teammate",
+    "new teammate"
+   ],
+   "fam": [
+    "team"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "colleague",
+     "vi": "đồng nghiệp",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈkɑːliːɡ/",
+     "diff": "colleague = đồng nghiệp nói chung · teammate = cùng nhóm",
+     "collo": "my colleague · a colleague from"
+    }
+   ]
+  },
+  "colleague": {
+   "pos": "n",
+   "ipa": "/ˈkɑːliːɡ/",
+   "collo": [
+    "my colleague",
+    "a colleague from"
+   ],
+   "diff": "colleague = đồng nghiệp nói chung · teammate = cùng nhóm"
+  },
+  "newcomer": {
+   "pos": "n",
+   "ipa": "/ˈnuːkʌmər/",
+   "collo": [
+    "welcome the newcomer",
+    "newcomers"
+   ]
+  },
+  "welcome": {
+   "pos": "exclam, v, adj, n",
+   "ipa": "/ˈwelkəm/",
+   "collo": [
+    "welcome to the team",
+    "you're welcome"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "greet",
+     "vi": "chào hỏi",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɡriːt/",
+     "collo": "greet guests · greet everyone"
+    }
+   ]
+  },
+  "introduce": {
+   "pos": "v",
+   "ipa": "/ˌɪntrəˈduːs/",
+   "collo": [
+    "introduce myself",
+    "let me introduce"
+   ],
+   "fam": [
+    "introduction"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "present",
+     "vi": "trình bày",
+     "dir": "vi-en",
+     "pos": "adj, n, v",
+     "ipa": "/prɪˈzent/",
+     "collo": "present the demo · present the results"
+    }
+   ]
+  },
+  "onboarding": {
+   "pos": "n",
+   "ipa": "/ˈɑːnbɔːrdɪŋ/",
+   "collo": [
+    "onboarding plan",
+    "during onboarding"
+   ],
+   "fam": [
+    "onboard"
+   ]
+  },
+  "incident": {
+   "pos": "n",
+   "ipa": "/ˈɪnsɪdənt/",
+   "collo": [
+    "an incident",
+    "incident report",
+    "major incident"
+   ],
+   "diff": "incident = sự cố lớn có xử lý · issue = vấn đề nói chung",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "issue",
+     "vi": "vấn đề",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈɪʃuː/",
+     "diff": "incident = sự cố lớn có xử lý · issue = vấn đề nói chung",
+     "collo": "have an issue · small issue · fix the issue"
+    }
+   ]
+  },
+  "outage": {
+   "pos": "n",
+   "ipa": "/ˈaʊtɪdʒ/",
+   "collo": [
+    "system outage",
+    "during the outage"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "downtime",
+     "vi": "thời gian ngừng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈdaʊntaɪm/",
+     "collo": "planned downtime · no downtime"
+    }
+   ]
+  },
+  "failing": {
+   "pos": "adj",
+   "ipa": "/ˈfeɪlɪŋ/",
+   "collo": [
+    "the payment is failing",
+    "tests are failing"
+   ],
+   "fam": [
+    "fail"
+   ]
+  },
+  "down": {
+   "pos": "adv, prep",
+   "ipa": "/daʊn/",
+   "collo": [
+    "the system is down",
+    "go down"
+   ]
+  },
+  "gateway": {
+   "pos": "n",
+   "ipa": "/ˈɡeɪtweɪ/",
+   "collo": [
+    "payment gateway"
+   ]
+  },
+  "reproduce": {
+   "pos": "v",
+   "ipa": "/ˌriːprəˈduːs/",
+   "collo": [
+    "can't reproduce",
+    "steps to reproduce"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "repeat",
+     "vi": "nhắc lại",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈpiːt/",
+     "collo": "repeat that · repeat the question"
+    }
+   ]
+  },
+  "log a bug": {
+   "pos": "cụm",
+   "ipa": "/lɔːɡ ə bʌɡ/",
+   "collo": [
+    "log a bug in Jira",
+    "please log a bug"
+   ]
+  },
+  "severity": {
+   "pos": "n",
+   "ipa": "/sɪˈverəti/",
+   "collo": [
+    "high severity",
+    "severity level"
+   ],
+   "fam": [
+    "severe"
+   ],
+   "diff": "severity = mức nghiêm trọng · priority = làm trước hay sau"
+  },
+  "critical": {
+   "pos": "adj",
+   "ipa": "/ˈkrɪtɪkl/",
+   "collo": [
+    "critical bug",
+    "critical issue"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "serious",
+     "vi": "nghiêm túc",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈsɪriəs/",
+     "collo": "serious problem · are you serious?"
+    }
+   ]
+  },
+  "minor": {
+   "pos": "adj",
+   "ipa": "/ˈmaɪnər/",
+   "collo": [
+    "minor issue",
+    "minor change"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "small",
+     "vi": "nhỏ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/smɔːl/",
+     "collo": "small change · small issue"
+    }
+   ]
+  },
+  "root cause": {
+   "pos": "cụm",
+   "ipa": "/ruːt kɔːz/",
+   "collo": [
+    "find the root cause",
+    "the root cause was"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cause",
+     "vi": "nguyên nhân",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/kɔːz/",
+     "diff": "cause = gây ra (sự cố) · reason = lý do (giải thích)",
+     "collo": "the cause of · root cause · cause a problem"
+    }
+   ]
+  },
+  "hotfix": {
+   "pos": "n",
+   "ipa": "/ˈhɑːtfɪks/",
+   "collo": [
+    "release a hotfix",
+    "deploy a hotfix"
+   ]
+  },
+  "rollback": {
+   "pos": "n",
+   "ipa": "/ˈroʊlbæk/",
+   "collo": [
+    "do a rollback",
+    "roll back the release"
+   ],
+   "fam": [
+    "roll back (v)"
+   ]
+  },
+  "downtime": {
+   "pos": "n",
+   "ipa": "/ˈdaʊntaɪm/",
+   "collo": [
+    "planned downtime",
+    "no downtime"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "outage",
+     "vi": "mất dịch vụ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈaʊtɪdʒ/",
+     "collo": "system outage · during the outage"
+    }
+   ]
+  },
+  "maintenance": {
+   "pos": "n",
+   "ipa": "/ˈmeɪntənəns/",
+   "collo": [
+    "scheduled maintenance",
+    "under maintenance"
+   ],
+   "fam": [
+    "maintain"
+   ]
+  },
+  "go live": {
+   "pos": "cụm",
+   "ipa": "/ɡoʊ laɪv/",
+   "collo": [
+    "go live on Monday",
+    "when do we go live?"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "release",
+     "vi": "bản phát hành",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈliːs/",
+     "collo": "new release · release date · release notes"
+    }
+   ]
+  },
+  "go-live date": {
+   "pos": "cụm",
+   "ipa": "/ɡoʊ laɪv deɪt/",
+   "collo": [
+    "the go-live date",
+    "move the go-live date"
+   ]
+  },
+  "test site": {
+   "pos": "cụm",
+   "ipa": "/test saɪt/",
+   "collo": [
+    "on the test site",
+    "check the test site"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "production",
+     "vi": "môi trường thật",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/prəˈdʌkʃn/",
+     "collo": "in production · production server"
+    }
+   ]
+  },
+  "production": {
+   "pos": "n",
+   "ipa": "/prəˈdʌkʃn/",
+   "collo": [
+    "in production",
+    "production server"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "live",
+     "vi": "đã đưa lên (bản thật)",
+     "dir": "vi-en",
+     "pos": "v, adj, adv",
+     "ipa": "/laɪv/",
+     "diff": "live (adj) đọc /laɪv/",
+     "collo": "go live · live now · the live site"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "test site",
+     "vi": "trang thử nghiệm",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "ipa": "/test saɪt/",
+     "collo": "on the test site · check the test site"
+    }
+   ]
+  },
+  "passed": {
+   "pos": "v (quá khứ của pass)",
+   "ipa": "/pæst/",
+   "collo": [
+    "the test passed",
+    "all tests passed"
+   ],
+   "fam": [
+    "pass"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "failed",
+     "vi": "không đạt",
+     "dir": "vi-en",
+     "pos": "v (quá khứ của fail)",
+     "ipa": "/feɪld/",
+     "collo": "the test failed · payment failed"
+    }
+   ]
+  },
+  "failed": {
+   "pos": "v (quá khứ của fail)",
+   "ipa": "/feɪld/",
+   "collo": [
+    "the test failed",
+    "payment failed"
+   ],
+   "fam": [
+    "fail",
+    "failure"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "passed",
+     "vi": "đạt",
+     "dir": "vi-en",
+     "pos": "v (quá khứ của pass)",
+     "ipa": "/pæst/",
+     "collo": "the test passed · all tests passed"
+    }
+   ]
+  },
+  "except": {
+   "pos": "prep, conj",
+   "ipa": "/ɪkˈsept/",
+   "collo": [
+    "except Sunday",
+    "everything except"
+   ],
+   "fam": [
+    "exception"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "but",
+     "vi": "nhưng",
+     "dir": "vi-en",
+     "pos": "conj, prep"
+    }
+   ]
+  },
+  "acceptance": {
+   "pos": "n",
+   "ipa": "/əkˈseptəns/",
+   "collo": [
+    "acceptance test",
+    "user acceptance"
+   ],
+   "fam": [
+    "accept"
+   ]
+  },
+  "sign off": {
+   "pos": "cụm",
+   "ipa": "/saɪn ɔːf/",
+   "collo": [
+    "sign off on",
+    "client sign-off"
+   ],
+   "fam": [
+    "sign-off (n)"
+   ]
+  },
+  "ready for testing": {
+   "pos": "cụm",
+   "ipa": "/ˈredi fər ˈtestɪŋ/",
+   "collo": [
+    "it's ready for testing"
+   ]
+  },
+  "regression": {
+   "pos": "n",
+   "ipa": "/rɪˈɡreʃn/",
+   "collo": [
+    "regression bug",
+    "regression test"
+   ]
+  },
+  "monitor": {
+   "pos": "n, v",
+   "ipa": "/ˈmɑːnɪtər/",
+   "collo": [
+    "monitor the system",
+    "keep monitoring"
+   ],
+   "fam": [
+    "monitoring"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "watch",
+     "vi": "xem",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/wɑːtʃ/",
+     "diff": "watch = xem lâu, chú ý · see = thấy",
+     "collo": "watch TV · watch a movie"
+    }
+   ]
+  },
+  "stable": {
+   "pos": "adj",
+   "ipa": "/ˈsteɪbl/",
+   "collo": [
+    "the system is stable",
+    "stable version"
+   ],
+   "fam": [
+    "stability"
+   ]
+  },
+  "temporary": {
+   "pos": "adj",
+   "ipa": "/ˈtempəreri/",
+   "collo": [
+    "temporary fix",
+    "temporary solution"
+   ],
+   "fam": [
+    "temporarily"
+   ]
+  },
+  "permanent": {
+   "pos": "adj",
+   "ipa": "/ˈpɜːrmənənt/",
+   "collo": [
+    "permanent fix",
+    "permanent solution"
+   ],
+   "fam": [
+    "permanently"
+   ]
+  },
+  "affected": {
+   "pos": "adj",
+   "ipa": "/əˈfektɪd/",
+   "collo": [
+    "affected users",
+    "affected by"
+   ],
+   "fam": [
+    "affect"
+   ]
+  },
+  "impact on users": {
+   "pos": "cụm",
+   "ipa": "/ˈɪmpækt ɑːn ˈjuːzərz/",
+   "collo": [
+    "low impact on users",
+    "no impact on users"
+   ]
+  },
+  "status page": {
+   "pos": "cụm",
+   "ipa": "/ˈsteɪtəs peɪdʒ/",
+   "collo": [
+    "check the status page",
+    "update the status page"
+   ]
+  },
+  "estimated time": {
+   "pos": "cụm",
+   "ipa": "/ˈestɪmeɪtɪd taɪm/",
+   "collo": [
+    "estimated time to fix"
+   ],
+   "fam": [
+    "estimate"
+   ]
+  },
+  "resolved": {
+   "pos": "adj",
+   "ipa": "/rɪˈzɑːlvd/",
+   "collo": [
+    "the issue is resolved",
+    "fully resolved"
+   ],
+   "fam": [
+    "resolve"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "open",
+     "vi": "mở",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/ˈoʊpən/",
+     "collo": "open a file · open the app · open a tab"
+    }
+   ]
+  },
+  "post-mortem": {
+   "pos": "cụm",
+   "ipa": "/ˌpoʊst ˈmɔːrtəm/",
+   "collo": [
+    "write a post-mortem",
+    "post-mortem meeting"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "review",
+     "vi": "xem lại, rà soát",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/rɪˈvjuː/",
+     "collo": "review the data · code review · review again"
+    }
+   ]
+  },
+  "chain": {
+   "pos": "n, v",
+   "ipa": "/tʃeɪn/",
+   "collo": [
+    "clinic chain",
+    "a chain of stores"
+   ]
+  },
+  "client success": {
+   "pos": "cụm",
+   "ipa": "/ˈklaɪənt səkˈses/",
+   "collo": [
+    "client success team",
+    "talk to client success"
+   ]
+  },
+  "renewal": {
+   "pos": "n",
+   "ipa": "/rɪˈnuːəl/",
+   "collo": [
+    "contract renewal",
+    "renewal date"
+   ],
+   "fam": [
+    "renew"
+   ]
+  },
+  "quote": {
+   "pos": "v, n",
+   "ipa": "/kwoʊt/",
+   "collo": [
+    "send a quote",
+    "price quote"
+   ],
+   "diff": "quote = báo giá chính thức · estimate = ước tính"
+  },
+  "invoice date": {
+   "pos": "cụm",
+   "ipa": "/ˈɪnvɔɪs deɪt/",
+   "collo": [
+    "the invoice date",
+    "check the invoice date"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "due date",
+     "vi": "ngày đến hạn",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/duː deɪt/",
+     "collo": "the due date · before the due date"
+    }
+   ]
+  },
+  "due date": {
+   "pos": "cụm",
+   "ipa": "/duː deɪt/",
+   "collo": [
+    "the due date",
+    "before the due date"
+   ]
+  },
+  "overdue": {
+   "pos": "adj",
+   "ipa": "/ˌoʊvərˈduː/",
+   "collo": [
+    "overdue invoice",
+    "10 days overdue"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "late",
+     "vi": "trễ",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/leɪt/",
+     "collo": "be late · late payment · too late"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "on time",
+     "vi": "đúng giờ",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "diff": "on time = đúng giờ · in time = kịp lúc",
+     "collo": "arrive on time · finish on time"
+    }
+   ]
+  },
+  "payment terms": {
+   "pos": "cụm",
+   "ipa": "/ˈpeɪmənt tɜːrmz/",
+   "collo": [
+    "payment terms are 30 days"
+   ]
+  },
+  "trial period": {
+   "pos": "cụm",
+   "ipa": "/ˈtraɪəl ˈpɪriəd/",
+   "collo": [
+    "during the trial period",
+    "a 30-day trial period"
+   ]
+  },
+  "subscription": {
+   "pos": "n",
+   "ipa": "/səbˈskrɪpʃn/",
+   "collo": [
+    "monthly subscription",
+    "cancel the subscription"
+   ],
+   "fam": [
+    "subscribe"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "plan",
+     "vi": "kế hoạch",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/plæn/",
+     "collo": "make a plan · the plan is · plan to"
+    }
+   ]
+  },
+  "license": {
+   "pos": "n",
+   "ipa": "/ˈlaɪsns/",
+   "collo": [
+    "user license",
+    "buy a license"
+   ]
+  },
+  "feature request": {
+   "pos": "cụm",
+   "ipa": "/ˈfiːtʃər rɪˈkwest/",
+   "collo": [
+    "send a feature request",
+    "log a feature request"
+   ]
+  },
+  "roadmap": {
+   "pos": "n",
+   "ipa": "/ˈroʊdmæp/",
+   "collo": [
+    "on the roadmap",
+    "product roadmap"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "plan",
+     "vi": "kế hoạch",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/plæn/",
+     "collo": "make a plan · the plan is · plan to"
+    }
+   ]
+  },
+  "competitor": {
+   "pos": "n",
+   "ipa": "/kəmˈpetɪtər/",
+   "collo": [
+    "our competitor",
+    "main competitor"
+   ],
+   "fam": [
+    "compete",
+    "competition"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "partner",
+     "vi": "đối tác",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈpɑːrtnər/",
+     "collo": "business partner"
+    }
+   ]
+  },
+  "growth": {
+   "pos": "n",
+   "ipa": "/ɡroʊθ/",
+   "collo": [
+    "fast growth",
+    "sales growth"
+   ],
+   "fam": [
+    "grow"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "increase",
+     "vi": "tăng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ɪnˈkriːs/ (v) · /ˈɪnkriːs/ (n)",
+     "collo": "increase by 10% · a big increase"
+    }
+   ]
+  },
+  "target": {
+   "pos": "n, v",
+   "ipa": "/ˈtɑːrɡɪt/",
+   "collo": [
+    "sales target",
+    "reach the target"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "goal",
+     "vi": "mục tiêu",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ɡoʊl/",
+     "collo": "main goal · reach a goal · set a goal"
+    }
+   ]
+  },
+  "insight": {
+   "pos": "n",
+   "ipa": "/ˈɪnsaɪt/",
+   "collo": [
+    "a useful insight",
+    "customer insights"
+   ]
+  },
+  "trend": {
+   "pos": "n",
+   "ipa": "/trend/",
+   "collo": [
+    "a new trend",
+    "trend is going up"
+   ],
+   "fam": [
+    "trendy"
+   ]
+  },
+  "increase": {
+   "pos": "v, n",
+   "ipa": "/ɪnˈkriːs/ (v) · /ˈɪnkriːs/ (n)",
+   "collo": [
+    "increase by 10%",
+    "a big increase"
+   ]
+  },
+  "decrease": {
+   "pos": "v, n",
+   "ipa": "/dɪˈkriːs/ (v) · /ˈdiːkriːs/ (n)",
+   "collo": [
+    "decrease by 5%",
+    "a small decrease"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "drop",
+     "vi": "thả",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/drɑːp/",
+     "collo": "drag and drop · drop it here"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "increase",
+     "vi": "tăng",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/ɪnˈkriːs/ (v) · /ˈɪnkriːs/ (n)",
+     "collo": "increase by 10% · a big increase"
+    }
+   ]
+  },
+  "stay the same": {
+   "pos": "cụm",
+   "ipa": "/steɪ ðə seɪm/",
+   "collo": [
+    "sales stayed the same"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "change",
+     "vi": "thay đổi",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃeɪndʒ/",
+     "collo": "make a change · change the date · small change"
+    }
+   ]
+  },
+  "compared to": {
+   "pos": "cụm",
+   "ipa": "/kəmˈperd tuː/",
+   "collo": [
+    "compared to last month"
+   ],
+   "fam": [
+    "compare"
+   ]
+  },
+  "last month": {
+   "pos": "cụm",
+   "ipa": "/læst mʌnθ/",
+   "collo": [
+    "last month's report",
+    "since last month"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "next month",
+     "vi": "tháng sau",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "from next month · next month's plan"
+    }
+   ]
+  },
+  "this quarter": {
+   "pos": "cụm",
+   "ipa": "/ðɪs ˈkwɔːrtər/",
+   "collo": [
+    "this quarter's target",
+    "in this quarter"
+   ],
+   "fam": [
+    "quarterly"
+   ]
+  },
+  "per month": {
+   "pos": "cụm",
+   "ipa": "/pər mʌnθ/",
+   "collo": [
+    "$50 per month"
+   ]
+  },
+  "on average": {
+   "pos": "cụm",
+   "ipa": "/ɑːn ˈævərɪdʒ/",
+   "collo": [
+    "on average, …"
+   ],
+   "fam": [
+    "average"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "usually",
+     "vi": "thường thường",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈjuːʒuəli/",
+     "collo": "I usually · usually on Monday"
+    }
+   ]
+  },
+  "satisfied": {
+   "pos": "adj",
+   "ipa": "/ˈsætɪsfaɪd/",
+   "collo": [
+    "satisfied with",
+    "very satisfied"
+   ],
+   "fam": [
+    "satisfaction"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "happy",
+     "vi": "vui",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈhæpi/",
+     "diff": "happy = vui lâu · glad = mừng vì một việc",
+     "collo": "feel happy · happy with · happy birthday"
+    }
+   ]
+  },
+  "complaint": {
+   "pos": "n",
+   "ipa": "/kəmˈpleɪnt/",
+   "collo": [
+    "make a complaint",
+    "customer complaint"
+   ],
+   "fam": [
+    "complain"
+   ]
+  },
+  "expectation": {
+   "pos": "n",
+   "ipa": "/ˌekspekˈteɪʃn/",
+   "collo": [
+    "meet expectations",
+    "high expectations"
+   ],
+   "fam": [
+    "expect"
+   ]
+  },
+  "trust": {
+   "pos": "n, v",
+   "ipa": "/trʌst/",
+   "collo": [
+    "build trust",
+    "trust the system"
+   ],
+   "fam": [
+    "trustworthy"
+   ]
+  },
+  "relationship": {
+   "pos": "n",
+   "ipa": "/rɪˈleɪʃnʃɪp/",
+   "collo": [
+    "good relationship",
+    "client relationship"
+   ],
+   "fam": [
+    "relate"
+   ]
+  },
+  "long-term": {
+   "pos": "adj, adv",
+   "ipa": "/ˌlɔːŋ ˈtɜːrm/",
+   "collo": [
+    "long-term plan",
+    "long-term client"
+   ]
+  },
+  "short-term": {
+   "pos": "adj",
+   "ipa": "/ˌʃɔːrt ˈtɜːrm/",
+   "collo": [
+    "short-term fix",
+    "short-term goal"
+   ]
+  },
+  "win-win": {
+   "pos": "cụm",
+   "ipa": "/ˌwɪn ˈwɪn/",
+   "collo": [
+    "a win-win situation"
+   ]
+  },
+  "to be fair": {
+   "pos": "cụm",
+   "ipa": "/tə bi fer/",
+   "collo": [
+    "to be fair, …"
+   ]
+  },
+  "on the other hand": {
+   "pos": "cụm",
+   "ipa": "/ɑːn ði ˈʌðər hænd/",
+   "collo": [
+    "on the other hand, …"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "however",
+     "vi": "tuy nhiên",
+     "dir": "vi-en",
+     "pos": "adv, conj",
+     "ipa": "/haʊˈevər/",
+     "diff": "however đứng đầu câu, có dấu phẩy",
+     "collo": "however, …"
+    }
+   ]
+  },
+  "in other words": {
+   "pos": "cụm",
+   "ipa": "/ɪn ˈʌðər wɜːrdz/",
+   "collo": [
+    "in other words, …"
+   ]
+  },
+  "the thing is": {
+   "pos": "cụm",
+   "ipa": "/ðə θɪŋ ɪz/",
+   "collo": [
+    "the thing is, …"
+   ]
+  },
+  "let me think": {
+   "pos": "cụm",
+   "ipa": "/let mi θɪŋk/",
+   "collo": [
+    "let me think about it"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "one moment",
+     "vi": "chờ một chút",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "one moment, please"
+    }
+   ]
+  },
+  "good to know": {
+   "pos": "cụm",
+   "ipa": "/ɡʊd tə noʊ/",
+   "collo": [
+    "good to know, thanks"
+   ]
+  },
+  "no worries": {
+   "pos": "cụm",
+   "ipa": "/noʊ ˈwɜːriz/",
+   "collo": [
+    "no worries at all"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "no problem",
+     "vi": "không vấn đề gì",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "no problem at all"
+    }
+   ]
+  },
+  "sounds good": {
+   "pos": "cụm",
+   "ipa": "/saʊndz ɡʊd/",
+   "collo": [
+    "sounds good to me"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "great",
+     "vi": "tuyệt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɡreɪt/",
+     "collo": "great job · sounds great"
+    }
+   ]
+  },
+  "makes sense": {
+   "pos": "cụm",
+   "ipa": "/meɪks sens/",
+   "collo": [
+    "that makes sense"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "I see",
+     "vi": "tôi hiểu rồi",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I see, thanks"
+    }
+   ]
+  },
+  "i'm not sure": {
+   "pos": "cụm",
+   "ipa": "/aɪm nɑːt ʃʊr/",
+   "collo": [
+    "I'm not sure about that"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "I don't know",
+     "vi": "tôi không biết",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I don't know yet"
+    }
+   ]
+  },
+  "i'll find out": {
+   "pos": "cụm",
+   "ipa": "/aɪl faɪnd aʊt/",
+   "collo": [
+    "I'll find out and let you know"
+   ]
+  },
+  "keep me posted": {
+   "pos": "cụm",
+   "ipa": "/kiːp mi ˈpoʊstɪd/",
+   "collo": [
+    "please keep me posted"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "let me know",
+     "vi": "báo tôi biết",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/let mi noʊ/",
+     "collo": "let me know if · please let me know"
+    }
+   ]
+  },
+  "take your time": {
+   "pos": "cụm",
+   "ipa": "/teɪk jər taɪm/",
+   "collo": [
+    "take your time, no rush"
+   ]
+  },
+  "just in case": {
+   "pos": "cụm",
+   "ipa": "/dʒʌst ɪn keɪs/",
+   "collo": [
+    "just in case it fails"
+   ]
+  },
+  "as far as i know": {
+   "pos": "cụm",
+   "ipa": "/æz fɑːr æz aɪ noʊ/",
+   "collo": [
+    "as far as I know, …"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "I think",
+     "vi": "tôi nghĩ là",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I think so · I think it's OK"
+    }
+   ]
+  },
+  "if i'm not wrong": {
+   "pos": "cụm",
+   "ipa": "/ɪf aɪm nɑːt rɔːŋ/",
+   "collo": [
+    "if I'm not wrong, …"
+   ]
+  },
+  "long story short": {
+   "pos": "cụm",
+   "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt/",
+   "collo": [
+    "long story short, …"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "in short",
+     "vi": "tóm lại",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ɪn ʃɔːrt/",
+     "collo": "in short, it works"
+    }
+   ]
+  },
+  "for now": {
+   "pos": "cụm",
+   "ipa": "/fər naʊ/",
+   "collo": [
+    "that's all for now",
+    "it works for now"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "at the moment",
+     "vi": "lúc này",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/æt ðə ˈmoʊmənt/",
+     "collo": "at the moment, I'm busy"
+    }
+   ]
+  },
+  "so far": {
+   "pos": "cụm",
+   "ipa": "/soʊ fɑːr/",
+   "collo": [
+    "so far, so good",
+    "so far we have"
+   ]
+  },
+  "at the moment": {
+   "pos": "cụm",
+   "ipa": "/æt ðə ˈmoʊmənt/",
+   "collo": [
+    "at the moment, I'm busy"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "now",
+     "vi": "đang",
+     "dir": "vi-en",
+     "pos": "adv, conj",
+     "ipa": "/naʊ/",
+     "collo": "right now · for now · from now on"
+    }
+   ]
+  },
+  "it depends": {
+   "pos": "cụm",
+   "ipa": "/ɪt dɪˈpendz/",
+   "collo": [
+    "it depends on the client"
+   ]
+  },
+  "either way": {
+   "pos": "cụm",
+   "ipa": "/ˈiːðər weɪ/",
+   "collo": [
+    "either way is fine"
+   ]
+  },
+  "by the end of the day": {
+   "pos": "cụm",
+   "ipa": "/baɪ ði end əv ðə deɪ/",
+   "collo": [
+    "by the end of the day today"
+   ]
+  },
+  "first thing tomorrow": {
+   "pos": "cụm",
+   "ipa": "/fɜːrst θɪŋ təˈmɑːroʊ/",
+   "collo": [
+    "first thing tomorrow morning"
+   ]
+  },
+  "have a good one": {
+   "pos": "cụm",
+   "ipa": "/hæv ə ɡʊd wʌn/",
+   "collo": [
+    "thanks, have a good one"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "have a nice day",
+     "vi": "chúc một ngày tốt lành",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "have a nice day"
+    }
+   ]
+  },
+  "neighborhood": {
+   "pos": "n",
+   "ipa": "/ˈneɪbərhʊd/",
+   "collo": [
+    "in my neighborhood",
+    "quiet neighborhood"
+   ],
+   "fam": [
+    "neighbor"
+   ]
+  },
+  "commute": {
+   "pos": "n, v",
+   "ipa": "/kəˈmjuːt/",
+   "collo": [
+    "long commute",
+    "commute to work"
+   ],
+   "fam": [
+    "commuter"
+   ]
+  },
+  "rush hour": {
+   "pos": "cụm",
+   "ipa": "/rʌʃ ˈaʊər/",
+   "collo": [
+    "during rush hour",
+    "in rush hour"
+   ]
+  },
+  "traffic jam": {
+   "pos": "cụm",
+   "ipa": "/ˈtræfɪk dʒæm/",
+   "collo": [
+    "stuck in a traffic jam"
+   ]
+  },
+  "grab a coffee": {
+   "pos": "cụm",
+   "ipa": "/ɡræb ə ˈkɔːfi/",
+   "collo": [
+    "let's grab a coffee"
+   ]
+  },
+  "take a walk": {
+   "pos": "cụm",
+   "ipa": "/teɪk ə wɔːk/",
+   "collo": [
+    "take a walk after dinner"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "go for a walk",
+     "vi": "đi dạo",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "go for a walk after dinner"
+    }
+   ]
+  },
+  "stay up late": {
+   "pos": "cụm",
+   "ipa": "/steɪ ʌp leɪt/",
+   "collo": [
+    "I stayed up late last night"
+   ]
+  },
+  "sleep in": {
+   "pos": "cụm",
+   "ipa": "/sliːp ɪn/",
+   "collo": [
+    "sleep in on Sunday"
+   ]
+  },
+  "day off": {
+   "pos": "cụm",
+   "ipa": "/deɪ ɔːf/",
+   "collo": [
+    "take a day off",
+    "on my day off"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "holiday",
+     "vi": "kỳ nghỉ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈhɑːlədeɪ/",
+     "diff": "holiday (Anh) = vacation (Mỹ) cho kỳ nghỉ dài",
+     "collo": "on holiday · public holiday · summer holiday"
+    }
+   ]
+  },
+  "long weekend": {
+   "pos": "cụm",
+   "ipa": "/lɔːŋ ˈwiːkend/",
+   "collo": [
+    "a long weekend",
+    "this long weekend"
+   ]
+  },
+  "staycation": {
+   "pos": "n",
+   "ipa": "/steɪˈkeɪʃn/",
+   "collo": [
+    "have a staycation"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "vacation",
+     "vi": "kỳ nghỉ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/veɪˈkeɪʃn/",
+     "diff": "vacation (Mỹ) = holiday (Anh)",
+     "collo": "on vacation · summer vacation"
+    }
+   ]
+  },
+  "sightseeing": {
+   "pos": "n",
+   "ipa": "/ˈsaɪtsiːɪŋ/",
+   "collo": [
+    "go sightseeing"
+   ]
+  },
+  "souvenir": {
+   "pos": "n",
+   "ipa": "/ˌsuːvəˈnɪr/",
+   "collo": [
+    "buy a souvenir",
+    "a small souvenir"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "gift",
+     "vi": "quà",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ɡɪft/",
+     "diff": "gift = present (cùng nghĩa, gift trang trọng hơn)",
+     "collo": "give a gift · birthday gift"
+    }
+   ]
+  },
+  "local food": {
+   "pos": "cụm",
+   "ipa": "/ˈloʊkl fuːd/",
+   "collo": [
+    "try local food"
+   ]
+  },
+  "street food": {
+   "pos": "cụm",
+   "ipa": "/striːt fuːd/",
+   "collo": [
+    "Vietnamese street food"
+   ]
+  },
+  "spicy": {
+   "pos": "adj",
+   "ipa": "/ˈspaɪsi/",
+   "collo": [
+    "very spicy",
+    "spicy food"
+   ],
+   "fam": [
+    "spice"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "hot",
+     "vi": "nóng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/hɑːt/",
+     "collo": "very hot · hot weather · hot coffee"
+    }
+   ]
+  },
+  "sweet": {
+   "pos": "adj",
+   "ipa": "/swiːt/",
+   "collo": [
+    "too sweet",
+    "sweet tea"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "salty",
+     "vi": "mặn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈsɔːlti/",
+     "collo": "too salty"
+    }
+   ]
+  },
+  "salty": {
+   "pos": "adj",
+   "ipa": "/ˈsɔːlti/",
+   "collo": [
+    "too salty"
+   ],
+   "fam": [
+    "salt"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sweet",
+     "vi": "ngọt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/swiːt/",
+     "collo": "too sweet · sweet tea"
+    }
+   ]
+  },
+  "sour": {
+   "pos": "adj",
+   "ipa": "/ˈsaʊər/",
+   "collo": [
+    "a bit sour",
+    "sour soup"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sweet",
+     "vi": "ngọt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/swiːt/",
+     "collo": "too sweet · sweet tea"
+    }
+   ]
+  },
+  "delicious": {
+   "pos": "adj",
+   "ipa": "/dɪˈlɪʃəs/",
+   "collo": [
+    "really delicious",
+    "delicious food"
+   ],
+   "diff": "delicious = đã ngon (không nói very delicious)",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "terrible",
+     "vi": "kinh khủng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈterəbl/",
+     "collo": "terrible traffic · feel terrible"
+    }
+   ]
+  },
+  "homemade": {
+   "pos": "adj",
+   "ipa": "/ˌhoʊmˈmeɪd/",
+   "collo": [
+    "homemade food",
+    "homemade cake"
+   ]
+  },
+  "recipe": {
+   "pos": "n",
+   "ipa": "/ˈresəpi/",
+   "collo": [
+    "a recipe for",
+    "follow the recipe"
+   ]
+  },
+  "ingredient": {
+   "pos": "n",
+   "ipa": "/ɪnˈɡriːdiənt/",
+   "collo": [
+    "main ingredient",
+    "fresh ingredients"
+   ]
+  },
+  "grocery": {
+   "pos": "n",
+   "ipa": "/ˈɡroʊsəri/",
+   "collo": [
+    "grocery store",
+    "buy groceries"
+   ]
+  },
+  "housework": {
+   "pos": "n",
+   "ipa": "/ˈhaʊswɜːrk/",
+   "collo": [
+    "do housework"
+   ]
+  },
+  "laundry": {
+   "pos": "n",
+   "ipa": "/ˈlɔːndri/",
+   "collo": [
+    "do the laundry"
+   ]
+  },
+  "plant": {
+   "pos": "n, v",
+   "ipa": "/plænt/",
+   "collo": [
+    "water the plants",
+    "grow plants"
+   ]
+  },
+  "garden": {
+   "pos": "n",
+   "ipa": "/ˈɡɑːrdn/",
+   "collo": [
+    "in the garden",
+    "small garden"
+   ],
+   "fam": [
+    "gardening"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "yard",
+     "vi": "sân",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/jɑːrd/",
+     "collo": "in the yard"
+    }
+   ]
+  },
+  "walk the dog": {
+   "pos": "cụm",
+   "ipa": "/wɔːk ðə dɔːɡ/",
+   "collo": [
+    "walk the dog every morning"
+   ]
+  },
+  "fitness": {
+   "pos": "n",
+   "ipa": "/ˈfɪtnəs/",
+   "collo": [
+    "fitness class",
+    "keep fitness"
+   ],
+   "fam": [
+    "fit"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "health",
+     "vi": "sức khỏe",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/helθ/",
+     "collo": "good health · health check"
+    }
+   ]
+  },
+  "stretch": {
+   "pos": "v, n",
+   "ipa": "/stretʃ/",
+   "collo": [
+    "stretch after running"
+   ]
+  },
+  "stress": {
+   "pos": "n, v",
+   "ipa": "/stres/",
+   "collo": [
+    "under stress",
+    "reduce stress"
+   ],
+   "fam": [
+    "stressful",
+    "stressed"
+   ]
+  },
+  "relaxing": {
+   "pos": "adj",
+   "ipa": "/rɪˈlæksɪŋ/",
+   "collo": [
+    "a relaxing weekend"
+   ],
+   "fam": [
+    "relax",
+    "relaxed"
+   ],
+   "diff": "relaxing = việc làm thư giãn · relaxed = mình thấy thư giãn",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "calm",
+     "vi": "bình tĩnh",
+     "dir": "vi-en",
+     "pos": "adj, v, n",
+     "ipa": "/kɑːm/",
+     "collo": "stay calm · keep calm"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "peaceful",
+     "vi": "yên bình",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈpiːsfl/",
+     "collo": "a peaceful place"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "tiring",
+     "vi": "mệt mỏi",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈtaɪərɪŋ/",
+     "diff": "tiring = việc làm mệt · tired = mình thấy mệt",
+     "collo": "a tiring day"
+    }
+   ]
+  },
+  "peaceful": {
+   "pos": "adj",
+   "ipa": "/ˈpiːsfl/",
+   "collo": [
+    "a peaceful place"
+   ],
+   "fam": [
+    "peace"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "quiet",
+     "vi": "yên tĩnh",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈkwaɪət/",
+     "collo": "a quiet place · keep quiet"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "calm",
+     "vi": "bình tĩnh",
+     "dir": "en-vi",
+     "pos": "adj, v, n",
+     "ipa": "/kɑːm/",
+     "collo": "stay calm · keep calm"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "noisy",
+     "vi": "ồn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈnɔɪzi/",
+     "collo": "very noisy · noisy street"
+    }
+   ]
+  },
+  "exciting": {
+   "pos": "adj",
+   "ipa": "/ɪkˈsaɪtɪŋ/",
+   "collo": [
+    "an exciting trip"
+   ],
+   "fam": [
+    "excite",
+    "excited"
+   ],
+   "diff": "exciting = việc gây hào hứng · excited = mình thấy hào hứng",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "boring",
+     "vi": "chán",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈbɔːrɪŋ/",
+     "diff": "boring = việc gì đó chán · bored = mình thấy chán",
+     "collo": "very boring · a boring job"
+    }
+   ]
+  },
+  "tiring": {
+   "pos": "adj",
+   "ipa": "/ˈtaɪərɪŋ/",
+   "collo": [
+    "a tiring day"
+   ],
+   "fam": [
+    "tired"
+   ],
+   "diff": "tiring = việc làm mệt · tired = mình thấy mệt",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "relaxing",
+     "vi": "thư giãn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/rɪˈlæksɪŋ/",
+     "diff": "relaxing = việc làm thư giãn · relaxed = mình thấy thư giãn",
+     "collo": "a relaxing weekend"
+    }
+   ]
+  },
+  "amazing": {
+   "pos": "adj",
+   "ipa": "/əˈmeɪzɪŋ/",
+   "collo": [
+    "an amazing view"
+   ],
+   "fam": [
+    "amaze"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "great",
+     "vi": "tuyệt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɡreɪt/",
+     "collo": "great job · sounds great"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "terrible",
+     "vi": "kinh khủng",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈterəbl/",
+     "collo": "terrible traffic · feel terrible"
+    }
+   ]
+  },
+  "terrible": {
+   "pos": "adj",
+   "ipa": "/ˈterəbl/",
+   "collo": [
+    "terrible traffic",
+    "feel terrible"
+   ],
+   "fam": [
+    "terribly"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "amazing",
+     "vi": "tuyệt vời",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/əˈmeɪzɪŋ/",
+     "collo": "an amazing view"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "great",
+     "vi": "tuyệt",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ɡreɪt/",
+     "collo": "great job · sounds great"
+    }
+   ]
+  },
+  "weather forecast": {
+   "pos": "cụm",
+   "ipa": "/ˈweðər ˈfɔːrkæst/",
+   "collo": [
+    "check the weather forecast"
+   ]
+  },
+  "humid": {
+   "pos": "adj",
+   "ipa": "/ˈhjuːmɪd/",
+   "collo": [
+    "hot and humid"
+   ],
+   "fam": [
+    "humidity"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "dry",
+     "vi": "khô",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/draɪ/",
+     "collo": "dry season · dry weather"
+    }
+   ]
+  },
+  "chilly": {
+   "pos": "adj",
+   "ipa": "/ˈtʃɪli/",
+   "collo": [
+    "a chilly morning"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cool",
+     "vi": "mát",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kuːl/",
+     "collo": "cool weather · that's cool"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "cold",
+     "vi": "lạnh",
+     "dir": "en-vi",
+     "pos": "adj, n",
+     "ipa": "/koʊld/",
+     "collo": "very cold · a cold · cold water"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "warm",
+     "vi": "ấm",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/wɔːrm/",
+     "collo": "warm weather · warm water"
+    }
+   ]
+  },
+  "heavy rain": {
+   "pos": "cụm",
+   "ipa": "/ˈhevi reɪn/",
+   "collo": [
+    "heavy rain this afternoon"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "storm",
+     "vi": "bão",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/stɔːrm/",
+     "collo": "a big storm"
+    }
+   ]
+  },
+  "sunshine": {
+   "pos": "n",
+   "ipa": "/ˈsʌnʃaɪn/",
+   "collo": [
+    "enjoy the sunshine"
+   ],
+   "fam": [
+    "sunny"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "sun",
+     "vi": "mặt trời",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/sʌn/",
+     "collo": "in the sun · the sun is strong"
+    }
+   ]
+  },
+  "season change": {
+   "pos": "cụm",
+   "ipa": "/ˈsiːzn tʃeɪndʒ/",
+   "collo": [
+    "during the season change"
+   ]
+  },
+  "childhood": {
+   "pos": "n",
+   "ipa": "/ˈtʃaɪldhʊd/",
+   "collo": [
+    "in my childhood",
+    "happy childhood"
+   ],
+   "fam": [
+    "child"
+   ]
+  },
+  "memory": {
+   "pos": "n",
+   "ipa": "/ˈmeməri/",
+   "collo": [
+    "good memory",
+    "childhood memories"
+   ],
+   "fam": [
+    "memorize",
+    "remember"
+   ]
+  },
+  "dream": {
+   "pos": "n, v",
+   "ipa": "/driːm/",
+   "collo": [
+    "my dream is",
+    "dream job"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "goal",
+     "vi": "mục tiêu",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ɡoʊl/",
+     "collo": "main goal · reach a goal · set a goal"
+    }
+   ]
+  },
+  "plan ahead": {
+   "pos": "cụm",
+   "ipa": "/plæn əˈhed/",
+   "collo": [
+    "I like to plan ahead"
+   ]
+  },
+  "save money": {
+   "pos": "cụm",
+   "ipa": "/seɪv ˈmʌni/",
+   "collo": [
+    "save money for a trip"
+   ],
+   "fam": [
+    "savings"
+   ]
+  },
+  "podcast": {
+   "pos": "n",
+   "ipa": "/ˈpɑːdkæst/",
+   "collo": [
+    "listen to a podcast",
+    "English podcast"
+   ]
+  },
+  "series": {
+   "pos": "n",
+   "ipa": "/ˈsɪriːz/",
+   "collo": [
+    "TV series",
+    "watch a series"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "show",
+     "vi": "hiện, cho xem",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ʃoʊ/",
+     "diff": "show = cho xem · see = tự nhìn thấy",
+     "collo": "show you · show the details · show a message"
+    }
+   ]
+  },
+  "episode": {
+   "pos": "n",
+   "ipa": "/ˈepɪsoʊd/",
+   "collo": [
+    "the first episode",
+    "new episode"
+   ]
+  },
+  "social media": {
+   "pos": "cụm",
+   "ipa": "/ˈsoʊʃl ˈmiːdiə/",
+   "collo": [
+    "on social media",
+    "use social media"
+   ]
+  },
+  "news": {
+   "pos": "n",
+   "ipa": "/nuːz/",
+   "collo": [
+    "good news",
+    "read the news"
+   ],
+   "diff": "news = số ít (the news is)"
+  },
+  "hobby group": {
+   "pos": "cụm",
+   "ipa": "/ˈhɑːbi ɡruːp/",
+   "collo": [
+    "join a hobby group"
+   ]
+  },
+  "although": {
+   "pos": "conj",
+   "ipa": "/ɔːlˈðoʊ/",
+   "collo": [
+    "although it's late, …"
+   ],
+   "diff": "although + mệnh đề · but nối giữa câu"
+  },
+  "of course": {
+   "pos": "cụm",
+   "ipa": "/əv kɔːrs/",
+   "collo": [
+    "yes, of course",
+    "of course not"
+   ]
+  },
+  "it seems": {
+   "pos": "cụm",
+   "ipa": "/ɪt siːmz/",
+   "collo": [
+    "it seems OK",
+    "it seems that"
+   ],
+   "fam": [
+    "seem"
+   ]
+  },
+  "a bit": {
+   "pos": "cụm",
+   "ipa": "/ə bɪt/",
+   "collo": [
+    "a bit tired",
+    "a bit late"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "a little",
+     "vi": "ít",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "a little + không đếm được · a few + đếm được",
+     "collo": "a little time · a little tired"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "very",
+     "vi": "rất",
+     "dir": "en-vi",
+     "pos": "adv, adj",
+     "ipa": "/ˈveri/",
+     "collo": "very good · very busy"
+    }
+   ]
+  },
+  "quite": {
+   "pos": "adv",
+   "ipa": "/kwaɪt/",
+   "collo": [
+    "quite good",
+    "quite busy"
+   ]
+  },
+  "more": {
+   "pos": "det/pron, adv",
+   "ipa": "/mɔːr/",
+   "collo": [
+    "more time",
+    "one more",
+    "more than"
+   ],
+   "fam": [
+    "most"
+   ]
+  },
+  "not yet": {
+   "pos": "cụm",
+   "ipa": "/nɑːt jet/",
+   "collo": [
+    "not yet done",
+    "I haven't finished yet"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "already",
+     "vi": "đã rồi",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ɔːlˈredi/",
+     "diff": "already = đã rồi (câu khẳng định) · yet = chưa (câu phủ định, hỏi)",
+     "collo": "already done · I've already sent it"
+    }
+   ]
+  },
+  "now": {
+   "pos": "adv, conj",
+   "ipa": "/naʊ/",
+   "collo": [
+    "right now",
+    "for now",
+    "from now on"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "at the moment",
+     "vi": "lúc này",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/æt ðə ˈmoʊmənt/",
+     "collo": "at the moment, I'm busy"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "later",
+     "vi": "sau",
+     "dir": "en-vi",
+     "pos": "adv, adj",
+     "ipa": "/ˈleɪtər/",
+     "collo": "see you later · talk later"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "then",
+     "vi": "sau đó",
+     "dir": "vi-en",
+     "pos": "adv"
+    }
+   ]
+  },
+  "always": {
+   "pos": "adv",
+   "ipa": "/ˈɔːlweɪz/",
+   "collo": [
+    "always busy",
+    "as always"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "never",
+     "vi": "không bao giờ",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈnevər/",
+     "collo": "never late · I've never been"
+    }
+   ]
+  },
+  "rarely": {
+   "pos": "adv",
+   "ipa": "/ˈrerli/",
+   "collo": [
+    "I rarely cook"
+   ],
+   "fam": [
+    "rare"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "often",
+     "vi": "thường xuyên",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈɔːfn/",
+     "collo": "very often · how often"
+    }
+   ]
+  },
+  "never": {
+   "pos": "adv",
+   "ipa": "/ˈnevər/",
+   "collo": [
+    "never late",
+    "I've never been"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "always",
+     "vi": "luôn luôn",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈɔːlweɪz/",
+     "collo": "always busy · as always"
+    }
+   ]
+  },
+  "together": {
+   "pos": "adv",
+   "ipa": "/təˈɡeðər/",
+   "collo": [
+    "work together",
+    "go together"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "alone",
+     "vi": "một mình",
+     "dir": "vi-en",
+     "pos": "adj/adv",
+     "ipa": "/əˈloʊn/",
+     "collo": "live alone · work alone"
+    }
+   ]
+  },
+  "alone": {
+   "pos": "adj/adv",
+   "ipa": "/əˈloʊn/",
+   "collo": [
+    "live alone",
+    "work alone"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "together",
+     "vi": "cùng nhau",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/təˈɡeðər/",
+     "collo": "work together · go together"
+    }
+   ]
+  },
+  "in general": {
+   "pos": "cụm",
+   "ipa": "/ɪn ˈdʒenrəl/",
+   "collo": [
+    "in general, it works"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "usually",
+     "vi": "thường thường",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈjuːʒuəli/",
+     "collo": "I usually · usually on Monday"
+    }
+   ]
+  },
+  "especially": {
+   "pos": "adv",
+   "ipa": "/ɪˈspeʃəli/",
+   "collo": [
+    "especially on Monday"
+   ],
+   "fam": [
+    "special"
+   ]
+  },
+  "he": {
+   "pos": "pron",
+   "ipa": "/hiː/",
+   "collo": [
+    "he is",
+    "he works"
+   ],
+   "fam": [
+    "him",
+    "his"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "she",
+     "vi": "cô ấy",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/ʃiː/",
+     "collo": "she is · she works"
+    }
+   ]
+  },
+  "she": {
+   "pos": "pron",
+   "ipa": "/ʃiː/",
+   "collo": [
+    "she is",
+    "she works"
+   ],
+   "fam": [
+    "her",
+    "hers"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "he",
+     "vi": "anh ấy",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/hiː/",
+     "collo": "he is · he works"
+    }
+   ]
+  },
+  "someone": {
+   "pos": "pron",
+   "ipa": "/ˈsʌmwʌn/",
+   "collo": [
+    "someone called",
+    "ask someone"
+   ]
+  },
+  "everyone": {
+   "pos": "pron",
+   "ipa": "/ˈevriwʌn/",
+   "collo": [
+    "hi everyone",
+    "everyone agrees"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "everybody",
+     "vi": "mọi người",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/ˈevribɑːdi/",
+     "collo": "hi everybody"
+    }
+   ]
+  },
+  "everything": {
+   "pos": "pron",
+   "ipa": "/ˈevriθɪŋ/",
+   "collo": [
+    "everything is fine",
+    "thanks for everything"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "all",
+     "vi": "tất cả",
+     "dir": "vi-en",
+     "pos": "det, pron, adv",
+     "ipa": "/ɔːl/",
+     "collo": "all users · all day"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "nothing",
+     "vi": "không có gì",
+     "dir": "en-vi",
+     "pos": "pron",
+     "ipa": "/ˈnʌθɪŋ/",
+     "collo": "nothing changed · nothing much"
+    }
+   ]
+  },
+  "nothing": {
+   "pos": "pron",
+   "ipa": "/ˈnʌθɪŋ/",
+   "collo": [
+    "nothing changed",
+    "nothing much"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "everything",
+     "vi": "mọi thứ",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/ˈevriθɪŋ/",
+     "collo": "everything is fine · thanks for everything"
+    }
+   ]
+  },
+  "why": {
+   "pos": "adv",
+   "ipa": "/waɪ/",
+   "collo": [
+    "why not?",
+    "why is it late?"
+   ]
+  },
+  "where": {
+   "pos": "adv, conj",
+   "ipa": "/wer/",
+   "collo": [
+    "where are you?",
+    "where is it?"
+   ]
+  },
+  "how many": {
+   "pos": "cụm",
+   "ipa": "/haʊ ˈmeni/",
+   "collo": [
+    "how many users?"
+   ],
+   "diff": "how many + danh từ đếm được · how much + không đếm được"
+  },
+  "how long": {
+   "pos": "cụm",
+   "ipa": "/haʊ lɔːŋ/",
+   "collo": [
+    "how long does it take?",
+    "how long have you…"
+   ]
+  },
+  "who": {
+   "pos": "pron",
+   "ipa": "/huː/",
+   "collo": [
+    "who is in charge?",
+    "who is it?"
+   ]
+  },
+  "yes": {
+   "pos": "exclam",
+   "ipa": "/jes/",
+   "collo": [
+    "yes, please",
+    "yes, I do"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "no",
+     "vi": "không phải",
+     "dir": "vi-en",
+     "pos": "exclam, det",
+     "ipa": "/noʊ/",
+     "collo": "no, thanks · no problem"
+    }
+   ]
+  },
+  "no": {
+   "pos": "exclam, det",
+   "ipa": "/noʊ/",
+   "collo": [
+    "no, thanks",
+    "no problem"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "yes",
+     "vi": "vâng",
+     "dir": "vi-en",
+     "pos": "exclam",
+     "ipa": "/jes/",
+     "collo": "yes, please · yes, I do"
+    }
+   ]
+  },
+  "okay": {
+   "pos": "adj, exclamation",
+   "ipa": "/ˌoʊˈkeɪ/",
+   "collo": [
+    "it's okay",
+    "okay, let's go"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "fine",
+     "vi": "khỏe",
+     "dir": "vi-en",
+     "pos": "adj, n, v",
+     "ipa": "/faɪn/",
+     "collo": "I'm fine · that's fine"
+    }
+   ]
+  },
+  "right": {
+   "pos": "adj, adv, n",
+   "ipa": "/raɪt/",
+   "collo": [
+    "that's right",
+    "right now",
+    "on the right"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "correct",
+     "vi": "đúng",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kəˈrekt/",
+     "collo": "correct answer · that's correct"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "wrong",
+     "vi": "sai",
+     "dir": "en-vi",
+     "pos": "adj, adv, n",
+     "ipa": "/rɔːŋ/",
+     "collo": "something is wrong · wrong number"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "left",
+     "vi": "đã rời (leave)",
+     "dir": "vi-en",
+     "pos": "adj, adv, n"
+    }
+   ]
+  },
+  "wrong": {
+   "pos": "adj, adv, n",
+   "ipa": "/rɔːŋ/",
+   "collo": [
+    "something is wrong",
+    "wrong number"
+   ],
+   "fam": [
+    "wrongly"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "right",
+     "vi": "đúng",
+     "dir": "vi-en",
+     "pos": "adj, adv, n",
+     "ipa": "/raɪt/",
+     "collo": "that's right · right now · on the right"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "correct",
+     "vi": "đúng",
+     "dir": "en-vi",
+     "pos": "adj, v",
+     "ipa": "/kəˈrekt/",
+     "collo": "correct answer · that's correct"
+    }
+   ]
+  },
+  "the day before yesterday": {
+   "pos": "cụm",
+   "collo": [
+    "I met him the day before yesterday"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "the day after tomorrow",
+     "vi": "ngày kia",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "see you the day after tomorrow"
+    }
+   ]
+  },
+  "the day after tomorrow": {
+   "pos": "cụm",
+   "collo": [
+    "see you the day after tomorrow"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "the day before yesterday",
+     "vi": "hôm kia",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I met him the day before yesterday"
+    }
+   ]
+  },
+  "this morning": {
+   "pos": "cụm",
+   "collo": [
+    "this morning I",
+    "earlier this morning"
+   ]
+  },
+  "this afternoon": {
+   "pos": "cụm",
+   "collo": [
+    "this afternoon at 3"
+   ]
+  },
+  "tonight": {
+   "pos": "adv, n",
+   "ipa": "/təˈnaɪt/",
+   "collo": [
+    "see you tonight",
+    "tonight at 8"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "last night",
+     "vi": "tối qua",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "last night I · late last night"
+    }
+   ]
+  },
+  "last night": {
+   "pos": "cụm",
+   "collo": [
+    "last night I",
+    "late last night"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "tonight",
+     "vi": "tối nay",
+     "dir": "vi-en",
+     "pos": "adv, n",
+     "ipa": "/təˈnaɪt/",
+     "collo": "see you tonight · tonight at 8"
+    }
+   ]
+  },
+  "tomorrow morning": {
+   "pos": "cụm",
+   "collo": [
+    "first thing tomorrow morning"
+   ]
+  },
+  "this week": {
+   "pos": "cụm",
+   "collo": [
+    "later this week",
+    "busy this week"
+   ]
+  },
+  "last week": {
+   "pos": "cụm",
+   "collo": [
+    "since last week",
+    "last week's meeting"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "next week",
+     "vi": "tuần sau",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "early next week · see you next week"
+    }
+   ]
+  },
+  "next week": {
+   "pos": "cụm",
+   "collo": [
+    "early next week",
+    "see you next week"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "last week",
+     "vi": "tuần trước",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "since last week · last week's meeting"
+    }
+   ]
+  },
+  "this month": {
+   "pos": "cụm",
+   "collo": [
+    "this month's report"
+   ]
+  },
+  "next month": {
+   "pos": "cụm",
+   "collo": [
+    "from next month",
+    "next month's plan"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "last month",
+     "vi": "tháng trước",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/læst mʌnθ/",
+     "collo": "last month's report · since last month"
+    }
+   ]
+  },
+  "this year": {
+   "pos": "cụm",
+   "collo": [
+    "this year's goal"
+   ]
+  },
+  "last year": {
+   "pos": "cụm",
+   "collo": [
+    "since last year"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "next year",
+     "vi": "năm sau",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "plan for next year"
+    }
+   ]
+  },
+  "next year": {
+   "pos": "cụm",
+   "collo": [
+    "plan for next year"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "last year",
+     "vi": "năm ngoái",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "since last year"
+    }
+   ]
+  },
+  "this weekend": {
+   "pos": "cụm",
+   "collo": [
+    "any plans this weekend?"
+   ]
+  },
+  "last weekend": {
+   "pos": "cụm",
+   "collo": [
+    "what did you do last weekend?"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "this weekend",
+     "vi": "cuối tuần này",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "any plans this weekend?"
+    }
+   ]
+  },
+  "early this week": {
+   "pos": "cụm",
+   "collo": [
+    "early this week I…"
+   ]
+  },
+  "end of the day": {
+   "pos": "cụm",
+   "collo": [
+    "by the end of the day"
+   ]
+  },
+  "end of the month": {
+   "pos": "cụm",
+   "collo": [
+    "by the end of the month",
+    "month-end"
+   ]
+  },
+  "noon": {
+   "pos": "n",
+   "ipa": "/nuːn/",
+   "collo": [
+    "at noon",
+    "before noon"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "midnight",
+     "vi": "nửa đêm",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈmɪdnaɪt/",
+     "collo": "at midnight · past midnight"
+    }
+   ]
+  },
+  "midnight": {
+   "pos": "n",
+   "ipa": "/ˈmɪdnaɪt/",
+   "collo": [
+    "at midnight",
+    "past midnight"
+   ]
+  },
+  "lunchtime": {
+   "pos": "n",
+   "ipa": "/ˈlʌntʃtaɪm/",
+   "collo": [
+    "at lunchtime",
+    "after lunchtime"
+   ]
+  },
+  "a moment ago": {
+   "pos": "cụm",
+   "collo": [
+    "he called a moment ago"
+   ]
+  },
+  "on time": {
+   "pos": "cụm",
+   "collo": [
+    "arrive on time",
+    "finish on time"
+   ],
+   "diff": "on time = đúng giờ · in time = kịp lúc",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "late",
+     "vi": "trễ",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/leɪt/",
+     "collo": "be late · late payment · too late"
+    }
+   ]
+  },
+  "in time": {
+   "pos": "cụm",
+   "collo": [
+    "just in time",
+    "in time for the demo"
+   ]
+  },
+  "recently": {
+   "pos": "adv",
+   "ipa": "/ˈriːsntli/",
+   "collo": [
+    "I recently started",
+    "until recently"
+   ],
+   "fam": [
+    "recent"
+   ]
+  },
+  "in the future": {
+   "pos": "cụm",
+   "collo": [
+    "in the near future"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "later",
+     "vi": "sau",
+     "dir": "vi-en",
+     "pos": "adv, adj",
+     "ipa": "/ˈleɪtər/",
+     "collo": "see you later · talk later"
+    }
+   ]
+  },
+  "every day": {
+   "pos": "cụm",
+   "collo": [
+    "I study every day"
+   ],
+   "diff": "every day (2 chữ, trạng từ) · everyday (tính từ: everyday life)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "daily",
+     "vi": "hằng ngày",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/ˈdeɪli/",
+     "collo": "daily report · daily task"
+    }
+   ]
+  },
+  "every week": {
+   "pos": "cụm",
+   "collo": [
+    "we meet every week"
+   ]
+  },
+  "every morning": {
+   "pos": "cụm",
+   "collo": [
+    "every morning I drink coffee"
+   ]
+  },
+  "all day": {
+   "pos": "cụm",
+   "collo": [
+    "busy all day",
+    "all day long"
+   ]
+  },
+  "all week": {
+   "pos": "cụm",
+   "collo": [
+    "I worked late all week"
+   ]
+  },
+  "half a day": {
+   "pos": "cụm",
+   "collo": [
+    "take half a day off"
+   ]
+  },
+  "one day": {
+   "pos": "cụm",
+   "collo": [
+    "one day I'll…",
+    "in one day"
+   ]
+  },
+  "two days": {
+   "pos": "cụm",
+   "collo": [
+    "in two days",
+    "for two days"
+   ]
+  },
+  "a few days": {
+   "pos": "cụm",
+   "collo": [
+    "in a few days",
+    "for a few days"
+   ]
+  },
+  "one week": {
+   "pos": "cụm",
+   "collo": [
+    "in one week",
+    "for one week"
+   ]
+  },
+  "one hour": {
+   "pos": "cụm",
+   "collo": [
+    "in one hour",
+    "about one hour"
+   ]
+  },
+  "half an hour": {
+   "pos": "cụm",
+   "collo": [
+    "in half an hour"
+   ]
+  },
+  "fifteen minutes": {
+   "pos": "cụm",
+   "collo": [
+    "in fifteen minutes"
+   ]
+  },
+  "a few minutes": {
+   "pos": "cụm",
+   "collo": [
+    "wait a few minutes"
+   ]
+  },
+  "a while": {
+   "pos": "cụm",
+   "collo": [
+    "for a while",
+    "after a while"
+   ]
+  },
+  "long": {
+   "pos": "adj, adv",
+   "ipa": "/lɔːŋ/",
+   "collo": [
+    "a long day",
+    "how long"
+   ],
+   "fam": [
+    "length"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "short",
+     "vi": "ngắn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ʃɔːrt/",
+     "collo": "short meeting · short hair"
+    }
+   ]
+  },
+  "a long time": {
+   "pos": "cụm",
+   "collo": [
+    "for a long time",
+    "a long time ago"
+   ]
+  },
+  "second": {
+   "pos": "det, number, adv, n",
+   "ipa": "/ˈsekənd/",
+   "collo": [
+    "wait a second",
+    "just a second"
+   ]
+  },
+  "monday": {
+   "pos": "n",
+   "ipa": "/ˈmʌndeɪ/",
+   "collo": [
+    "on Monday",
+    "next Monday"
+   ]
+  },
+  "tuesday": {
+   "pos": "n",
+   "ipa": "/ˈtuːzdeɪ/",
+   "collo": [
+    "on Tuesday",
+    "every Tuesday"
+   ]
+  },
+  "wednesday": {
+   "pos": "n",
+   "ipa": "/ˈwenzdeɪ/",
+   "collo": [
+    "on Wednesday",
+    "by Wednesday"
+   ]
+  },
+  "thursday": {
+   "pos": "n",
+   "ipa": "/ˈθɜːrzdeɪ/",
+   "collo": [
+    "on Thursday",
+    "last Thursday"
+   ]
+  },
+  "friday": {
+   "pos": "n",
+   "ipa": "/ˈfraɪdeɪ/",
+   "collo": [
+    "on Friday",
+    "by Friday"
+   ]
+  },
+  "saturday": {
+   "pos": "n",
+   "ipa": "/ˈsætərdeɪ/",
+   "collo": [
+    "on Saturday",
+    "this Saturday"
+   ]
+  },
+  "sunday": {
+   "pos": "n",
+   "ipa": "/ˈsʌndeɪ/",
+   "collo": [
+    "on Sunday",
+    "every Sunday"
+   ]
+  },
+  "working day": {
+   "pos": "cụm",
+   "collo": [
+    "three working days"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "day off",
+     "vi": "ngày nghỉ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/deɪ ɔːf/",
+     "collo": "take a day off · on my day off"
+    }
+   ]
+  },
+  "lunar new year": {
+   "pos": "cụm",
+   "collo": [
+    "during Lunar New Year",
+    "Lunar New Year holiday"
+   ]
+  },
+  "christmas": {
+   "pos": "n",
+   "ipa": "/ˈkrɪsməs/",
+   "collo": [
+    "at Christmas",
+    "merry Christmas"
+   ]
+  },
+  "vacation": {
+   "pos": "n",
+   "ipa": "/veɪˈkeɪʃn/",
+   "collo": [
+    "on vacation",
+    "summer vacation"
+   ],
+   "diff": "vacation (Mỹ) = holiday (Anh)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "holiday",
+     "vi": "kỳ nghỉ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈhɑːlədeɪ/",
+     "diff": "vacation (Mỹ) = holiday (Anh)",
+     "collo": "on holiday · public holiday · summer holiday"
+    }
+   ]
+  },
+  "very tired": {
+   "pos": "cụm",
+   "collo": [
+    "I'm very tired today"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "exhausted",
+     "vi": "kiệt sức",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɪɡˈzɑːstɪd/",
+     "diff": "mạnh hơn tired · không nói very exhausted",
+     "collo": "feel exhausted · exhausted after work"
+    }
+   ]
+  },
+  "exhausted": {
+   "pos": "adj",
+   "ipa": "/ɪɡˈzɑːstɪd/",
+   "collo": [
+    "feel exhausted",
+    "exhausted after work"
+   ],
+   "fam": [
+    "exhaust",
+    "exhausting"
+   ],
+   "diff": "mạnh hơn tired · không nói very exhausted",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "very tired",
+     "vi": "rất mệt",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I'm very tired today"
+    }
+   ]
+  },
+  "sleepy": {
+   "pos": "adj",
+   "ipa": "/ˈsliːpi/",
+   "collo": [
+    "feel sleepy",
+    "a bit sleepy"
+   ],
+   "fam": [
+    "sleep"
+   ],
+   "diff": "sleepy = buồn ngủ · tired = mệt",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "tired",
+     "vi": "mệt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈtaɪərd/",
+     "diff": "sleepy = buồn ngủ · tired = mệt",
+     "collo": "feel tired · tired of · get tired"
+    }
+   ]
+  },
+  "fine": {
+   "pos": "adj, n, v",
+   "ipa": "/faɪn/",
+   "collo": [
+    "I'm fine",
+    "that's fine"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "good",
+     "vi": "tốt",
+     "dir": "vi-en",
+     "pos": "adj, n",
+     "ipa": "/ɡʊd/",
+     "collo": "good at · good for · good job"
+    }
+   ]
+  },
+  "headache": {
+   "pos": "n",
+   "ipa": "/ˈhedeɪk/",
+   "collo": [
+    "have a headache",
+    "bad headache"
+   ]
+  },
+  "stomachache": {
+   "pos": "n",
+   "ipa": "/ˈstʌməkeɪk/",
+   "collo": [
+    "have a stomachache"
+   ]
+  },
+  "fever": {
+   "pos": "n",
+   "ipa": "/ˈfiːvər/",
+   "collo": [
+    "have a fever",
+    "high fever"
+   ]
+  },
+  "a cold": {
+   "pos": "cụm",
+   "ipa": "/ə koʊld/",
+   "collo": [
+    "have a cold",
+    "catch a cold"
+   ]
+  },
+  "cough": {
+   "pos": "n, v",
+   "ipa": "/kɔːf/",
+   "collo": [
+    "have a cough",
+    "bad cough"
+   ]
+  },
+  "hurt": {
+   "pos": "v, adj, n",
+   "ipa": "/hɜːrt/",
+   "collo": [
+    "my back hurts",
+    "it hurts"
+   ]
+  },
+  "cheerful": {
+   "pos": "adj",
+   "ipa": "/ˈtʃɪrfl/",
+   "collo": [
+    "always cheerful"
+   ],
+   "fam": [
+    "cheer"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "happy",
+     "vi": "vui",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈhæpi/",
+     "diff": "happy = vui lâu · glad = mừng vì một việc",
+     "collo": "feel happy · happy with · happy birthday"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "sad",
+     "vi": "buồn",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/sæd/",
+     "collo": "feel sad · a sad story"
+    }
+   ]
+  },
+  "excited": {
+   "pos": "adj",
+   "ipa": "/ɪkˈsaɪtɪd/",
+   "collo": [
+    "excited about",
+    "so excited"
+   ],
+   "fam": [
+    "excite",
+    "exciting"
+   ],
+   "diff": "excited = mình hào hứng · exciting = việc gây hào hứng",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "bored",
+     "vi": "chán",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/bɔːrd/",
+     "collo": "feel bored · bored with"
+    }
+   ]
+  },
+  "stressed": {
+   "pos": "adj",
+   "ipa": "/strest/",
+   "collo": [
+    "feel stressed",
+    "stressed about"
+   ],
+   "fam": [
+    "stress",
+    "stressful"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "relaxed",
+     "vi": "thư giãn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/rɪˈlækst/",
+     "collo": "feel relaxed"
+    }
+   ]
+  },
+  "annoyed": {
+   "pos": "adj",
+   "ipa": "/əˈnɔɪd/",
+   "collo": [
+    "annoyed with",
+    "a bit annoyed"
+   ],
+   "fam": [
+    "annoy",
+    "annoying"
+   ]
+  },
+  "angry": {
+   "pos": "adj",
+   "ipa": "/ˈæŋɡri/",
+   "collo": [
+    "angry with",
+    "get angry"
+   ],
+   "fam": [
+    "anger"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "calm",
+     "vi": "bình tĩnh",
+     "dir": "vi-en",
+     "pos": "adj, v, n",
+     "ipa": "/kɑːm/",
+     "collo": "stay calm · keep calm"
+    }
+   ]
+  },
+  "afraid": {
+   "pos": "adj",
+   "ipa": "/əˈfreɪd/",
+   "collo": [
+    "afraid of",
+    "I'm afraid that"
+   ],
+   "diff": "I'm afraid… = xin lỗi (lịch sự khi báo tin xấu)"
+  },
+  "shy": {
+   "pos": "adj",
+   "ipa": "/ʃaɪ/",
+   "collo": [
+    "a bit shy",
+    "too shy to"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "confident",
+     "vi": "tự tin",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈkɑːnfɪdənt/",
+     "collo": "feel confident · confident about"
+    }
+   ]
+  },
+  "bored": {
+   "pos": "adj",
+   "ipa": "/bɔːrd/",
+   "collo": [
+    "feel bored",
+    "bored with"
+   ],
+   "fam": [
+    "bore",
+    "boring"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "excited",
+     "vi": "hào hứng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ɪkˈsaɪtɪd/",
+     "diff": "excited = mình hào hứng · exciting = việc gây hào hứng",
+     "collo": "excited about · so excited"
+    }
+   ]
+  },
+  "disappointed": {
+   "pos": "adj",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "collo": [
+    "disappointed with"
+   ],
+   "fam": [
+    "disappoint",
+    "disappointing"
+   ]
+  },
+  "surprised": {
+   "pos": "adj",
+   "ipa": "/sərˈpraɪzd/",
+   "collo": [
+    "surprised by",
+    "a bit surprised"
+   ],
+   "fam": [
+    "surprise",
+    "surprising"
+   ]
+  },
+  "confused": {
+   "pos": "adj",
+   "ipa": "/kənˈfjuːzd/",
+   "collo": [
+    "I'm confused",
+    "confused about"
+   ],
+   "fam": [
+    "confuse",
+    "confusing"
+   ]
+  },
+  "nervous": {
+   "pos": "adj",
+   "ipa": "/ˈnɜːrvəs/",
+   "collo": [
+    "nervous about",
+    "feel nervous"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "worried",
+     "vi": "lo lắng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈwɜːrid/",
+     "collo": "worried about · a bit worried"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "calm",
+     "vi": "bình tĩnh",
+     "dir": "en-vi",
+     "pos": "adj, v, n",
+     "ipa": "/kɑːm/",
+     "collo": "stay calm · keep calm"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "confident",
+     "vi": "tự tin",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈkɑːnfɪdənt/",
+     "collo": "feel confident · confident about"
+    }
+   ]
+  },
+  "confident": {
+   "pos": "adj",
+   "ipa": "/ˈkɑːnfɪdənt/",
+   "collo": [
+    "feel confident",
+    "confident about"
+   ],
+   "fam": [
+    "confidence"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "nervous",
+     "vi": "hồi hộp",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈnɜːrvəs/",
+     "collo": "nervous about · feel nervous"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "shy",
+     "vi": "ngại",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ʃaɪ/",
+     "collo": "a bit shy · too shy to"
+    }
+   ]
+  },
+  "calm": {
+   "pos": "adj, v, n",
+   "ipa": "/kɑːm/",
+   "collo": [
+    "stay calm",
+    "keep calm"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "relaxed",
+     "vi": "thư giãn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/rɪˈlækst/",
+     "collo": "feel relaxed"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "nervous",
+     "vi": "hồi hộp",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈnɜːrvəs/",
+     "collo": "nervous about · feel nervous"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "angry",
+     "vi": "tức",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈæŋɡri/",
+     "collo": "angry with · get angry"
+    }
+   ]
+  },
+  "comfortable": {
+   "pos": "adj",
+   "ipa": "/ˈkʌmftəbl/",
+   "collo": [
+    "feel comfortable",
+    "comfortable chair"
+   ],
+   "fam": [
+    "comfort"
+   ]
+  },
+  "relaxed": {
+   "pos": "adj",
+   "ipa": "/rɪˈlækst/",
+   "collo": [
+    "feel relaxed"
+   ],
+   "fam": [
+    "relax",
+    "relaxing"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "calm",
+     "vi": "bình tĩnh",
+     "dir": "vi-en",
+     "pos": "adj, v, n",
+     "ipa": "/kɑːm/",
+     "collo": "stay calm · keep calm"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "stressed",
+     "vi": "căng thẳng",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/strest/",
+     "collo": "feel stressed · stressed about"
+    }
+   ]
+  },
+  "proud": {
+   "pos": "adj",
+   "ipa": "/praʊd/",
+   "collo": [
+    "proud of"
+   ],
+   "fam": [
+    "pride"
+   ]
+  },
+  "grateful": {
+   "pos": "adj",
+   "ipa": "/ˈɡreɪtfl/",
+   "collo": [
+    "grateful for"
+   ]
+  },
+  "miss": {
+   "pos": "v",
+   "ipa": "/mɪs/",
+   "collo": [
+    "I miss you",
+    "miss the bus",
+    "miss a meeting"
+   ],
+   "diff": "miss = nhớ (người) hoặc lỡ (xe, họp)"
+  },
+  "lonely": {
+   "pos": "adj",
+   "ipa": "/ˈloʊnli/",
+   "collo": [
+    "feel lonely"
+   ],
+   "diff": "lonely = cô đơn (cảm xúc) · alone = một mình",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "alone",
+     "vi": "một mình",
+     "dir": "vi-en",
+     "pos": "adj/adv",
+     "ipa": "/əˈloʊn/",
+     "diff": "lonely = cô đơn (cảm xúc) · alone = một mình",
+     "collo": "live alone · work alone"
+    }
+   ]
+  },
+  "hungry": {
+   "pos": "adj",
+   "ipa": "/ˈhʌŋɡri/",
+   "collo": [
+    "I'm hungry",
+    "very hungry"
+   ],
+   "fam": [
+    "hunger"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "full",
+     "vi": "no",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/fʊl/",
+     "collo": "I'm full · full of"
+    }
+   ]
+  },
+  "thirsty": {
+   "pos": "adj",
+   "ipa": "/ˈθɜːrsti/",
+   "collo": [
+    "I'm thirsty"
+   ],
+   "fam": [
+    "thirst"
+   ]
+  },
+  "full": {
+   "pos": "adj",
+   "ipa": "/fʊl/",
+   "collo": [
+    "I'm full",
+    "full of"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "hungry",
+     "vi": "đói",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈhʌŋɡri/",
+     "collo": "I'm hungry · very hungry"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "empty",
+     "vi": "trống",
+     "dir": "en-vi",
+     "pos": "adj, v",
+     "ipa": "/ˈempti/",
+     "collo": "empty field · empty list"
+    }
+   ]
+  },
+  "better": {
+   "pos": "adj, adv, n",
+   "ipa": "/ˈbetər/",
+   "collo": [
+    "feel better",
+    "much better"
+   ],
+   "fam": [
+    "good"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "worse",
+     "vi": "tệ hơn",
+     "dir": "vi-en",
+     "pos": "adj, adv, n",
+     "ipa": "/wɜːrs/",
+     "collo": "get worse · even worse"
+    }
+   ]
+  },
+  "worse": {
+   "pos": "adj, adv, n",
+   "ipa": "/wɜːrs/",
+   "collo": [
+    "get worse",
+    "even worse"
+   ],
+   "fam": [
+    "bad"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "better",
+     "vi": "tốt hơn",
+     "dir": "vi-en",
+     "pos": "adj, adv, n",
+     "ipa": "/ˈbetər/",
+     "collo": "feel better · much better"
+    }
+   ]
+  },
+  "normal": {
+   "pos": "adj, n",
+   "ipa": "/ˈnɔːrml/",
+   "collo": [
+    "as normal",
+    "back to normal"
+   ],
+   "fam": [
+    "normally"
+   ]
+  },
+  "mood": {
+   "pos": "n",
+   "ipa": "/muːd/",
+   "collo": [
+    "in a good mood",
+    "bad mood"
+   ],
+   "fam": [
+    "moody"
+   ]
+  },
+  "feeling": {
+   "pos": "n",
+   "ipa": "/ˈfiːlɪŋ/",
+   "collo": [
+    "a good feeling",
+    "I have a feeling"
+   ],
+   "fam": [
+    "feel"
+   ]
+  },
+  "energy": {
+   "pos": "n",
+   "ipa": "/ˈenərdʒi/",
+   "collo": [
+    "full of energy",
+    "no energy"
+   ],
+   "fam": [
+    "energetic"
+   ]
+  },
+  "motivated": {
+   "pos": "adj",
+   "ipa": "/ˈmoʊtɪveɪtɪd/",
+   "collo": [
+    "feel motivated",
+    "stay motivated"
+   ],
+   "fam": [
+    "motivation"
+   ]
+  },
+  "distracted": {
+   "pos": "adj",
+   "ipa": "/dɪˈstræktɪd/",
+   "collo": [
+    "get distracted",
+    "easily distracted"
+   ],
+   "fam": [
+    "distract"
+   ]
+  },
+  "focus": {
+   "pos": "v, n",
+   "ipa": "/ˈfoʊkəs/",
+   "collo": [
+    "focus on",
+    "stay focused"
+   ],
+   "fam": [
+    "focused"
+   ]
+  },
+  "overloaded": {
+   "pos": "adj",
+   "ipa": "/ˌoʊvərˈloʊdɪd/",
+   "collo": [
+    "overloaded with work"
+   ],
+   "fam": [
+    "overload"
+   ]
+  },
+  "relieved": {
+   "pos": "adj",
+   "ipa": "/rɪˈliːvd/",
+   "collo": [
+    "feel relieved"
+   ],
+   "fam": [
+    "relief"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "worried",
+     "vi": "lo lắng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈwɜːrid/",
+     "collo": "worried about · a bit worried"
+    }
+   ]
+  },
+  "go through": {
+   "pos": "cụm",
+   "ipa": "/ɡoʊ θruː/",
+   "collo": [
+    "go through the list",
+    "go through the steps"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "check",
+     "vi": "kiểm tra",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃek/",
+     "diff": "check = xem nhanh · test = chạy thử có kịch bản",
+     "collo": "check the data · double-check · check again"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "review",
+     "vi": "xem lại, rà soát",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/rɪˈvjuː/",
+     "collo": "review the data · code review · review again"
+    }
+   ]
+  },
+  "go home": {
+   "pos": "cụm",
+   "collo": [
+    "go home early",
+    "time to go home"
+   ],
+   "diff": "go home (không có to)",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "go to work",
+     "vi": "đi làm",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "go to work by bus"
+    }
+   ]
+  },
+  "come back": {
+   "pos": "cụm",
+   "collo": [
+    "come back later",
+    "come back to the office"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "leave",
+     "vi": "nghỉ phép",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/liːv/",
+     "diff": "leave = nghỉ phép (danh từ) · day off = một ngày nghỉ",
+     "collo": "on leave · annual leave · sick leave"
+    }
+   ]
+  },
+  "go to work": {
+   "pos": "cụm",
+   "collo": [
+    "go to work by bus"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "go home",
+     "vi": "về nhà",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "go home (không có to)",
+     "collo": "go home early · time to go home"
+    }
+   ]
+  },
+  "finish work": {
+   "pos": "cụm",
+   "collo": [
+    "finish work at 6"
+   ]
+  },
+  "go to school": {
+   "pos": "cụm",
+   "collo": [
+    "go to school by bike"
+   ]
+  },
+  "go to bed": {
+   "pos": "cụm",
+   "collo": [
+    "go to bed early",
+    "go to bed late"
+   ],
+   "diff": "go to bed = lên giường · go to sleep = ngủ",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "get up",
+     "vi": "ngủ dậy",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "get up early · get up at 6"
+    }
+   ]
+  },
+  "get up": {
+   "pos": "cụm",
+   "collo": [
+    "get up early",
+    "get up at 6"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "go to bed",
+     "vi": "đi ngủ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "go to bed = lên giường · go to sleep = ngủ",
+     "collo": "go to bed early · go to bed late"
+    }
+   ]
+  },
+  "have breakfast": {
+   "pos": "cụm",
+   "collo": [
+    "have breakfast at home"
+   ]
+  },
+  "have lunch": {
+   "pos": "cụm",
+   "collo": [
+    "have lunch with",
+    "have lunch at 12"
+   ]
+  },
+  "have dinner": {
+   "pos": "cụm",
+   "collo": [
+    "have dinner with my family"
+   ]
+  },
+  "take a shower": {
+   "pos": "cụm",
+   "collo": [
+    "take a quick shower"
+   ]
+  },
+  "wash": {
+   "pos": "v, n",
+   "ipa": "/wɑːʃ/",
+   "collo": [
+    "wash your hands",
+    "wash the dishes"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "clean",
+     "vi": "sạch",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kliːn/",
+     "collo": "keep it clean · clean the house"
+    }
+   ]
+  },
+  "do the laundry": {
+   "pos": "cụm",
+   "collo": [
+    "do the laundry on Sunday"
+   ]
+  },
+  "wear": {
+   "pos": "v",
+   "ipa": "/wer/",
+   "collo": [
+    "wear a jacket",
+    "wear glasses"
+   ],
+   "diff": "wear = đang mặc · put on = mặc vào"
+  },
+  "get changed": {
+   "pos": "cụm",
+   "collo": [
+    "get changed for the gym"
+   ]
+  },
+  "jog": {
+   "pos": "v",
+   "ipa": "/dʒɑːɡ/",
+   "collo": [
+    "go jogging",
+    "jog in the park"
+   ],
+   "fam": [
+    "jogging"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "run",
+     "vi": "chạy",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rʌn/",
+     "collo": "go for a run · run late · run the app"
+    }
+   ]
+  },
+  "exercise": {
+   "pos": "n, v",
+   "ipa": "/ˈeksərsaɪz/",
+   "collo": [
+    "do exercise",
+    "exercise every day"
+   ]
+  },
+  "swim": {
+   "pos": "v, n",
+   "ipa": "/swɪm/",
+   "collo": [
+    "go swimming",
+    "swim in the sea"
+   ],
+   "fam": [
+    "swimming"
+   ]
+  },
+  "ride a motorbike": {
+   "pos": "cụm",
+   "collo": [
+    "ride a motorbike to work"
+   ],
+   "diff": "ride (xe máy, xe đạp) · drive (ô tô)"
+  },
+  "take the bus": {
+   "pos": "cụm",
+   "collo": [
+    "take the bus to work"
+   ]
+  },
+  "book a ride": {
+   "pos": "cụm",
+   "collo": [
+    "book a ride on the app"
+   ]
+  },
+  "sit": {
+   "pos": "v",
+   "ipa": "/sɪt/",
+   "collo": [
+    "sit down",
+    "sit next to"
+   ],
+   "fam": [
+    "seat"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "stand",
+     "vi": "đứng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/stænd/",
+     "collo": "stand up · stand in line"
+    }
+   ]
+  },
+  "stand": {
+   "pos": "v, n",
+   "ipa": "/stænd/",
+   "collo": [
+    "stand up",
+    "stand in line"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sit",
+     "vi": "ngồi",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/sɪt/",
+     "collo": "sit down · sit next to"
+    }
+   ]
+  },
+  "lie down": {
+   "pos": "cụm",
+   "collo": [
+    "lie down and rest"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "get up",
+     "vi": "ngủ dậy",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "get up early · get up at 6"
+    }
+   ]
+  },
+  "rest": {
+   "pos": "n, v",
+   "ipa": "/rest/",
+   "collo": [
+    "take a rest",
+    "rest at home"
+   ],
+   "fam": [
+    "restful"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "relax",
+     "vi": "thư giãn",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/rɪˈlæks/",
+     "collo": "relax at home · try to relax"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "work",
+     "vi": "làm việc",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/wɜːrk/",
+     "diff": "work = việc nói chung · job = một công việc",
+     "collo": "go to work · work from home · at work"
+    }
+   ]
+  },
+  "take a break": {
+   "pos": "cụm",
+   "collo": [
+    "let's take a break",
+    "take a short break"
+   ]
+  },
+  "watch a movie": {
+   "pos": "cụm",
+   "collo": [
+    "watch a movie at home"
+   ]
+  },
+  "listen to music": {
+   "pos": "cụm",
+   "collo": [
+    "listen to music on the way"
+   ]
+  },
+  "say": {
+   "pos": "v, n",
+   "ipa": "/seɪ/",
+   "collo": [
+    "say hello",
+    "say sorry",
+    "say that"
+   ],
+   "diff": "say + điều · tell + người"
+  },
+  "tell": {
+   "pos": "v",
+   "ipa": "/tel/",
+   "collo": [
+    "tell me",
+    "tell the team"
+   ]
+  },
+  "ask": {
+   "pos": "v",
+   "ipa": "/æsk/",
+   "collo": [
+    "ask a question",
+    "ask for help"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "answer",
+     "vi": "câu trả lời",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈænsər/",
+     "diff": "answer = trả lời câu hỏi · reply = trả lời tin nhắn",
+     "collo": "answer a question · the answer is"
+    }
+   ]
+  },
+  "text": {
+   "pos": "n, v",
+   "ipa": "/tekst/",
+   "collo": [
+    "text me",
+    "send a text"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "message",
+     "vi": "tin nhắn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈmesɪdʒ/",
+     "collo": "send a message · error message · get a message"
+    }
+   ]
+  },
+  "send": {
+   "pos": "v",
+   "ipa": "/send/",
+   "collo": [
+    "send an email",
+    "send it to me"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "receive",
+     "vi": "nhận",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/rɪˈsiːv/",
+     "collo": "receive an email · receive a payment"
+    }
+   ]
+  },
+  "receive": {
+   "pos": "v",
+   "ipa": "/rɪˈsiːv/",
+   "collo": [
+    "receive an email",
+    "receive a payment"
+   ],
+   "fam": [
+    "receipt"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "send",
+     "vi": "gửi",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/send/",
+     "collo": "send an email · send it to me"
+    }
+   ]
+  },
+  "give": {
+   "pos": "v",
+   "ipa": "/ɡɪv/",
+   "collo": [
+    "give me",
+    "give feedback"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "take",
+     "vi": "lấy",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/teɪk/",
+     "collo": "take a photo · take time · take the bus"
+    }
+   ]
+  },
+  "take": {
+   "pos": "v",
+   "ipa": "/teɪk/",
+   "collo": [
+    "take a photo",
+    "take time",
+    "take the bus"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "give",
+     "vi": "đưa",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɡɪv/",
+     "collo": "give me · give feedback"
+    }
+   ]
+  },
+  "bring": {
+   "pos": "v",
+   "ipa": "/brɪŋ/",
+   "collo": [
+    "bring your laptop",
+    "bring it here"
+   ],
+   "diff": "bring = mang đến · take = mang đi",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "take",
+     "vi": "lấy",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/teɪk/",
+     "diff": "bring = mang đến · take = mang đi",
+     "collo": "take a photo · take time · take the bus"
+    }
+   ]
+  },
+  "hold": {
+   "pos": "v, n",
+   "ipa": "/hoʊld/",
+   "collo": [
+    "hold on",
+    "hold a meeting"
+   ]
+  },
+  "put": {
+   "pos": "v",
+   "ipa": "/pʊt/",
+   "collo": [
+    "put it here",
+    "put on"
+   ]
+  },
+  "turn on": {
+   "pos": "cụm",
+   "collo": [
+    "turn on the light",
+    "turn on notifications"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "turn off",
+     "vi": "tắt",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "turn off the computer"
+    }
+   ]
+  },
+  "turn off": {
+   "pos": "cụm",
+   "collo": [
+    "turn off the computer"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "turn on",
+     "vi": "bật",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "turn on the light · turn on notifications"
+    }
+   ]
+  },
+  "stop": {
+   "pos": "v, n",
+   "ipa": "/stɑːp/",
+   "collo": [
+    "stop working",
+    "stop the music"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "start",
+     "vi": "bắt đầu",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/stɑːrt/",
+     "diff": "start = thường dùng hơn begin",
+     "collo": "start a meeting · start work · start on Monday"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "continue",
+     "vi": "tiếp tục",
+     "dir": "en-vi",
+     "pos": "v",
+     "ipa": "/kənˈtɪnjuː/",
+     "collo": "continue the meeting · please continue"
+    }
+   ]
+  },
+  "continue": {
+   "pos": "v",
+   "ipa": "/kənˈtɪnjuː/",
+   "collo": [
+    "continue the meeting",
+    "please continue"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "stop",
+     "vi": "dừng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/stɑːp/",
+     "collo": "stop working · stop the music"
+    }
+   ]
+  },
+  "try hard": {
+   "pos": "cụm",
+   "collo": [
+    "try hard to learn"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "give up",
+     "vi": "bỏ cuộc",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "don't give up"
+    }
+   ]
+  },
+  "teach": {
+   "pos": "v",
+   "ipa": "/tiːtʃ/",
+   "collo": [
+    "teach English",
+    "teach me"
+   ],
+   "fam": [
+    "teacher"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "learn",
+     "vi": "học (cái mới)",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/lɜːrn/",
+     "collo": "learn English · learn new words · learn from"
+    }
+   ]
+  },
+  "practice": {
+   "pos": "n, v",
+   "ipa": "/ˈpræktɪs/",
+   "collo": [
+    "practice English",
+    "more practice"
+   ],
+   "fam": [
+    "practical"
+   ]
+  },
+  "don't understand": {
+   "pos": "cụm",
+   "collo": [
+    "sorry, I don't understand"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "understand",
+     "vi": "hiểu",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˌʌndərˈstænd/",
+     "collo": "I understand · understand English"
+    }
+   ]
+  },
+  "believe": {
+   "pos": "v",
+   "ipa": "/bɪˈliːv/",
+   "collo": [
+    "I believe",
+    "believe in"
+   ],
+   "fam": [
+    "belief"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "think",
+     "vi": "nghĩ",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/θɪŋk/",
+     "collo": "I think · think about · think so"
+    }
+   ]
+  },
+  "see": {
+   "pos": "v",
+   "ipa": "/siː/",
+   "collo": [
+    "see you",
+    "I see",
+    "see a doctor"
+   ]
+  },
+  "look": {
+   "pos": "v, n",
+   "ipa": "/lʊk/",
+   "collo": [
+    "look at",
+    "look good"
+   ],
+   "diff": "look at = nhìn · see = thấy · watch = xem"
+  },
+  "look for": {
+   "pos": "cụm",
+   "collo": [
+    "look for a job",
+    "look for my keys"
+   ],
+   "diff": "look for = đang tìm · find = tìm thấy"
+  },
+  "find": {
+   "pos": "v",
+   "ipa": "/faɪnd/",
+   "collo": [
+    "find a bug",
+    "find out"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "lose",
+     "vi": "mất",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/luːz/",
+     "collo": "lose my phone · lose time"
+    }
+   ]
+  },
+  "lose": {
+   "pos": "v",
+   "ipa": "/luːz/",
+   "collo": [
+    "lose my phone",
+    "lose time"
+   ],
+   "fam": [
+    "loss"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "find",
+     "vi": "tìm thấy",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/faɪnd/",
+     "collo": "find a bug · find out"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "win",
+     "vi": "thắng",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/wɪn/",
+     "collo": "win a game · win a client"
+    }
+   ]
+  },
+  "wait": {
+   "pos": "v, n",
+   "ipa": "/weɪt/",
+   "collo": [
+    "wait for",
+    "wait a minute"
+   ]
+  },
+  "meet": {
+   "pos": "v",
+   "ipa": "/miːt/",
+   "collo": [
+    "meet a client",
+    "nice to meet you"
+   ],
+   "fam": [
+    "meeting"
+   ]
+  },
+  "hate": {
+   "pos": "v, n",
+   "ipa": "/heɪt/",
+   "collo": [
+    "I hate waiting"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "love",
+     "vi": "yêu, rất thích",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/lʌv/",
+     "collo": "love doing · I love it · in love"
+    }
+   ]
+  },
+  "refuse": {
+   "pos": "v",
+   "ipa": "/rɪˈfjuːz/",
+   "collo": [
+    "refuse to",
+    "refuse a request"
+   ],
+   "fam": [
+    "refusal"
+   ]
+  },
+  "promise": {
+   "pos": "v, n",
+   "ipa": "/ˈprɑːmɪs/",
+   "collo": [
+    "I promise",
+    "keep a promise"
+   ]
+  },
+  "sorry": {
+   "pos": "adj, exclam",
+   "ipa": "/ˈsɑːri/",
+   "collo": [
+    "I'm sorry",
+    "sorry for"
+   ]
+  },
+  "thank you": {
+   "pos": "cụm",
+   "collo": [
+    "thank you for",
+    "thank you so much"
+   ]
+  },
+  "congratulations": {
+   "pos": "exclamation",
+   "ipa": "/kənˌɡrætʃuˈleɪʃnz/",
+   "collo": [
+    "congratulations on"
+   ],
+   "fam": [
+    "congratulate"
+   ]
+  },
+  "sell": {
+   "pos": "v",
+   "ipa": "/sel/",
+   "collo": [
+    "sell online",
+    "sell well"
+   ],
+   "fam": [
+    "sale",
+    "seller"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "buy",
+     "vi": "mua",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/baɪ/",
+     "collo": "buy food · buy online"
+    }
+   ]
+  },
+  "spend": {
+   "pos": "v",
+   "ipa": "/spend/",
+   "collo": [
+    "spend money",
+    "spend time"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "save",
+     "vi": "lưu",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/seɪv/",
+     "collo": "save changes · save a file · save time"
+    }
+   ]
+  },
+  "borrow": {
+   "pos": "v",
+   "ipa": "/ˈbɑːroʊ/",
+   "collo": [
+    "borrow money",
+    "can I borrow"
+   ],
+   "diff": "borrow = mượn (lấy về) · lend = cho mượn",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "lend",
+     "vi": "cho mượn",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/lend/",
+     "diff": "borrow = mượn (lấy về) · lend = cho mượn",
+     "collo": "lend me · lend money"
+    }
+   ]
+  },
+  "lend": {
+   "pos": "v",
+   "ipa": "/lend/",
+   "collo": [
+    "lend me",
+    "lend money"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "borrow",
+     "vi": "mượn",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˈbɑːroʊ/",
+     "diff": "borrow = mượn (lấy về) · lend = cho mượn",
+     "collo": "borrow money · can I borrow"
+    }
+   ]
+  },
+  "rent": {
+   "pos": "n, v",
+   "ipa": "/rent/",
+   "collo": [
+    "rent an apartment",
+    "pay the rent"
+   ]
+  },
+  "break": {
+   "pos": "v, n",
+   "ipa": "/breɪk/",
+   "collo": [
+    "break the rules",
+    "take a break"
+   ],
+   "fam": [
+    "broken"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "fix",
+     "vi": "sửa (lỗi)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/fɪks/",
+     "diff": "fix = sửa lỗi · edit = sửa nội dung",
+     "collo": "fix a bug · fix the problem · quick fix"
+    }
+   ]
+  },
+  "prepare": {
+   "pos": "v",
+   "ipa": "/prɪˈper/",
+   "collo": [
+    "prepare for",
+    "prepare the slides"
+   ],
+   "fam": [
+    "preparation"
+   ]
+  },
+  "arrange": {
+   "pos": "v",
+   "ipa": "/əˈreɪndʒ/",
+   "collo": [
+    "arrange a meeting"
+   ],
+   "fam": [
+    "arrangement"
+   ]
+  },
+  "replace": {
+   "pos": "v",
+   "ipa": "/rɪˈpleɪs/",
+   "collo": [
+    "replace the old one"
+   ],
+   "fam": [
+    "replacement"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "change",
+     "vi": "thay đổi",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tʃeɪndʒ/",
+     "collo": "make a change · change the date · small change"
+    }
+   ]
+  },
+  "reduce": {
+   "pos": "v",
+   "ipa": "/rɪˈduːs/",
+   "collo": [
+    "reduce costs",
+    "reduce the time"
+   ],
+   "fam": [
+    "reduction"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "increase",
+     "vi": "tăng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ɪnˈkriːs/ (v) · /ˈɪnkriːs/ (n)",
+     "collo": "increase by 10% · a big increase"
+    }
+   ]
+  },
+  "remind": {
+   "pos": "v",
+   "ipa": "/rɪˈmaɪnd/",
+   "collo": [
+    "remind me to",
+    "remind the client"
+   ],
+   "fam": [
+    "reminder"
+   ]
+  },
+  "let know": {
+   "pos": "cụm",
+   "collo": [
+    "let me know",
+    "let the team know"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "tell",
+     "vi": "kể",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/tel/",
+     "collo": "tell me · tell the team"
+    }
+   ]
+  },
+  "describe": {
+   "pos": "v",
+   "ipa": "/dɪˈskraɪb/",
+   "collo": [
+    "describe the problem"
+   ],
+   "fam": [
+    "description"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "explain",
+     "vi": "giải thích",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɪkˈspleɪn/",
+     "collo": "explain the flow · let me explain · explain why"
+    }
+   ]
+  },
+  "share": {
+   "pos": "v, n",
+   "ipa": "/ʃer/",
+   "collo": [
+    "share the screen",
+    "share an idea"
+   ]
+  },
+  "give feedback": {
+   "pos": "cụm",
+   "collo": [
+    "give feedback on"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "comment",
+     "vi": "nhận xét",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈkɑːment/",
+     "collo": "leave a comment · any comments?"
+    }
+   ]
+  },
+  "handle": {
+   "pos": "v, n",
+   "ipa": "/ˈhændl/",
+   "collo": [
+    "handle a problem",
+    "handle the client"
+   ]
+  },
+  "work overtime": {
+   "pos": "cụm",
+   "collo": [
+    "work overtime this week"
+   ]
+  },
+  "work from home": {
+   "pos": "cụm",
+   "collo": [
+    "work from home on Friday"
+   ]
+  },
+  "take a day off": {
+   "pos": "cụm",
+   "collo": [
+    "take a day off tomorrow"
+   ]
+  },
+  "go on a business trip": {
+   "pos": "cụm",
+   "collo": [
+    "go on a business trip to Singapore"
+   ]
+  },
+  "have a meeting": {
+   "pos": "cụm",
+   "collo": [
+    "have a meeting with the client"
+   ]
+  },
+  "log out": {
+   "pos": "cụm",
+   "collo": [
+    "log out of the app"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "log in",
+     "vi": "đăng nhập",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/lɔːɡ ɪn/",
+     "diff": "log in (động từ) · login (danh từ: trang login)",
+     "collo": "log in to the app · can't log in"
+    }
+   ]
+  },
+  "install": {
+   "pos": "v",
+   "ipa": "/ɪnˈstɔːl/",
+   "collo": [
+    "install the app",
+    "install updates"
+   ],
+   "fam": [
+    "installation"
+   ]
+  },
+  "fix the bug": {
+   "pos": "cụm",
+   "collo": [
+    "fix the bug today"
+   ]
+  },
+  "get an error": {
+   "pos": "cụm",
+   "collo": [
+    "I get an error when…"
+   ]
+  },
+  "complete": {
+   "pos": "adj, v",
+   "ipa": "/kəmˈpliːt/",
+   "collo": [
+    "complete a task",
+    "complete the form"
+   ],
+   "fam": [
+    "completion"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "finish",
+     "vi": "làm xong",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈfɪnɪʃ/",
+     "diff": "finish = làm xong · end = kết thúc",
+     "collo": "finish a task · finish work · finish on time"
+    }
+   ]
+  },
+  "hand over": {
+   "pos": "cụm",
+   "collo": [
+    "hand over the work"
+   ],
+   "fam": [
+    "handover"
+   ]
+  },
+  "submit": {
+   "pos": "v",
+   "ipa": "/səbˈmɪt/",
+   "collo": [
+    "submit a form",
+    "submit a request"
+   ],
+   "fam": [
+    "submission"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "send",
+     "vi": "gửi",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/send/",
+     "collo": "send an email · send it to me"
+    }
+   ]
+  },
+  "manage": {
+   "pos": "v",
+   "ipa": "/ˈmænɪdʒ/",
+   "collo": [
+    "manage a team",
+    "manage time"
+   ],
+   "fam": [
+    "manager",
+    "management"
+   ]
+  },
+  "be in charge of": {
+   "pos": "cụm",
+   "collo": [
+    "be in charge of the project"
+   ]
+  },
+  "prioritize": {
+   "pos": "v",
+   "ipa": "/praɪˈɔːrətaɪz/",
+   "collo": [
+    "prioritize tasks"
+   ],
+   "fam": [
+    "priority"
+   ]
+  },
+  "be late": {
+   "pos": "cụm",
+   "collo": [
+    "be late for work"
+   ]
+  },
+  "get it done in time": {
+   "pos": "cụm",
+   "collo": [
+    "we can get it done in time"
+   ]
+  },
+  "take care of": {
+   "pos": "cụm",
+   "collo": [
+    "take care of the kids",
+    "I'll take care of it"
+   ]
+  },
+  "raise": {
+   "pos": "v, n",
+   "ipa": "/reɪz/",
+   "collo": [
+    "raise a question",
+    "raise a concern"
+   ]
+  },
+  "pick up": {
+   "pos": "cụm",
+   "collo": [
+    "pick up the phone",
+    "pick up my kid"
+   ]
+  },
+  "lead": {
+   "pos": "v, n",
+   "ipa": "/liːd/",
+   "collo": [
+    "lead a team",
+    "lead the meeting"
+   ],
+   "fam": [
+    "leader"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "manage",
+     "vi": "quản lý",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˈmænɪdʒ/",
+     "collo": "manage a team · manage time"
+    }
+   ]
+  },
+  "move house": {
+   "pos": "cụm",
+   "collo": [
+    "move house next month"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "move",
+     "vi": "chuyển (nhà)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/muːv/",
+     "collo": "move to a new house · move the meeting"
+    }
+   ]
+  },
+  "go out": {
+   "pos": "cụm",
+   "collo": [
+    "go out with friends",
+    "go out for dinner"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "stay home",
+     "vi": "ở nhà",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "stay home and rest"
+    }
+   ]
+  },
+  "go for a walk": {
+   "pos": "cụm",
+   "collo": [
+    "go for a walk after dinner"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "take a walk",
+     "vi": "đi dạo",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/teɪk ə wɔːk/",
+     "collo": "take a walk after dinner"
+    }
+   ]
+  },
+  "go shopping": {
+   "pos": "cụm",
+   "collo": [
+    "go shopping on the weekend"
+   ]
+  },
+  "eat out": {
+   "pos": "cụm",
+   "collo": [
+    "eat out on Friday"
+   ]
+  },
+  "go for coffee": {
+   "pos": "cụm",
+   "collo": [
+    "let's go for coffee"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "grab a coffee",
+     "vi": "đi uống cà phê",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ɡræb ə ˈkɔːfi/",
+     "collo": "let's grab a coffee"
+    }
+   ]
+  },
+  "stay home": {
+   "pos": "cụm",
+   "collo": [
+    "stay home and rest"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "go out",
+     "vi": "đi chơi",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "go out with friends · go out for dinner"
+    }
+   ]
+  },
+  "laugh": {
+   "pos": "v, n",
+   "ipa": "/læf/",
+   "collo": [
+    "laugh at",
+    "make me laugh"
+   ],
+   "fam": [
+    "laughter"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "cry",
+     "vi": "khóc",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/kraɪ/",
+     "collo": "start to cry"
+    }
+   ]
+  },
+  "cry": {
+   "pos": "v, n",
+   "ipa": "/kraɪ/",
+   "collo": [
+    "start to cry"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "laugh",
+     "vi": "cười",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/læf/",
+     "collo": "laugh at · make me laugh"
+    }
+   ]
+  },
+  "scold": {
+   "pos": "v",
+   "ipa": "/skoʊld/",
+   "collo": [
+    "scold the kids"
+   ]
+  },
+  "argue": {
+   "pos": "v",
+   "ipa": "/ˈɑːrɡjuː/",
+   "collo": [
+    "argue with",
+    "argue about"
+   ],
+   "fam": [
+    "argument"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "agree",
+     "vi": "đồng ý",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/əˈɡriː/",
+     "collo": "I agree · agree with · agree to"
+    }
+   ]
+  },
+  "praise": {
+   "pos": "n, v",
+   "ipa": "/preɪz/",
+   "collo": [
+    "praise the team"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "scold",
+     "vi": "la",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/skoʊld/",
+     "collo": "scold the kids"
+    }
+   ]
+  },
+  "complain": {
+   "pos": "v",
+   "ipa": "/kəmˈpleɪn/",
+   "collo": [
+    "complain about"
+   ],
+   "fam": [
+    "complaint"
+   ]
+  },
+  "worry about": {
+   "pos": "cụm",
+   "collo": [
+    "don't worry about it"
+   ],
+   "fam": [
+    "worried"
+   ]
+  },
+  "care": {
+   "pos": "n, v",
+   "ipa": "/ker/",
+   "collo": [
+    "care about",
+    "take care"
+   ],
+   "fam": [
+    "careful"
+   ]
+  },
+  "hope": {
+   "pos": "v, n",
+   "ipa": "/hoʊp/",
+   "collo": [
+    "I hope so",
+    "hope to"
+   ],
+   "fam": [
+    "hopeful"
+   ],
+   "diff": "hope = mong (có thể xảy ra) · wish = ước (khó xảy ra)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "wish",
+     "vi": "ước",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/wɪʃ/",
+     "diff": "hope = mong (có thể xảy ra) · wish = ước (khó xảy ra)",
+     "collo": "I wish · best wishes"
+    }
+   ]
+  },
+  "look forward to": {
+   "pos": "cụm",
+   "collo": [
+    "look forward to the trip"
+   ],
+   "diff": "+ V-ing hoặc danh từ"
+  },
+  "wish": {
+   "pos": "v, n",
+   "ipa": "/wɪʃ/",
+   "collo": [
+    "I wish",
+    "best wishes"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "hope",
+     "vi": "mong",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/hoʊp/",
+     "diff": "hope = mong (có thể xảy ra) · wish = ước (khó xảy ra)",
+     "collo": "I hope so · hope to"
+    }
+   ]
+  },
+  "win": {
+   "pos": "v, n",
+   "ipa": "/wɪn/",
+   "collo": [
+    "win a game",
+    "win a client"
+   ],
+   "fam": [
+    "winner"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "lose",
+     "vi": "mất",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/luːz/",
+     "collo": "lose my phone · lose time"
+    }
+   ]
+  },
+  "succeed": {
+   "pos": "v",
+   "ipa": "/səkˈsiːd/",
+   "collo": [
+    "succeed in"
+   ],
+   "fam": [
+    "success",
+    "successful"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "fail",
+     "vi": "thất bại",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/feɪl/",
+     "collo": "fail a test · fail to"
+    }
+   ]
+  },
+  "fail": {
+   "pos": "v",
+   "ipa": "/feɪl/",
+   "collo": [
+    "fail a test",
+    "fail to"
+   ],
+   "fam": [
+    "failure"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "succeed",
+     "vi": "thành công",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/səkˈsiːd/",
+     "collo": "succeed in"
+    }
+   ]
+  },
+  "give up": {
+   "pos": "cụm",
+   "collo": [
+    "don't give up"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "stop",
+     "vi": "dừng",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/stɑːp/",
+     "collo": "stop working · stop the music"
+    }
+   ]
+  },
+  "misunderstand": {
+   "pos": "v",
+   "ipa": "/ˌmɪsʌndərˈstænd/",
+   "collo": [
+    "sorry, I misunderstood"
+   ],
+   "fam": [
+    "misunderstanding"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "understand",
+     "vi": "hiểu",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˌʌndərˈstænd/",
+     "collo": "I understand · understand English"
+    }
+   ]
+  },
+  "mix up": {
+   "pos": "cụm",
+   "collo": [
+    "mix up the dates"
+   ],
+   "fam": [
+    "mix-up"
+   ]
+  },
+  "guess": {
+   "pos": "v, n",
+   "ipa": "/ɡes/",
+   "collo": [
+    "I guess",
+    "good guess"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "think",
+     "vi": "nghĩ",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/θɪŋk/",
+     "collo": "I think · think about · think so"
+    }
+   ]
+  },
+  "realize": {
+   "pos": "v",
+   "ipa": "/ˈriːəlaɪz/",
+   "collo": [
+    "I realized that"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "notice",
+     "vi": "thông báo",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/ˈnoʊtɪs/",
+     "collo": "short notice · until further notice"
+    }
+   ]
+  },
+  "pay attention": {
+   "pos": "cụm",
+   "collo": [
+    "pay attention to"
+   ]
+  },
+  "avoid": {
+   "pos": "v",
+   "ipa": "/əˈvɔɪd/",
+   "collo": [
+    "avoid mistakes",
+    "avoid traffic"
+   ],
+   "diff": "avoid + V-ing"
+  },
+  "try again": {
+   "pos": "cụm",
+   "collo": [
+    "please try again later"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "give up",
+     "vi": "bỏ cuộc",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "don't give up"
+    }
+   ]
+  },
+  "redo": {
+   "pos": "v",
+   "ipa": "/ˌriːˈduː/",
+   "collo": [
+    "redo the task"
+   ]
+  },
+  "say again": {
+   "pos": "cụm",
+   "collo": [
+    "could you say that again?"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "repeat",
+     "vi": "nhắc lại",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈpiːt/",
+     "collo": "repeat that · repeat the question"
+    }
+   ]
+  },
+  "speak slowly": {
+   "pos": "cụm",
+   "collo": [
+    "please speak slowly"
+   ]
+  },
+  "short": {
+   "pos": "adj",
+   "ipa": "/ʃɔːrt/",
+   "collo": [
+    "short meeting",
+    "short hair"
+   ],
+   "fam": [
+    "shortly"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "long",
+     "vi": "lâu",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/lɔːŋ/",
+     "collo": "a long day · how long"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "tall",
+     "vi": "cao",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/tɔːl/",
+     "collo": "very tall · a tall building"
+    }
+   ]
+  },
+  "tall": {
+   "pos": "adj",
+   "ipa": "/tɔːl/",
+   "collo": [
+    "very tall",
+    "a tall building"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "short",
+     "vi": "ngắn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ʃɔːrt/",
+     "collo": "short meeting · short hair"
+    }
+   ]
+  },
+  "a lot of": {
+   "pos": "cụm",
+   "collo": [
+    "a lot of work",
+    "a lot of people"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "a little",
+     "vi": "ít",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "a little + không đếm được · a few + đếm được",
+     "collo": "a little time · a little tired"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "a few",
+     "vi": "một vài",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "diff": "a few + đếm được · a little + không đếm được",
+     "collo": "a few days · a few people"
+    }
+   ]
+  },
+  "a little": {
+   "pos": "cụm",
+   "collo": [
+    "a little time",
+    "a little tired"
+   ],
+   "diff": "a little + không đếm được · a few + đếm được",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "a bit",
+     "vi": "hơi",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ə bɪt/",
+     "collo": "a bit tired · a bit late"
+    }
+   ]
+  },
+  "missing": {
+   "pos": "adj",
+   "ipa": "/ˈmɪsɪŋ/",
+   "collo": [
+    "missing data",
+    "something is missing"
+   ],
+   "fam": [
+    "miss"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "lost",
+     "vi": "bị mất",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/lɔːst/",
+     "collo": "get lost · lost my phone"
+    }
+   ]
+  },
+  "great": {
+   "pos": "adj",
+   "ipa": "/ɡreɪt/",
+   "collo": [
+    "great job",
+    "sounds great"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "terrible",
+     "vi": "kinh khủng",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈterəbl/",
+     "collo": "terrible traffic · feel terrible"
+    }
+   ]
+  },
+  "ugly": {
+   "pos": "adj",
+   "ipa": "/ˈʌɡli/",
+   "collo": [
+    "really ugly"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "beautiful",
+     "vi": "đẹp",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈbjuːtɪfl/",
+     "collo": "beautiful view · beautiful city"
+    }
+   ]
+  },
+  "young": {
+   "pos": "adj, n",
+   "ipa": "/jʌŋ/",
+   "collo": [
+    "young people",
+    "when I was young"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "old",
+     "vi": "cũ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/oʊld/",
+     "collo": "old version · how old"
+    }
+   ]
+  },
+  "complicated": {
+   "pos": "adj",
+   "ipa": "/ˈkɑːmplɪkeɪtɪd/",
+   "collo": [
+    "too complicated"
+   ],
+   "fam": [
+    "complicate"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "complex",
+     "vi": "phức tạp",
+     "dir": "vi-en",
+     "pos": "adj, n",
+     "ipa": "/ˈkɑːmpleks/",
+     "collo": "complex flow · too complex"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "simple",
+     "vi": "đơn giản",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈsɪmpl/",
+     "collo": "simple way · keep it simple"
+    }
+   ]
+  },
+  "necessary": {
+   "pos": "adj",
+   "ipa": "/ˈnesəseri/",
+   "collo": [
+    "if necessary",
+    "not necessary"
+   ],
+   "fam": [
+    "need"
+   ]
+  },
+  "useful": {
+   "pos": "adj",
+   "ipa": "/ˈjuːsfl/",
+   "collo": [
+    "very useful",
+    "useful for"
+   ],
+   "fam": [
+    "use"
+   ]
+  },
+  "convenient": {
+   "pos": "adj",
+   "ipa": "/kənˈviːniənt/",
+   "collo": [
+    "convenient for you",
+    "a convenient time"
+   ],
+   "fam": [
+    "convenience"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "inconvenient",
+     "vi": "bất tiện",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˌɪnkənˈviːniənt/",
+     "collo": "an inconvenient time"
+    }
+   ]
+  },
+  "inconvenient": {
+   "pos": "adj",
+   "ipa": "/ˌɪnkənˈviːniənt/",
+   "collo": [
+    "an inconvenient time"
+   ],
+   "fam": [
+    "inconvenience"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "convenient",
+     "vi": "tiện",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/kənˈviːniənt/",
+     "collo": "convenient for you · a convenient time"
+    }
+   ]
+  },
+  "dirty": {
+   "pos": "adj",
+   "ipa": "/ˈdɜːrti/",
+   "collo": [
+    "dirty clothes"
+   ],
+   "fam": [
+    "dirt"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "clean",
+     "vi": "sạch",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kliːn/",
+     "collo": "keep it clean · clean the house"
+    }
+   ]
+  },
+  "near": {
+   "pos": "prep, adj, adv",
+   "ipa": "/nɪr/",
+   "collo": [
+    "near here",
+    "near my house"
+   ],
+   "fam": [
+    "nearby"
+   ]
+  },
+  "far": {
+   "pos": "adv, adj",
+   "ipa": "/fɑːr/",
+   "collo": [
+    "far from",
+    "how far"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "near",
+     "vi": "gần",
+     "dir": "vi-en",
+     "pos": "prep, adj, adv",
+     "ipa": "/nɪr/",
+     "collo": "near here · near my house"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "close",
+     "vi": "đóng",
+     "dir": "en-vi",
+     "pos": "v, n, adj, adv",
+     "ipa": "/kloʊz/",
+     "collo": "close the window · close a ticket · close the app"
+    }
+   ]
+  },
+  "dangerous": {
+   "pos": "adj",
+   "ipa": "/ˈdeɪndʒərəs/",
+   "collo": [
+    "very dangerous"
+   ],
+   "fam": [
+    "danger"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "safe",
+     "vi": "an toàn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/seɪf/",
+     "collo": "safe to use · keep it safe"
+    }
+   ]
+  },
+  "the same": {
+   "pos": "cụm",
+   "collo": [
+    "the same as",
+    "at the same time"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "different",
+     "vi": "khác",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈdɪfrənt/",
+     "collo": "different from · a different way"
+    }
+   ]
+  },
+  "different": {
+   "pos": "adj",
+   "ipa": "/ˈdɪfrənt/",
+   "collo": [
+    "different from",
+    "a different way"
+   ],
+   "fam": [
+    "difference"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "the same",
+     "vi": "giống",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "the same as · at the same time"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "similar",
+     "vi": "tương tự",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈsɪmələr/",
+     "diff": "similar = gần giống · same = giống hệt",
+     "collo": "similar to · very similar"
+    }
+   ]
+  },
+  "special": {
+   "pos": "adj",
+   "ipa": "/ˈspeʃl/",
+   "collo": [
+    "special offer",
+    "something special"
+   ],
+   "fam": [
+    "especially"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "normal",
+     "vi": "bình thường",
+     "dir": "vi-en",
+     "pos": "adj, n",
+     "ipa": "/ˈnɔːrml/",
+     "collo": "as normal · back to normal"
+    }
+   ]
+  },
+  "popular": {
+   "pos": "adj",
+   "ipa": "/ˈpɑːpjələr/",
+   "collo": [
+    "very popular",
+    "popular with"
+   ]
+  },
+  "effective": {
+   "pos": "adj",
+   "ipa": "/ɪˈfektɪv/",
+   "collo": [
+    "very effective",
+    "effective way"
+   ],
+   "fam": [
+    "effect"
+   ]
+  },
+  "professional": {
+   "pos": "adj, n",
+   "ipa": "/prəˈfeʃənl/",
+   "collo": [
+    "very professional"
+   ],
+   "fam": [
+    "profession"
+   ]
+  },
+  "cute": {
+   "pos": "adj",
+   "ipa": "/kjuːt/",
+   "collo": [
+    "so cute",
+    "cute dog"
+   ]
+  },
+  "serious": {
+   "pos": "adj",
+   "ipa": "/ˈsɪriəs/",
+   "collo": [
+    "serious problem",
+    "are you serious?"
+   ],
+   "fam": [
+    "seriously"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "funny",
+     "vi": "vui, buồn cười",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈfʌni/",
+     "diff": "funny = buồn cười · fun = vui",
+     "collo": "a funny story · very funny"
+    }
+   ]
+  },
+  "hard-working": {
+   "pos": "cụm",
+   "ipa": "/ˌhɑːrd ˈwɜːrkɪŋ/",
+   "collo": [
+    "very hard-working"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "lazy",
+     "vi": "lười",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈleɪzi/",
+     "collo": "feel lazy · lazy Sunday"
+    }
+   ]
+  },
+  "lazy": {
+   "pos": "adj",
+   "ipa": "/ˈleɪzi/",
+   "collo": [
+    "feel lazy",
+    "lazy Sunday"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "hard-working",
+     "vi": "chăm chỉ",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ˌhɑːrd ˈwɜːrkɪŋ/",
+     "collo": "very hard-working"
+    }
+   ]
+  },
+  "careful": {
+   "pos": "adj",
+   "ipa": "/ˈkerfl/",
+   "collo": [
+    "be careful",
+    "careful with"
+   ],
+   "fam": [
+    "carefully"
+   ]
+  },
+  "patient": {
+   "pos": "n, adj",
+   "ipa": "/ˈpeɪʃnt/",
+   "collo": [
+    "be patient",
+    "patient with"
+   ],
+   "fam": [
+    "patience"
+   ]
+  },
+  "smart": {
+   "pos": "adj",
+   "ipa": "/smɑːrt/",
+   "collo": [
+    "very smart",
+    "smart idea"
+   ]
+  },
+  "good at": {
+   "pos": "cụm",
+   "collo": [
+    "good at English",
+    "good at cooking"
+   ],
+   "diff": "good at + V-ing"
+  },
+  "strong": {
+   "pos": "adj",
+   "ipa": "/strɔːŋ/",
+   "collo": [
+    "strong coffee",
+    "strong team"
+   ],
+   "fam": [
+    "strength"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "weak",
+     "vi": "yếu",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/wiːk/",
+     "collo": "weak signal · feel weak"
+    }
+   ]
+  },
+  "weak": {
+   "pos": "adj",
+   "ipa": "/wiːk/",
+   "collo": [
+    "weak signal",
+    "feel weak"
+   ],
+   "fam": [
+    "weakness"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "strong",
+     "vi": "mạnh",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/strɔːŋ/",
+     "collo": "strong coffee · strong team"
+    }
+   ]
+  },
+  "bitter": {
+   "pos": "adj",
+   "ipa": "/ˈbɪtər/",
+   "collo": [
+    "bitter coffee"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sweet",
+     "vi": "ngọt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/swiːt/",
+     "collo": "too sweet · sweet tea"
+    }
+   ]
+  },
+  "hot and humid": {
+   "pos": "cụm",
+   "collo": [
+    "hot and humid weather"
+   ]
+  },
+  "cool": {
+   "pos": "adj, v",
+   "ipa": "/kuːl/",
+   "collo": [
+    "cool weather",
+    "that's cool"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "warm",
+     "vi": "ấm",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/wɔːrm/",
+     "collo": "warm weather · warm water"
+    }
+   ]
+  },
+  "warm": {
+   "pos": "adj, v",
+   "ipa": "/wɔːrm/",
+   "collo": [
+    "warm weather",
+    "warm water"
+   ],
+   "fam": [
+    "warmth"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "cool",
+     "vi": "mát",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/kuːl/",
+     "collo": "cool weather · that's cool"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "cold",
+     "vi": "lạnh",
+     "dir": "en-vi",
+     "pos": "adj, n",
+     "ipa": "/koʊld/",
+     "collo": "very cold · a cold · cold water"
+    }
+   ]
+  },
+  "dry": {
+   "pos": "adj, v",
+   "ipa": "/draɪ/",
+   "collo": [
+    "dry season",
+    "dry weather"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "wet",
+     "vi": "ướt",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/wet/",
+     "collo": "get wet · wet weather"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "humid",
+     "vi": "ẩm",
+     "dir": "en-vi",
+     "pos": "adj",
+     "ipa": "/ˈhjuːmɪd/",
+     "collo": "hot and humid"
+    }
+   ]
+  },
+  "bright": {
+   "pos": "adj",
+   "ipa": "/braɪt/",
+   "collo": [
+    "bright room",
+    "bright color"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "dark",
+     "vi": "tối tăm",
+     "dir": "vi-en",
+     "pos": "adj, n",
+     "ipa": "/dɑːrk/",
+     "collo": "dark outside · dark room"
+    }
+   ]
+  },
+  "dark": {
+   "pos": "adj, n",
+   "ipa": "/dɑːrk/",
+   "collo": [
+    "dark outside",
+    "dark room"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "bright",
+     "vi": "sáng sủa",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/braɪt/",
+     "collo": "bright room · bright color"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "light",
+     "vi": "đèn",
+     "dir": "en-vi",
+     "pos": "n, adj, v",
+     "ipa": "/laɪt/",
+     "collo": "turn on the light"
+    }
+   ]
+  },
+  "out of": {
+   "pos": "cụm",
+   "collo": [
+    "out of stock",
+    "out of time"
+   ]
+  },
+  "broken": {
+   "pos": "adj",
+   "ipa": "/ˈbroʊkən/",
+   "collo": [
+    "broken screen",
+    "it's broken"
+   ],
+   "fam": [
+    "break"
+   ]
+  },
+  "delayed": {
+   "pos": "adj",
+   "ipa": "/dɪˈleɪd/",
+   "collo": [
+    "delayed flight",
+    "the release is delayed"
+   ],
+   "fam": [
+    "delay"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "late",
+     "vi": "trễ",
+     "dir": "vi-en",
+     "pos": "adj, adv",
+     "ipa": "/leɪt/",
+     "collo": "be late · late payment · too late"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "on time",
+     "vi": "đúng giờ",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "diff": "on time = đúng giờ · in time = kịp lúc",
+     "collo": "arrive on time · finish on time"
+    }
+   ]
+  },
+  "official": {
+   "pos": "adj, n",
+   "ipa": "/əˈfɪʃl/",
+   "collo": [
+    "official release",
+    "official document"
+   ],
+   "fam": [
+    "officially"
+   ]
+  },
+  "private": {
+   "pos": "adj",
+   "ipa": "/ˈpraɪvət/",
+   "collo": [
+    "private message",
+    "private room"
+   ],
+   "fam": [
+    "privacy"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "public",
+     "vi": "công khai",
+     "dir": "vi-en",
+     "pos": "adj, n",
+     "ipa": "/ˈpʌblɪk/",
+     "collo": "public holiday · in public"
+    }
+   ]
+  },
+  "public": {
+   "pos": "adj, n",
+   "ipa": "/ˈpʌblɪk/",
+   "collo": [
+    "public holiday",
+    "in public"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "private",
+     "vi": "riêng tư",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈpraɪvət/",
+     "collo": "private message · private room"
+    }
+   ]
+  },
+  "a lot of work": {
+   "pos": "cụm",
+   "collo": [
+    "I have a lot of work today"
+   ]
+  },
+  "many people": {
+   "pos": "cụm",
+   "collo": [
+    "many people use it"
+   ]
+  },
+  "many times": {
+   "pos": "cụm",
+   "collo": [
+    "I tried many times"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "once",
+     "vi": "một lần",
+     "dir": "vi-en",
+     "pos": "adv, conj",
+     "ipa": "/wʌns/",
+     "collo": "once a week · at once"
+    }
+   ]
+  },
+  "many things": {
+   "pos": "cụm",
+   "collo": [
+    "many things to do"
+   ]
+  },
+  "a lot of time": {
+   "pos": "cụm",
+   "collo": [
+    "it takes a lot of time"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "little time",
+     "vi": "ít thời gian",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I have little time"
+    }
+   ]
+  },
+  "little time": {
+   "pos": "cụm",
+   "collo": [
+    "I have little time"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "a lot of time",
+     "vi": "nhiều thời gian",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "it takes a lot of time"
+    }
+   ]
+  },
+  "no time": {
+   "pos": "cụm",
+   "collo": [
+    "I have no time today"
+   ]
+  },
+  "a few": {
+   "pos": "cụm",
+   "collo": [
+    "a few days",
+    "a few people"
+   ],
+   "diff": "a few + đếm được · a little + không đếm được",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "some",
+     "vi": "một số",
+     "dir": "vi-en",
+     "pos": "det, pron",
+     "ipa": "/sʌm/",
+     "collo": "some users · some time"
+    }
+   ]
+  },
+  "all": {
+   "pos": "det, pron, adv",
+   "ipa": "/ɔːl/",
+   "collo": [
+    "all users",
+    "all day"
+   ]
+  },
+  "both": {
+   "pos": "det/pron",
+   "ipa": "/boʊθ/",
+   "collo": [
+    "both options",
+    "both of us"
+   ]
+  },
+  "each": {
+   "pos": "det/pron, adv",
+   "ipa": "/iːtʃ/",
+   "collo": [
+    "each user",
+    "each time"
+   ]
+  },
+  "half": {
+   "pos": "n, det/pron, adv",
+   "ipa": "/hæf/",
+   "collo": [
+    "half an hour",
+    "half of"
+   ]
+  },
+  "most": {
+   "pos": "det/pron, adv",
+   "ipa": "/moʊst/",
+   "collo": [
+    "most people",
+    "most of the time"
+   ],
+   "fam": [
+    "mostly"
+   ]
+  },
+  "some": {
+   "pos": "det, pron",
+   "ipa": "/sʌm/",
+   "collo": [
+    "some users",
+    "some time"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "a few",
+     "vi": "một vài",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "diff": "a few + đếm được · a little + không đếm được",
+     "collo": "a few days · a few people"
+    }
+   ]
+  },
+  "nobody": {
+   "pos": "pron",
+   "ipa": "/ˈnoʊbɑːdi/",
+   "collo": [
+    "nobody knows"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "everybody",
+     "vi": "mọi người",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/ˈevribɑːdi/",
+     "collo": "hi everybody"
+    }
+   ]
+  },
+  "more than": {
+   "pos": "cụm",
+   "collo": [
+    "more than 10",
+    "more than before"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "less than",
+     "vi": "ít hơn",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "less than an hour"
+    }
+   ]
+  },
+  "less than": {
+   "pos": "cụm",
+   "collo": [
+    "less than an hour"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "under",
+     "vi": "dưới",
+     "dir": "vi-en",
+     "pos": "prep, adv",
+     "ipa": "/ˈʌndər/",
+     "collo": "under the table · under 18"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "more than",
+     "vi": "hơn",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "collo": "more than 10 · more than before"
+    }
+   ]
+  },
+  "at most": {
+   "pos": "cụm",
+   "collo": [
+    "at most two days"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "up to",
+     "vi": "tối đa",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ʌp tuː/",
+     "diff": "up to = tối đa · at least = tối thiểu",
+     "collo": "up to 5 users · up to you"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "at least",
+     "vi": "ít nhất",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "ipa": "/æt liːst/",
+     "collo": "at least once · at least two days"
+    }
+   ]
+  },
+  "the first time": {
+   "pos": "cụm",
+   "collo": [
+    "for the first time",
+    "the first time I…"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "the last time",
+     "vi": "lần cuối",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "the last time I saw him"
+    }
+   ]
+  },
+  "the last time": {
+   "pos": "cụm",
+   "collo": [
+    "the last time I saw him"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "the first time",
+     "vi": "lần đầu",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "for the first time · the first time I…"
+    }
+   ]
+  },
+  "next time": {
+   "pos": "cụm",
+   "collo": [
+    "see you next time",
+    "next time, …"
+   ]
+  },
+  "once": {
+   "pos": "adv, conj",
+   "ipa": "/wʌns/",
+   "collo": [
+    "once a week",
+    "at once"
+   ]
+  },
+  "twice": {
+   "pos": "adv",
+   "ipa": "/twaɪs/",
+   "collo": [
+    "twice a day"
+   ]
+  },
+  "first": {
+   "pos": "det, number, adv, n",
+   "ipa": "/fɜːrst/",
+   "collo": [
+    "first of all",
+    "at first"
+   ],
+   "fam": [
+    "firstly"
+   ]
+  },
+  "next": {
+   "pos": "adj, adv, n",
+   "ipa": "/nekst/",
+   "collo": [
+    "next week",
+    "next step"
+   ]
+  },
+  "two": {
+   "pos": "number",
+   "ipa": "/tuː/",
+   "collo": [
+    "two days",
+    "two of them"
+   ],
+   "fam": [
+    "second"
+   ]
+  },
+  "three": {
+   "pos": "number",
+   "ipa": "/θriː/",
+   "collo": [
+    "three times"
+   ],
+   "fam": [
+    "third"
+   ]
+  },
+  "four": {
+   "pos": "number",
+   "ipa": "/fɔːr/",
+   "collo": [
+    "four people"
+   ],
+   "fam": [
+    "fourth"
+   ]
+  },
+  "six": {
+   "pos": "number",
+   "ipa": "/sɪks/",
+   "collo": [
+    "six o'clock"
+   ],
+   "fam": [
+    "sixth"
+   ]
+  },
+  "seven": {
+   "pos": "number",
+   "ipa": "/ˈsevn/",
+   "collo": [
+    "seven days"
+   ],
+   "fam": [
+    "seventh"
+   ]
+  },
+  "eight": {
+   "pos": "number",
+   "ipa": "/eɪt/",
+   "collo": [
+    "eight hours"
+   ],
+   "fam": [
+    "eighth"
+   ]
+  },
+  "nine": {
+   "pos": "number",
+   "ipa": "/naɪn/",
+   "collo": [
+    "nine a.m."
+   ],
+   "fam": [
+    "ninth"
+   ]
+  },
+  "ten": {
+   "pos": "number",
+   "ipa": "/ten/",
+   "collo": [
+    "ten minutes"
+   ],
+   "fam": [
+    "tenth"
+   ]
+  },
+  "twenty": {
+   "pos": "number",
+   "ipa": "/ˈtwenti/",
+   "collo": [
+    "twenty users"
+   ],
+   "fam": [
+    "twentieth"
+   ]
+  },
+  "one hundred": {
+   "pos": "cụm",
+   "collo": [
+    "one hundred dollars"
+   ]
+  },
+  "one thousand": {
+   "pos": "cụm",
+   "collo": [
+    "one thousand dong"
+   ]
+  },
+  "one million": {
+   "pos": "cụm",
+   "collo": [
+    "one million users"
+   ]
+  },
+  "a long day": {
+   "pos": "cụm",
+   "collo": [
+    "it was a long day"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "a busy day",
+     "vi": "ngày bận rộn",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I had a busy day"
+    }
+   ]
+  },
+  "a busy day": {
+   "pos": "cụm",
+   "collo": [
+    "I had a busy day"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "a long day",
+     "vi": "một ngày dài",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "it was a long day"
+    }
+   ]
+  },
+  "project": {
+   "pos": "n, v",
+   "ipa": "/ˈprɑːdʒekt/",
+   "collo": [
+    "new project",
+    "project manager",
+    "work on a project"
+   ]
+  },
+  "team meeting": {
+   "pos": "cụm",
+   "collo": [
+    "weekly team meeting"
+   ]
+  },
+  "client meeting": {
+   "pos": "cụm",
+   "collo": [
+    "a client meeting at 2"
+   ]
+  },
+  "online meeting": {
+   "pos": "cụm",
+   "collo": [
+    "join an online meeting"
+   ]
+  },
+  "meeting schedule": {
+   "pos": "cụm",
+   "collo": [
+    "check the meeting schedule"
+   ]
+  },
+  "presentation": {
+   "pos": "n",
+   "ipa": "/ˌpriːzenˈteɪʃn/",
+   "collo": [
+    "give a presentation",
+    "prepare a presentation"
+   ],
+   "fam": [
+    "present"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "demo",
+     "vi": "buổi demo",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈdemoʊ/",
+     "collo": "give a demo · product demo · demo day"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "talk",
+     "vi": "trò chuyện",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/tɔːk/",
+     "collo": "talk to · talk about · have a talk"
+    }
+   ]
+  },
+  "app": {
+   "pos": "n",
+   "ipa": "/æp/",
+   "collo": [
+    "use the app",
+    "open the app",
+    "mobile app"
+   ]
+  },
+  "computer": {
+   "pos": "n",
+   "ipa": "/kəmˈpjuːtər/",
+   "collo": [
+    "on the computer",
+    "my computer"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "laptop",
+     "vi": "máy tính xách tay",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈlæptɑːp/",
+     "collo": "my laptop"
+    }
+   ]
+  },
+  "internet": {
+   "pos": "n",
+   "ipa": "/ˈɪntərnet/",
+   "collo": [
+    "on the internet",
+    "the internet is slow"
+   ]
+  },
+  "partner": {
+   "pos": "n",
+   "ipa": "/ˈpɑːrtnər/",
+   "collo": [
+    "business partner"
+   ],
+   "fam": [
+    "partnership"
+   ]
+  },
+  "company": {
+   "pos": "n",
+   "ipa": "/ˈkʌmpəni/",
+   "collo": [
+    "a software company",
+    "our company"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "business",
+     "vi": "kinh doanh",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈbɪznəs/",
+     "collo": "run a business · business trip"
+    }
+   ]
+  },
+  "meeting room": {
+   "pos": "cụm",
+   "collo": [
+    "book a meeting room"
+   ]
+  },
+  "desk": {
+   "pos": "n",
+   "ipa": "/desk/",
+   "collo": [
+    "at my desk",
+    "front desk"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "table",
+     "vi": "bảng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈteɪbl/",
+     "collo": "in the table · data table"
+    }
+   ]
+  },
+  "salary": {
+   "pos": "n",
+   "ipa": "/ˈsæləri/",
+   "collo": [
+    "a good salary",
+    "monthly salary"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "pay",
+     "vi": "trả tiền",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/peɪ/",
+     "collo": "pay for · pay in cash · pay by card"
+    }
+   ]
+  },
+  "working hours": {
+   "pos": "cụm",
+   "collo": [
+    "flexible working hours"
+   ]
+  },
+  "interview": {
+   "pos": "n, v",
+   "ipa": "/ˈɪntərvjuː/",
+   "collo": [
+    "job interview",
+    "have an interview"
+   ],
+   "fam": [
+    "interviewer"
+   ]
+  },
+  "experience": {
+   "pos": "n, v",
+   "ipa": "/ɪkˈspɪriəns/",
+   "collo": [
+    "work experience",
+    "in my experience"
+   ],
+   "fam": [
+    "experienced"
+   ]
+  },
+  "skill": {
+   "pos": "n",
+   "ipa": "/skɪl/",
+   "collo": [
+    "new skill",
+    "good skills"
+   ],
+   "fam": [
+    "skilled"
+   ]
+  },
+  "responsibility": {
+   "pos": "n",
+   "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+   "collo": [
+    "my responsibility",
+    "take responsibility"
+   ],
+   "fam": [
+    "responsible"
+   ]
+  },
+  "opportunity": {
+   "pos": "n",
+   "ipa": "/ˌɑːpərˈtuːnəti/",
+   "collo": [
+    "a good opportunity",
+    "job opportunity"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "chance",
+     "vi": "cơ hội",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/tʃæns/",
+     "collo": "a good chance · by chance"
+    }
+   ]
+  },
+  "cost": {
+   "pos": "n, v",
+   "ipa": "/kɔːst/",
+   "collo": [
+    "the cost of",
+    "low cost"
+   ],
+   "fam": [
+    "costly"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "price",
+     "vi": "giá",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/praɪs/",
+     "diff": "price = giá bán · cost = chi phí bỏ ra",
+     "collo": "the price is · price list · low price"
+    }
+   ]
+  },
+  "high priority": {
+   "pos": "cụm",
+   "collo": [
+    "it's a high priority"
+   ]
+  },
+  "urgent task": {
+   "pos": "cụm",
+   "collo": [
+    "I have an urgent task"
+   ]
+  },
+  "not done yet": {
+   "pos": "cụm",
+   "collo": [
+    "it's not done yet"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "done",
+     "vi": "xong",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/dʌn/",
+     "collo": "I'm done · get it done · almost done"
+    }
+   ]
+  },
+  "in progress": {
+   "pos": "cụm",
+   "collo": [
+    "it's in progress"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "done",
+     "vi": "xong",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/dʌn/",
+     "collo": "I'm done · get it done · almost done"
+    }
+   ]
+  },
+  "waiting": {
+   "pos": "n, adj",
+   "ipa": "/ˈweɪtɪŋ/",
+   "collo": [
+    "waiting for",
+    "still waiting"
+   ],
+   "fam": [
+    "wait"
+   ]
+  },
+  "blocked": {
+   "pos": "adj",
+   "ipa": "/blɑːkt/",
+   "collo": [
+    "blocked by",
+    "I'm blocked"
+   ],
+   "fam": [
+    "block",
+    "blocker"
+   ]
+  },
+  "can't make it in time": {
+   "pos": "cụm",
+   "collo": [
+    "sorry, we can't make it in time"
+   ]
+  },
+  "can we make it in time": {
+   "pos": "cụm",
+   "collo": [
+    "can we make it in time for Friday?"
+   ]
+  },
+  "let me check": {
+   "pos": "cụm",
+   "collo": [
+    "let me check and get back to you"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "one moment",
+     "vi": "chờ một chút",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "one moment, please"
+    }
+   ]
+  },
+  "let me take a look": {
+   "pos": "cụm",
+   "collo": [
+    "let me take a look at it"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "let me check",
+     "vi": "để tôi kiểm tra",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "let me check and get back to you"
+    }
+   ]
+  },
+  "let me ask again": {
+   "pos": "cụm",
+   "collo": [
+    "let me ask again to be sure"
+   ]
+  },
+  "i'll get back to you": {
+   "pos": "cụm",
+   "collo": [
+    "I'll get back to you tomorrow"
+   ]
+  },
+  "what do you mean": {
+   "pos": "cụm",
+   "collo": [
+    "what do you mean by that?"
+   ]
+  },
+  "could you say that again": {
+   "pos": "cụm",
+   "collo": [
+    "sorry, could you say that again?"
+   ]
+  },
+  "please speak more slowly": {
+   "pos": "cụm",
+   "collo": [
+    "please speak more slowly"
+   ]
+  },
+  "i see": {
+   "pos": "cụm",
+   "collo": [
+    "I see, thanks"
+   ]
+  },
+  "i agree": {
+   "pos": "cụm",
+   "collo": [
+    "I agree with you"
+   ]
+  },
+  "i think": {
+   "pos": "cụm",
+   "collo": [
+    "I think so",
+    "I think it's OK"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "in my opinion",
+     "vi": "theo tôi",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/ɪn maɪ əˈpɪnjən/",
+     "collo": "in my opinion, …"
+    }
+   ]
+  },
+  "no problem": {
+   "pos": "cụm",
+   "collo": [
+    "no problem at all"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "no worries",
+     "vi": "không sao đâu",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/noʊ ˈwɜːriz/",
+     "collo": "no worries at all"
+    }
+   ]
+  },
+  "one moment": {
+   "pos": "cụm",
+   "collo": [
+    "one moment, please"
+   ]
+  },
+  "sorry i'm late": {
+   "pos": "cụm",
+   "collo": [
+    "sorry I'm late, the traffic was bad"
+   ]
+  },
+  "thanks for waiting": {
+   "pos": "cụm",
+   "collo": [
+    "thanks for waiting, let's start"
+   ]
+  },
+  "see you": {
+   "pos": "cụm",
+   "collo": [
+    "see you later",
+    "see you tomorrow"
+   ]
+  },
+  "have a nice weekend": {
+   "pos": "cụm",
+   "collo": [
+    "thanks, have a nice weekend"
+   ]
+  },
+  "have a nice day": {
+   "pos": "cụm",
+   "collo": [
+    "have a nice day"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "have a good one",
+     "vi": "chúc một ngày tốt lành",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/hæv ə ɡʊd wʌn/",
+     "collo": "thanks, have a good one"
+    }
+   ]
+  },
+  "father": {
+   "pos": "n",
+   "ipa": "/ˈfɑːðər/",
+   "collo": [
+    "my father"
+   ],
+   "diff": "father trang trọng · dad thân mật",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "dad",
+     "vi": "bố",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/dæd/",
+     "diff": "father trang trọng · dad thân mật",
+     "collo": "my dad"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "mother",
+     "vi": "mẹ",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/ˈmʌðər/",
+     "collo": "my mother"
+    }
+   ]
+  },
+  "mother": {
+   "pos": "n",
+   "ipa": "/ˈmʌðər/",
+   "collo": [
+    "my mother"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "mom",
+     "vi": "mẹ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/mɑːm/",
+     "collo": "my mom"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "father",
+     "vi": "bố",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/ˈfɑːðər/",
+     "diff": "father trang trọng · dad thân mật",
+     "collo": "my father"
+    }
+   ]
+  },
+  "parents": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈperənts/",
+   "collo": [
+    "my parents",
+    "live with my parents"
+   ],
+   "fam": [
+    "parent"
+   ]
+  },
+  "older brother": {
+   "pos": "cụm",
+   "collo": [
+    "my older brother"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "younger brother",
+     "vi": "em trai",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "my younger brother"
+    }
+   ]
+  },
+  "older sister": {
+   "pos": "cụm",
+   "collo": [
+    "my older sister"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "younger sister",
+     "vi": "em gái",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "my younger sister"
+    }
+   ]
+  },
+  "younger brother": {
+   "pos": "cụm",
+   "collo": [
+    "my younger brother"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "older brother",
+     "vi": "anh trai",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "my older brother"
+    }
+   ]
+  },
+  "younger sister": {
+   "pos": "cụm",
+   "collo": [
+    "my younger sister"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "older sister",
+     "vi": "chị gái",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "my older sister"
+    }
+   ]
+  },
+  "siblings": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈsɪblɪŋz/",
+   "collo": [
+    "I have two siblings"
+   ],
+   "fam": [
+    "sibling"
+   ]
+  },
+  "son": {
+   "pos": "n",
+   "ipa": "/sʌn/",
+   "collo": [
+    "my son",
+    "our son"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "daughter",
+     "vi": "con gái",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈdɔːtər/",
+     "collo": "my daughter"
+    }
+   ]
+  },
+  "daughter": {
+   "pos": "n",
+   "ipa": "/ˈdɔːtər/",
+   "collo": [
+    "my daughter"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "son",
+     "vi": "con trai",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/sʌn/",
+     "collo": "my son · our son"
+    }
+   ]
+  },
+  "husband": {
+   "pos": "n",
+   "ipa": "/ˈhʌzbənd/",
+   "collo": [
+    "my husband"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "wife",
+     "vi": "vợ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/waɪf/",
+     "collo": "my wife"
+    }
+   ]
+  },
+  "wife": {
+   "pos": "n",
+   "ipa": "/waɪf/",
+   "collo": [
+    "my wife"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "husband",
+     "vi": "chồng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈhʌzbənd/",
+     "collo": "my husband"
+    }
+   ]
+  },
+  "grandfather": {
+   "pos": "n",
+   "ipa": "/ˈɡrænfɑːðər/",
+   "collo": [
+    "my grandfather"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "grandmother",
+     "vi": "bà",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈɡrænmʌðər/",
+     "collo": "my grandmother"
+    }
+   ]
+  },
+  "grandmother": {
+   "pos": "n",
+   "ipa": "/ˈɡrænmʌðər/",
+   "collo": [
+    "my grandmother"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "grandfather",
+     "vi": "ông",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈɡrænfɑːðər/",
+     "collo": "my grandfather"
+    }
+   ]
+  },
+  "grandparents": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈɡrænperənts/",
+   "collo": [
+    "visit my grandparents"
+   ],
+   "fam": [
+    "grandparent"
+   ]
+  },
+  "relatives": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈrelətɪvz/",
+   "collo": [
+    "visit relatives at Tet"
+   ],
+   "fam": [
+    "relative"
+   ]
+  },
+  "best friend": {
+   "pos": "cụm",
+   "collo": [
+    "my best friend"
+   ]
+  },
+  "stranger": {
+   "pos": "n",
+   "ipa": "/ˈstreɪndʒər/",
+   "collo": [
+    "talk to a stranger"
+   ],
+   "fam": [
+    "strange"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "friend",
+     "vi": "bạn bè",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/frend/",
+     "collo": "my friend · best friend · make friends"
+    }
+   ]
+  },
+  "baby": {
+   "pos": "n",
+   "ipa": "/ˈbeɪbi/",
+   "collo": [
+    "a new baby",
+    "have a baby"
+   ]
+  },
+  "kids": {
+   "pos": "n (số nhiều)",
+   "ipa": "/kɪdz/",
+   "collo": [
+    "my kids",
+    "two kids"
+   ],
+   "fam": [
+    "kid"
+   ]
+  },
+  "adult": {
+   "pos": "n, adj",
+   "ipa": "/əˈdʌlt/",
+   "collo": [
+    "for adults"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "child",
+     "vi": "con, trẻ em",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/tʃaɪld/",
+     "diff": "child = trang trọng · kid = thân mật",
+     "collo": "a child · two children · as a child"
+    }
+   ]
+  },
+  "man": {
+   "pos": "n",
+   "ipa": "/mæn/",
+   "collo": [
+    "a man",
+    "men"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "woman",
+     "vi": "phụ nữ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈwʊmən/",
+     "collo": "a woman · women"
+    }
+   ]
+  },
+  "woman": {
+   "pos": "n",
+   "ipa": "/ˈwʊmən/",
+   "collo": [
+    "a woman",
+    "women"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "man",
+     "vi": "đàn ông",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/mæn/",
+     "collo": "a man · men"
+    }
+   ]
+  },
+  "dog": {
+   "pos": "n",
+   "ipa": "/dɔːɡ/",
+   "collo": [
+    "walk the dog",
+    "my dog"
+   ]
+  },
+  "cat": {
+   "pos": "n",
+   "ipa": "/kæt/",
+   "collo": [
+    "my cat",
+    "feed the cat"
+   ]
+  },
+  "meal": {
+   "pos": "n",
+   "ipa": "/miːl/",
+   "collo": [
+    "a good meal",
+    "enjoy your meal"
+   ]
+  },
+  "pho": {
+   "pos": "n",
+   "ipa": "/fʌ/",
+   "collo": [
+    "a bowl of pho",
+    "beef pho"
+   ]
+  },
+  "rice noodles": {
+   "pos": "cụm",
+   "collo": [
+    "a bowl of rice noodles"
+   ]
+  },
+  "noodles": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈnuːdlz/",
+   "collo": [
+    "instant noodles",
+    "a bowl of noodles"
+   ],
+   "fam": [
+    "noodle"
+   ]
+  },
+  "bread": {
+   "pos": "n",
+   "ipa": "/bred/",
+   "collo": [
+    "a piece of bread"
+   ]
+  },
+  "meat": {
+   "pos": "n",
+   "ipa": "/miːt/",
+   "collo": [
+    "eat meat",
+    "red meat"
+   ]
+  },
+  "beef": {
+   "pos": "n",
+   "ipa": "/biːf/",
+   "collo": [
+    "beef noodles"
+   ]
+  },
+  "shrimp": {
+   "pos": "n",
+   "ipa": "/ʃrɪmp/",
+   "collo": [
+    "fried shrimp"
+   ]
+  },
+  "egg": {
+   "pos": "n",
+   "ipa": "/eɡ/",
+   "collo": [
+    "fried egg",
+    "boiled egg"
+   ]
+  },
+  "vegetables": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈvedʒtəblz/",
+   "collo": [
+    "eat more vegetables"
+   ],
+   "fam": [
+    "vegetable"
+   ]
+  },
+  "snack": {
+   "pos": "n",
+   "ipa": "/snæk/",
+   "collo": [
+    "have a snack",
+    "a quick snack"
+   ]
+  },
+  "cake": {
+   "pos": "n",
+   "ipa": "/keɪk/",
+   "collo": [
+    "a piece of cake",
+    "birthday cake"
+   ]
+  },
+  "milk tea": {
+   "pos": "cụm",
+   "collo": [
+    "a cup of milk tea",
+    "bubble milk tea"
+   ]
+  },
+  "beer": {
+   "pos": "n",
+   "ipa": "/bɪr/",
+   "collo": [
+    "a glass of beer",
+    "cold beer"
+   ]
+  },
+  "ice": {
+   "pos": "n",
+   "ipa": "/aɪs/",
+   "collo": [
+    "with ice",
+    "no ice"
+   ],
+   "fam": [
+    "iced"
+   ]
+  },
+  "salt": {
+   "pos": "n",
+   "ipa": "/sɔːlt/",
+   "collo": [
+    "a little salt",
+    "too much salt"
+   ],
+   "fam": [
+    "salty"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "sugar",
+     "vi": "đường",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈʃʊɡər/",
+     "collo": "no sugar · less sugar"
+    }
+   ]
+  },
+  "coffee shop": {
+   "pos": "cụm",
+   "collo": [
+    "at the coffee shop"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cafe",
+     "vi": "quán cà phê",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/kæˈfeɪ/",
+     "collo": "at a cafe"
+    }
+   ]
+  },
+  "take away": {
+   "pos": "cụm",
+   "collo": [
+    "for here or take away?"
+   ],
+   "diff": "take away (Anh) = to go (Mỹ)"
+  },
+  "food delivery": {
+   "pos": "cụm",
+   "collo": [
+    "order food delivery"
+   ]
+  },
+  "the bill": {
+   "pos": "cụm",
+   "collo": [
+    "can I have the bill?",
+    "pay the bill"
+   ]
+  },
+  "room": {
+   "pos": "n",
+   "ipa": "/ruːm/",
+   "collo": [
+    "my room",
+    "meeting room"
+   ]
+  },
+  "bedroom": {
+   "pos": "n",
+   "ipa": "/ˈbedruːm/",
+   "collo": [
+    "in the bedroom"
+   ]
+  },
+  "kitchen": {
+   "pos": "n",
+   "ipa": "/ˈkɪtʃɪn/",
+   "collo": [
+    "in the kitchen"
+   ]
+  },
+  "bathroom": {
+   "pos": "n",
+   "ipa": "/ˈbæθruːm/",
+   "collo": [
+    "in the bathroom"
+   ]
+  },
+  "door": {
+   "pos": "n",
+   "ipa": "/dɔːr/",
+   "collo": [
+    "open the door",
+    "close the door"
+   ]
+  },
+  "window": {
+   "pos": "n",
+   "ipa": "/ˈwɪndoʊ/",
+   "collo": [
+    "open the window",
+    "by the window"
+   ]
+  },
+  "bed": {
+   "pos": "n",
+   "ipa": "/bed/",
+   "collo": [
+    "go to bed",
+    "in bed"
+   ]
+  },
+  "chair": {
+   "pos": "n, v",
+   "ipa": "/tʃer/",
+   "collo": [
+    "sit on a chair"
+   ]
+  },
+  "fridge": {
+   "pos": "n",
+   "ipa": "/frɪdʒ/",
+   "collo": [
+    "in the fridge"
+   ]
+  },
+  "air conditioner": {
+   "pos": "cụm",
+   "collo": [
+    "turn on the air conditioner"
+   ]
+  },
+  "fan": {
+   "pos": "n",
+   "ipa": "/fæn/",
+   "collo": [
+    "turn on the fan"
+   ]
+  },
+  "light": {
+   "pos": "n, adj, v",
+   "ipa": "/laɪt/",
+   "collo": [
+    "turn on the light"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "lamp",
+     "vi": "đèn bàn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/læmp/",
+     "collo": "turn on the lamp"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "dark",
+     "vi": "tối tăm",
+     "dir": "en-vi",
+     "pos": "adj, n",
+     "ipa": "/dɑːrk/",
+     "collo": "dark outside · dark room"
+    }
+   ]
+  },
+  "key": {
+   "pos": "n, adj, v",
+   "ipa": "/kiː/",
+   "collo": [
+    "lose my key",
+    "car key"
+   ]
+  },
+  "road": {
+   "pos": "n",
+   "ipa": "/roʊd/",
+   "collo": [
+    "on the road",
+    "main road"
+   ],
+   "diff": "road = đường đi giữa nơi này nơi khác · street = phố có nhà",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "street",
+     "vi": "đường phố",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/striːt/",
+     "diff": "road = đường đi giữa nơi này nơi khác · street = phố có nhà",
+     "collo": "on the street · street food · main street"
+    }
+   ]
+  },
+  "intersection": {
+   "pos": "n",
+   "ipa": "/ˌɪntərˈsekʃn/",
+   "collo": [
+    "at the intersection",
+    "turn left at the intersection"
+   ]
+  },
+  "abroad": {
+   "pos": "adv",
+   "ipa": "/əˈbrɔːd/",
+   "collo": [
+    "travel abroad",
+    "study abroad"
+   ],
+   "diff": "abroad (không có to)"
+  },
+  "shop": {
+   "pos": "n, v",
+   "ipa": "/ʃɑːp/",
+   "collo": [
+    "go to the shop",
+    "coffee shop"
+   ],
+   "fam": [
+    "shopping"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "store",
+     "vi": "cửa hàng",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/stɔːr/",
+     "collo": "go to the store · online store"
+    }
+   ]
+  },
+  "mall": {
+   "pos": "n",
+   "ipa": "/mɔːl/",
+   "collo": [
+    "at the mall",
+    "shopping mall"
+   ]
+  },
+  "hospital": {
+   "pos": "n",
+   "ipa": "/ˈhɑːspɪtl/",
+   "collo": [
+    "go to the hospital",
+    "in hospital"
+   ]
+  },
+  "pharmacy": {
+   "pos": "n",
+   "ipa": "/ˈfɑːrməsi/",
+   "collo": [
+    "at the pharmacy"
+   ]
+  },
+  "school": {
+   "pos": "n",
+   "ipa": "/skuːl/",
+   "collo": [
+    "go to school",
+    "at school"
+   ]
+  },
+  "station": {
+   "pos": "n",
+   "ipa": "/ˈsteɪʃn/",
+   "collo": [
+    "train station",
+    "at the station"
+   ]
+  },
+  "bus station": {
+   "pos": "cụm",
+   "collo": [
+    "at the bus station"
+   ]
+  },
+  "bicycle": {
+   "pos": "n",
+   "ipa": "/ˈbaɪsɪkl/",
+   "collo": [
+    "ride a bicycle"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "bike",
+     "vi": "xe đạp, xe máy",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/baɪk/",
+     "collo": "ride a bike · by bike"
+    }
+   ]
+  },
+  "taxi": {
+   "pos": "n",
+   "ipa": "/ˈtæksi/",
+   "collo": [
+    "take a taxi",
+    "call a taxi"
+   ]
+  },
+  "plane": {
+   "pos": "n",
+   "ipa": "/pleɪn/",
+   "collo": [
+    "by plane",
+    "get on the plane"
+   ]
+  },
+  "train": {
+   "pos": "n, v",
+   "ipa": "/treɪn/",
+   "collo": [
+    "by train",
+    "take the train"
+   ]
+  },
+  "luggage": {
+   "pos": "n",
+   "ipa": "/ˈlʌɡɪdʒ/",
+   "collo": [
+    "carry luggage",
+    "a lot of luggage"
+   ],
+   "diff": "luggage không đếm được (không có luggages)"
+  },
+  "straight": {
+   "pos": "adv, adj",
+   "ipa": "/streɪt/",
+   "collo": [
+    "go straight ahead"
+   ]
+  },
+  "in front of": {
+   "pos": "cụm",
+   "collo": [
+    "in front of the building"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "behind",
+     "vi": "phía sau",
+     "dir": "vi-en",
+     "pos": "prep, adv",
+     "ipa": "/bɪˈhaɪnd/",
+     "collo": "behind the door · behind schedule"
+    }
+   ]
+  },
+  "behind": {
+   "pos": "prep, adv",
+   "ipa": "/bɪˈhaɪnd/",
+   "collo": [
+    "behind the door",
+    "behind schedule"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "in front of",
+     "vi": "phía trước",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "in front of the building"
+    }
+   ]
+  },
+  "next to": {
+   "pos": "prep",
+   "collo": [
+    "next to the bank"
+   ]
+  },
+  "inside": {
+   "pos": "prep, adv, n, adj",
+   "ipa": "/ɪnˈsaɪd/",
+   "collo": [
+    "inside the room",
+    "go inside"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "outside",
+     "vi": "bên ngoài",
+     "dir": "vi-en",
+     "pos": "adv, prep, noun, adj",
+     "ipa": "/ˌaʊtˈsaɪd/",
+     "collo": "outside the office · it's cold outside"
+    }
+   ]
+  },
+  "outside": {
+   "pos": "adv, prep, noun, adj",
+   "ipa": "/ˌaʊtˈsaɪd/",
+   "collo": [
+    "outside the office",
+    "it's cold outside"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "inside",
+     "vi": "bên trong",
+     "dir": "vi-en",
+     "pos": "prep, adv, n, adj",
+     "ipa": "/ɪnˈsaɪd/",
+     "collo": "inside the room · go inside"
+    }
+   ]
+  },
+  "under": {
+   "pos": "prep, adv",
+   "ipa": "/ˈʌndər/",
+   "collo": [
+    "under the table",
+    "under 18"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "below",
+     "vi": "dưới (mức)",
+     "dir": "vi-en",
+     "pos": "adv, prep",
+     "ipa": "/bɪˈloʊ/",
+     "collo": "below 50 · see below"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "above",
+     "vi": "trên (mức)",
+     "dir": "en-vi",
+     "pos": "prep, adv",
+     "ipa": "/əˈbʌv/",
+     "collo": "above 100 · above the line"
+    }
+   ]
+  },
+  "between": {
+   "pos": "prep, adv",
+   "ipa": "/bɪˈtwiːn/",
+   "collo": [
+    "between A and B"
+   ]
+  },
+  "opposite": {
+   "pos": "adj, adv, prep, n",
+   "ipa": "/ˈɑːpəzɪt/",
+   "collo": [
+    "opposite the park"
+   ]
+  },
+  "nearby": {
+   "pos": "adj, adv",
+   "ipa": "/ˌnɪrˈbaɪ/",
+   "collo": [
+    "a cafe nearby"
+   ],
+   "fam": [
+    "near"
+   ]
+  },
+  "card": {
+   "pos": "n",
+   "ipa": "/kɑːrd/",
+   "collo": [
+    "pay by card",
+    "credit card"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "cash",
+     "vi": "tiền mặt",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/kæʃ/",
+     "collo": "pay in cash · cash payment"
+    }
+   ]
+  },
+  "bank transfer": {
+   "pos": "cụm",
+   "collo": [
+    "pay by bank transfer"
+   ]
+  },
+  "shirt": {
+   "pos": "n",
+   "ipa": "/ʃɜːrt/",
+   "collo": [
+    "a white shirt"
+   ]
+  },
+  "pants": {
+   "pos": "n",
+   "ipa": "/pænts/",
+   "collo": [
+    "a pair of pants"
+   ],
+   "diff": "pants (Mỹ) = trousers (Anh)"
+  },
+  "bag": {
+   "pos": "n",
+   "ipa": "/bæɡ/",
+   "collo": [
+    "my bag",
+    "shopping bag"
+   ]
+  },
+  "wallet": {
+   "pos": "n",
+   "ipa": "/ˈwɑːlɪt/",
+   "collo": [
+    "lose my wallet"
+   ]
+  },
+  "glasses": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈɡlæsɪz/",
+   "collo": [
+    "wear glasses",
+    "a pair of glasses"
+   ]
+  },
+  "charger": {
+   "pos": "n",
+   "ipa": "/ˈtʃɑːrdʒər/",
+   "collo": [
+    "phone charger",
+    "forget my charger"
+   ],
+   "fam": [
+    "charge"
+   ]
+  },
+  "headphones": {
+   "pos": "n (số nhiều)",
+   "ipa": "/ˈhedfoʊnz/",
+   "collo": [
+    "wear headphones"
+   ]
+  },
+  "things": {
+   "pos": "n (số nhiều)",
+   "ipa": "/θɪŋz/",
+   "collo": [
+    "many things",
+    "my things"
+   ],
+   "fam": [
+    "thing"
+   ]
+  },
+  "medicine": {
+   "pos": "n",
+   "ipa": "/ˈmedɪsn/",
+   "collo": [
+    "take medicine"
+   ],
+   "fam": [
+    "medical"
+   ]
+  },
+  "it's raining": {
+   "pos": "cụm",
+   "collo": [
+    "it's raining heavily"
+   ]
+  },
+  "it's cold": {
+   "pos": "cụm",
+   "collo": [
+    "it's cold today"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "it's hot",
+     "vi": "trời nóng",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "it's so hot today"
+    }
+   ]
+  },
+  "it's hot": {
+   "pos": "cụm",
+   "collo": [
+    "it's so hot today"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "it's cold",
+     "vi": "trời lạnh",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "it's cold today"
+    }
+   ]
+  },
+  "wind": {
+   "pos": "n, v",
+   "ipa": "/wɪnd/",
+   "collo": [
+    "strong wind"
+   ],
+   "fam": [
+    "windy"
+   ]
+  },
+  "storm": {
+   "pos": "n",
+   "ipa": "/stɔːrm/",
+   "collo": [
+    "a big storm"
+   ],
+   "fam": [
+    "stormy"
+   ]
+  },
+  "rainy season": {
+   "pos": "cụm",
+   "collo": [
+    "in the rainy season"
+   ]
+  },
+  "game": {
+   "pos": "n",
+   "ipa": "/ɡeɪm/",
+   "collo": [
+    "play a game",
+    "video game"
+   ]
+  },
+  "sports": {
+   "pos": "n (số nhiều)",
+   "ipa": "/spɔːrts/",
+   "collo": [
+    "play sports",
+    "watch sports"
+   ],
+   "fam": [
+    "sport"
+   ]
+  },
+  "football": {
+   "pos": "n",
+   "ipa": "/ˈfʊtbɔːl/",
+   "collo": [
+    "play football",
+    "watch football"
+   ],
+   "diff": "football (Anh) = soccer (Mỹ)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "soccer",
+     "vi": "bóng đá",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsɑːkər/",
+     "diff": "football (Anh) = soccer (Mỹ)",
+     "collo": "play soccer"
+    }
+   ]
+  },
+  "take photos": {
+   "pos": "cụm",
+   "collo": [
+    "take photos of"
+   ]
+  },
+  "draw": {
+   "pos": "v",
+   "ipa": "/drɔː/",
+   "collo": [
+    "draw a picture"
+   ],
+   "fam": [
+    "drawing"
+   ]
+  },
+  "sing": {
+   "pos": "v",
+   "ipa": "/sɪŋ/",
+   "collo": [
+    "sing a song",
+    "sing karaoke"
+   ],
+   "fam": [
+    "singer"
+   ]
+  },
+  "dance": {
+   "pos": "n, v",
+   "ipa": "/dæns/",
+   "collo": [
+    "dance well",
+    "go dancing"
+   ],
+   "fam": [
+    "dancer"
+   ]
+  },
+  "health": {
+   "pos": "n",
+   "ipa": "/helθ/",
+   "collo": [
+    "good health",
+    "health check"
+   ],
+   "fam": [
+    "healthy"
+   ]
+  },
+  "english": {
+   "pos": "n, adj",
+   "ipa": "/ˈɪŋɡlɪʃ/",
+   "collo": [
+    "speak English",
+    "learn English"
+   ]
+  },
+  "vietnamese": {
+   "pos": "n, adj",
+   "ipa": "/viˌetnəˈmiːz/",
+   "collo": [
+    "speak Vietnamese",
+    "Vietnamese food"
+   ]
+  },
+  "vocabulary": {
+   "pos": "n",
+   "ipa": "/voʊˈkæbjəleri/",
+   "collo": [
+    "learn vocabulary",
+    "new vocabulary"
+   ]
+  },
+  "grammar": {
+   "pos": "n",
+   "ipa": "/ˈɡræmər/",
+   "collo": [
+    "English grammar",
+    "grammar mistake"
+   ],
+   "fam": [
+    "grammatical"
+   ]
+  },
+  "pronunciation": {
+   "pos": "n",
+   "ipa": "/prəˌnʌnsiˈeɪʃn/",
+   "collo": [
+    "good pronunciation",
+    "practice pronunciation"
+   ],
+   "fam": [
+    "pronounce"
+   ]
+  },
+  "lesson": {
+   "pos": "n",
+   "ipa": "/ˈlesn/",
+   "collo": [
+    "an English lesson",
+    "take lessons"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "class",
+     "vi": "lớp học",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/klæs/",
+     "collo": "English class · in class"
+    }
+   ]
+  },
+  "certificate": {
+   "pos": "n",
+   "ipa": "/sərˈtɪfɪkət/",
+   "collo": [
+    "get a certificate",
+    "English certificate"
+   ]
+  },
+  "i'm tired today": {
+   "pos": "cụm",
+   "collo": [
+    "I'm a bit tired today"
+   ]
+  },
+  "i'm so busy": {
+   "pos": "cụm",
+   "collo": [
+    "I'm so busy this week"
+   ]
+  },
+  "i'm fine": {
+   "pos": "cụm",
+   "collo": [
+    "I'm fine, thanks"
+   ]
+  },
+  "i'm okay": {
+   "pos": "cụm",
+   "collo": [
+    "I'm okay, thank you"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "I'm fine",
+     "vi": "tôi khỏe",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I'm fine, thanks"
+    }
+   ]
+  },
+  "not bad": {
+   "pos": "cụm",
+   "collo": [
+    "not bad, thanks"
+   ]
+  },
+  "just normal": {
+   "pos": "cụm",
+   "collo": [
+    "just a normal day"
+   ]
+  },
+  "i have a lot of work": {
+   "pos": "cụm",
+   "collo": [
+    "I have a lot of work this week"
+   ]
+  },
+  "i have to work overtime": {
+   "pos": "cụm",
+   "collo": [
+    "I have to work overtime tonight"
+   ]
+  },
+  "i didn't sleep enough": {
+   "pos": "cụm",
+   "collo": [
+    "I didn't sleep enough last night"
+   ]
+  },
+  "i slept late": {
+   "pos": "cụm",
+   "collo": [
+    "I slept late last night"
+   ],
+   "diff": "slept late = ngủ muộn · slept in = ngủ nướng"
+  },
+  "i got up early": {
+   "pos": "cụm",
+   "collo": [
+    "I got up early today"
+   ]
+  },
+  "i was late": {
+   "pos": "cụm",
+   "collo": [
+    "I was late for work"
+   ]
+  },
+  "i have a meeting": {
+   "pos": "cụm",
+   "collo": [
+    "I have a meeting at 10"
+   ]
+  },
+  "i just finished a meeting": {
+   "pos": "cụm",
+   "collo": [
+    "I just finished a meeting with the client"
+   ]
+  },
+  "i'm working on it": {
+   "pos": "cụm",
+   "collo": [
+    "I'm working on it now"
+   ]
+  },
+  "i'm almost done": {
+   "pos": "cụm",
+   "collo": [
+    "I'm almost done with the report"
+   ]
+  },
+  "i'm done": {
+   "pos": "cụm",
+   "collo": [
+    "I'm done for today"
+   ]
+  },
+  "i forgot": {
+   "pos": "cụm",
+   "collo": [
+    "sorry, I forgot"
+   ]
+  },
+  "i don't know": {
+   "pos": "cụm",
+   "collo": [
+    "I don't know yet"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "I'm not sure",
+     "vi": "tôi không chắc",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "ipa": "/aɪm nɑːt ʃʊr/",
+     "collo": "I'm not sure about that"
+    }
+   ]
+  },
+  "i think so": {
+   "pos": "cụm",
+   "collo": [
+    "yes, I think so"
+   ]
+  },
+  "i hope so": {
+   "pos": "cụm",
+   "collo": [
+    "I hope so too"
+   ]
+  },
+  "i'm very happy": {
+   "pos": "cụm",
+   "collo": [
+    "I'm very happy about it"
+   ]
+  },
+  "i'm a bit worried": {
+   "pos": "cụm",
+   "collo": [
+    "I'm a bit worried about the deadline"
+   ]
+  },
+  "that's interesting": {
+   "pos": "cụm",
+   "collo": [
+    "oh, that's interesting"
+   ]
+  },
+  "that's a pity": {
+   "pos": "cụm",
+   "collo": [
+    "oh, that's a pity"
+   ]
+  },
+  "unfortunately": {
+   "pos": "adv",
+   "ipa": "/ʌnˈfɔːrtʃənətli/",
+   "collo": [
+    "unfortunately, …"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "luckily",
+     "vi": "may mắn là",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈlʌkɪli/",
+     "collo": "luckily, …"
+    }
+   ]
+  },
+  "luckily": {
+   "pos": "adv",
+   "ipa": "/ˈlʌkɪli/",
+   "collo": [
+    "luckily, …"
+   ],
+   "fam": [
+    "luck",
+    "lucky"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "unfortunately",
+     "vi": "không may",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ʌnˈfɔːrtʃənətli/",
+     "collo": "unfortunately, …"
+    }
+   ]
+  },
+  "as i said": {
+   "pos": "cụm",
+   "collo": [
+    "as I said before, …"
+   ]
+  },
+  "at first": {
+   "pos": "cụm",
+   "collo": [
+    "at first, I didn't understand"
+   ],
+   "diff": "at first = lúc đầu · first = trước hết",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "in the end",
+     "vi": "cuối cùng thì",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "in the end, it worked"
+    }
+   ]
+  },
+  "after that": {
+   "pos": "cụm",
+   "collo": [
+    "after that, we…"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "then",
+     "vi": "sau đó",
+     "dir": "vi-en",
+     "pos": "adv"
+    }
+   ]
+  },
+  "in the end": {
+   "pos": "cụm",
+   "collo": [
+    "in the end, it worked"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "finally",
+     "vi": "cuối cùng",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈfaɪnəli/",
+     "collo": "finally, we… · finally done"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "at first",
+     "vi": "lúc đầu",
+     "dir": "en-vi",
+     "pos": "cụm",
+     "diff": "at first = lúc đầu · first = trước hết",
+     "collo": "at first, I didn't understand"
+    }
+   ]
+  },
+  "meanwhile": {
+   "pos": "adv",
+   "ipa": "/ˈmiːnwaɪl/",
+   "collo": [
+    "meanwhile, …"
+   ]
+  },
+  "right away": {
+   "pos": "cụm",
+   "collo": [
+    "I'll do it right away"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "immediately",
+     "vi": "ngay lập tức",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ɪˈmiːdiətli/",
+     "collo": "start immediately"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "later",
+     "vi": "sau",
+     "dir": "en-vi",
+     "pos": "adv, adj",
+     "ipa": "/ˈleɪtər/",
+     "collo": "see you later · talk later"
+    }
+   ]
+  },
+  "slowly": {
+   "pos": "adv",
+   "ipa": "/ˈsloʊli/",
+   "collo": [
+    "speak slowly"
+   ],
+   "fam": [
+    "slow"
+   ]
+  },
+  "it depends on": {
+   "pos": "cụm",
+   "collo": [
+    "it depends on the time"
+   ]
+  },
+  "let's go": {
+   "pos": "cụm",
+   "collo": [
+    "OK, let's go"
+   ]
+  },
+  "let's see": {
+   "pos": "cụm",
+   "collo": [
+    "let's see what happens"
+   ]
+  },
+  "that's all": {
+   "pos": "cụm",
+   "collo": [
+    "that's all for today"
+   ]
+  },
+  "name": {
+   "pos": "n, v",
+   "ipa": "/neɪm/",
+   "collo": [
+    "my name is",
+    "full name",
+    "last name"
+   ]
+  },
+  "age": {
+   "pos": "n, v",
+   "ipa": "/eɪdʒ/",
+   "collo": [
+    "at the age of",
+    "the same age"
+   ]
+  },
+  "address": {
+   "pos": "n, v",
+   "ipa": "/ˈædres/",
+   "collo": [
+    "email address",
+    "home address"
+   ]
+  },
+  "born": {
+   "pos": "v",
+   "ipa": "/bɔːrn/",
+   "collo": [
+    "I was born in",
+    "born and raised"
+   ],
+   "fam": [
+    "birth"
+   ]
+  },
+  "married": {
+   "pos": "adj",
+   "ipa": "/ˈmærid/",
+   "collo": [
+    "get married",
+    "married to"
+   ],
+   "fam": [
+    "marry",
+    "marriage"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "single",
+     "vi": "độc thân",
+     "dir": "vi-en",
+     "pos": "adj, n",
+     "ipa": "/ˈsɪŋɡl/",
+     "collo": "still single · a single room"
+    }
+   ]
+  },
+  "single": {
+   "pos": "adj, n",
+   "ipa": "/ˈsɪŋɡl/",
+   "collo": [
+    "still single",
+    "a single room"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "married",
+     "vi": "đã kết hôn",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈmærid/",
+     "collo": "get married · married to"
+    }
+   ]
+  },
+  "personality": {
+   "pos": "n",
+   "ipa": "/ˌpɜːrsəˈnæləti/",
+   "collo": [
+    "a friendly personality"
+   ],
+   "fam": [
+    "personal"
+   ]
+  },
+  "hello": {
+   "pos": "exclam/n",
+   "ipa": "/həˈloʊ/",
+   "collo": [
+    "say hello"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "goodbye",
+     "vi": "tạm biệt",
+     "dir": "vi-en",
+     "pos": "exclam/n",
+     "ipa": "/ˌɡʊdˈbaɪ/",
+     "collo": "say goodbye"
+    }
+   ]
+  },
+  "goodbye": {
+   "pos": "exclam/n",
+   "ipa": "/ˌɡʊdˈbaɪ/",
+   "collo": [
+    "say goodbye"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "hello",
+     "vi": "xin chào",
+     "dir": "vi-en",
+     "pos": "exclam/n",
+     "ipa": "/həˈloʊ/",
+     "collo": "say hello"
+    }
+   ]
+  },
+  "mom": {
+   "pos": "n",
+   "ipa": "/mɑːm/",
+   "collo": [
+    "my mom"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "mother",
+     "vi": "mẹ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈmʌðər/",
+     "collo": "my mother"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "dad",
+     "vi": "bố",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/dæd/",
+     "collo": "my dad"
+    }
+   ]
+  },
+  "dad": {
+   "pos": "n",
+   "ipa": "/dæd/",
+   "collo": [
+    "my dad"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "father",
+     "vi": "bố",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈfɑːðər/",
+     "diff": "father trang trọng · dad thân mật",
+     "collo": "my father"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "mom",
+     "vi": "mẹ",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/mɑːm/",
+     "collo": "my mom"
+    }
+   ]
+  },
+  "aunt": {
+   "pos": "n",
+   "ipa": "/ænt/",
+   "collo": [
+    "my aunt"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "uncle",
+     "vi": "chú, bác",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈʌŋkl/",
+     "collo": "my uncle"
+    }
+   ]
+  },
+  "uncle": {
+   "pos": "n",
+   "ipa": "/ˈʌŋkl/",
+   "collo": [
+    "my uncle"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "aunt",
+     "vi": "cô, dì",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ænt/",
+     "collo": "my aunt"
+    }
+   ]
+  },
+  "twin": {
+   "pos": "n, adj",
+   "ipa": "/twɪn/",
+   "collo": [
+    "twin brother",
+    "twin sister"
+   ]
+  },
+  "couple": {
+   "pos": "n",
+   "ipa": "/ˈkʌpl/",
+   "collo": [
+    "a married couple",
+    "a couple of days"
+   ],
+   "diff": "a couple of = vài (2–3)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "pair",
+     "vi": "đôi",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/per/",
+     "collo": "a pair of shoes"
+    }
+   ]
+  },
+  "grandparent": {
+   "pos": "n",
+   "ipa": "/ˈɡrænperənt/",
+   "collo": [
+    "my grandparents"
+   ]
+  },
+  "chat": {
+   "pos": "v, n",
+   "ipa": "/tʃæt/",
+   "collo": [
+    "have a chat",
+    "chat with"
+   ],
+   "fam": [
+    "chatty"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "talk",
+     "vi": "trò chuyện",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tɔːk/",
+     "collo": "talk to · talk about · have a talk"
+    }
+   ]
+  },
+  "joke": {
+   "pos": "n, v",
+   "ipa": "/dʒoʊk/",
+   "collo": [
+    "tell a joke",
+    "just a joke"
+   ]
+  },
+  "guest": {
+   "pos": "n",
+   "ipa": "/ɡest/",
+   "collo": [
+    "a guest",
+    "invite guests"
+   ]
+  },
+  "invitation": {
+   "pos": "n",
+   "ipa": "/ˌɪnvɪˈteɪʃn/",
+   "collo": [
+    "send an invitation",
+    "thanks for the invitation"
+   ],
+   "fam": [
+    "invite"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "invite",
+     "vi": "lời mời họp",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˈɪnvaɪt/ (n) · /ɪnˈvaɪt/ (v)",
+     "diff": "invite (n, nói) · invitation (trang trọng)",
+     "collo": "send an invite · calendar invite · invite someone to"
+    }
+   ]
+  },
+  "greet": {
+   "pos": "v",
+   "ipa": "/ɡriːt/",
+   "collo": [
+    "greet guests",
+    "greet everyone"
+   ],
+   "fam": [
+    "greeting"
+   ]
+  },
+  "fun": {
+   "pos": "n, adj",
+   "ipa": "/fʌn/",
+   "collo": [
+    "have fun",
+    "a lot of fun"
+   ],
+   "fam": [
+    "funny"
+   ],
+   "diff": "fun = vui · funny = buồn cười",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "boring",
+     "vi": "chán",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈbɔːrɪŋ/",
+     "diff": "boring = việc gì đó chán · bored = mình thấy chán",
+     "collo": "very boring · a boring job"
+    }
+   ]
+  },
+  "snow": {
+   "pos": "n, v",
+   "ipa": "/snoʊ/",
+   "collo": [
+    "heavy snow",
+    "it snows"
+   ],
+   "fam": [
+    "snowy"
+   ]
+  },
+  "cloud": {
+   "pos": "n",
+   "ipa": "/klaʊd/",
+   "collo": [
+    "dark clouds"
+   ],
+   "fam": [
+    "cloudy"
+   ]
+  },
+  "sun": {
+   "pos": "n",
+   "ipa": "/sʌn/",
+   "collo": [
+    "in the sun",
+    "the sun is strong"
+   ],
+   "fam": [
+    "sunny"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "sunshine",
+     "vi": "nắng",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsʌnʃaɪn/",
+     "collo": "enjoy the sunshine"
+    }
+   ]
+  },
+  "temperature": {
+   "pos": "n",
+   "ipa": "/ˈtemprətʃər/",
+   "collo": [
+    "high temperature",
+    "take your temperature"
+   ]
+  },
+  "wet": {
+   "pos": "adj",
+   "ipa": "/wet/",
+   "collo": [
+    "get wet",
+    "wet weather"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "dry",
+     "vi": "khô",
+     "dir": "vi-en",
+     "pos": "adj, v",
+     "ipa": "/draɪ/",
+     "collo": "dry season · dry weather"
+    }
+   ]
+  },
+  "umbrella": {
+   "pos": "n",
+   "ipa": "/ʌmˈbrelə/",
+   "collo": [
+    "bring an umbrella"
+   ]
+  },
+  "spring": {
+   "pos": "n, v",
+   "ipa": "/sprɪŋ/",
+   "collo": [
+    "in spring"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "fall",
+     "vi": "mùa thu, ngã",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/fɔːl/",
+     "diff": "fall (Mỹ) = autumn (Anh)",
+     "collo": "in the fall · fall down"
+    }
+   ]
+  },
+  "fall": {
+   "pos": "v, n",
+   "ipa": "/fɔːl/",
+   "collo": [
+    "in the fall",
+    "fall down"
+   ],
+   "diff": "fall (Mỹ) = autumn (Anh)",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "spring",
+     "vi": "mùa xuân",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/sprɪŋ/",
+     "collo": "in spring"
+    }
+   ]
+  },
+  "climate": {
+   "pos": "n",
+   "ipa": "/ˈklaɪmət/",
+   "collo": [
+    "hot climate",
+    "climate change"
+   ],
+   "diff": "climate = khí hậu lâu dài · weather = thời tiết hôm nay",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "weather",
+     "vi": "thời tiết",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈweðər/",
+     "diff": "climate = khí hậu lâu dài · weather = thời tiết hôm nay",
+     "collo": "the weather is · good weather · bad weather"
+    }
+   ]
+  },
+  "store": {
+   "pos": "n, v",
+   "ipa": "/stɔːr/",
+   "collo": [
+    "go to the store",
+    "online store"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "shop",
+     "vi": "cửa hàng",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ʃɑːp/",
+     "collo": "go to the shop · coffee shop"
+    }
+   ]
+  },
+  "sale": {
+   "pos": "n",
+   "ipa": "/seɪl/",
+   "collo": [
+    "on sale",
+    "for sale"
+   ],
+   "fam": [
+    "sell"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "discount",
+     "vi": "giảm giá",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ˈdɪskaʊnt/",
+     "collo": "give a discount · 10% discount · get a discount"
+    }
+   ]
+  },
+  "pair": {
+   "pos": "n",
+   "ipa": "/per/",
+   "collo": [
+    "a pair of shoes"
+   ]
+  },
+  "jacket": {
+   "pos": "n",
+   "ipa": "/ˈdʒækɪt/",
+   "collo": [
+    "wear a jacket"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "coat",
+     "vi": "áo khoác dài",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/koʊt/",
+     "collo": "a warm coat"
+    }
+   ]
+  },
+  "dress": {
+   "pos": "n, v",
+   "ipa": "/dres/",
+   "collo": [
+    "a long dress",
+    "wear a dress"
+   ]
+  },
+  "jeans": {
+   "pos": "n",
+   "ipa": "/dʒiːnz/",
+   "collo": [
+    "a pair of jeans"
+   ]
+  },
+  "sneaker": {
+   "pos": "n",
+   "ipa": "/ˈsniːkər/",
+   "collo": [
+    "a pair of sneakers"
+   ]
+  },
+  "coat": {
+   "pos": "n",
+   "ipa": "/koʊt/",
+   "collo": [
+    "a warm coat"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "jacket",
+     "vi": "áo khoác",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈdʒækɪt/",
+     "collo": "wear a jacket"
+    }
+   ]
+  },
+  "hat": {
+   "pos": "n",
+   "ipa": "/hæt/",
+   "collo": [
+    "wear a hat"
+   ]
+  },
+  "size": {
+   "pos": "n",
+   "ipa": "/saɪz/",
+   "collo": [
+    "what size?",
+    "a bigger size"
+   ]
+  },
+  "concert": {
+   "pos": "n",
+   "ipa": "/ˈkɑːnsərt/",
+   "collo": [
+    "go to a concert"
+   ]
+  },
+  "guitar": {
+   "pos": "n",
+   "ipa": "/ɡɪˈtɑːr/",
+   "collo": [
+    "play the guitar"
+   ],
+   "fam": [
+    "guitarist"
+   ]
+  },
+  "piano": {
+   "pos": "n",
+   "ipa": "/piˈænoʊ/",
+   "collo": [
+    "play the piano"
+   ],
+   "fam": [
+    "pianist"
+   ]
+  },
+  "camera": {
+   "pos": "n",
+   "ipa": "/ˈkæmərə/",
+   "collo": [
+    "phone camera",
+    "take a camera"
+   ]
+  },
+  "soccer": {
+   "pos": "n",
+   "ipa": "/ˈsɑːkər/",
+   "collo": [
+    "play soccer"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "football",
+     "vi": "bóng đá",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈfʊtbɔːl/",
+     "diff": "football (Anh) = soccer (Mỹ)",
+     "collo": "play football · watch football"
+    }
+   ]
+  },
+  "tennis": {
+   "pos": "n",
+   "ipa": "/ˈtenɪs/",
+   "collo": [
+    "play tennis"
+   ]
+  },
+  "hike": {
+   "pos": "n, v",
+   "ipa": "/haɪk/",
+   "collo": [
+    "go for a hike",
+    "hike up"
+   ],
+   "fam": [
+    "hiking"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "walk",
+     "vi": "đi bộ",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/wɔːk/",
+     "collo": "go for a walk · walk to work · take a walk"
+    }
+   ]
+  },
+  "camping": {
+   "pos": "n",
+   "ipa": "/ˈkæmpɪŋ/",
+   "collo": [
+    "go camping"
+   ],
+   "fam": [
+    "camp"
+   ]
+  },
+  "museum": {
+   "pos": "n",
+   "ipa": "/mjuˈziːəm/",
+   "collo": [
+    "visit a museum"
+   ]
+  },
+  "painting": {
+   "pos": "n",
+   "ipa": "/ˈpeɪntɪŋ/",
+   "collo": [
+    "an oil painting"
+   ],
+   "fam": [
+    "paint",
+    "painter"
+   ]
+  },
+  "cafe": {
+   "pos": "n",
+   "ipa": "/kæˈfeɪ/",
+   "collo": [
+    "at a cafe"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "coffee shop",
+     "vi": "quán cà phê",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "at the coffee shop"
+    }
+   ]
+  },
+  "chef": {
+   "pos": "n",
+   "ipa": "/ʃef/",
+   "collo": [
+    "a good chef"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "cook",
+     "vi": "nấu ăn",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/kʊk/",
+     "collo": "cook dinner · cook rice · good cook"
+    }
+   ]
+  },
+  "salad": {
+   "pos": "n",
+   "ipa": "/ˈsæləd/",
+   "collo": [
+    "a chicken salad"
+   ]
+  },
+  "sandwich": {
+   "pos": "n",
+   "ipa": "/ˈsænwɪtʃ/",
+   "collo": [
+    "a chicken sandwich"
+   ]
+  },
+  "cheese": {
+   "pos": "n",
+   "ipa": "/tʃiːz/",
+   "collo": [
+    "a slice of cheese"
+   ]
+  },
+  "potato": {
+   "pos": "n",
+   "ipa": "/pəˈteɪtoʊ/",
+   "collo": [
+    "fried potatoes"
+   ]
+  },
+  "tomato": {
+   "pos": "n",
+   "ipa": "/təˈmeɪtoʊ/",
+   "collo": [
+    "fresh tomatoes"
+   ]
+  },
+  "plate": {
+   "pos": "n",
+   "ipa": "/pleɪt/",
+   "collo": [
+    "a plate of rice"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "dish",
+     "vi": "món ăn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/dɪʃ/",
+     "collo": "my favorite dish · main dish · wash the dishes"
+    }
+   ]
+  },
+  "bowl": {
+   "pos": "n",
+   "ipa": "/boʊl/",
+   "collo": [
+    "a bowl of pho"
+   ]
+  },
+  "cup": {
+   "pos": "n",
+   "ipa": "/kʌp/",
+   "collo": [
+    "a cup of tea"
+   ]
+  },
+  "spoon": {
+   "pos": "n",
+   "ipa": "/spuːn/",
+   "collo": [
+    "a spoon and fork"
+   ]
+  },
+  "knife": {
+   "pos": "n",
+   "ipa": "/naɪf/",
+   "collo": [
+    "a sharp knife"
+   ]
+  },
+  "waiter": {
+   "pos": "n",
+   "ipa": "/ˈweɪtər/",
+   "collo": [
+    "ask the waiter"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "server",
+     "vi": "máy chủ",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsɜːrvər/",
+     "collo": "the server · server is down · main server"
+    }
+   ]
+  },
+  "taste": {
+   "pos": "n, v",
+   "ipa": "/teɪst/",
+   "collo": [
+    "taste good",
+    "try a taste"
+   ],
+   "fam": [
+    "tasty"
+   ]
+  },
+  "fresh": {
+   "pos": "adj",
+   "ipa": "/freʃ/",
+   "collo": [
+    "fresh fruit",
+    "fresh air"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "old",
+     "vi": "cũ",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/oʊld/",
+     "collo": "old version · how old"
+    }
+   ]
+  },
+  "body": {
+   "pos": "n",
+   "ipa": "/ˈbɑːdi/",
+   "collo": [
+    "my body",
+    "whole body"
+   ]
+  },
+  "head": {
+   "pos": "n, v",
+   "ipa": "/hed/",
+   "collo": [
+    "my head hurts"
+   ],
+   "fam": [
+    "headache"
+   ]
+  },
+  "eye": {
+   "pos": "n",
+   "ipa": "/aɪ/",
+   "collo": [
+    "tired eyes"
+   ]
+  },
+  "tooth": {
+   "pos": "n",
+   "ipa": "/tuːθ/",
+   "collo": [
+    "a bad tooth",
+    "teeth"
+   ],
+   "diff": "số nhiều: teeth"
+  },
+  "stomach": {
+   "pos": "n",
+   "ipa": "/ˈstʌmək/",
+   "collo": [
+    "my stomach hurts"
+   ],
+   "fam": [
+    "stomachache"
+   ]
+  },
+  "pain": {
+   "pos": "n",
+   "ipa": "/peɪn/",
+   "collo": [
+    "back pain",
+    "in pain"
+   ],
+   "fam": [
+    "painful"
+   ]
+  },
+  "ill": {
+   "pos": "adj",
+   "ipa": "/ɪl/",
+   "collo": [
+    "feel ill"
+   ],
+   "fam": [
+    "illness"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "sick",
+     "vi": "ốm",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/sɪk/",
+     "collo": "feel sick · be sick · sick leave"
+    }
+   ]
+  },
+  "flu": {
+   "pos": "n",
+   "ipa": "/fluː/",
+   "collo": [
+    "have the flu"
+   ]
+  },
+  "doctor": {
+   "pos": "n",
+   "ipa": "/ˈdɑːktər/",
+   "collo": [
+    "see a doctor",
+    "go to the doctor"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "patient",
+     "vi": "kiên nhẫn",
+     "dir": "vi-en",
+     "pos": "n, adj",
+     "ipa": "/ˈpeɪʃnt/",
+     "collo": "be patient · patient with"
+    }
+   ]
+  },
+  "dentist": {
+   "pos": "n",
+   "ipa": "/ˈdentɪst/",
+   "collo": [
+    "go to the dentist"
+   ]
+  },
+  "routine": {
+   "pos": "n, adj",
+   "ipa": "/ruːˈtiːn/",
+   "collo": [
+    "daily routine",
+    "morning routine"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "habit",
+     "vi": "thói quen",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈhæbɪt/",
+     "diff": "habit = thói quen một việc · routine = chuỗi việc mỗi ngày",
+     "collo": "good habit · bad habit · daily habit"
+    }
+   ]
+  },
+  "asleep": {
+   "pos": "adj",
+   "ipa": "/əˈsliːp/",
+   "collo": [
+    "fall asleep",
+    "fast asleep"
+   ],
+   "fam": [
+    "sleep"
+   ]
+  },
+  "flight": {
+   "pos": "n",
+   "ipa": "/flaɪt/",
+   "collo": [
+    "book a flight",
+    "flight delay"
+   ],
+   "fam": [
+    "fly"
+   ]
+  },
+  "passport": {
+   "pos": "n",
+   "ipa": "/ˈpæspɔːrt/",
+   "collo": [
+    "my passport"
+   ]
+  },
+  "map": {
+   "pos": "n, v",
+   "ipa": "/mæp/",
+   "collo": [
+    "check the map",
+    "on the map"
+   ]
+  },
+  "tourist": {
+   "pos": "n",
+   "ipa": "/ˈtʊrɪst/",
+   "collo": [
+    "many tourists"
+   ],
+   "fam": [
+    "tour"
+   ]
+  },
+  "tour": {
+   "pos": "n, v",
+   "ipa": "/tʊr/",
+   "collo": [
+    "city tour",
+    "go on a tour"
+   ],
+   "fam": [
+    "tourist"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "trip",
+     "vi": "chuyến đi",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/trɪp/",
+     "collo": "a trip to · business trip · day trip"
+    }
+   ]
+  },
+  "passenger": {
+   "pos": "n",
+   "ipa": "/ˈpæsɪndʒər/",
+   "collo": [
+    "bus passenger"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "driver",
+     "vi": "tài xế",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈdraɪvər/",
+     "collo": "taxi driver · bus driver"
+    }
+   ]
+  },
+  "driver": {
+   "pos": "n",
+   "ipa": "/ˈdraɪvər/",
+   "collo": [
+    "taxi driver",
+    "bus driver"
+   ],
+   "fam": [
+    "drive"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "passenger",
+     "vi": "hành khách",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈpæsɪndʒər/",
+     "collo": "bus passenger"
+    }
+   ]
+  },
+  "subway": {
+   "pos": "n",
+   "ipa": "/ˈsʌbweɪ/",
+   "collo": [
+    "take the subway"
+   ]
+  },
+  "route": {
+   "pos": "n",
+   "ipa": "/ruːt/",
+   "collo": [
+    "the best route"
+   ]
+  },
+  "direction": {
+   "pos": "n",
+   "ipa": "/dəˈrekʃn/",
+   "collo": [
+    "in this direction",
+    "ask for directions"
+   ],
+   "fam": [
+    "direct"
+   ]
+  },
+  "arrive": {
+   "pos": "v",
+   "ipa": "/əˈraɪv/",
+   "collo": [
+    "arrive at",
+    "arrive in"
+   ],
+   "fam": [
+    "arrival"
+   ],
+   "diff": "arrive at + nơi nhỏ · arrive in + thành phố",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "leave",
+     "vi": "nghỉ phép",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/liːv/",
+     "diff": "leave = nghỉ phép (danh từ) · day off = một ngày nghỉ",
+     "collo": "on leave · annual leave · sick leave"
+    }
+   ]
+  },
+  "island": {
+   "pos": "n",
+   "ipa": "/ˈaɪlənd/",
+   "collo": [
+    "on an island"
+   ]
+  },
+  "lake": {
+   "pos": "n",
+   "ipa": "/leɪk/",
+   "collo": [
+    "by the lake"
+   ]
+  },
+  "sea": {
+   "pos": "n",
+   "ipa": "/siː/",
+   "collo": [
+    "by the sea",
+    "swim in the sea"
+   ]
+  },
+  "floor": {
+   "pos": "n",
+   "ipa": "/flɔːr/",
+   "collo": [
+    "on the third floor"
+   ]
+  },
+  "wall": {
+   "pos": "n",
+   "ipa": "/wɔːl/",
+   "collo": [
+    "on the wall"
+   ]
+  },
+  "upstairs": {
+   "pos": "adv, adj",
+   "ipa": "/ˌʌpˈsterz/",
+   "collo": [
+    "go upstairs"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "downstairs",
+     "vi": "tầng dưới",
+     "dir": "vi-en",
+     "pos": "adv, adj",
+     "ipa": "/ˌdaʊnˈsterz/",
+     "collo": "go downstairs"
+    }
+   ]
+  },
+  "downstairs": {
+   "pos": "adv, adj",
+   "ipa": "/ˌdaʊnˈsterz/",
+   "collo": [
+    "go downstairs"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "upstairs",
+     "vi": "tầng trên",
+     "dir": "vi-en",
+     "pos": "adv, adj",
+     "ipa": "/ˌʌpˈsterz/",
+     "collo": "go upstairs"
+    }
+   ]
+  },
+  "furniture": {
+   "pos": "n",
+   "ipa": "/ˈfɜːrnɪtʃər/",
+   "collo": [
+    "new furniture"
+   ],
+   "diff": "furniture không đếm được"
+  },
+  "lamp": {
+   "pos": "n",
+   "ipa": "/læmp/",
+   "collo": [
+    "turn on the lamp"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "light",
+     "vi": "đèn",
+     "dir": "vi-en",
+     "pos": "n, adj, v",
+     "ipa": "/laɪt/",
+     "collo": "turn on the light"
+    }
+   ]
+  },
+  "towel": {
+   "pos": "n",
+   "ipa": "/ˈtaʊəl/",
+   "collo": [
+    "a clean towel"
+   ]
+  },
+  "building": {
+   "pos": "n",
+   "ipa": "/ˈbɪldɪŋ/",
+   "collo": [
+    "a tall building",
+    "office building"
+   ],
+   "fam": [
+    "build"
+   ]
+  },
+  "town": {
+   "pos": "n",
+   "ipa": "/taʊn/",
+   "collo": [
+    "a small town"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "city",
+     "vi": "thành phố",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsɪti/",
+     "collo": "big city · in the city · city center"
+    }
+   ]
+  },
+  "village": {
+   "pos": "n",
+   "ipa": "/ˈvɪlɪdʒ/",
+   "collo": [
+    "in a village"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "city",
+     "vi": "thành phố",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈsɪti/",
+     "collo": "big city · in the city · city center"
+    }
+   ]
+  },
+  "trash": {
+   "pos": "n",
+   "ipa": "/træʃ/",
+   "collo": [
+    "take out the trash"
+   ]
+  },
+  "yard": {
+   "pos": "n",
+   "ipa": "/jɑːrd/",
+   "collo": [
+    "in the yard"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "garden",
+     "vi": "vườn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈɡɑːrdn/",
+     "collo": "in the garden · small garden"
+    }
+   ]
+  },
+  "class": {
+   "pos": "n",
+   "ipa": "/klæs/",
+   "collo": [
+    "English class",
+    "in class"
+   ],
+   "fam": [
+    "classmate"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "lesson",
+     "vi": "bài học",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈlesn/",
+     "collo": "an English lesson · take lessons"
+    }
+   ]
+  },
+  "teacher": {
+   "pos": "n",
+   "ipa": "/ˈtiːtʃər/",
+   "collo": [
+    "my teacher"
+   ],
+   "fam": [
+    "teach"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "student",
+     "vi": "học viên",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈstuːdnt/",
+     "collo": "a good student"
+    }
+   ]
+  },
+  "student": {
+   "pos": "n",
+   "ipa": "/ˈstuːdnt/",
+   "collo": [
+    "a good student"
+   ],
+   "fam": [
+    "study"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "teacher",
+     "vi": "giáo viên",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈtiːtʃər/",
+     "collo": "my teacher"
+    }
+   ]
+  },
+  "exam": {
+   "pos": "n",
+   "ipa": "/ɪɡˈzæm/",
+   "collo": [
+    "take an exam",
+    "pass the exam"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "test",
+     "vi": "kiểm thử",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/test/",
+     "collo": "test a feature · run a test · test case"
+    }
+   ]
+  },
+  "homework": {
+   "pos": "n",
+   "ipa": "/ˈhoʊmwɜːrk/",
+   "collo": [
+    "do homework"
+   ],
+   "diff": "homework không đếm được"
+  },
+  "dictionary": {
+   "pos": "n",
+   "ipa": "/ˈdɪkʃəneri/",
+   "collo": [
+    "look it up in the dictionary"
+   ]
+  },
+  "sentence": {
+   "pos": "n, v",
+   "ipa": "/ˈsentəns/",
+   "collo": [
+    "a short sentence",
+    "say the sentence"
+   ]
+  },
+  "word": {
+   "pos": "n",
+   "ipa": "/wɜːrd/",
+   "collo": [
+    "a new word",
+    "in other words"
+   ]
+  },
+  "mistake": {
+   "pos": "n, v",
+   "ipa": "/mɪˈsteɪk/",
+   "collo": [
+    "make a mistake",
+    "by mistake"
+   ],
+   "diff": "make a mistake (không nói do a mistake)",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "error",
+     "vi": "lỗi",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈerər/",
+     "diff": "error = lỗi máy báo · mistake = người làm sai",
+     "collo": "error message · get an error · system error"
+    }
+   ]
+  },
+  "spell": {
+   "pos": "v, n",
+   "ipa": "/spel/",
+   "collo": [
+    "spell your name"
+   ],
+   "fam": [
+    "spelling"
+   ]
+  },
+  "pronounce": {
+   "pos": "v",
+   "ipa": "/prəˈnaʊns/",
+   "collo": [
+    "pronounce a word"
+   ],
+   "fam": [
+    "pronunciation"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "say",
+     "vi": "nói",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/seɪ/",
+     "diff": "say + điều · tell + người",
+     "collo": "say hello · say sorry · say that"
+    }
+   ]
+  },
+  "meaning": {
+   "pos": "n",
+   "ipa": "/ˈmiːnɪŋ/",
+   "collo": [
+    "the meaning of"
+   ],
+   "fam": [
+    "mean"
+   ]
+  },
+  "level": {
+   "pos": "n, adj, v",
+   "ipa": "/ˈlevl/",
+   "collo": [
+    "English level",
+    "high level"
+   ]
+  },
+  "boss": {
+   "pos": "n",
+   "ipa": "/bɔːs/",
+   "collo": [
+    "my boss"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "manager",
+     "vi": "quản lý",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈmænɪdʒər/",
+     "collo": "clinic manager · project manager · ask the manager"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "employee",
+     "vi": "nhân viên",
+     "dir": "en-vi",
+     "pos": "n",
+     "ipa": "/ɪmˈplɔɪiː/",
+     "collo": "new employee"
+    }
+   ]
+  },
+  "employee": {
+   "pos": "n",
+   "ipa": "/ɪmˈplɔɪiː/",
+   "collo": [
+    "new employee"
+   ],
+   "fam": [
+    "employ"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "staff",
+     "vi": "nhân viên",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/stæf/",
+     "collo": "clinic staff · staff member · new staff"
+    }
+   ]
+  },
+  "career": {
+   "pos": "n",
+   "ipa": "/kəˈrɪr/",
+   "collo": [
+    "career path",
+    "start a career"
+   ]
+  },
+  "conference": {
+   "pos": "n",
+   "ipa": "/ˈkɑːnfərəns/",
+   "collo": [
+    "attend a conference"
+   ]
+  },
+  "laptop": {
+   "pos": "n",
+   "ipa": "/ˈlæptɑːp/",
+   "collo": [
+    "my laptop"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "computer",
+     "vi": "máy tính",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/kəmˈpjuːtər/",
+     "collo": "on the computer · my computer"
+    }
+   ]
+  },
+  "assistant": {
+   "pos": "n, adj",
+   "ipa": "/əˈsɪstənt/",
+   "collo": [
+    "an assistant"
+   ],
+   "fam": [
+    "assist"
+   ]
+  },
+  "department": {
+   "pos": "n",
+   "ipa": "/dɪˈpɑːrtmənt/",
+   "collo": [
+    "sales department"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "team",
+     "vi": "nhóm",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/tiːm/",
+     "collo": "my team · team meeting · on the team"
+    }
+   ]
+  },
+  "earn": {
+   "pos": "v",
+   "ipa": "/ɜːrn/",
+   "collo": [
+    "earn money"
+   ],
+   "fam": [
+    "earnings"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "spend",
+     "vi": "tiêu",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/spend/",
+     "collo": "spend money · spend time"
+    }
+   ]
+  },
+  "business": {
+   "pos": "n",
+   "ipa": "/ˈbɪznəs/",
+   "collo": [
+    "run a business",
+    "business trip"
+   ],
+   "fam": [
+    "businessman"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "company",
+     "vi": "công ty",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈkʌmpəni/",
+     "collo": "a software company · our company"
+    }
+   ]
+  },
+  "device": {
+   "pos": "n",
+   "ipa": "/dɪˈvaɪs/",
+   "collo": [
+    "any device",
+    "mobile device"
+   ]
+  },
+  "website": {
+   "pos": "n",
+   "ipa": "/ˈwebsaɪt/",
+   "collo": [
+    "our website",
+    "on the website"
+   ]
+  },
+  "smartphone": {
+   "pos": "n",
+   "ipa": "/ˈsmɑːrtfoʊn/",
+   "collo": [
+    "on your smartphone"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "phone",
+     "vi": "điện thoại",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/foʊn/",
+     "collo": "on the phone · phone number · mobile phone"
+    }
+   ]
+  },
+  "program": {
+   "pos": "n, v",
+   "ipa": "/ˈproʊɡræm/",
+   "collo": [
+    "a training program",
+    "run a program"
+   ],
+   "fam": [
+    "programmer"
+   ]
+  },
+  "profile": {
+   "pos": "n",
+   "ipa": "/ˈproʊfaɪl/",
+   "collo": [
+    "update your profile"
+   ]
+  },
+  "print": {
+   "pos": "v, n",
+   "ipa": "/prɪnt/",
+   "collo": [
+    "print a receipt"
+   ],
+   "fam": [
+    "printer"
+   ]
+  },
+  "tablet": {
+   "pos": "n",
+   "ipa": "/ˈtæblət/",
+   "collo": [
+    "on a tablet"
+   ]
+  },
+  "connect": {
+   "pos": "v",
+   "ipa": "/kəˈnekt/",
+   "collo": [
+    "connect to",
+    "connect the printer"
+   ],
+   "fam": [
+    "connection"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "link",
+     "vi": "đường dẫn",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/lɪŋk/",
+     "collo": "click the link · send a link · the link doesn't work"
+    }
+   ]
+  },
+  "information": {
+   "pos": "n",
+   "ipa": "/ˌɪnfərˈmeɪʃn/",
+   "collo": [
+    "more information"
+   ],
+   "fam": [
+    "inform"
+   ],
+   "diff": "information không đếm được",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "data",
+     "vi": "dữ liệu",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈdeɪtə/",
+     "collo": "enter data · client data · data is saved"
+    }
+   ]
+  },
+  "instruction": {
+   "pos": "n",
+   "ipa": "/ɪnˈstrʌkʃn/",
+   "collo": [
+    "follow the instructions"
+   ],
+   "fam": [
+    "instruct"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "guide",
+     "vi": "hướng dẫn",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/ɡaɪd/",
+     "collo": "user guide · step-by-step guide · quick guide"
+    }
+   ]
+  },
+  "control": {
+   "pos": "n, v",
+   "ipa": "/kənˈtroʊl/",
+   "collo": [
+    "control the settings",
+    "in control"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "manage",
+     "vi": "quản lý",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ˈmænɪdʒ/",
+     "collo": "manage a team · manage time"
+    }
+   ]
+  },
+  "offer": {
+   "pos": "v, n",
+   "ipa": "/ˈɔːfər/",
+   "collo": [
+    "offer a discount",
+    "special offer"
+   ]
+  },
+  "deal": {
+   "pos": "v, n",
+   "ipa": "/diːl/",
+   "collo": [
+    "a good deal",
+    "deal with"
+   ]
+  },
+  "provide": {
+   "pos": "v",
+   "ipa": "/prəˈvaɪd/",
+   "collo": [
+    "provide support",
+    "provide information"
+   ],
+   "fam": [
+    "provider"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "give",
+     "vi": "đưa",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/ɡɪv/",
+     "collo": "give me · give feedback"
+    }
+   ]
+  },
+  "service": {
+   "pos": "n",
+   "ipa": "/ˈsɜːrvɪs/",
+   "collo": [
+    "customer service"
+   ],
+   "fam": [
+    "serve"
+   ]
+  },
+  "product": {
+   "pos": "n",
+   "ipa": "/ˈprɑːdʌkt/",
+   "collo": [
+    "new product"
+   ],
+   "fam": [
+    "produce",
+    "production"
+   ]
+  },
+  "recommend": {
+   "pos": "v",
+   "ipa": "/ˌrekəˈmend/",
+   "collo": [
+    "I recommend",
+    "highly recommend"
+   ],
+   "fam": [
+    "recommendation"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "suggest",
+     "vi": "đề xuất",
+     "dir": "vi-en",
+     "pos": "v",
+     "ipa": "/səˈdʒest/",
+     "collo": "I suggest · suggest that · suggest an idea"
+    }
+   ]
+  },
+  "response": {
+   "pos": "n",
+   "ipa": "/rɪˈspɑːns/",
+   "collo": [
+    "quick response",
+    "in response to"
+   ],
+   "fam": [
+    "respond"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "reply",
+     "vi": "trả lời",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/rɪˈplaɪ/",
+     "diff": "reply = trả lời tin nhắn · answer = trả lời câu hỏi",
+     "collo": "reply to an email · quick reply · no reply"
+    },
+    {
+     "kind": "dong-nghia",
+     "en": "answer",
+     "vi": "câu trả lời",
+     "dir": "en-vi",
+     "pos": "n, v",
+     "ipa": "/ˈænsər/",
+     "diff": "answer = trả lời câu hỏi · reply = trả lời tin nhắn",
+     "collo": "answer a question · the answer is"
+    }
+   ]
+  },
+  "discussion": {
+   "pos": "n",
+   "ipa": "/dɪˈskʌʃn/",
+   "collo": [
+    "have a discussion"
+   ],
+   "fam": [
+    "discuss"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "talk",
+     "vi": "trò chuyện",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/tɔːk/",
+     "collo": "talk to · talk about · have a talk"
+    }
+   ]
+  },
+  "mention": {
+   "pos": "v, n",
+   "ipa": "/ˈmenʃn/",
+   "collo": [
+    "as I mentioned",
+    "mention that"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "say",
+     "vi": "nói",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/seɪ/",
+     "diff": "say + điều · tell + người",
+     "collo": "say hello · say sorry · say that"
+    }
+   ]
+  },
+  "consider": {
+   "pos": "v",
+   "ipa": "/kənˈsɪdər/",
+   "collo": [
+    "consider the cost"
+   ],
+   "fam": [
+    "consideration"
+   ]
+  },
+  "comment": {
+   "pos": "n, v",
+   "ipa": "/ˈkɑːment/",
+   "collo": [
+    "leave a comment",
+    "any comments?"
+   ]
+  },
+  "choice": {
+   "pos": "n",
+   "ipa": "/tʃɔɪs/",
+   "collo": [
+    "make a choice",
+    "good choice"
+   ],
+   "fam": [
+    "choose"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "option",
+     "vi": "lựa chọn",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈɑːpʃn/",
+     "collo": "an option · choose an option · another option"
+    }
+   ]
+  },
+  "chance": {
+   "pos": "n",
+   "ipa": "/tʃæns/",
+   "collo": [
+    "a good chance",
+    "by chance"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "opportunity",
+     "vi": "cơ hội",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˌɑːpərˈtuːnəti/",
+     "collo": "a good opportunity · job opportunity"
+    }
+   ]
+  },
+  "reach": {
+   "pos": "v, n",
+   "ipa": "/riːtʃ/",
+   "collo": [
+    "reach a goal",
+    "reach me"
+   ]
+  },
+  "immediately": {
+   "pos": "adv",
+   "ipa": "/ɪˈmiːdiətli/",
+   "collo": [
+    "start immediately"
+   ],
+   "fam": [
+    "immediate"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "right away",
+     "vi": "ngay lập tức",
+     "dir": "vi-en",
+     "pos": "cụm",
+     "collo": "I'll do it right away"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "later",
+     "vi": "sau",
+     "dir": "en-vi",
+     "pos": "adv, adj",
+     "ipa": "/ˈleɪtər/",
+     "collo": "see you later · talk later"
+    }
+   ]
+  },
+  "probably": {
+   "pos": "adv",
+   "ipa": "/ˈprɑːbəbli/",
+   "collo": [
+    "probably tomorrow"
+   ],
+   "fam": [
+    "probable"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "maybe",
+     "vi": "có lẽ",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈmeɪbi/",
+     "diff": "maybe = thân mật · perhaps = trang trọng hơn",
+     "collo": "maybe tomorrow · maybe not"
+    }
+   ]
+  },
+  "expect": {
+   "pos": "v",
+   "ipa": "/ɪkˈspekt/",
+   "collo": [
+    "expect to",
+    "as expected"
+   ],
+   "fam": [
+    "expectation"
+   ]
+  },
+  "trouble": {
+   "pos": "n, v",
+   "ipa": "/ˈtrʌbl/",
+   "collo": [
+    "have trouble with",
+    "in trouble"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "problem",
+     "vi": "vấn đề",
+     "dir": "vi-en",
+     "pos": "n",
+     "ipa": "/ˈprɑːbləm/",
+     "diff": "problem = nặng hơn issue",
+     "collo": "have a problem · no problem · solve a problem"
+    }
+   ]
+  },
+  "repair": {
+   "pos": "v, n",
+   "ipa": "/rɪˈper/",
+   "collo": [
+    "repair the printer"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "fix",
+     "vi": "sửa (lỗi)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/fɪks/",
+     "diff": "fix = sửa lỗi · edit = sửa nội dung",
+     "collo": "fix a bug · fix the problem · quick fix"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "break",
+     "vi": "làm hỏng",
+     "dir": "en-vi",
+     "pos": "v, n",
+     "ipa": "/breɪk/",
+     "collo": "break the rules · take a break"
+    }
+   ]
+  },
+  "solve": {
+   "pos": "v",
+   "ipa": "/sɑːlv/",
+   "collo": [
+    "solve a problem"
+   ],
+   "fam": [
+    "solution"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "fix",
+     "vi": "sửa (lỗi)",
+     "dir": "vi-en",
+     "pos": "v, n",
+     "ipa": "/fɪks/",
+     "diff": "fix = sửa lỗi · edit = sửa nội dung",
+     "collo": "fix a bug · fix the problem · quick fix"
+    }
+   ]
+  },
+  "lock": {
+   "pos": "v, n",
+   "ipa": "/lɑːk/",
+   "collo": [
+    "lock the door",
+    "lock the account"
+   ],
+   "fam": [
+    "locked"
+   ]
+  },
+  "lost": {
+   "pos": "adj",
+   "ipa": "/lɔːst/",
+   "collo": [
+    "get lost",
+    "lost my phone"
+   ],
+   "fam": [
+    "lose"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "missing",
+     "vi": "thiếu",
+     "dir": "vi-en",
+     "pos": "adj",
+     "ipa": "/ˈmɪsɪŋ/",
+     "collo": "missing data · something is missing"
+    }
+   ]
+  },
+  "danger": {
+   "pos": "n",
+   "ipa": "/ˈdeɪndʒər/",
+   "collo": [
+    "in danger"
+   ],
+   "fam": [
+    "dangerous"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "risk",
+     "vi": "rủi ro",
+     "dir": "vi-en",
+     "pos": "n, v",
+     "ipa": "/rɪsk/",
+     "collo": "high risk · take a risk · at risk"
+    }
+   ]
+  },
+  "something": {
+   "pos": "pron",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "collo": [
+    "something else",
+    "something new"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "nothing",
+     "vi": "không có gì",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/ˈnʌθɪŋ/",
+     "collo": "nothing changed · nothing much"
+    }
+   ]
+  },
+  "anything": {
+   "pos": "pron",
+   "ipa": "/ˈeniθɪŋ/",
+   "collo": [
+    "anything else?"
+   ],
+   "diff": "anything dùng trong câu hỏi, phủ định",
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "nothing",
+     "vi": "không có gì",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/ˈnʌθɪŋ/",
+     "collo": "nothing changed · nothing much"
+    }
+   ]
+  },
+  "everybody": {
+   "pos": "pron",
+   "ipa": "/ˈevribɑːdi/",
+   "collo": [
+    "hi everybody"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "everyone",
+     "vi": "mọi người",
+     "dir": "vi-en",
+     "pos": "pron",
+     "ipa": "/ˈevriwʌn/",
+     "collo": "hi everyone · everyone agrees"
+    },
+    {
+     "kind": "trai-nghia",
+     "en": "nobody",
+     "vi": "không ai",
+     "dir": "en-vi",
+     "pos": "pron",
+     "ipa": "/ˈnoʊbɑːdi/",
+     "collo": "nobody knows"
+    }
+   ]
+  },
+  "everywhere": {
+   "pos": "adv",
+   "ipa": "/ˈevriwer/",
+   "collo": [
+    "look everywhere"
+   ]
+  },
+  "ever": {
+   "pos": "adv",
+   "ipa": "/ˈevər/",
+   "collo": [
+    "have you ever…?"
+   ],
+   "rel": [
+    {
+     "kind": "trai-nghia",
+     "en": "never",
+     "vi": "không bao giờ",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈnevər/",
+     "collo": "never late · I've never been"
+    }
+   ]
+  },
+  "even": {
+   "pos": "adv, adj",
+   "ipa": "/ˈiːvn/",
+   "collo": [
+    "even better",
+    "even on Sunday"
+   ]
+  },
+  "however": {
+   "pos": "adv, conj",
+   "ipa": "/haʊˈevər/",
+   "collo": [
+    "however, …"
+   ],
+   "diff": "however đứng đầu câu, có dấu phẩy",
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "but",
+     "vi": "nhưng",
+     "dir": "vi-en",
+     "pos": "conj, prep"
+    }
+   ]
+  },
+  "another": {
+   "pos": "det/pron",
+   "ipa": "/əˈnʌðər/",
+   "collo": [
+    "another cup",
+    "another day"
+   ],
+   "diff": "another + danh từ số ít · other + số nhiều"
+  },
+  "else": {
+   "pos": "adv",
+   "ipa": "/els/",
+   "collo": [
+    "anything else?",
+    "someone else"
+   ]
+  },
+  "own": {
+   "pos": "adj/pron, v",
+   "ipa": "/oʊn/",
+   "collo": [
+    "my own",
+    "on my own"
+   ],
+   "fam": [
+    "owner"
+   ]
+  },
+  "might": {
+   "pos": "modal v",
+   "ipa": "/maɪt/",
+   "collo": [
+    "it might rain"
+   ],
+   "diff": "might = khả năng thấp hơn will"
+  },
+  "have to": {
+   "pos": "modal v",
+   "ipa": "/ˈhæv tə/",
+   "collo": [
+    "I have to go"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "must",
+     "vi": "phải",
+     "dir": "vi-en",
+     "pos": "modal v"
+    }
+   ]
+  },
+  "used to": {
+   "pos": "modal v, adj",
+   "ipa": "/ˈjuːst tə/",
+   "collo": [
+    "I used to live in",
+    "I used to work"
+   ],
+   "diff": "used to + V nguyên mẫu (thói quen cũ)"
+  },
+  "perhaps": {
+   "pos": "adv",
+   "ipa": "/pərˈhæps/",
+   "collo": [
+    "perhaps tomorrow"
+   ],
+   "rel": [
+    {
+     "kind": "dong-nghia",
+     "en": "maybe",
+     "vi": "có lẽ",
+     "dir": "vi-en",
+     "pos": "adv",
+     "ipa": "/ˈmeɪbi/",
+     "diff": "maybe = thân mật · perhaps = trang trọng hơn",
+     "collo": "maybe tomorrow · maybe not"
+    }
+   ]
+  }
+ },
+ "listenPairs": [
+  {
+   "g": 1,
+   "title": "Nuốt âm cuối",
+   "fix": "",
+   "pairs": [
+    [
+     "card",
+     "car"
+    ],
+    [
+     "need",
+     "knee"
+    ],
+    [
+     "ride",
+     "rye"
+    ],
+    [
+     "note",
+     "no"
+    ],
+    [
+     "bike",
+     "buy"
+    ]
+   ],
+   "new": false
+  },
+  {
+   "g": 2,
+   "title": "Nhấn sai âm",
+   "fix": "",
+   "pairs": [
+    [
+     "REcord (danh từ)",
+     "reCORD (động từ)"
+    ],
+    [
+     "PREsent",
+     "preSENT"
+    ],
+    [
+     "DEsert",
+     "deSSERT"
+    ],
+    [
+     "IMport",
+     "imPORT"
+    ]
+   ],
+   "new": false
+  },
+  {
+   "g": 3,
+   "title": "Âm th",
+   "fix": "",
+   "pairs": [
+    [
+     "three",
+     "tree"
+    ],
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "thank",
+     "tank"
+    ],
+    [
+     "both",
+     "boat"
+    ]
+   ],
+   "new": false
+  },
+  {
+   "g": 4,
+   "title": "Cụm phụ âm",
+   "fix": "",
+   "pairs": [
+    [
+     "sport",
+     "support"
+    ],
+    [
+     "blow",
+     "below"
+    ],
+    [
+     "prayed",
+     "parade"
+    ],
+    [
+     "claps",
+     "collapse"
+    ]
+   ],
+   "new": false
+  },
+  {
+   "g": 5,
+   "title": "Đuôi -ed",
+   "fix": "",
+   "pairs": [
+    [
+     "play",
+     "played"
+    ],
+    [
+     "work",
+     "worked"
+    ],
+    [
+     "want",
+     "wanted"
+    ],
+    [
+     "need",
+     "needed"
+    ]
+   ],
+   "new": false
+  },
+  {
+   "g": 6,
+   "title": "Nguyên âm dài và ngắn",
+   "fix": "Âm dài `/iː/` `/uː/` kéo dài, căng môi; âm ngắn `/ɪ/` `/ʊ/` đọc nhanh, thả lỏng",
+   "pairs": [
+    [
+     "ship",
+     "sheep"
+    ],
+    [
+     "live",
+     "leave"
+    ],
+    [
+     "fill",
+     "feel"
+    ],
+    [
+     "full",
+     "fool"
+    ]
+   ],
+   "new": true
+  },
+  {
+   "g": 7,
+   "title": "/æ/ và /e/",
+   "fix": "`/æ/` mở miệng rộng, kéo khóe môi như giữa \"e\" và \"a\"; `/e/` mở vừa như \"e\"",
+   "pairs": [
+    [
+     "bad",
+     "bed"
+    ],
+    [
+     "man",
+     "men"
+    ],
+    [
+     "bag",
+     "beg"
+    ],
+    [
+     "pan",
+     "pen"
+    ]
+   ],
+   "new": true
+  },
+  {
+   "g": 8,
+   "title": "/ʃ/ và /s/",
+   "fix": "`/ʃ/` đẩy môi tròn ra trước \"sh\"; `/s/` môi dẹt, gió qua kẽ răng",
+   "pairs": [
+    [
+     "she",
+     "see"
+    ],
+    [
+     "ship",
+     "sip"
+    ],
+    [
+     "sheet",
+     "seat"
+    ],
+    [
+     "shoes",
+     "Sue's"
+    ]
+   ],
+   "new": true
+  },
+  {
+   "g": 9,
+   "title": "Âm /l/ cuối và cặp l / n",
+   "fix": "`/l/` cuối: đầu lưỡi chạm sau răng trên, nghe như \"ồ\" nhẹ; `l` đầu từ khác `n` (không đi qua mũi)",
+   "pairs": [
+    [
+     "mile",
+     "mine"
+    ],
+    [
+     "bell",
+     "ben"
+    ],
+    [
+     "light",
+     "night"
+    ],
+    [
+     "line",
+     "nine"
+    ]
+   ],
+   "new": true
+  }
  ]
 };
