@@ -9,6 +9,7 @@
   const FIXES = D.sessions.flatMap((s) => s.fixes.map((f) => ({ ...f, session: s.date })));
   const PHRASES = D.sessions.flatMap((s) => s.phrases);
   const QA = D.qa || [];
+  const CUES = D.cueCards || [];
   const TOPICS = D.topics || [];
   const JOURNAL = D.journal || [];
   const READS = D.readings || [];
@@ -1797,7 +1798,7 @@
     const qSeen = QA.filter((q) => S.srs["q:" + q.id]).length;
     const chips = [];
     if (S.last) { const c = DEMOS.find((x) => x.id === S.last.cid); if (c) chips.push([`them/demo/${c.id}/${S.last.i}`, `Demo ${String(c.order).padStart(2, "0")} · bước ${S.last.i + 1}`]); }
-    if (S.lastQ) chips.push([`them/hoi/${S.lastQ}`, `Câu hỏi ${S.lastQ}`]);
+    if (S.lastQ) { const lq = QA.find((q) => q.id === S.lastQ); chips.push([`them/hoi/${S.lastQ}`, lq && lq.set === "s2" ? `IELTS câu ${lq.n}` : `Câu hỏi ${S.lastQ}`]); }
     if (S.lastRead) chips.push([`them/doc/${S.lastRead}`, "Bài đang đọc"]);
     const tiles = [["them/demo", "screen", "Kịch bản demo", `Đã luyện ${stepsAll ? Math.round((stepsDone / stepsAll) * 100) : 0}%`, stepsAll ? (stepsDone / stepsAll) * 100 : 0],
       ["them/hoi", "chat", "Câu hỏi giao tiếp", `${qSeen}/${QA.length} câu`, QA.length ? (qSeen / QA.length) * 100 : 0],
@@ -1818,7 +1819,7 @@
     if (q.length < 2) return "";
     const out = [];
     WORDS.filter((w) => w.term.toLowerCase().includes(q)).slice(0, 4).forEach((w) => out.push([`them/tu/${encodeURIComponent(w.term)}`, "puzzle", w.term, "Từ của tôi"]));
-    QA.filter((x) => x.en.toLowerCase().includes(q) || x.levels.some((l) => plain(l.en).toLowerCase().includes(q))).slice(0, 4).forEach((x) => out.push([`them/hoi/${x.id}`, "chat", x.en, `Câu hỏi ${x.id}`]));
+    QA.filter((x) => x.en.toLowerCase().includes(q) || x.levels.some((l) => plain(l.en).toLowerCase().includes(q))).slice(0, 4).forEach((x) => out.push([`them/hoi/${x.id}`, "chat", x.en, x.set === "s2" ? `IELTS Part 1 · câu ${x.n}` : `Câu hỏi ${x.n || x.id}`]));
     DEMOS.forEach((c) => c.steps.forEach((st, i) => { if (out.length < 12 && (st.title.toLowerCase().includes(q) || st.en.some((t) => plain(t).toLowerCase().includes(q)))) out.push([`them/demo/${c.id}/${i}`, "screen", shortTitle(st.title).replace(/`/g, ""), c.title]); }));
     if (!out.length) return `<div class="small muted" style="padding:0 4px">Không thấy "${esc(libQ)}".</div>`;
     return `<div class="card list">${out.map(([g, i, t, m]) => `<button class="li" data-go="${g}"><span class="iconbox">${ic(i, 18)}</span><span class="grow"><b style="display:block">${esc(t)}</b><span class="small muted">${esc(m)}</span></span>${ic("chev", 18)}</button>`).join("")}</div>`;
@@ -2054,23 +2055,24 @@
   let qaSeg = "set";
   function viewQA() {
     let body = "";
-    if (qaSeg === "set") {
+    if (qaSeg === "set" || qaSeg === "s2") {
       let part = "";
-      body = `<div class="card list">` + QA.map((q) => {
+      body = `<div class="card list">` + QA.filter((q) => (q.set || "s1") === (qaSeg === "s2" ? "s2" : "s1")).map((q) => {
         const s = stOf("q:" + q.id);
         const hd = q.part !== part ? (part = q.part, `<div class="li lab" style="min-height:40px">${esc(q.part)}</div>`) : "";
-        return hd + `<button class="li" data-go="them/hoi/${q.id}"><span class="small muted" style="min-width:24px;font-weight:800">${q.id}</span><span class="grow" style="font-weight:600">${esc(q.en)}</span>${pill(s, ST_LABEL[s])}</button>`;
-      }).join("") + `</div>`;
+        return hd + `<button class="li" data-go="them/hoi/${q.id}"><span class="small muted" style="min-width:24px;font-weight:800">${q.n || q.id}</span><span class="grow" style="font-weight:600">${esc(q.en)}</span>${pill(s, ST_LABEL[s])}</button>`;
+      }).join("") + `</div>` + (qaSeg === "s2" && CUES.length ? `<div class="lab">Đề nói dài · Part 2–3 · để sau (khi tới B1)</div><div class="card list">${CUES.map((c) => `<button class="li" data-go="them/hoi/c${c.id}"><span class="num">${c.id}</span><span class="grow"><b style="display:block">${esc(c.title)}</b><span class="small muted">Đề nói 1–2 phút · ${c.qs.length} câu thảo luận</span></span>${ic("chev", 18)}</button>`).join("")}</div>` : "");
     } else {
       body = `<div class="card list">${TOPICS.map((t) => `<button class="li" data-go="them/hoi/t${t.id}"><span class="num">${t.id}</span><span class="grow"><b style="display:block">${esc(t.title)}</b><span class="small muted">${t.questions.length} câu hỏi · ${t.hints.length} gợi ý</span></span>${ic("chev", 18)}</button>`).join("")}</div>`;
     }
     return subHead("Học thêm", "them", "Câu hỏi giao tiếp", "Câu hỏi về bạn và công việc") +
-      `<div class="seg"><button class="${qaSeg === "set" ? "on" : ""}" data-act="qaseg" data-k="set">Set-01 · ${QA.length} câu</button><button class="${qaSeg === "top" ? "on" : ""}" data-act="qaseg" data-k="top">${TOPICS.length} chủ đề</button></div>` + body;
+      `<div class="seg"><button class="${qaSeg === "set" ? "on" : ""}" data-act="qaseg" data-k="set">Set-01 · ${QA.filter((q) => (q.set || "s1") === "s1").length} câu</button>${QA.some((q) => q.set === "s2") ? `<button class="${qaSeg === "s2" ? "on" : ""}" data-act="qaseg" data-k="s2">IELTS · ${QA.filter((q) => q.set === "s2").length} câu</button>` : ""}<button class="${qaSeg === "top" ? "on" : ""}" data-act="qaseg" data-k="top">${TOPICS.length} chủ đề</button></div>` + body;
   }
   function viewQuestion(id) {
     const q = QA.find((x) => x.id === +id);
     if (!q) return viewQA();
     S.lastQ = q.id; save();
+    if (q.set === "s2") qaSeg = "s2"; else if (qaSeg === "s2") qaSeg = "set";
     const tags = { g: ["on", "Ngắn"], y: ["hoc", "Vừa"], b: ["smoke", "Mở rộng"] };
     return subHead("Câu hỏi giao tiếp", "them/hoi") +
       `<div class="row" style="align-items:flex-start"><button class="play" style="width:44px;height:44px" data-act="sayq" data-q="${q.id}" aria-label="Nghe câu hỏi">${ic("play", 17, 1)}</button><div><div style="font-size:20px;font-weight:700;line-height:1.3">${esc(q.en)}</div>${S.settings.vi ? `<div class="small muted">${esc(q.vi)}</div>` : ""}</div></div>
@@ -2079,7 +2081,18 @@
         <div style="font-size:15px;font-weight:600;margin-top:4px">${md(l.en)}</div>${S.settings.vi && l.vi ? `<div class="small muted">${esc(l.vi)}</div>` : ""}</div>`).join("")}</div>
       <div class="card tight"><div class="xs muted" style="font-weight:700">HỎI LẠI ĐỂ NÓI TIẾP</div><div class="row" style="margin-top:4px"><span class="grow" style="font-weight:600">${md(q.follow)}</span><button class="mplay" data-act="saytxt" data-txt="${esc(plain(q.follow))}" aria-label="Nghe">${ic("vol", 17)}</button></div></div>
       ${q.quickRead ? `<div class="small muted">Đọc nhanh: ${md(q.quickRead)}</div>` : ""}
+      ${(q.terms || []).length ? `<div class="card tight"><div class="xs muted" style="font-weight:700">💼 TỪ NGÀNH</div>${q.terms.map((t) => `<div class="row" style="margin-top:4px"><span class="grow"><b>${esc(t.en)}</b> <span class="small muted">${esc(t.vi)}</span></span><button class="mplay" data-act="saytxt" data-txt="${esc(t.en)}" aria-label="Nghe">${ic("vol", 17)}</button></div>`).join("")}</div>` : ""}
       <button class="btn primary" data-act="lstart" data-t="q1" data-q="${q.id}">Tự trả lời câu này ${ic("mic", 19, 2.4)}</button>`;
+  }
+  function viewCue(id) {
+    const c = CUES.find((x) => x.id === +id);
+    if (!c) return viewQA();
+    qaSeg = "s2";
+    const row = (q) => `<div class="li"><button class="mplay" data-act="saytxt" data-txt="${esc(q)}" aria-label="Nghe">${ic("vol", 17)}</button><span class="grow" style="font-weight:600">${esc(q)}</span></div>`;
+    return subHead("Câu hỏi giao tiếp", "them/hoi", esc(c.title), "IELTS Part 2–3 · chỉ xem đề, chưa vào bài học") +
+      `<div class="card tight"><div class="xs muted" style="font-weight:700">PART 2 · NÓI 1–2 PHÚT</div><div class="row" style="align-items:flex-start;margin-top:4px"><button class="mplay" data-act="saytxt" data-txt="${esc(c.task)}" aria-label="Nghe">${ic("vol", 17)}</button><span style="font-weight:600">${esc(c.task)}</span></div>${c.say.length ? `<div class="small muted" style="margin-top:6px">You should say: ${c.say.map(esc).join(" · ")}</div>` : ""}</div>
+      ${c.qs.length ? `<div class="lab">Part 3 · Câu hỏi thảo luận</div><div class="card list">${c.qs.map(row).join("")}</div>` : ""}
+      <div class="small muted">Part 2–3 cần khoảng B1. Tới lúc đó, Loomi có bài trả lời vừa sức cho các đề này.</div>`;
   }
   function viewTopic(id) {
     const t = TOPICS.find((x) => x.id === +id);
@@ -2915,6 +2928,11 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026122902", items: [
+      ["Có thêm 82 câu hỏi IELTS Part 1, trả lời 3 mức theo việc BA của bạn: Học thêm → Câu hỏi giao tiếp → nút IELTS", "them/hoi"],
+      ["Cuối danh sách IELTS có 36 đề nói dài Part 2–3 để xem trước (chưa vào bài học, cần B1)", "them/hoi"],
+      ["Mỗi câu IELTS có mục 💼 Từ ngành (bấm để nghe); nói chen tiếng Việt bằng Bí từ thì Loomi đổi được sang các từ này", "them/hoi"],
+    ] },
     { v: "2026122901", items: [
       ["Ghi âm đi ghi âm lại: Loomi giữ cả lần cuối và lần đúng nhất của mỗi câu, bấm Lần đúng nhất để nghe lại; lần bấm nhầm không còn đè mất bản cũ", "them/tu"],
       ["Nói dài, ngừng nhiều lần vẫn hiện chữ tới cuối câu; ghi xong giọng mẫu và Giọng mình phát to như thường", "them/tu"],
@@ -3177,7 +3195,7 @@
       else if (p[0] === "cau") html = viewFixes();
       else if (p[0] === "demo" && p[2] === "kit") html = p[3] ? (p[4] === "xong" ? viewKitDone(p[1], p[3]) : viewKitItem(p[1], p[3], parseInt(p[4] || "0", 10))) : viewKit(p[1]);
       else if (p[0] === "demo") html = p[1] ? (p[2] != null ? viewStep(p[1], parseInt(p[2], 10)) : (p[1] === "c0" ? viewStep("c0", 0) : viewChapter(p[1]))) : viewDemoHome();
-      else if (p[0] === "hoi") html = p[1] ? (p[1][0] === "t" ? viewTopic(p[1].slice(1)) : viewQuestion(p[1])) : viewQA();
+      else if (p[0] === "hoi") html = p[1] ? (p[1][0] === "t" ? viewTopic(p[1].slice(1)) : p[1][0] === "c" ? viewCue(p[1].slice(1)) : viewQuestion(p[1])) : viewQA();
       else if (p[0] === "doc") html = p[1] ? viewReader(p[1], p[2]) : viewDocs();
       else if (p[0] === "danap") html = viewNapDone();
       else html = viewLibrary();

@@ -1345,6 +1345,8 @@ window.DATA = {
  "qa": [
   {
    "id": 1,
+   "n": 1,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "How are you today?",
    "vi": "Hôm nay bạn thế nào?",
@@ -1370,10 +1372,13 @@ window.DATA = {
    ],
    "follow": "How about you? How is your day **going so far**?",
    "followVi": "Còn bạn thì sao? Ngày hôm nay của bạn thế nào rồi?",
-   "quickRead": "`great` [greit] · `pretty well` [PRÍT-ti weo] · `busy` [BI-zi] · `honest` [O-nịst] · `tired` [TAI-ờđ] · `going so far` [GÂU-ing sâu pha]"
+   "quickRead": "`great` [greit] · `pretty well` [PRÍT-ti weo] · `busy` [BI-zi] · `honest` [O-nịst] · `tired` [TAI-ờđ] · `going so far` [GÂU-ing sâu pha]",
+   "terms": []
   },
   {
    "id": 2,
+   "n": 2,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "Did you sleep well last night?",
    "vi": "Tối qua bạn ngủ có ngon không?",
@@ -1399,10 +1404,13 @@ window.DATA = {
    ],
    "follow": "What about you? Did you **get enough sleep**?",
    "followVi": "Còn bạn thì sao? Bạn có ngủ đủ giấc không?",
-   "quickRead": "`slept` [slept] · `stayed up` [steiđ ắp] · `past midnight` [past MÍĐ-nait] · `exhausted` [ig-ZÓS-tịđ] · `refreshed` [rì-FRÉSHT] · `enough` [ì-NẮF]"
+   "quickRead": "`slept` [slept] · `stayed up` [steiđ ắp] · `past midnight` [past MÍĐ-nait] · `exhausted` [ig-ZÓS-tịđ] · `refreshed` [rì-FRÉSHT] · `enough` [ì-NẮF]",
+   "terms": []
   },
   {
    "id": 3,
+   "n": 3,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "What are your plans for today?",
    "vi": "Hôm nay bạn có kế hoạch gì không?",
@@ -1428,10 +1436,13 @@ window.DATA = {
    ],
    "follow": "Do you have a **busy schedule** today?",
    "followVi": "Hôm nay lịch của bạn có bận lắm không?",
-   "quickRead": "`special` [SPÉ-shồ] · `usual` [JU-dju-ồ] · `head to` [heđ tu] · `features` [PHI-chờz] · `client` [KLAI-ần] · `schedule` [SKE-dju-ồ]"
+   "quickRead": "`special` [SPÉ-shồ] · `usual` [JU-dju-ồ] · `head to` [heđ tu] · `features` [PHI-chờz] · `client` [KLAI-ần] · `schedule` [SKE-dju-ồ]",
+   "terms": []
   },
   {
    "id": 4,
+   "n": 4,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "What do you have for breakfast?",
    "vi": "Bạn thường ăn sáng món gì?",
@@ -1457,10 +1468,13 @@ window.DATA = {
    ],
    "follow": "What's your **go-to breakfast**?",
    "followVi": "Món ăn sáng quen thuộc của bạn là gì?",
-   "quickRead": "`bread` [bređ] · `noodles` [NU-đồz] · `grab` [gráp] · `normally` [NO-mờ-li] · `energy` [E-nơ-dji] · `go-to` [GÂU-tu]"
+   "quickRead": "`bread` [bređ] · `noodles` [NU-đồz] · `grab` [gráp] · `normally` [NO-mờ-li] · `energy` [E-nơ-dji] · `go-to` [GÂU-tu]",
+   "terms": []
   },
   {
    "id": 5,
+   "n": 5,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "Did you have a good weekend?",
    "vi": "Cuối tuần vừa rồi của bạn có vui không?",
@@ -1486,10 +1500,13 @@ window.DATA = {
    ],
    "follow": "How about yours? Did you **do anything fun** over the weekend?",
    "followVi": "Còn cuối tuần của bạn thì sao? Bạn có làm gì vui không?",
-   "quickRead": "`relaxing` [rì-LÁK-sing] · `former colleagues` [PHO-mờ KO-ligz] · `caught up` [ko:t ắp] · `nearby café` [NIA-bai cà-PHÊ]"
+   "quickRead": "`relaxing` [rì-LÁK-sing] · `former colleagues` [PHO-mờ KO-ligz] · `caught up` [ko:t ắp] · `nearby café` [NIA-bai cà-PHÊ]",
+   "terms": []
   },
   {
    "id": 6,
+   "n": 6,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "How's the weather outside?",
    "vi": "Thời tiết bên ngoài thế nào?",
@@ -1515,10 +1532,13 @@ window.DATA = {
    ],
    "follow": "Is it **different** from where you are? / Are you **planning to go out** soon?",
    "followVi": "Chỗ bạn có khác không? / Bạn sắp ra ngoài à?",
-   "quickRead": "`sunny` [SĂN-ni] · `light breeze` [lait bri:z] · `comfortable` [KĂM-phơ-tơ-bồ] · `sunglasses` [SĂN-gla-sịz] · `different` [ĐÍF-rần]"
+   "quickRead": "`sunny` [SĂN-ni] · `light breeze` [lait bri:z] · `comfortable` [KĂM-phơ-tơ-bồ] · `sunglasses` [SĂN-gla-sịz] · `different` [ĐÍF-rần]",
+   "terms": []
   },
   {
    "id": 7,
+   "n": 7,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "Do you need any help with that?",
    "vi": "Bạn có cần tôi giúp việc đó không?",
@@ -1544,10 +1564,13 @@ window.DATA = {
    ],
    "follow": "Are you **free** for 5 minutes right now?",
    "followVi": "Bây giờ bạn có rảnh 5 phút không?",
-   "quickRead": "`handle` [HAN-đồ] · `second` [SÉ-cần] · `awesome` [O-sầm] · `double-check` [ĐẮP-bồ chek] · `requirements` [rì-QUAI-ờ-mầnz]"
+   "quickRead": "`handle` [HAN-đồ] · `second` [SÉ-cần] · `awesome` [O-sầm] · `double-check` [ĐẮP-bồ chek] · `requirements` [rì-QUAI-ờ-mầnz]",
+   "terms": []
   },
   {
    "id": 8,
+   "n": 8,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "What time is it?",
    "vi": "Mấy giờ rồi?",
@@ -1573,10 +1596,13 @@ window.DATA = {
    ],
    "follow": "Do you have a **call** or **appointment** coming up?",
    "followVi": "Bạn sắp có cuộc gọi hay lịch hẹn nào à?",
-   "quickRead": "`almost` [Ô-mâust] · `noon` [nun] · `quarter past two` [QUO-tờ past tu] · `appointment` [ờ-POIN-mần]"
+   "quickRead": "`almost` [Ô-mâust] · `noon` [nun] · `quarter past two` [QUO-tờ past tu] · `appointment` [ờ-POIN-mần]",
+   "terms": []
   },
   {
    "id": 9,
+   "n": 9,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "Are you feeling okay?",
    "vi": "Bạn thấy trong người ổn không?",
@@ -1602,10 +1628,13 @@ window.DATA = {
    ],
    "follow": "Why do you ask — do I look **tired**? How are you feeling today?",
    "followVi": "Sao bạn hỏi thế — trông tôi mệt lắm à? Hôm nay bạn thấy thế nào?",
-   "quickRead": "`totally fine` [TÂU-tờ-li fain] · `dizzy` [ĐI-zi] · `caught a chill` [ko:t ờ chiu] · `recovering` [rì-KĂ-vơ-ring]"
+   "quickRead": "`totally fine` [TÂU-tờ-li fain] · `dizzy` [ĐI-zi] · `caught a chill` [ko:t ờ chiu] · `recovering` [rì-KĂ-vơ-ring]",
+   "terms": []
   },
   {
    "id": 10,
+   "n": 10,
+   "set": "s1",
    "part": "Chào hỏi, Giấc ngủ, Sức khỏe & Kế hoạch trong ngày",
    "en": "What did you do yesterday?",
    "vi": "Hôm qua bạn đã làm gì?",
@@ -1631,10 +1660,13 @@ window.DATA = {
    ],
    "follow": "How about you? Did you have a **productive** day yesterday?",
    "followVi": "Còn bạn thì sao? Hôm qua bạn có một ngày năng suất chứ?",
-   "quickRead": "`went home` [went hâum] · `productive` [prờ-ĐẮC-tiv] · `discussed` [đì-SKỚST] · `ordered` [O-đờđ] · `wrap up` [ráp ắp]"
+   "quickRead": "`went home` [went hâum] · `productive` [prờ-ĐẮC-tiv] · `discussed` [đì-SKỚST] · `ordered` [O-đờđ] · `wrap up` [ráp ắp]",
+   "terms": []
   },
   {
    "id": 11,
+   "n": 11,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "Have you finished your homework / tasks?",
    "vi": "Bạn đã làm xong bài tập / công việc chưa?",
@@ -1660,10 +1692,13 @@ window.DATA = {
    ],
    "follow": "What about your tasks — are you **done** for today?",
    "followVi": "Còn việc của bạn thì sao — hôm nay xong hết chưa?",
-   "quickRead": "`already` [ô-RE-đi] · `almost done` [Ô-mâust đăn] · `complete` [cầm-PLIT] · `flows` [flâuz] · `updating` [ắp-ĐÂY-ting]"
+   "quickRead": "`already` [ô-RE-đi] · `almost done` [Ô-mâust đăn] · `complete` [cầm-PLIT] · `flows` [flâuz] · `updating` [ắp-ĐÂY-ting]",
+   "terms": []
   },
   {
    "id": 12,
+   "n": 12,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "Have you read any good books recently?",
    "vi": "Gần đây bạn có đọc cuốn sách nào hay không?",
@@ -1689,10 +1724,13 @@ window.DATA = {
    ],
    "follow": "Do you have any good **recommendations** for me?",
    "followVi": "Bạn có cuốn nào hay giới thiệu cho tôi không?",
-   "quickRead": "`recently` [RI-sần-li] · `interesting` [IN-trờ-sting] · `heavy workload` [HE-vi WỚK-lâuđ] · `documents` [ĐÓK-kju-mầnz] · `recommendations` [re-cờ-men-ĐÂY-shầnz]"
+   "quickRead": "`recently` [RI-sần-li] · `interesting` [IN-trờ-sting] · `heavy workload` [HE-vi WỚK-lâuđ] · `documents` [ĐÓK-kju-mầnz] · `recommendations` [re-cờ-men-ĐÂY-shầnz]",
+   "terms": []
   },
   {
    "id": 13,
+   "n": 13,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "What's your favorite TV show?",
    "vi": "Chương trình TV yêu thích của bạn là gì?",
@@ -1718,10 +1756,13 @@ window.DATA = {
    ],
    "follow": "What kind of **shows** do you like to **watch**?",
    "followVi": "Bạn thích xem thể loại chương trình gì?",
-   "quickRead": "`comedy` [KO-mơ-đi] · `traditional` [trờ-ĐI-shơ-nồ] · `series` [SIA-ri:z] · `super entertaining` [SU-pờ en-tờ-TÂY-ning]"
+   "quickRead": "`comedy` [KO-mơ-đi] · `traditional` [trờ-ĐI-shơ-nồ] · `series` [SIA-ri:z] · `super entertaining` [SU-pờ en-tờ-TÂY-ning]",
+   "terms": []
   },
   {
    "id": 14,
+   "n": 14,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "What are you having for lunch?",
    "vi": "Trưa nay bạn ăn gì thế?",
@@ -1747,10 +1788,13 @@ window.DATA = {
    ],
    "follow": "Have you **ordered** lunch yet? / What are you **in the mood for**?",
    "followVi": "Bạn đặt cơm trưa chưa? / Nay bạn thèm món gì?",
-   "quickRead": "`grilled pork` [griuđ po:k] · `decided` [đì-SAI-địđ] · `light` [lait] · `join me` [djoin mi] · `in the mood for` [in đờ mu:đ pho]"
+   "quickRead": "`grilled pork` [griuđ po:k] · `decided` [đì-SAI-địđ] · `light` [lait] · `join me` [djoin mi] · `in the mood for` [in đờ mu:đ pho]",
+   "terms": []
   },
   {
    "id": 15,
+   "n": 15,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "How was work / school today?",
    "vi": "Hôm nay công việc / việc học thế nào?",
@@ -1776,10 +1820,13 @@ window.DATA = {
    ],
    "follow": "How about your day? Was it **busy**?",
    "followVi": "Còn ngày của bạn thế nào? Có bận lắm không?",
-   "quickRead": "`smoothly` [SMU:TH-li] · `intense` [in-TENS] · `several` [SE-vơ-rồ] · `inventory` [IN-vần-tơ-ri] · `solved` [solvđ]"
+   "quickRead": "`smoothly` [SMU:TH-li] · `intense` [in-TENS] · `several` [SE-vơ-rồ] · `inventory` [IN-vần-tơ-ri] · `solved` [solvđ]",
+   "terms": []
   },
   {
    "id": 16,
+   "n": 16,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "Do you have any hobbies?",
    "vi": "Bạn có sở thích gì không?",
@@ -1805,10 +1852,13 @@ window.DATA = {
    ],
    "follow": "What do you like to do in your **free time**?",
    "followVi": "Bạn thích làm gì vào thời gian rảnh?",
-   "quickRead": "`hobbies` [HO-biz] · `hanging out` [HANG-ing aut] · `cozy` [KÂU-zi] · `stay healthy` [stây HEO-thi] · `balance` [BA-lầnz]"
+   "quickRead": "`hobbies` [HO-biz] · `hanging out` [HANG-ing aut] · `cozy` [KÂU-zi] · `stay healthy` [stây HEO-thi] · `balance` [BA-lầnz]",
+   "terms": []
   },
   {
    "id": 17,
+   "n": 17,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "What's your favorite food?",
    "vi": "Món ăn yêu thích của bạn là gì?",
@@ -1834,10 +1884,13 @@ window.DATA = {
    ],
    "follow": "How about you? Do you **like Vietnamese food**?",
    "followVi": "Còn bạn thì sao? Bạn có thích đồ ăn Việt Nam không?",
-   "quickRead": "`especially` [ì-SPÉ-shờ-li] · `hotpot` [HÓT-pot] · `crispy` [KRÍS-pi] · `beef noodles` [bif NU-đồz]"
+   "quickRead": "`especially` [ì-SPÉ-shờ-li] · `hotpot` [HÓT-pot] · `crispy` [KRÍS-pi] · `beef noodles` [bif NU-đồz]",
+   "terms": []
   },
   {
    "id": 18,
+   "n": 18,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "Are you going out tonight?",
    "vi": "Tối nay bạn có đi chơi đâu không?",
@@ -1863,10 +1916,13 @@ window.DATA = {
    ],
    "follow": "What about you? Any **fun plans** for tonight?",
    "followVi": "Còn bạn thì sao? Tối nay có kế hoạch gì vui không?",
-   "quickRead": "`staying home` [STÂY-ing hâum] · `probably` [PRO-bơ-bli] · `wrap up` [ráp ắp] · `save my energy` [seiv mai E-nơ-dji]"
+   "quickRead": "`staying home` [STÂY-ing hâum] · `probably` [PRO-bơ-bli] · `wrap up` [ráp ắp] · `save my energy` [seiv mai E-nơ-dji]",
+   "terms": []
   },
   {
    "id": 19,
+   "n": 19,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "Do you have any plans for the weekend?",
    "vi": "Cuối tuần này bạn có dự định gì chưa?",
@@ -1892,10 +1948,13 @@ window.DATA = {
    ],
    "follow": "How about you? Are you **going anywhere** this weekend?",
    "followVi": "Còn bạn thì sao? Cuối tuần này bạn có đi đâu chơi không?",
-   "quickRead": "`sleep in` [slip in] · `former colleagues` [PHO-mờ KO-ligz] · `prepare` [prì-PE] · `anywhere` [E-ni-we]"
+   "quickRead": "`sleep in` [slip in] · `former colleagues` [PHO-mờ KO-ligz] · `prepare` [prì-PE] · `anywhere` [E-ni-we]",
+   "terms": []
   },
   {
    "id": 20,
+   "n": 20,
+   "set": "s1",
    "part": "Công việc, Giải trí, Ăn uống & Cuối tuần",
    "en": "What time do you usually go to bed?",
    "vi": "Bạn thường đi ngủ lúc mấy giờ?",
@@ -1921,10 +1980,13 @@ window.DATA = {
    ],
    "follow": "What about you? Do you **sleep early**?",
    "followVi": "Còn bạn thì sao? Bạn có ngủ sớm không?",
-   "quickRead": "`midnight` [MÍĐ-nait] · `workload` [WỚK-lâuđ] · `earlier` [Ơ-li-ờ]"
+   "quickRead": "`midnight` [MÍĐ-nait] · `workload` [WỚK-lâuđ] · `earlier` [Ơ-li-ờ]",
+   "terms": []
   },
   {
    "id": 21,
+   "n": 21,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "Do you prefer tea or coffee?",
    "vi": "Bạn thích trà hay cà phê hơn?",
@@ -1950,10 +2012,13 @@ window.DATA = {
    ],
    "follow": "Which one do you **drink** more often?",
    "followVi": "Bạn hay uống loại nào hơn?",
-   "quickRead": "`prefer` [prì-PHƠ] · `definitely` [ĐÉ-phi-nịt-li] · `focused` [PHÂU-cờst] · `switch to` [swítch tu]"
+   "quickRead": "`prefer` [prì-PHƠ] · `definitely` [ĐÉ-phi-nịt-li] · `focused` [PHÂU-cờst] · `switch to` [swítch tu]",
+   "terms": []
   },
   {
    "id": 22,
+   "n": 22,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "Did you exercise today?",
    "vi": "Hôm nay bạn có tập thể dục chưa?",
@@ -1979,10 +2044,13 @@ window.DATA = {
    ],
    "follow": "Did you **work out** today? What kind of **exercise** do you do?",
    "followVi": "Hôm nay bạn tập chưa? Bạn hay tập môn gì thế?",
-   "quickRead": "`unfortunately` [ăn-PHO-chơ-nịt-li] · `stretch` [strétch] · `work out` [wớk aut] · `exercise` [ÉK-sơ-saiz]"
+   "quickRead": "`unfortunately` [ăn-PHO-chơ-nịt-li] · `stretch` [strétch] · `work out` [wớk aut] · `exercise` [ÉK-sơ-saiz]",
+   "terms": []
   },
   {
    "id": 23,
+   "n": 23,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "What's your favorite movie?",
    "vi": "Bộ phim yêu thích của bạn là gì?",
@@ -2008,10 +2076,13 @@ window.DATA = {
    ],
    "follow": "Have you **watched** any good **movies** lately?",
    "followVi": "Dạo này bạn có xem phim nào hay không?",
-   "quickRead": "`action` [ÁC-shần] · `comedies` [KO-mơ-điz] · `meaningful` [MI-ning-phu] · `sci-fi` [SAI-phai] · `cinema` [SI-nơ-mờ] · `recharge` [ri-CHA:DJ]"
+   "quickRead": "`action` [ÁC-shần] · `comedies` [KO-mơ-điz] · `meaningful` [MI-ning-phu] · `sci-fi` [SAI-phai] · `cinema` [SI-nơ-mờ] · `recharge` [ri-CHA:DJ]",
+   "terms": []
   },
   {
    "id": 24,
+   "n": 24,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "Have you seen the latest news?",
    "vi": "Bạn có xem tin tức mới nhất chưa?",
@@ -2037,10 +2108,13 @@ window.DATA = {
    ],
    "follow": "Is there any **big news** today?",
    "followVi": "Hôm nay có tin gì lớn à?",
-   "quickRead": "`happened` [HA-pầnđ] · `headlines` [HEĐ-lainz] · `social media` [SÂU-shồ MI-đi-ờ] · `talking about` [TÓK-ing ờ-baut]"
+   "quickRead": "`happened` [HA-pầnđ] · `headlines` [HEĐ-lainz] · `social media` [SÂU-shồ MI-đi-ờ] · `talking about` [TÓK-ing ờ-baut]",
+   "terms": []
   },
   {
    "id": 25,
+   "n": 25,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "Do you like to cook?",
    "vi": "Bạn có thích nấu ăn không?",
@@ -2066,10 +2140,13 @@ window.DATA = {
    ],
    "follow": "How about you? Are you a **good cook**?",
    "followVi": "Còn bạn thì sao? Bạn nấu ăn ngon không?",
-   "quickRead": "`eat out` [it aut] · `simple meals` [SIM-pồ miuz] · `convenient` [cần-VI-ni-ần] · `cook` [kuk]"
+   "quickRead": "`eat out` [it aut] · `simple meals` [SIM-pồ miuz] · `convenient` [cần-VI-ni-ần] · `cook` [kuk]",
+   "terms": []
   },
   {
    "id": 26,
+   "n": 26,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "How do you usually spend your evenings?",
    "vi": "Buổi tối bạn thường làm gì?",
@@ -2095,10 +2172,13 @@ window.DATA = {
    ],
    "follow": "What's your **evening routine** like?",
    "followVi": "Buổi tối của bạn thường diễn ra thế nào?",
-   "quickRead": "`practice` [PRÁK-ti-s] · `scrolling` [SKRÂU-ling] · `urgent` [Ơ-djần] · `routine` [ru-TIN]"
+   "quickRead": "`practice` [PRÁK-ti-s] · `scrolling` [SKRÂU-ling] · `urgent` [Ơ-djần] · `routine` [ru-TIN]",
+   "terms": []
   },
   {
    "id": 27,
+   "n": 27,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "Are you a morning person or a night owl?",
    "vi": "Bạn là người thích dậy sớm hay cú đêm?",
@@ -2124,10 +2204,13 @@ window.DATA = {
    ],
    "follow": "How about you? Can you **wake up early** easily?",
    "followVi": "Còn bạn thì sao? Bạn dậy sớm có dễ không?",
-   "quickRead": "`morning person` [MO-ning PƠ-sần] · `night owl` [nait au-ồ] · `quiet` [QUAI-ợt] · `habit` [HA-bịt] · `health` [heoth]"
+   "quickRead": "`morning person` [MO-ning PƠ-sần] · `night owl` [nait au-ồ] · `quiet` [QUAI-ợt] · `habit` [HA-bịt] · `health` [heoth]",
+   "terms": []
   },
   {
    "id": 28,
+   "n": 28,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "What's your favorite season?",
    "vi": "Bạn thích mùa nào nhất trong năm?",
@@ -2153,10 +2236,13 @@ window.DATA = {
    ],
    "follow": "Which **season** do you **enjoy** the most?",
    "followVi": "Bạn thích mùa nào nhất?",
-   "quickRead": "`autumn` [O-tầm] · `spring` [spring] · `breezy` [BRI-zi] · `perfect` [PƠ-phịkt] · `enjoy` [in-DJOI]"
+   "quickRead": "`autumn` [O-tầm] · `spring` [spring] · `breezy` [BRI-zi] · `perfect` [PƠ-phịkt] · `enjoy` [in-DJOI]",
+   "terms": []
   },
   {
    "id": 29,
+   "n": 29,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "Do you have any pets?",
    "vi": "Bạn có nuôi thú cưng nào không?",
@@ -2182,10 +2268,13 @@ window.DATA = {
    ],
    "follow": "Do you have a **dog** or a **cat** at home?",
    "followVi": "Nhà bạn có nuôi chó hay mèo không?",
-   "quickRead": "`pets` [pets] · `veterinary` [VE-tơ-rơ-ne-ri] · `software` [SÓP-we] · `adopt` [ờ-ĐÓPT] · `future` [PHJU-chờ]"
+   "quickRead": "`pets` [pets] · `veterinary` [VE-tơ-rơ-ne-ri] · `software` [SÓP-we] · `adopt` [ờ-ĐÓPT] · `future` [PHJU-chờ]",
+   "terms": []
   },
   {
    "id": 30,
+   "n": 30,
+   "set": "s1",
    "part": "Thói quen, Sở thích & Giải trí",
    "en": "What's your favorite sport?",
    "vi": "Môn thể thao yêu thích của bạn là gì?",
@@ -2211,10 +2300,13 @@ window.DATA = {
    ],
    "follow": "Do you **play** any **sports** regularly?",
    "followVi": "Bạn có chơi môn thể thao nào thường xuyên không?",
-   "quickRead": "`badminton` [BÁĐ-min-tần] · `shoes` [shu:z] · `clear my mind` [klia mai mainđ] · `matches` [MÁTCH-ịz] · `regularly` [RE-gju-lơ-li]"
+   "quickRead": "`badminton` [BÁĐ-min-tần] · `shoes` [shu:z] · `clear my mind` [klia mai mainđ] · `matches` [MÁTCH-ịz] · `regularly` [RE-gju-lơ-li]",
+   "terms": []
   },
   {
    "id": 31,
+   "n": 31,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "Did you call your family recently?",
    "vi": "Gần đây bạn có gọi điện về cho gia đình không?",
@@ -2240,10 +2332,13 @@ window.DATA = {
    ],
    "follow": "How often do you **talk to** your **family**?",
    "followVi": "Bạn có hay gọi nói chuyện với gia đình không?",
-   "quickRead": "`parents` [PE-rầns] · `check on` [chek on] · `text` [tekst] · `make sure` [meik shua]"
+   "quickRead": "`parents` [PE-rầns] · `check on` [chek on] · `text` [tekst] · `make sure` [meik shua]",
+   "terms": []
   },
   {
    "id": 32,
+   "n": 32,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "What's your favorite song?",
    "vi": "Bài hát yêu thích của bạn là gì?",
@@ -2269,10 +2364,13 @@ window.DATA = {
    ],
    "follow": "What **kind of music** do you **listen to**?",
    "followVi": "Bạn hay nghe thể loại nhạc gì?",
-   "quickRead": "`ballads` [BA-lờđz] · `acoustic` [ờ-KU-stịk] · `depends on` [đì-PENZ on] · `mood` [mu:đ] · `upbeat` [ắp-BIT]"
+   "quickRead": "`ballads` [BA-lờđz] · `acoustic` [ờ-KU-stịk] · `depends on` [đì-PENZ on] · `mood` [mu:đ] · `upbeat` [ắp-BIT]",
+   "terms": []
   },
   {
    "id": 33,
+   "n": 33,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "Are you reading any interesting articles?",
    "vi": "Bạn có đang đọc bài báo nào thú vị không?",
@@ -2298,10 +2396,13 @@ window.DATA = {
    ],
    "follow": "Have you **come across** anything **interesting** today?",
    "followVi": "Hôm nay bạn có đọc được gì hay ho không?",
-   "quickRead": "`articles` [A-ti-kồz] · `technology` [ték-NO-lơ-dji] · `user flows` [JU-zờ flâuz] · `reminded` [rì-MAIN-địđ] · `come across` [kăm ờ-KROS]"
+   "quickRead": "`articles` [A-ti-kồz] · `technology` [ték-NO-lơ-dji] · `user flows` [JU-zờ flâuz] · `reminded` [rì-MAIN-địđ] · `come across` [kăm ờ-KROS]",
+   "terms": []
   },
   {
    "id": 34,
+   "n": 34,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "How do you commute to work / school?",
    "vi": "Bạn đi làm / đi học bằng phương tiện gì?",
@@ -2327,10 +2428,13 @@ window.DATA = {
    ],
    "follow": "How long does your **commute** take?",
    "followVi": "Bạn đi làm mất bao lâu?",
-   "quickRead": "`commute` [cờ-MJU:T] · `motorbike` [MÂU-tơ-baik] · `hybrid model` [HAI-brịđ MO-đồ] · `quite close` [quai-t klâuz]"
+   "quickRead": "`commute` [cờ-MJU:T] · `motorbike` [MÂU-tơ-baik] · `hybrid model` [HAI-brịđ MO-đồ] · `quite close` [quai-t klâuz]",
+   "terms": []
   },
   {
    "id": 35,
+   "n": 35,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "Do you have any travel plans?",
    "vi": "Bạn có kế hoạch đi du lịch nào chưa?",
@@ -2356,10 +2460,13 @@ window.DATA = {
    ],
    "follow": "Are you **planning** a trip anytime **soon**?",
    "followVi": "Bạn có sắp đi du lịch đâu không?",
-   "quickRead": "`focusing` [PHÂU-cơ-sing] · `short trip` [sho:t trip] · `booked` [bukt] · `phase` [pheiz] · `peaceful` [PIS-phu]"
+   "quickRead": "`focusing` [PHÂU-cơ-sing] · `short trip` [sho:t trip] · `booked` [bukt] · `phase` [pheiz] · `peaceful` [PIS-phu]",
+   "terms": []
   },
   {
    "id": 36,
+   "n": 36,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "How do you relax after a long day?",
    "vi": "Bạn thư giãn thế nào sau một ngày dài làm việc?",
@@ -2385,10 +2492,13 @@ window.DATA = {
    ],
    "follow": "What's your favorite way to **unwind**?",
    "followVi": "Cách xả hơi yêu thích của bạn là gì?",
-   "quickRead": "`shower` [SHAU-ờ] · `unwind` [ăn-WAIND] · `step away` [step ờ-WÂY] · `tasty` [TÂY-sti]"
+   "quickRead": "`shower` [SHAU-ờ] · `unwind` [ăn-WAIND] · `step away` [step ờ-WÂY] · `tasty` [TÂY-sti]",
+   "terms": []
   },
   {
    "id": 37,
+   "n": 37,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "What's your favorite holiday destination?",
    "vi": "Điểm đến du lịch yêu thích của bạn là đâu?",
@@ -2414,10 +2524,13 @@ window.DATA = {
    ],
    "follow": "Where is your **dream destination**? / Have you **been** to Vietnam's beaches?",
    "followVi": "Điểm đến mơ ước của bạn là đâu? / Bạn đi biển ở Việt Nam bao giờ chưa?",
-   "quickRead": "`destination` [đes-ti-NÂY-shần] · `coastal` [KÂU-stồ] · `seafood` [SI-phu:đ] · `escape` [ì-SKEIP]"
+   "quickRead": "`destination` [đes-ti-NÂY-shần] · `coastal` [KÂU-stồ] · `seafood` [SI-phu:đ] · `escape` [ì-SKEIP]",
+   "terms": []
   },
   {
    "id": 38,
+   "n": 38,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "Are you learning anything new?",
    "vi": "Bạn có đang học thêm kỹ năng/kiến thức mới nào không?",
@@ -2443,10 +2556,13 @@ window.DATA = {
    ],
    "follow": "How about you? Are you **picking up** any new **skills** lately?",
    "followVi": "Còn bạn thì sao? Dạo này bạn có học kỹ năng mới nào không?",
-   "quickRead": "`practicing` [PRÁK-ti-sing] · `practical` [PRÁK-ti-kồ] · `confidently` [KON-phi-đần-li] · `improving` [im-PRU-ving]"
+   "quickRead": "`practicing` [PRÁK-ti-sing] · `practical` [PRÁK-ti-kồ] · `confidently` [KON-phi-đần-li] · `improving` [im-PRU-ving]",
+   "terms": []
   },
   {
    "id": 39,
+   "n": 39,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "How often do you exercise?",
    "vi": "Bạn có hay tập thể dục không / Bao lâu tập 1 lần?",
@@ -2472,10 +2588,13 @@ window.DATA = {
    ],
    "follow": "How about you? Do you have a **workout routine**?",
    "followVi": "Còn bạn thì sao? Bạn có lịch tập đều đặn không?",
-   "quickRead": "`mostly` [MÂUST-li] · `once a week` [wăns ờ wik] · `skip` [skip] · `get back on track` [gét bắk on trắc] · `at least` [ắt list]"
+   "quickRead": "`mostly` [MÂUST-li] · `once a week` [wăns ờ wik] · `skip` [skip] · `get back on track` [gét bắk on trắc] · `at least` [ắt list]",
+   "terms": []
   },
   {
    "id": 40,
+   "n": 40,
+   "set": "s1",
    "part": "Gia đình, Âm nhạc, Đi lại, Du lịch & Phát triển bản thân",
    "en": "What's your favorite way to spend a day off?",
    "vi": "Cách yêu thích của bạn để tận hưởng một ngày nghỉ là gì?",
@@ -2501,7 +2620,3285 @@ window.DATA = {
    ],
    "follow": "What does your **perfect day off** look like?",
    "followVi": "Một ngày nghỉ hoàn hảo của bạn trông như thế nào?",
-   "quickRead": "`waking up slowly` [WÂY-king ắp SLÂU-li] · `ideal` [ai-ĐI-ồ] · `alarm` [ờ-LA:M] · `balance` [BA-lầnz]"
+   "quickRead": "`waking up slowly` [WÂY-king ắp SLÂU-li] · `ideal` [ai-ĐI-ồ] · `alarm` [ờ-LA:M] · `balance` [BA-lầnz]",
+   "terms": []
+  },
+  {
+   "id": 101,
+   "n": 1,
+   "set": "s2",
+   "part": "Work or studies",
+   "en": "What do you do, work or study?",
+   "vi": "Bạn đi làm hay đi học?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đi làm",
+     "en": "I **work**. I'm a **business analyst**.",
+     "vi": "Tôi đi làm. Tôi là chuyên viên phân tích nghiệp vụ."
+    },
+    {
+     "k": "y",
+     "label": "Nói việc chính",
+     "en": "I work as a **BA** in a software company. I write **requirements** for our **product**.",
+     "vi": "Tôi làm BA ở một công ty phần mềm. Tôi viết yêu cầu cho sản phẩm của bọn tôi."
+    },
+    {
+     "k": "b",
+     "label": "Kể một ngày làm việc",
+     "en": "I'm a business analyst, so I work between **clients** and the **dev team**. I **collect requirements**, write **user stories**, and sometimes I **demo** new **features** to clients. It's **demanding**, but I like it.",
+     "vi": "Tôi là BA nên làm cầu nối giữa khách hàng và đội lập trình. Tôi thu thập yêu cầu, viết user story, thỉnh thoảng demo tính năng mới cho khách. Việc khá vất vả nhưng tôi thích."
+    }
+   ],
+   "follow": "How about you? What do you do?",
+   "followVi": "Còn bạn thì sao? Bạn làm nghề gì?",
+   "quickRead": "`business analyst` [BÍZ-nịs Á-nờ-lịst] · `requirements` [ri-KUÁI-ờ-mầnts] · `product` [PRÓ-đắct] · `user stories` [DIU-zờ STO-riz] · `features` [PHI-chờz] · `demanding` [đi-MÉN-đing]",
+   "terms": [
+    {
+     "en": "requirement",
+     "vi": "yêu cầu"
+    },
+    {
+     "en": "user story",
+     "vi": "câu chuyện người dùng"
+    },
+    {
+     "en": "dev team",
+     "vi": "đội lập trình"
+    },
+    {
+     "en": "demo",
+     "vi": "trình diễn sản phẩm"
+    },
+    {
+     "en": "demanding",
+     "vi": "đòi hỏi cao"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "n": 2,
+   "set": "s2",
+   "part": "Work or studies",
+   "en": "Do you prefer studying alone or with others?",
+   "vi": "Bạn thích học một mình hay học với người khác?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Học một mình",
+     "en": "I prefer studying **alone**.",
+     "vi": "Tôi thích học một mình hơn."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Alone, because I need a **quiet** place to **focus**. I usually study English on my **phone** after work.",
+     "vi": "Một mình, vì tôi cần chỗ yên tĩnh để tập trung. Tôi hay học tiếng Anh trên điện thoại sau giờ làm."
+    },
+    {
+     "k": "b",
+     "label": "Tùy việc",
+     "en": "It **depends**. I learn new words alone, because I need **concentration**. But for work topics, I like to **collaborate** with my team. We **share** what we know, and I learn faster.",
+     "vi": "Tùy. Học từ mới thì tôi học một mình vì cần tập trung. Nhưng chủ đề công việc thì tôi thích cùng làm với team: mỗi người chia sẻ cái mình biết, tôi học nhanh hơn."
+    }
+   ],
+   "follow": "What about you? Do you like studying with friends?",
+   "followVi": "Còn bạn? Bạn có thích học cùng bạn bè không?",
+   "quickRead": "`alone` [ờ-LÂUN] · `quiet` [KUAI-ợt] · `focus` [PHÂU-cợs] · `depends` [đi-PÉNĐZ] · `concentration` [con-sần-TRÊI-shần] · `collaborate` [cờ-LÁ-bờ-rêit]",
+   "terms": [
+    {
+     "en": "collaborate",
+     "vi": "cộng tác"
+    },
+    {
+     "en": "concentration",
+     "vi": "sự tập trung"
+    },
+    {
+     "en": "share",
+     "vi": "chia sẻ"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "n": 3,
+   "set": "s2",
+   "part": "Computers/tablets",
+   "en": "Would you like to use a computer or tablet?",
+   "vi": "Bạn thích dùng máy tính hay máy tính bảng?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Máy tính",
+     "en": "A **computer**. I use it **every day**.",
+     "vi": "Máy tính. Ngày nào tôi cũng dùng."
+    },
+    {
+     "k": "y",
+     "label": "Vì công việc",
+     "en": "A computer, because I need a **big screen** for work. I use my **tablet** only to **watch videos**.",
+     "vi": "Máy tính, vì làm việc tôi cần màn hình to. Máy tính bảng tôi chỉ dùng để xem video."
+    },
+    {
+     "k": "b",
+     "label": "So sánh hai thứ",
+     "en": "For work, a **laptop** is better. I write **documents**, draw **flows**, and join **online meetings** all day. A tablet is **lighter**, so I take it when I **travel**.",
+     "vi": "Làm việc thì laptop tốt hơn. Cả ngày tôi viết tài liệu, vẽ luồng, họp online. Máy tính bảng nhẹ hơn nên tôi mang theo khi đi xa."
+    }
+   ],
+   "follow": "Which one do you use more?",
+   "followVi": "Bạn dùng cái nào nhiều hơn?",
+   "quickRead": "`computer` [cầm-PIU-tờ] · `tablet` [TÁB-lợt] · `screen` [scrin] · `laptop` [LÁP-top] · `documents` [ĐÓ-kiu-mầnts] · `lighter` [LAI-tờ]",
+   "terms": [
+    {
+     "en": "document",
+     "vi": "tài liệu"
+    },
+    {
+     "en": "flow",
+     "vi": "luồng"
+    },
+    {
+     "en": "online meeting",
+     "vi": "họp trực tuyến"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "n": 4,
+   "set": "s2",
+   "part": "Computers/tablets",
+   "en": "In what conditions would you use a computer or tablet?",
+   "vi": "Khi nào bạn dùng máy tính hoặc máy tính bảng?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đi làm",
+     "en": "I use a computer **at work**.",
+     "vi": "Tôi dùng máy tính ở chỗ làm."
+    },
+    {
+     "k": "y",
+     "label": "Làm ở nhà và văn phòng",
+     "en": "I use my laptop at the **office** and at **home**, because I work **hybrid**.",
+     "vi": "Tôi dùng laptop ở văn phòng và ở nhà, vì tôi làm hybrid."
+    },
+    {
+     "k": "b",
+     "label": "Việc cụ thể",
+     "en": "I use my laptop when I need to **write specs** or **prepare a demo**. When I'm **on the go**, I just **check messages** on my phone. I only use a tablet to **read** at night.",
+     "vi": "Tôi dùng laptop khi cần viết đặc tả hoặc chuẩn bị demo. Lúc đang đi ngoài đường thì tôi chỉ xem tin nhắn trên điện thoại. Máy tính bảng tôi chỉ dùng để đọc buổi tối."
+    }
+   ],
+   "follow": "Do you work from home too?",
+   "followVi": "Bạn cũng làm ở nhà à?",
+   "quickRead": "`office` [Ó-phịs] · `hybrid` [HAI-brịđ] · `specs` [specs] · `prepare` [pri-PE-ờ] · `on the go` [on đờ gâu] · `messages` [MÉ-sị-dịz]",
+   "terms": [
+    {
+     "en": "hybrid",
+     "vi": "làm nửa ở nhà nửa văn phòng"
+    },
+    {
+     "en": "spec",
+     "vi": "đặc tả"
+    },
+    {
+     "en": "prepare a demo",
+     "vi": "chuẩn bị buổi demo"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "n": 5,
+   "set": "s2",
+   "part": "Computers/tablets",
+   "en": "When was the first time you used a computer or tablet?",
+   "vi": "Lần đầu bạn dùng máy tính là khi nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Hồi nhỏ",
+     "en": "When I was a **child**, at **school**.",
+     "vi": "Hồi nhỏ, ở trường."
+    },
+    {
+     "k": "y",
+     "label": "Nhớ chút",
+     "en": "I think I was **ten**. We had a **computer class** at school, and I played **simple games**.",
+     "vi": "Hình như năm tôi mười tuổi. Ở trường có giờ tin học, tôi chơi mấy trò đơn giản."
+    },
+    {
+     "k": "b",
+     "label": "Kể và nối với bây giờ",
+     "en": "My first time was in a computer class at **primary school**. I only knew how to **type** and play games. Now I use a computer **for everything**, from **emails** to **product backlogs**.",
+     "vi": "Lần đầu là ở giờ tin học hồi tiểu học. Hồi đó tôi chỉ biết gõ chữ và chơi game. Giờ việc gì tôi cũng dùng máy tính, từ email tới backlog sản phẩm."
+    }
+   ],
+   "follow": "Do you remember your first computer?",
+   "followVi": "Bạn còn nhớ cái máy tính đầu tiên của mình không?",
+   "quickRead": "`child` [chaiđ] · `class` [clas] · `simple` [SÍM-pồ] · `primary` [PRAI-me-ri] · `type` [taip] · `backlog` [BÁC-log]",
+   "terms": [
+    {
+     "en": "product backlog",
+     "vi": "danh sách việc của sản phẩm"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "n": 6,
+   "set": "s2",
+   "part": "Computers/tablets",
+   "en": "What would your life be like without computers or tablets?",
+   "vi": "Không có máy tính thì cuộc sống của bạn sẽ ra sao?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Rất khó",
+     "en": "It would be very **hard**.",
+     "vi": "Sẽ rất khó khăn."
+    },
+    {
+     "k": "y",
+     "label": "Vì công việc",
+     "en": "Very hard. I **can't do my job** without a computer. All our **tools** are **online**.",
+     "vi": "Rất khó. Không có máy tính thì tôi không làm việc được. Mọi công cụ của bọn tôi đều online."
+    },
+    {
+     "k": "b",
+     "label": "Hình dung",
+     "en": "Honestly, I **would lose** my job! Everything I do is on a computer: **requirements**, **documentation**, **meetings**. But **maybe** I **would** read more books and **sleep earlier**.",
+     "vi": "Thật lòng là tôi sẽ mất việc! Mọi thứ tôi làm đều trên máy tính: yêu cầu, tài liệu, họp. Nhưng biết đâu tôi sẽ đọc sách nhiều hơn và ngủ sớm hơn."
+    }
+   ],
+   "follow": "Could you live without your phone for a day?",
+   "followVi": "Bạn sống được một ngày không có điện thoại không?",
+   "quickRead": "`hard` [haađ] · `tools` [tulz] · `online` [ON-lain] · `would lose` [guđ luz] · `documentation` [đo-kiu-men-TÊI-shần] · `earlier` [Ơ-li-ờ]",
+   "terms": [
+    {
+     "en": "tool",
+     "vi": "công cụ"
+    },
+    {
+     "en": "documentation",
+     "vi": "tài liệu"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "n": 7,
+   "set": "s2",
+   "part": "Computers/tablets",
+   "en": "In what conditions would it be difficult for you to use a computer or tablet?",
+   "vi": "Khi nào bạn khó dùng máy tính hoặc máy tính bảng?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không có mạng",
+     "en": "When there is **no internet**.",
+     "vi": "Khi không có mạng."
+    },
+    {
+     "k": "y",
+     "label": "Mạng và pin",
+     "en": "When the **Wi-Fi** is **slow** or my **battery** is **low**. Then I can't **join** my meetings.",
+     "vi": "Khi Wi-Fi chậm hoặc máy sắp hết pin. Lúc đó tôi không vào họp được."
+    },
+    {
+     "k": "b",
+     "label": "Chuyện thật ở chỗ làm",
+     "en": "The worst time is when the internet **goes down** **right before** a **client demo**. Now I always **keep a backup**: I **download** my **slides** and use my phone as a **hotspot**.",
+     "vi": "Tệ nhất là lúc mạng sập ngay trước buổi demo cho khách. Giờ tôi luôn có phương án dự phòng: tải slide về máy và phát Wi-Fi từ điện thoại."
+    }
+   ],
+   "follow": "Has that ever happened to you?",
+   "followVi": "Bạn đã bao giờ gặp chuyện đó chưa?",
+   "quickRead": "`internet` [IN-tờ-nét] · `battery` [BÁ-tờ-ri] · `goes down` [gâuz đaun] · `backup` [BÁC-ắp] · `download` [ĐAUN-lâuđ] · `hotspot` [HÓT-spot]",
+   "terms": [
+    {
+     "en": "client demo",
+     "vi": "buổi demo cho khách"
+    },
+    {
+     "en": "backup",
+     "vi": "phương án dự phòng"
+    },
+    {
+     "en": "hotspot",
+     "vi": "phát Wi-Fi từ điện thoại"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "n": 8,
+   "set": "s2",
+   "part": "Opportunities",
+   "en": "Do you often get new opportunities?",
+   "vi": "Bạn có hay có cơ hội mới không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thỉnh thoảng",
+     "en": "**Sometimes**, at work.",
+     "vi": "Thỉnh thoảng, ở chỗ làm."
+    },
+    {
+     "k": "y",
+     "label": "Ví dụ",
+     "en": "Yes, sometimes. Last month my **manager** asked me to **lead** a **demo** for a new client.",
+     "vi": "Có, thỉnh thoảng. Tháng trước quản lý giao tôi dẫn buổi demo cho một khách mới."
+    },
+    {
+     "k": "b",
+     "label": "Nói thêm cảm nghĩ",
+     "en": "Yes, in my job new **opportunities come up** quite often, like a **new project** or a new **domain**. Each one is a **chance** to learn. Learning English is also an opportunity: it helps me **talk to** more **stakeholders**.",
+     "vi": "Có, trong công việc cơ hội mới đến khá thường xuyên, như dự án mới hay lĩnh vực mới. Mỗi lần là một dịp để học. Học tiếng Anh cũng là một cơ hội: nó giúp tôi nói chuyện được với nhiều bên liên quan hơn."
+    }
+   ],
+   "follow": "What about you? Any new opportunities this year?",
+   "followVi": "Còn bạn? Năm nay có cơ hội gì mới không?",
+   "quickRead": "`opportunities` [o-pờ-TIU-nị-tiz] · `manager` [MÁ-nị-giờ] · `lead` [liđ] · `come up` [cắm ắp] · `domain` [đâu-MÊIN] · `stakeholders` [STÊIK-hâul-đờz]",
+   "terms": [
+    {
+     "en": "lead a demo",
+     "vi": "dẫn buổi demo"
+    },
+    {
+     "en": "project",
+     "vi": "dự án"
+    },
+    {
+     "en": "domain",
+     "vi": "lĩnh vực nghiệp vụ"
+    },
+    {
+     "en": "stakeholder",
+     "vi": "bên liên quan"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "n": 9,
+   "set": "s2",
+   "part": "Opportunities",
+   "en": "Do you like taking on new opportunities?",
+   "vi": "Bạn có thích nhận cơ hội mới không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thích",
+     "en": "Yes, I **like** it.",
+     "vi": "Có, tôi thích."
+    },
+    {
+     "k": "y",
+     "label": "Thích nhưng hơi lo",
+     "en": "Yes, but I feel a little **nervous** at first, **especially** when I have to **speak English**.",
+     "vi": "Có, nhưng lúc đầu tôi hơi lo, nhất là khi phải nói tiếng Anh."
+    },
+    {
+     "k": "b",
+     "label": "Cách mình làm",
+     "en": "Yes, I do. New things are **scary** at first, but I **grow** a lot. When I **take on** a new task, I **break it into small steps** and **ask questions early**. That way I don't feel **lost**.",
+     "vi": "Có. Việc mới lúc đầu thì sợ, nhưng tôi lớn lên nhiều. Khi nhận một việc mới, tôi chia nó thành từng bước nhỏ và hỏi sớm. Nhờ vậy tôi không bị lạc."
+    }
+   ],
+   "follow": "Are you the kind of person who likes new things?",
+   "followVi": "Bạn có phải kiểu người thích cái mới không?",
+   "quickRead": "`nervous` [NƠ-vợs] · `especially` [ịs-PÉ-shờ-li] · `scary` [SKE-ri] · `take on` [têik on] · `break it into` [brêik ịt IN-tu] · `lost` [lost]",
+   "terms": [
+    {
+     "en": "task",
+     "vi": "đầu việc"
+    },
+    {
+     "en": "break into small steps",
+     "vi": "chia nhỏ việc"
+    },
+    {
+     "en": "ask questions early",
+     "vi": "hỏi sớm"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "n": 10,
+   "set": "s2",
+   "part": "Opportunities",
+   "en": "Should people try as many different things as they can?",
+   "vi": "Có nên thử càng nhiều thứ khác nhau càng tốt không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nên",
+     "en": "Yes, I think so.",
+     "vi": "Có, tôi nghĩ vậy."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Yes, because you can **find out** what you **really like**. But **not too many** at the **same time**.",
+     "vi": "Có, vì mình sẽ biết mình thật sự thích gì. Nhưng đừng thử quá nhiều cùng lúc."
+    },
+    {
+     "k": "b",
+     "label": "Cân nhắc",
+     "en": "I think yes, **especially** when you are young. Different jobs give you **transferable skills**: for example, **talking to customers** helped me a lot as a BA. But you also need **follow-through**: try, then **finish** what you start.",
+     "vi": "Tôi nghĩ là nên, nhất là lúc còn trẻ. Mỗi việc khác nhau cho mình những kỹ năng dùng được ở nhiều nơi: ví dụ nói chuyện với khách hàng giúp tôi rất nhiều khi làm BA. Nhưng cũng cần làm tới nơi tới chốn: thử, rồi làm xong cái mình đã bắt đầu."
+    }
+   ],
+   "follow": "Do you like trying new things?",
+   "followVi": "Bạn có thích thử cái mới không?",
+   "quickRead": "`find out` [phaind aut] · `same time` [sêim taim] · `transferable` [trans-PHƠ-rờ-bồ] · `skills` [skilz] · `customers` [CẮS-tờ-mờz] · `follow-through` [PHÓ-lâu thru]",
+   "terms": [
+    {
+     "en": "transferable skill",
+     "vi": "kỹ năng dùng được ở nhiều việc"
+    },
+    {
+     "en": "follow-through",
+     "vi": "làm tới nơi tới chốn"
+    },
+    {
+     "en": "customer",
+     "vi": "khách hàng"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "n": 11,
+   "set": "s2",
+   "part": "Opportunities",
+   "en": "Did you have any opportunities to take part in new activities as a child?",
+   "vi": "Hồi nhỏ bạn có cơ hội tham gia hoạt động mới nào không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có, ở trường",
+     "en": "Yes, at school.",
+     "vi": "Có, ở trường."
+    },
+    {
+     "k": "y",
+     "label": "Một ví dụ",
+     "en": "Yes. I **joined** a **drawing club** at school, and I **loved** it.",
+     "vi": "Có. Tôi vào câu lạc bộ vẽ ở trường và rất thích."
+    },
+    {
+     "k": "b",
+     "label": "Nối với bây giờ",
+     "en": "Yes, a few. I was in a drawing club and I **took part in** school **events**. It's **funny**, but now I still draw a lot at work: **wireframes** and **flowcharts**!",
+     "vi": "Có vài cái. Tôi ở câu lạc bộ vẽ và tham gia các sự kiện của trường. Buồn cười là giờ đi làm tôi vẫn vẽ nhiều: wireframe và sơ đồ luồng!"
+    }
+   ],
+   "follow": "What did you do after school as a kid?",
+   "followVi": "Hồi nhỏ tan học bạn hay làm gì?",
+   "quickRead": "`joined` [giointđ] · `drawing` [ĐRO-ing] · `took part in` [túc paat in] · `events` [i-VÉNTS] · `wireframes` [QUAI-ờ-phrêimz] · `flowcharts` [PHLÂU-chaats]",
+   "terms": [
+    {
+     "en": "wireframe",
+     "vi": "bản phác giao diện"
+    },
+    {
+     "en": "flowchart",
+     "vi": "sơ đồ luồng"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "n": 12,
+   "set": "s2",
+   "part": "Tiredness",
+   "en": "When you feel tired, do you still go out with your friends?",
+   "vi": "Khi mệt bạn có còn đi chơi với bạn bè không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không",
+     "en": "No, I **stay home**.",
+     "vi": "Không, tôi ở nhà."
+    },
+    {
+     "k": "y",
+     "label": "Tùy",
+     "en": "Not usually. I **prefer** to **rest** at home, but I go if it's a **close friend**.",
+     "vi": "Thường là không. Tôi thích nghỉ ở nhà hơn, nhưng nếu là bạn thân thì tôi vẫn đi."
+    },
+    {
+     "k": "b",
+     "label": "Có lý do",
+     "en": "It depends. After a long day of **meetings**, I just want to **unwind** at home. But **sometimes** a short dinner with friends **gives me energy**, so I go for an hour.",
+     "vi": "Tùy. Sau một ngày họp liên tục, tôi chỉ muốn ở nhà xả hơi. Nhưng đôi khi một bữa tối ngắn với bạn bè lại giúp tôi có thêm năng lượng, nên tôi đi tầm một tiếng."
+    }
+   ],
+   "follow": "What about you? Do you go out when you're tired?",
+   "followVi": "Còn bạn? Mệt thì bạn có đi chơi không?",
+   "quickRead": "`stay home` [stêi hâum] · `prefer` [pri-PHƠ] · `rest` [rest] · `close friend` [clâus phrenđ] · `unwind` [ăn-QUAINĐ] · `energy` [É-nờ-gi]",
+   "terms": [
+    {
+     "en": "meeting",
+     "vi": "cuộc họp"
+    },
+    {
+     "en": "unwind",
+     "vi": "xả hơi sau giờ làm"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "n": 13,
+   "set": "s2",
+   "part": "Tiredness",
+   "en": "What do you do when you feel tired?",
+   "vi": "Khi mệt bạn làm gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nghỉ",
+     "en": "I **take a break**.",
+     "vi": "Tôi nghỉ một chút."
+    },
+    {
+     "k": "y",
+     "label": "Cụ thể",
+     "en": "I **drink some water**, **walk around** a little, or **take a short nap**.",
+     "vi": "Tôi uống chút nước, đi lại một lát, hoặc chợp mắt một chút."
+    },
+    {
+     "k": "b",
+     "label": "Ở chỗ làm",
+     "en": "At work, I **step away from** my screen for **five minutes** and get some **fresh air**. If I still feel tired, I do **easy tasks** first, like **updating tickets**, and **save** the hard thinking **for later**.",
+     "vi": "Ở chỗ làm, tôi rời màn hình năm phút và ra hít thở không khí. Nếu vẫn mệt, tôi làm việc dễ trước, như cập nhật ticket, để việc cần suy nghĩ nhiều cho lúc sau."
+    }
+   ],
+   "follow": "Do you drink coffee when you're tired?",
+   "followVi": "Mệt thì bạn có uống cà phê không?",
+   "quickRead": "`take a break` [têik ờ brêik] · `nap` [náp] · `step away` [step ờ-QUÊI] · `fresh air` [phresh e-ờ] · `updating` [ắp-ĐÊI-ting] · `tickets` [TÍ-kịts]",
+   "terms": [
+    {
+     "en": "update a ticket",
+     "vi": "cập nhật ticket/đầu việc"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "n": 14,
+   "set": "s2",
+   "part": "Tiredness",
+   "en": "When would you feel tired?",
+   "vi": "Khi nào bạn thấy mệt?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Cuối ngày",
+     "en": "At the **end of the day**.",
+     "vi": "Lúc cuối ngày."
+    },
+    {
+     "k": "y",
+     "label": "Vì họp",
+     "en": "When I have **too many meetings** in one day. I talk a lot, so I get tired.",
+     "vi": "Khi một ngày có quá nhiều cuộc họp. Tôi nói nhiều nên mệt."
+    },
+    {
+     "k": "b",
+     "label": "Lý do sâu hơn",
+     "en": "I feel tired when I **switch** between too many things: a meeting, then a **bug**, then a **client question**. This **context-switching** **drains** my energy more than one long task.",
+     "vi": "Tôi mệt khi phải chuyển qua lại giữa quá nhiều việc: họp, rồi một lỗi, rồi câu hỏi của khách. Việc nhảy qua nhảy lại này rút năng lượng hơn cả làm một việc dài."
+    }
+   ],
+   "follow": "What makes you tired at work?",
+   "followVi": "Ở chỗ làm cái gì làm bạn mệt?",
+   "quickRead": "`end of the day` [enđ ợv đờ đêi] · `too many` [tu MÉ-ni] · `switch` [suých] · `bug` [bắg] · `context-switching` [CÓN-tecst SUÝCH-ing] · `drains` [đrêinz]",
+   "terms": [
+    {
+     "en": "bug",
+     "vi": "lỗi phần mềm"
+    },
+    {
+     "en": "context-switching",
+     "vi": "chuyển qua lại giữa nhiều việc"
+    },
+    {
+     "en": "client question",
+     "vi": "câu hỏi của khách"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "n": 15,
+   "set": "s2",
+   "part": "Tiredness",
+   "en": "Do you often feel tired?",
+   "vi": "Bạn có hay thấy mệt không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không nhiều",
+     "en": "Not **very often**.",
+     "vi": "Không thường xuyên lắm."
+    },
+    {
+     "k": "y",
+     "label": "Tùy tuần",
+     "en": "Sometimes, **especially** before a **release**, because we work **late**.",
+     "vi": "Thỉnh thoảng, nhất là trước đợt release, vì phải làm muộn."
+    },
+    {
+     "k": "b",
+     "label": "Cách giữ sức",
+     "en": "Not too often now. I used to feel tired all the time when I **worked late**. Now I try to **plan my week**, **say no** to some meetings, and sleep **before midnight**. It **really helps**.",
+     "vi": "Giờ thì không thường lắm. Trước đây tôi mệt suốt vì làm khuya. Giờ tôi cố lên kế hoạch cho cả tuần, từ chối bớt vài cuộc họp và ngủ trước nửa đêm. Thấy đỡ hẳn."
+    }
+   ],
+   "follow": "How about you? Do you sleep enough?",
+   "followVi": "Còn bạn? Bạn có ngủ đủ không?",
+   "quickRead": "`very often` [VÉ-ri Ó-phần] · `release` [ri-LÍS] · `late` [lêit] · `used to` [DIUS-tu] · `plan` [plan] · `midnight` [MÍĐ-nait]",
+   "terms": [
+    {
+     "en": "release",
+     "vi": "đợt phát hành phần mềm"
+    },
+    {
+     "en": "plan my week",
+     "vi": "lên kế hoạch tuần"
+    },
+    {
+     "en": "say no",
+     "vi": "từ chối"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "n": 16,
+   "set": "s2",
+   "part": "Feeling Bored",
+   "en": "Do you think childhood is boring or adulthood is boring?",
+   "vi": "Bạn nghĩ tuổi thơ chán hay làm người lớn chán?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Người lớn",
+     "en": "**Adulthood**, I think.",
+     "vi": "Làm người lớn, tôi nghĩ vậy."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Adulthood, because we do the **same things** every day: **work**, **eat**, **sleep**.",
+     "vi": "Làm người lớn, vì ngày nào cũng làm những việc giống nhau: làm, ăn, ngủ."
+    },
+    {
+     "k": "b",
+     "label": "Hai mặt",
+     "en": "**Neither**, really. As a child, I was bored when I had **nothing to do**. As an adult, I'm **rarely** bored, but I'm often **busy**. I think adults have **less free time**, not more **fun**.",
+     "vi": "Thật ra không cái nào cả. Hồi nhỏ tôi chán khi không có gì làm. Lớn rồi tôi hiếm khi chán, nhưng hay bận. Tôi nghĩ người lớn ít thời gian rảnh hơn, chứ không phải ít vui hơn."
+    }
+   ],
+   "follow": "Which part of your life was more fun?",
+   "followVi": "Giai đoạn nào trong đời bạn vui hơn?",
+   "quickRead": "`adulthood` [ờ-ĐẮLT-huđ] · `childhood` [CHAIĐ-huđ] · `same` [sêim] · `neither` [NI-đờ] · `rarely` [RE-ờ-li] · `free time` [phri taim]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "n": 17,
+   "set": "s2",
+   "part": "Feeling Bored",
+   "en": "What do you do when you feel bored?",
+   "vi": "Khi chán bạn làm gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Xem điện thoại",
+     "en": "I **watch videos** on my phone.",
+     "vi": "Tôi xem video trên điện thoại."
+    },
+    {
+     "k": "y",
+     "label": "Làm gì có ích",
+     "en": "I watch **short videos**, or I **open** my English app and learn a few **new words**.",
+     "vi": "Tôi xem video ngắn, hoặc mở app tiếng Anh học vài từ mới."
+    },
+    {
+     "k": "b",
+     "label": "Dùng thời gian",
+     "en": "I try to **turn** boring time into **useful** time. On the bus, I **listen to** English **podcasts**. At home, I **cook** something new or **call** my family. Scrolling is easy, but it doesn't **make me happy**.",
+     "vi": "Tôi cố biến lúc chán thành lúc có ích. Trên xe buýt, tôi nghe podcast tiếng Anh. Ở nhà, tôi nấu món gì đó mới hoặc gọi cho gia đình. Lướt điện thoại thì dễ, nhưng không làm tôi vui."
+    }
+   ],
+   "follow": "What do you do when you have nothing to do?",
+   "followVi": "Lúc không có gì làm bạn hay làm gì?",
+   "quickRead": "`videos` [VÍ-đi-âuz] · `new words` [niu quơđz] · `turn into` [tơn IN-tu] · `useful` [DIÚS-phồ] · `podcasts` [PÓĐ-casts] · `scrolling` [SCRÂU-ling]",
+   "terms": [
+    {
+     "en": "app",
+     "vi": "ứng dụng"
+    },
+    {
+     "en": "scrolling",
+     "vi": "lướt màn hình"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "n": 18,
+   "set": "s2",
+   "part": "Feeling Bored",
+   "en": "When would you feel bored?",
+   "vi": "Khi nào bạn thấy chán?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Lúc chờ",
+     "en": "When I **wait** for a long time.",
+     "vi": "Khi phải chờ lâu."
+    },
+    {
+     "k": "y",
+     "label": "Ví dụ ở chỗ làm",
+     "en": "In **long meetings** when the **topic** is **not about** my work.",
+     "vi": "Trong những cuộc họp dài mà chủ đề không liên quan tới việc của tôi."
+    },
+    {
+     "k": "b",
+     "label": "Việc lặp lại",
+     "en": "I get bored when I do the same task **again and again**, like **copying data** into a **spreadsheet**. **Then** I think: can we **automate** this? Sometimes that **turns into** a new **feature request**!",
+     "vi": "Tôi chán khi phải làm đi làm lại một việc, như chép dữ liệu vào bảng tính. Lúc đó tôi nghĩ: mình tự động hóa việc này được không? Có khi thành luôn một đề nghị tính năng mới!"
+    }
+   ],
+   "follow": "What kind of work is boring for you?",
+   "followVi": "Loại việc nào làm bạn thấy chán?",
+   "quickRead": "`wait` [quêit] · `topic` [TÓ-pic] · `again and again` [ờ-GHEN ợn ờ-GHEN] · `spreadsheet` [SPRÉĐ-shit] · `automate` [O-tờ-mêit] · `feature request` [PHI-chờ ri-QUÉST]",
+   "terms": [
+    {
+     "en": "spreadsheet",
+     "vi": "bảng tính"
+    },
+    {
+     "en": "automate",
+     "vi": "tự động hóa"
+    },
+    {
+     "en": "feature request",
+     "vi": "đề nghị thêm tính năng"
+    },
+    {
+     "en": "data",
+     "vi": "dữ liệu"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "n": 19,
+   "set": "s2",
+   "part": "Feeling Bored",
+   "en": "Do you often feel bored?",
+   "vi": "Bạn có hay thấy chán không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không",
+     "en": "No, not really.",
+     "vi": "Không, không hẳn."
+    },
+    {
+     "k": "y",
+     "label": "Vì bận",
+     "en": "Not really. I'm **busy** with work, and I also study English **in my free time**.",
+     "vi": "Không hẳn. Tôi bận việc, thời gian rảnh lại học tiếng Anh."
+    },
+    {
+     "k": "b",
+     "label": "Thấy chán là tín hiệu",
+     "en": "**Rarely**. My job **changes** every day: new **questions**, new **problems** to solve. When I do feel bored, I take it as a **sign** that I need to **learn something new**.",
+     "vi": "Hiếm khi. Công việc của tôi ngày nào cũng khác: câu hỏi mới, vấn đề mới phải giải. Khi thấy chán, tôi coi đó là dấu hiệu mình cần học thêm cái gì mới."
+    }
+   ],
+   "follow": "Do you get bored easily?",
+   "followVi": "Bạn có dễ chán không?",
+   "quickRead": "`not really` [not RI-ờ-li] · `busy` [BI-zi] · `rarely` [RE-ờ-li] · `changes` [CHÊIN-giz] · `problems` [PRÓ-blầmz] · `sign` [sain]",
+   "terms": [
+    {
+     "en": "problem to solve",
+     "vi": "vấn đề cần giải quyết"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "n": 20,
+   "set": "s2",
+   "part": "Name",
+   "en": "Do you often forget people's names?",
+   "vi": "Bạn có hay quên tên người khác không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **sometimes**.",
+     "vi": "Có, thỉnh thoảng."
+    },
+    {
+     "k": "y",
+     "label": "Lúc nào hay quên",
+     "en": "Yes, **especially** in big meetings with **many new people**.",
+     "vi": "Có, nhất là trong những buổi họp lớn có nhiều người mới."
+    },
+    {
+     "k": "b",
+     "label": "Chuyện ở chỗ làm",
+     "en": "**To be honest**, yes. In a **kick-off meeting**, I can meet ten **stakeholders** at once, and I **forget** half of the names **in five minutes**. Now I **write them down** next to their **roles**.",
+     "vi": "Nói thật là có. Trong buổi họp khởi động dự án, tôi có thể gặp mười bên liên quan một lúc, và quên một nửa số tên chỉ sau năm phút. Giờ tôi ghi tên lại cạnh vai trò của từng người."
+    }
+   ],
+   "follow": "Are you good with names?",
+   "followVi": "Bạn có nhớ tên giỏi không?",
+   "quickRead": "`sometimes` [SẮM-taimz] · `many new people` [MÉ-ni niu PI-pồ] · `honest` [O-nịst] · `kick-off` [KÍC-of] · `forget` [phờ-GHÉT] · `roles` [râulz]",
+   "terms": [
+    {
+     "en": "kick-off meeting",
+     "vi": "buổi họp khởi động dự án"
+    },
+    {
+     "en": "role",
+     "vi": "vai trò"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "n": 21,
+   "set": "s2",
+   "part": "Name",
+   "en": "How do you feel when people can't remember your name?",
+   "vi": "Bạn thấy thế nào khi người khác không nhớ tên mình?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không sao",
+     "en": "It's **okay**. I **don't mind**.",
+     "vi": "Không sao. Tôi không để ý."
+    },
+    {
+     "k": "y",
+     "label": "Hiểu được",
+     "en": "I don't mind. My name is **Vietnamese**, so it's **hard** for some people to **say**.",
+     "vi": "Tôi không để ý. Tên tôi là tên Việt nên có người thấy khó đọc."
+    },
+    {
+     "k": "b",
+     "label": "Cách xử lý",
+     "en": "I **understand**, because I forget names too. I just **say my name again** with a **smile**, and sometimes I **spell it** in the **chat**. I also use an **English name** at work to make it **easier**.",
+     "vi": "Tôi hiểu, vì tôi cũng hay quên tên. Tôi chỉ cười và nói lại tên mình, đôi khi đánh vần trong khung chat. Ở chỗ làm tôi cũng dùng tên tiếng Anh cho mọi người dễ gọi."
+    }
+   ],
+   "follow": "Do people often get your name wrong?",
+   "followVi": "Người ta có hay gọi sai tên bạn không?",
+   "quickRead": "`don't mind` [đâunt maind] · `Vietnamese` [vi-ét-nờ-MÍZ] · `understand` [ăn-đờ-STÉNĐ] · `smile` [smai-ồ] · `spell` [spel] · `easier` [I-zi-ờ]",
+   "terms": [
+    {
+     "en": "chat",
+     "vi": "khung chat trong cuộc họp online"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "n": 22,
+   "set": "s2",
+   "part": "Name",
+   "en": "How do you remember people's names?",
+   "vi": "Bạn nhớ tên người khác bằng cách nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nói lại",
+     "en": "I **say** the name **again**.",
+     "vi": "Tôi nói lại cái tên."
+    },
+    {
+     "k": "y",
+     "label": "Hai cách",
+     "en": "I **repeat** the name when I **talk to** them, and I **check** their name in the meeting **invite**.",
+     "vi": "Tôi nhắc lại tên khi nói chuyện với họ, và xem lại tên trong lời mời họp."
+    },
+    {
+     "k": "b",
+     "label": "Mẹo của mình",
+     "en": "I have a few **tricks**. I repeat the name right away: '**Nice to meet you**, Anna.' I **link** the name to the person's **role**, like 'Anna from **Finance**'. **After** the meeting, I **add notes** to my **contact list**.",
+     "vi": "Tôi có vài mẹo. Tôi nhắc tên ngay: \"Rất vui được gặp chị, Anna.\" Tôi gắn tên với vai trò của người đó, như \"Anna bên Tài chính\". Họp xong, tôi ghi chú vào danh bạ."
+    }
+   ],
+   "follow": "Do you have a trick to remember names?",
+   "followVi": "Bạn có mẹo gì để nhớ tên không?",
+   "quickRead": "`repeat` [ri-PÍT] · `invite` [IN-vait] · `tricks` [tricks] · `link` [linh-k] · `finance` [PHAI-náns] · `contact list` [CÓN-tact list]",
+   "terms": [
+    {
+     "en": "meeting invite",
+     "vi": "lời mời họp"
+    },
+    {
+     "en": "Finance",
+     "vi": "phòng tài chính"
+    },
+    {
+     "en": "contact list",
+     "vi": "danh bạ"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "n": 23,
+   "set": "s2",
+   "part": "Name",
+   "en": "Is it easy for you to remember people's names?",
+   "vi": "Bạn có dễ nhớ tên người khác không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không dễ",
+     "en": "Not really. It's **hard** for me.",
+     "vi": "Không hẳn. Với tôi khó lắm."
+    },
+    {
+     "k": "y",
+     "label": "Tên tiếng Anh khó hơn",
+     "en": "Not very easy. **English names** are **harder** for me than **Vietnamese** names.",
+     "vi": "Không dễ lắm. Tên tiếng Anh khó nhớ hơn tên tiếng Việt."
+    },
+    {
+     "k": "b",
+     "label": "Đang tiến bộ",
+     "en": "It **used to be** hard, **especially** with **foreign** names. But now I meet clients every week, so I **practise** a lot. I **remember faces** **better than** names, so I **connect** the two.",
+     "vi": "Trước đây thì khó, nhất là tên nước ngoài. Nhưng giờ tuần nào tôi cũng gặp khách nên luyện được nhiều. Tôi nhớ mặt giỏi hơn nhớ tên, nên tôi gắn hai cái với nhau."
+    }
+   ],
+   "follow": "Which is easier for you, names or faces?",
+   "followVi": "Với bạn cái nào dễ nhớ hơn, tên hay mặt?",
+   "quickRead": "`harder` [HAA-đờ] · `used to be` [DIUS-tu bi] · `foreign` [PHO-rần] · `practise` [PRÁC-tịs] · `faces` [PHÊI-sịz] · `connect` [cờ-NÉCT]",
+   "terms": [
+    {
+     "en": "client",
+     "vi": "khách hàng"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "n": 24,
+   "set": "s2",
+   "part": "Friends",
+   "en": "How important are friends to you?",
+   "vi": "Bạn bè quan trọng với bạn thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Rất quan trọng",
+     "en": "Very **important**.",
+     "vi": "Rất quan trọng."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Very important. My friends **listen to me** when I have a **bad day**.",
+     "vi": "Rất quan trọng. Bạn bè lắng nghe tôi khi tôi có một ngày tệ."
+    },
+    {
+     "k": "b",
+     "label": "Bạn ở chỗ làm cũng tính",
+     "en": "**Really** important. Some of my **closest** friends are **ex-colleagues**. We **support** each other, **share** job tips, and **celebrate** when someone **gets promoted**.",
+     "vi": "Cực kỳ quan trọng. Vài người bạn thân nhất của tôi là đồng nghiệp cũ. Bọn tôi giúp đỡ nhau, chia sẻ kinh nghiệm đi làm, và ăn mừng khi ai đó được thăng chức."
+    }
+   ],
+   "follow": "What about you? Do you have many friends?",
+   "followVi": "Còn bạn? Bạn có nhiều bạn không?",
+   "quickRead": "`important` [im-PO-tần] · `listen to` [LÍ-sần tu] · `closest` [CLÂU-sịst] · `colleagues` [CÓ-ligz] · `support` [sờ-PÓT] · `promoted` [prờ-MÂU-tịđ]",
+   "terms": [
+    {
+     "en": "colleague",
+     "vi": "đồng nghiệp"
+    },
+    {
+     "en": "ex-colleague",
+     "vi": "đồng nghiệp cũ"
+    },
+    {
+     "en": "get promoted",
+     "vi": "được thăng chức"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "n": 25,
+   "set": "s2",
+   "part": "Friends",
+   "en": "Do you prefer to spend time with one friend or with a group of friends?",
+   "vi": "Bạn thích đi chơi với một người bạn hay một nhóm bạn?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Một người",
+     "en": "**One friend**. It's more **relaxing**.",
+     "vi": "Một người. Thoải mái hơn."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "One or two friends. We can **talk** more **deeply**, and it's **quieter**.",
+     "vi": "Một hai người thôi. Nói chuyện được sâu hơn và yên tĩnh hơn."
+    },
+    {
+     "k": "b",
+     "label": "Tùy lúc",
+     "en": "**Usually** one friend, because I talk **all day** at work and I want something **calm**. But I also enjoy a **group dinner** **once in a while**, like our **team** **year-end party**.",
+     "vi": "Thường là một người, vì cả ngày đi làm tôi nói nhiều rồi, tôi muốn cái gì đó nhẹ nhàng. Nhưng thỉnh thoảng tôi cũng thích ăn tối cả nhóm, như tiệc tất niên của team."
+    }
+   ],
+   "follow": "Which do you like more, small or big groups?",
+   "followVi": "Bạn thích nhóm nhỏ hay nhóm đông hơn?",
+   "quickRead": "`relaxing` [ri-LÁC-sing] · `deeply` [ĐÍP-li] · `quieter` [KUAI-ợ-tờ] · `calm` [caam] · `once in a while` [quăns in ờ quai-ồ] · `year-end` [dia-enđ]",
+   "terms": [
+    {
+     "en": "year-end party",
+     "vi": "tiệc tất niên"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "n": 26,
+   "set": "s2",
+   "part": "Friends",
+   "en": "What do you usually do with your friends?",
+   "vi": "Bạn thường làm gì với bạn bè?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đi cà phê",
+     "en": "We **go for coffee**.",
+     "vi": "Bọn tôi đi cà phê."
+    },
+    {
+     "k": "y",
+     "label": "Thêm việc",
+     "en": "We go for coffee or **have dinner**, and we **chat** about work and life.",
+     "vi": "Bọn tôi đi cà phê hoặc ăn tối, nói chuyện công việc và cuộc sống."
+    },
+    {
+     "k": "b",
+     "label": "Kể cụ thể",
+     "en": "On **weekends**, we often **try a new café** or a **new restaurant**. We **catch up** on each other's lives. Sometimes we **plan** a **short trip** together, but planning takes **longer than** the trip!",
+     "vi": "Cuối tuần bọn tôi hay thử quán cà phê hoặc nhà hàng mới. Bọn tôi kể cho nhau nghe dạo này thế nào. Thỉnh thoảng lên kế hoạch đi chơi ngắn ngày, nhưng lên kế hoạch còn lâu hơn chuyến đi!"
+    }
+   ],
+   "follow": "What do you and your friends like to do?",
+   "followVi": "Bạn với bạn bè hay làm gì?",
+   "quickRead": "`go for coffee` [gâu pho CÓ-phi] · `chat` [chát] · `café` [ca-PHÊI] · `restaurant` [RÉS-tờ-ront] · `catch up` [cách ắp] · `longer than` [LONG-gờ đần]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    },
+    {
+     "en": "plan",
+     "vi": "lên kế hoạch"
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "n": 27,
+   "set": "s2",
+   "part": "Friends",
+   "en": "Where do you often meet each other?",
+   "vi": "Các bạn thường gặp nhau ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Quán cà phê",
+     "en": "At a **coffee shop**.",
+     "vi": "Ở quán cà phê."
+    },
+    {
+     "k": "y",
+     "label": "Gần chỗ làm",
+     "en": "Usually at a coffee shop **near** our **offices**, **after work**.",
+     "vi": "Thường ở quán cà phê gần chỗ làm, sau giờ làm."
+    },
+    {
+     "k": "b",
+     "label": "Có lý do",
+     "en": "We usually meet at a **quiet** café **in the middle**, so **nobody** has to **travel far**. If we're **too busy**, we just have a **video call**. It's not the same, but it's **better than nothing**.",
+     "vi": "Bọn tôi hay gặp ở một quán yên tĩnh nằm giữa đường, để không ai phải đi xa. Bận quá thì gọi video. Không giống gặp thật, nhưng còn hơn không."
+    }
+   ],
+   "follow": "Where do you like to meet your friends?",
+   "followVi": "Bạn thích gặp bạn bè ở đâu?",
+   "quickRead": "`coffee shop` [CÓ-phi shop] · `near` [ni-ờ] · `offices` [Ó-phi-sịz] · `in the middle` [in đờ MÍ-đồ] · `travel far` [TRÁ-vồ phaa] · `video call` [VÍ-đi-âu col]",
+   "terms": [
+    {
+     "en": "video call",
+     "vi": "gọi video"
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "n": 28,
+   "set": "s2",
+   "part": "Friends",
+   "en": "Do you have a friend you have known for a long time?",
+   "vi": "Bạn có người bạn nào quen lâu năm không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, my **best friend** from **school**.",
+     "vi": "Có, bạn thân hồi đi học."
+    },
+    {
+     "k": "y",
+     "label": "Bao lâu",
+     "en": "Yes. I have known her **for about fifteen years**. We were **classmates** in high school.",
+     "vi": "Có. Tôi quen bạn ấy khoảng mười lăm năm rồi. Bọn tôi học cùng lớp hồi cấp ba."
+    },
+    {
+     "k": "b",
+     "label": "Vì sao còn thân",
+     "en": "Yes, we've been friends **since** high school. We **work in** **different fields** now, so we don't meet often. But when we do, it **feels like** **no time has passed**.",
+     "vi": "Có, bọn tôi là bạn từ cấp ba. Giờ mỗi người làm một ngành nên ít gặp. Nhưng mỗi lần gặp lại thấy như chưa xa nhau ngày nào."
+    }
+   ],
+   "follow": "Who is your oldest friend?",
+   "followVi": "Người bạn lâu năm nhất của bạn là ai?",
+   "quickRead": "`best friend` [best phrenđ] · `known` [nâun] · `classmates` [CLÁS-mêits] · `since` [sins] · `different fields` [ĐÍ-phrần phiu-đz] · `passed` [past]",
+   "terms": [
+    {
+     "en": "field",
+     "vi": "ngành"
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "n": 29,
+   "set": "s2",
+   "part": "Travelling",
+   "en": "Do you like to travel?",
+   "vi": "Bạn có thích đi du lịch không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thích",
+     "en": "Yes, I **love** it.",
+     "vi": "Có, tôi rất thích."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Yes, very much. **Travelling** helps me **relax** and **forget about work**.",
+     "vi": "Có, rất thích. Đi du lịch giúp tôi thư giãn và quên chuyện công việc."
+    },
+    {
+     "k": "b",
+     "label": "Thêm cảm nghĩ",
+     "en": "Yes, I do. I like **seeing** **new places** and **trying local food**. Travelling also **gives me** **fresh ideas**: after a trip, I often **come back** to work with **more energy**.",
+     "vi": "Có. Tôi thích ngắm nơi mới và thử món địa phương. Đi chơi về tôi còn có thêm ý tưởng mới: sau mỗi chuyến, tôi quay lại làm việc với nhiều năng lượng hơn."
+    }
+   ],
+   "follow": "How often do you travel?",
+   "followVi": "Bạn có hay đi du lịch không?",
+   "quickRead": "`travelling` [TRÁ-vồ-ling] · `relax` [ri-LÁCS] · `places` [PLÊI-sịz] · `local food` [LÂU-cồ phuđ] · `fresh ideas` [phresh ai-ĐI-ờz] · `energy` [É-nờ-gi]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "n": 30,
+   "set": "s2",
+   "part": "Travelling",
+   "en": "Where have you travelled to recently?",
+   "vi": "Gần đây bạn đi du lịch ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Một nơi",
+     "en": "I went to **the beach**.",
+     "vi": "Tôi đi biển."
+    },
+    {
+     "k": "y",
+     "label": "Kể ngắn",
+     "en": "Last month I went to the beach **with my family** for **three days**. The **weather** was **great**.",
+     "vi": "Tháng trước tôi đi biển với gia đình ba ngày. Thời tiết rất đẹp."
+    },
+    {
+     "k": "b",
+     "label": "Có cả công tác",
+     "en": "**Recently** I had a **business trip** to meet a **client**. After the **workshop**, I **stayed** one more day to **look around** the city. It was **busy** but **worth it**.",
+     "vi": "Gần đây tôi đi công tác gặp khách. Xong buổi workshop, tôi ở lại thêm một ngày để đi dạo thành phố. Bận nhưng đáng."
+    }
+   ],
+   "follow": "Have you been anywhere nice lately?",
+   "followVi": "Dạo này bạn có đi đâu hay không?",
+   "quickRead": "`beach` [bich] · `weather` [QUÉ-đờ] · `recently` [RI-sần-li] · `business trip` [BÍZ-nịs trip] · `workshop` [QUỚC-shop] · `worth it` [quơth ịt]",
+   "terms": [
+    {
+     "en": "business trip",
+     "vi": "chuyến công tác"
+    },
+    {
+     "en": "workshop",
+     "vi": "buổi làm việc với khách"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "n": 31,
+   "set": "s2",
+   "part": "Travelling",
+   "en": "Do you prefer domestic or international travel?",
+   "vi": "Bạn thích du lịch trong nước hay nước ngoài?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Trong nước",
+     "en": "**Domestic**. It's **easier**.",
+     "vi": "Trong nước. Dễ hơn."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Domestic, because it's **cheaper** and I don't need to **speak English** all the time.",
+     "vi": "Trong nước, vì rẻ hơn và không phải nói tiếng Anh suốt."
+    },
+    {
+     "k": "b",
+     "label": "Hai mặt",
+     "en": "For short holidays, domestic: it's cheaper and **takes less time**. But I want to travel **abroad** more, because it's a **real chance** to **practise English**. **Ordering food** in English is **scary**, but fun.",
+     "vi": "Nghỉ ngắn thì trong nước: rẻ hơn và đỡ mất thời gian. Nhưng tôi muốn ra nước ngoài nhiều hơn, vì đó là dịp thật để luyện tiếng Anh. Gọi món bằng tiếng Anh thì run, nhưng vui."
+    }
+   ],
+   "follow": "Which countries do you want to visit?",
+   "followVi": "Bạn muốn đi nước nào?",
+   "quickRead": "`domestic` [đờ-MÉS-tic] · `easier` [I-zi-ờ] · `cheaper` [CHI-pờ] · `abroad` [ờ-BRÓĐ] · `practise` [PRÁC-tịs] · `ordering` [O-đờ-ring]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "n": 32,
+   "set": "s2",
+   "part": "Travelling",
+   "en": "What do you look for when you travel?",
+   "vi": "Khi đi du lịch bạn tìm kiếm điều gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đồ ăn ngon",
+     "en": "**Good food**.",
+     "vi": "Đồ ăn ngon."
+    },
+    {
+     "k": "y",
+     "label": "Hai thứ",
+     "en": "Good food and a **clean**, **quiet** hotel. I want to **sleep well**.",
+     "vi": "Đồ ăn ngon và khách sạn sạch sẽ, yên tĩnh. Tôi muốn ngủ ngon."
+    },
+    {
+     "k": "b",
+     "label": "Như làm requirement",
+     "en": "I **plan** a trip **like a project**! First I **list** my **must-haves**: good food, a **safe area**, and **easy transport**. Then I **check reviews** **before** I **book** anything.",
+     "vi": "Tôi lên kế hoạch đi chơi như làm dự án! Đầu tiên liệt kê những thứ bắt buộc phải có: đồ ăn ngon, khu vực an toàn, đi lại dễ. Rồi đọc đánh giá trước khi đặt bất cứ thứ gì."
+    }
+   ],
+   "follow": "What's most important for you on a trip?",
+   "followVi": "Đi du lịch thì với bạn cái gì quan trọng nhất?",
+   "quickRead": "`clean` [clin] · `quiet` [KUAI-ợt] · `must-haves` [MẮST-hévz] · `transport` [TRÁNS-pot] · `reviews` [ri-VIUZ] · `book` [buc]",
+   "terms": [
+    {
+     "en": "like a project",
+     "vi": "như một dự án"
+    },
+    {
+     "en": "must-have",
+     "vi": "thứ bắt buộc phải có"
+    },
+    {
+     "en": "list",
+     "vi": "liệt kê"
+    },
+    {
+     "en": "review",
+     "vi": "đánh giá"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "n": 33,
+   "set": "s2",
+   "part": "Home & Accommodation",
+   "en": "Do you like where you live?",
+   "vi": "Bạn có thích chỗ mình đang ở không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thích",
+     "en": "Yes, I **like** it.",
+     "vi": "Có, tôi thích."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Yes. My **apartment** is **small**, but it's **cozy** and **close to** my office.",
+     "vi": "Có. Căn hộ của tôi nhỏ nhưng ấm cúng và gần chỗ làm."
+    },
+    {
+     "k": "b",
+     "label": "Thêm góc làm việc",
+     "en": "**Mostly**, yes. I live in a small apartment, but I made a **work corner** with a **good desk** and a **big monitor**. On **work-from-home days**, that corner is my **office**.",
+     "vi": "Phần lớn là thích. Tôi ở một căn hộ nhỏ, nhưng tôi làm một góc làm việc có bàn tốt và màn hình to. Những ngày làm ở nhà, góc đó là văn phòng của tôi."
+    }
+   ],
+   "follow": "Do you live in a house or an apartment?",
+   "followVi": "Bạn ở nhà riêng hay căn hộ?",
+   "quickRead": "`apartment` [ờ-PAAT-mần] · `cozy` [CÂU-zi] · `close to` [clâus tu] · `mostly` [MÂUST-li] · `corner` [CO-nờ] · `monitor` [MÓ-ni-tờ]",
+   "terms": [
+    {
+     "en": "monitor",
+     "vi": "màn hình"
+    },
+    {
+     "en": "work from home",
+     "vi": "làm ở nhà"
+    },
+    {
+     "en": "work corner",
+     "vi": "góc làm việc"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "n": 34,
+   "set": "s2",
+   "part": "Home & Accommodation",
+   "en": "What kind of home do you want in the future?",
+   "vi": "Sau này bạn muốn có ngôi nhà thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nhà to hơn",
+     "en": "A **bigger** home.",
+     "vi": "Một ngôi nhà rộng hơn."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "A bigger home **with a small garden**, so I can **grow** some **plants**.",
+     "vi": "Nhà rộng hơn có một khoảnh vườn nhỏ để trồng ít cây."
+    },
+    {
+     "k": "b",
+     "label": "Như bản yêu cầu",
+     "en": "My **requirements** are **simple**: **two bedrooms**, **lots of light**, and a **real home office**. **Ideally**, it's near a **park**, so I can **walk** after work.",
+     "vi": "Yêu cầu của tôi đơn giản: hai phòng ngủ, nhiều ánh sáng, và một phòng làm việc đàng hoàng. Lý tưởng là gần công viên để tan làm đi bộ."
+    }
+   ],
+   "follow": "What's your dream home like?",
+   "followVi": "Ngôi nhà mơ ước của bạn thế nào?",
+   "quickRead": "`bigger` [BÍ-gờ] · `garden` [GAA-đần] · `plants` [plants] · `bedrooms` [BÉĐ-rumz] · `ideally` [ai-ĐI-ờ-li] · `home office` [hâum Ó-phịs]",
+   "terms": [
+    {
+     "en": "requirements",
+     "vi": "yêu cầu"
+    },
+    {
+     "en": "home office",
+     "vi": "phòng làm việc ở nhà"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "n": 36,
+   "set": "s2",
+   "part": "Hometown",
+   "en": "Do you want to live in your hometown in the future?",
+   "vi": "Sau này bạn có muốn sống ở quê không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có thể",
+     "en": "**Maybe**, **when I'm older**.",
+     "vi": "Có thể, khi tôi lớn tuổi hơn."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Not now. There are **more jobs** in the city. But maybe **later**, **near** my **parents**.",
+     "vi": "Bây giờ thì chưa. Ở thành phố nhiều việc hơn. Nhưng sau này có thể, để gần bố mẹ."
+    },
+    {
+     "k": "b",
+     "label": "Làm từ xa",
+     "en": "**Maybe one day**. Now **remote work** is **more common**, so I could **work from** my hometown and **visit** the office **once a month**. That would be **the best of both worlds**.",
+     "vi": "Có thể một ngày nào đó. Giờ làm từ xa phổ biến hơn, nên tôi có thể làm ở quê và lên văn phòng mỗi tháng một lần. Như vậy là vẹn cả đôi đường."
+    }
+   ],
+   "follow": "Would you go back to your hometown?",
+   "followVi": "Bạn có muốn về quê sống không?",
+   "quickRead": "`maybe` [MÊI-bi] · `parents` [PE-rần-ts] · `remote work` [ri-MÂUT quớc] · `common` [CÓ-mần] · `once a month` [quăns ờ mănth] · `both worlds` [bâuth quơ-đz]",
+   "terms": [
+    {
+     "en": "remote work",
+     "vi": "làm việc từ xa"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "n": 37,
+   "set": "s2",
+   "part": "The area you live in",
+   "en": "Do you like the area you live in?",
+   "vi": "Bạn có thích khu mình đang ở không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thích",
+     "en": "Yes, it's **convenient**.",
+     "vi": "Có, tiện lắm."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Yes. There are **many shops** and **cafés**, and it's **close to** my office.",
+     "vi": "Có. Có nhiều cửa hàng, quán cà phê, lại gần chỗ làm."
+    },
+    {
+     "k": "b",
+     "label": "Hai mặt",
+     "en": "**Overall**, yes. **Everything** I need is **within walking distance**: a **market**, a **gym**, and some **quiet** cafés where I can **work**. The **only problem** is the **traffic** **at rush hour**.",
+     "vi": "Nhìn chung là thích. Mọi thứ tôi cần đều đi bộ tới được: chợ, phòng gym, vài quán cà phê yên tĩnh để làm việc. Chỉ có điều là giờ cao điểm thì kẹt xe."
+    }
+   ],
+   "follow": "What's your neighborhood like?",
+   "followVi": "Khu nhà bạn thế nào?",
+   "quickRead": "`convenient` [cờn-VI-ni-ần] · `overall` [âu-vờ-ROL] · `within walking distance` [quí-đin QUÓ-king ĐÍS-tầns] · `traffic` [TRÁ-phic] · `rush hour` [rắsh ao-ờ] · `neighborhood` [NÊI-bờ-huđ]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "n": 38,
+   "set": "s2",
+   "part": "The area you live in",
+   "en": "What would you change about the area you live in?",
+   "vi": "Bạn muốn thay đổi gì ở khu mình ở?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thêm cây",
+     "en": "**More trees**.",
+     "vi": "Thêm cây xanh."
+    },
+    {
+     "k": "y",
+     "label": "Hai điều",
+     "en": "I want **more trees** and **less noise**. It's **too loud** at night.",
+     "vi": "Tôi muốn nhiều cây hơn và bớt ồn. Buổi tối ồn quá."
+    },
+    {
+     "k": "b",
+     "label": "Như đề xuất cải tiến",
+     "en": "If I could **make a change request**, I'd ask for a **small park** and **better sidewalks**. **Right now**, it's **hard** to walk **safely**, so people **use** their **motorbikes** even for short trips.",
+     "vi": "Nếu được gửi một \"yêu cầu thay đổi\", tôi sẽ xin một công viên nhỏ và vỉa hè tốt hơn. Bây giờ đi bộ khó an toàn, nên đi gần người ta cũng dùng xe máy."
+    }
+   ],
+   "follow": "Is there anything you'd change about your area?",
+   "followVi": "Bạn có muốn đổi gì ở khu mình không?",
+   "quickRead": "`trees` [triz] · `noise` [noiz] · `loud` [lauđ] · `change request` [chêinj ri-QUÉST] · `sidewalks` [SAIĐ-quoks] · `motorbikes` [MÂU-tờ-baiks]",
+   "terms": [
+    {
+     "en": "change request",
+     "vi": "yêu cầu thay đổi"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "n": 39,
+   "set": "s2",
+   "part": "Lost and Found",
+   "en": "Have you ever lost your keys?",
+   "vi": "Bạn đã bao giờ làm mất chìa khóa chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **once**.",
+     "vi": "Có, một lần."
+    },
+    {
+     "k": "y",
+     "label": "Kể ngắn",
+     "en": "Yes. I **left** them **in the office** and **couldn't get into** my apartment.",
+     "vi": "Có. Tôi để quên ở văn phòng và không vào được nhà."
+    },
+    {
+     "k": "b",
+     "label": "Bài học",
+     "en": "Yes, **more than once**! The worst time, I had to **wait outside** for an hour. Now I **keep a spare key** at my friend's place and **always check** my bag **before** I **leave**.",
+     "vi": "Có, hơn một lần! Lần tệ nhất tôi phải đứng chờ ngoài cửa một tiếng. Giờ tôi gửi một chìa dự phòng ở nhà bạn và luôn kiểm tra túi trước khi ra khỏi nhà."
+    }
+   ],
+   "follow": "Do you often lose things?",
+   "followVi": "Bạn có hay làm mất đồ không?",
+   "quickRead": "`once` [quăns] · `left` [left] · `couldn't` [CÚ-đần] · `outside` [aut-SAIĐ] · `spare key` [spe-ờ ki] · `leave` [liv]",
+   "terms": [
+    {
+     "en": "spare",
+     "vi": "dự phòng"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "n": 40,
+   "set": "s2",
+   "part": "Lost and Found",
+   "en": "Will you post on social media if you lose your item?",
+   "vi": "Mất đồ thì bạn có đăng lên mạng xã hội không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **maybe**.",
+     "vi": "Có, có thể."
+    },
+    {
+     "k": "y",
+     "label": "Tùy đồ",
+     "en": "Yes, **if** it's **important**, like my **wallet** or **ID card**.",
+     "vi": "Có, nếu là đồ quan trọng như ví hay căn cước."
+    },
+    {
+     "k": "b",
+     "label": "Cẩn thận",
+     "en": "Yes, **local groups** can **help** a lot. But I'm **careful**: I don't **post** my **phone number** or **address** **in public**. I ask people to **send me a message** instead.",
+     "vi": "Có, mấy nhóm khu vực giúp được nhiều. Nhưng tôi cẩn thận: tôi không đăng số điện thoại hay địa chỉ công khai, mà nhờ mọi người nhắn tin riêng."
+    }
+   ],
+   "follow": "Have you ever found something through social media?",
+   "followVi": "Bạn đã bao giờ tìm lại đồ nhờ mạng xã hội chưa?",
+   "quickRead": "`social media` [SÂU-shồ MI-đi-ờ] · `wallet` [QUÓ-lịt] · `ID card` [ai-ĐI caađ] · `careful` [KE-ờ-phồ] · `address` [ờ-ĐRÉS] · `in public` [in PẮB-lic]",
+   "terms": [
+    {
+     "en": "in public",
+     "vi": "công khai"
+    },
+    {
+     "en": "personal data",
+     "vi": "dữ liệu cá nhân"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "n": 41,
+   "set": "s2",
+   "part": "Lost and Found",
+   "en": "Have you ever lost things?",
+   "vi": "Bạn đã bao giờ làm mất đồ chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **small things**.",
+     "vi": "Có, đồ lặt vặt."
+    },
+    {
+     "k": "y",
+     "label": "Ví dụ",
+     "en": "Yes. I **often lose** my **earphones** and my **charger**.",
+     "vi": "Có. Tôi hay làm mất tai nghe với sạc."
+    },
+    {
+     "k": "b",
+     "label": "Cả \"mất\" ở chỗ làm",
+     "en": "Yes, small things like **chargers** and **pens**. But the worst was **losing** a **document** I **didn't save**. Now I **save** everything **in the cloud**, and I **use version history**.",
+     "vi": "Có, đồ nhỏ như sạc, bút. Nhưng tệ nhất là mất một tài liệu chưa lưu. Giờ tôi lưu mọi thứ lên đám mây và dùng lịch sử phiên bản."
+    }
+   ],
+   "follow": "What did you lose last time?",
+   "followVi": "Lần gần nhất bạn mất gì?",
+   "quickRead": "`earphones` [I-ờ-phâunz] · `charger` [CHAA-giờ] · `document` [ĐÓ-kiu-mần] · `save` [sêiv] · `cloud` [clauđ] · `version history` [VƠ-shần HÍS-tờ-ri]",
+   "terms": [
+    {
+     "en": "save",
+     "vi": "lưu"
+    },
+    {
+     "en": "in the cloud",
+     "vi": "trên đám mây"
+    },
+    {
+     "en": "version history",
+     "vi": "lịch sử phiên bản"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "n": 42,
+   "set": "s2",
+   "part": "Lost and Found",
+   "en": "Do you report to the police when finding something lost by others? Why?",
+   "vi": "Nhặt được đồ của người khác bạn có báo công an không? Vì sao?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Tùy",
+     "en": "**It depends** on the **item**.",
+     "vi": "Tùy món đồ."
+    },
+    {
+     "k": "y",
+     "label": "Đồ quý thì báo",
+     "en": "Yes, if it's **valuable**, like a **wallet**. The police can **find the owner**.",
+     "vi": "Có, nếu là đồ có giá trị như ví. Công an tìm được chủ."
+    },
+    {
+     "k": "b",
+     "label": "Cách làm",
+     "en": "For **valuable** things, yes, because the police can **check** the **ID** and **contact the owner**. For small things, I **give** them to the **security guard** or the **shop staff** **nearby**. It's **faster**.",
+     "vi": "Đồ có giá trị thì có, vì công an xem được giấy tờ và liên hệ chủ. Đồ nhỏ thì tôi đưa bảo vệ hoặc nhân viên cửa hàng gần đó. Nhanh hơn."
+    }
+   ],
+   "follow": "What would you do in that case?",
+   "followVi": "Gặp trường hợp đó bạn sẽ làm gì?",
+   "quickRead": "`item` [AI-tầm] · `valuable` [VÁ-liu-ờ-bồ] · `owner` [ÂU-nờ] · `contact` [CÓN-tact] · `security guard` [si-KIU-rị-ti gaađ] · `staff` [stáf]",
+   "terms": [
+    {
+     "en": "contact",
+     "vi": "liên hệ"
+    },
+    {
+     "en": "staff",
+     "vi": "nhân viên"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "n": 43,
+   "set": "s2",
+   "part": "Lost and Found",
+   "en": "What will you do if you find something lost by others?",
+   "vi": "Nếu nhặt được đồ của người khác bạn sẽ làm gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Tìm chủ",
+     "en": "I **try to find** the **owner**.",
+     "vi": "Tôi cố tìm chủ."
+    },
+    {
+     "k": "y",
+     "label": "Hai bước",
+     "en": "I **wait** there **for a while**. If nobody **comes back**, I give it to the **staff**.",
+     "vi": "Tôi đợi ở đó một lúc. Không ai quay lại thì tôi đưa cho nhân viên."
+    },
+    {
+     "k": "b",
+     "label": "Chuyện ở văn phòng",
+     "en": "Last month I found a **laptop charger** in our **meeting room**. I **posted** a **quick message** in the **team chat**, and the owner **came** **in five minutes**. Easy!",
+     "vi": "Tháng trước tôi nhặt được cục sạc laptop trong phòng họp. Tôi nhắn nhanh lên nhóm chat của team, năm phút sau chủ đến lấy. Dễ!"
+    }
+   ],
+   "follow": "Have you ever found something and returned it?",
+   "followVi": "Bạn đã bao giờ nhặt được đồ và trả lại chưa?",
+   "quickRead": "`owner` [ÂU-nờ] · `for a while` [pho ờ quai-ồ] · `comes back` [cắmz bác] · `meeting room` [MI-ting rum] · `posted` [PÂUS-tịđ] · `team chat` [tim chát]",
+   "terms": [
+    {
+     "en": "meeting room",
+     "vi": "phòng họp"
+    },
+    {
+     "en": "team chat",
+     "vi": "nhóm chat của team"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "n": 44,
+   "set": "s2",
+   "part": "Collecting things",
+   "en": "Where do you usually keep things you need?",
+   "vi": "Bạn thường cất đồ cần dùng ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Trong túi",
+     "en": "In my **bag**.",
+     "vi": "Trong túi."
+    },
+    {
+     "k": "y",
+     "label": "Có chỗ cố định",
+     "en": "In my bag and in a **drawer** at my desk. I always put things **in the same place**.",
+     "vi": "Trong túi và ngăn kéo bàn làm việc. Tôi luôn để đồ ở cùng một chỗ."
+    },
+    {
+     "k": "b",
+     "label": "Cả đồ số",
+     "en": "**Physical** things go in **one drawer**, so I don't **waste time** **looking for** them. **Digital** things are **the same**: I keep **one folder** for each **project** and **name** files **clearly**.",
+     "vi": "Đồ thật thì để chung một ngăn kéo, để khỏi mất thời gian tìm. Đồ số cũng vậy: mỗi dự án một thư mục, đặt tên file rõ ràng."
+    }
+   ],
+   "follow": "Are you an organized person?",
+   "followVi": "Bạn có phải người ngăn nắp không?",
+   "quickRead": "`drawer` [ĐRO-ờ] · `same place` [sêim plêis] · `physical` [PHÍ-zi-cồ] · `digital` [ĐÍ-gi-tồ] · `folder` [PHÂUL-đờ] · `clearly` [CLI-ờ-li]",
+   "terms": [
+    {
+     "en": "folder",
+     "vi": "thư mục"
+    },
+    {
+     "en": "digital",
+     "vi": "số"
+    },
+    {
+     "en": "name files",
+     "vi": "đặt tên file"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "n": 45,
+   "set": "s2",
+   "part": "Collecting things",
+   "en": "Would you keep old things for a long time? Why?",
+   "vi": "Bạn có giữ đồ cũ lâu không? Vì sao?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không nhiều",
+     "en": "Not **many**.",
+     "vi": "Không nhiều."
+    },
+    {
+     "k": "y",
+     "label": "Giữ đồ có kỷ niệm",
+     "en": "Only things with **memories**, like **old photos** and **letters**.",
+     "vi": "Chỉ những thứ có kỷ niệm, như ảnh cũ và thư."
+    },
+    {
+     "k": "b",
+     "label": "Giữ gì, bỏ gì",
+     "en": "I keep things that **mean something**, like **photos** from **school**. Other things, I **give away**. My **rule** is simple: if I **haven't used** it **in a year**, I don't need it.",
+     "vi": "Tôi giữ những thứ có ý nghĩa, như ảnh hồi đi học. Thứ khác thì tôi cho đi. Quy tắc của tôi đơn giản: một năm không dùng tới là không cần."
+    }
+   ],
+   "follow": "Do you keep a lot of old things?",
+   "followVi": "Bạn có giữ nhiều đồ cũ không?",
+   "quickRead": "`memories` [MÉ-mờ-riz] · `photos` [PHÂU-tâuz] · `letters` [LÉ-tờz] · `mean something` [min SẮM-thing] · `give away` [ghiv ờ-QUÊI] · `rule` [rul]",
+   "terms": [
+    {
+     "en": "rule",
+     "vi": "quy tắc"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "n": 46,
+   "set": "s2",
+   "part": "Collecting things",
+   "en": "Have you ever collected anything as a hobby?",
+   "vi": "Bạn đã bao giờ sưu tầm thứ gì làm sở thích chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Hồi nhỏ",
+     "en": "Yes, **stamps**, when I was a child.",
+     "vi": "Có, tem, hồi nhỏ."
+    },
+    {
+     "k": "y",
+     "label": "Bây giờ",
+     "en": "When I was a child, I collected **stickers**. Now I don't collect anything.",
+     "vi": "Hồi nhỏ tôi sưu tầm hình dán. Giờ thì không sưu tầm gì."
+    },
+    {
+     "k": "b",
+     "label": "Sưu tầm kiểu mới",
+     "en": "Not really, but I **collect** **useful English phrases**! I **save** them in my app, and I **use** them in meetings. **It's my** **favourite** **collection** **right now**.",
+     "vi": "Không hẳn, nhưng tôi sưu tầm cụm tiếng Anh hay! Tôi lưu vào app và dùng trong cuộc họp. Đó là bộ sưu tầm tôi thích nhất bây giờ."
+    }
+   ],
+   "follow": "Do you collect anything?",
+   "followVi": "Bạn có sưu tầm gì không?",
+   "quickRead": "`stamps` [stamps] · `stickers` [STÍ-kờz] · `collect` [cờ-LÉCT] · `phrases` [PHRÊI-zịz] · `favourite` [PHÊI-vờ-rịt] · `collection` [cờ-LÉC-shần]",
+   "terms": [
+    {
+     "en": "phrase",
+     "vi": "cụm từ"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "n": 47,
+   "set": "s2",
+   "part": "Collecting things",
+   "en": "Do you have a lot of possessions?",
+   "vi": "Bạn có nhiều đồ đạc không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không nhiều",
+     "en": "No, **not a lot**.",
+     "vi": "Không, không nhiều."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Not many. My apartment is **small**, so I only **buy** what I **need**.",
+     "vi": "Không nhiều. Căn hộ nhỏ nên tôi chỉ mua cái cần."
+    },
+    {
+     "k": "b",
+     "label": "Lối sống",
+     "en": "Not really. I try to **keep it simple**: fewer things, **less cleaning**, **less stress**. **Most** of my **important** things are **digital** anyway: photos, documents, books.",
+     "vi": "Không hẳn. Tôi cố sống đơn giản: ít đồ, ít dọn, ít mệt. Mà phần lớn đồ quan trọng của tôi là đồ số: ảnh, tài liệu, sách."
+    }
+   ],
+   "follow": "Do you like buying things?",
+   "followVi": "Bạn có thích mua sắm không?",
+   "quickRead": "`possessions` [pờ-ZÉ-shần-z] · `not a lot` [not ờ lot] · `need` [niđ] · `simple` [SÍM-pồ] · `stress` [stres] · `digital` [ĐÍ-gi-tồ]",
+   "terms": [
+    {
+     "en": "keep it simple",
+     "vi": "giữ cho đơn giản"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "n": 48,
+   "set": "s2",
+   "part": "Politeness",
+   "en": "What did you do to show your politeness as a child?",
+   "vi": "Hồi nhỏ bạn thể hiện sự lễ phép thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chào người lớn",
+     "en": "I **said hello** to **older people**.",
+     "vi": "Tôi chào người lớn."
+    },
+    {
+     "k": "y",
+     "label": "Thêm ví dụ",
+     "en": "I **greeted** older people and **used** both hands to **give** or **take** things.",
+     "vi": "Tôi chào người lớn và đưa, nhận đồ bằng hai tay."
+    },
+    {
+     "k": "b",
+     "label": "Văn hóa",
+     "en": "In Vietnam, children **learn** to **greet** older people **first** and **say thank you** **with both hands**. I also **waited** for my **grandparents** to **start eating** **before** I ate.",
+     "vi": "Ở Việt Nam, trẻ con được dạy chào người lớn trước và cảm ơn bằng hai tay. Tôi cũng đợi ông bà cầm đũa trước rồi mới ăn."
+    }
+   ],
+   "follow": "How do children show politeness in your country?",
+   "followVi": "Ở nước bạn trẻ con thể hiện sự lễ phép thế nào?",
+   "quickRead": "`said hello` [séđ hê-LÂU] · `older people` [ÂUL-đờ PI-pồ] · `greeted` [GRI-tịđ] · `both hands` [bâuth hénđz] · `grandparents` [GRÉN-pe-rần-ts] · `before` [bi-PHO]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "n": 49,
+   "set": "s2",
+   "part": "Politeness",
+   "en": "On what occasions should we be polite?",
+   "vi": "Khi nào chúng ta nên lịch sự?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Lúc nào cũng nên",
+     "en": "**All the time**.",
+     "vi": "Lúc nào cũng nên."
+    },
+    {
+     "k": "y",
+     "label": "Nhất là",
+     "en": "All the time, **especially** with **older people** and **customers**.",
+     "vi": "Lúc nào cũng nên, nhất là với người lớn tuổi và khách hàng."
+    },
+    {
+     "k": "b",
+     "label": "Ở chỗ làm",
+     "en": "**Always**, but **especially** when we **disagree**. In meetings, I say '**Could we look at** this **another way**?' **instead of** 'That's wrong.' The **message** is the same, but people **listen better**.",
+     "vi": "Luôn luôn, nhưng nhất là khi không đồng ý với nhau. Trong cuộc họp, tôi nói \"Mình thử nhìn vấn đề này theo cách khác được không?\" thay vì \"Sai rồi\". Ý vẫn vậy, nhưng người ta chịu nghe hơn."
+    }
+   ],
+   "follow": "When is it hard for you to stay polite?",
+   "followVi": "Lúc nào thì bạn khó giữ lịch sự?",
+   "quickRead": "`all the time` [ol đờ taim] · `customers` [CẮS-tờ-mờz] · `disagree` [đis-ờ-GRI] · `another way` [ờ-NẮ-đờ quêi] · `instead of` [in-STÉĐ ợv] · `message` [MÉ-sịj]",
+   "terms": [
+    {
+     "en": "disagree",
+     "vi": "không đồng ý"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "n": 50,
+   "set": "s2",
+   "part": "Politeness",
+   "en": "Do you think being polite is very important?",
+   "vi": "Bạn có nghĩ lịch sự là rất quan trọng không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, very important.",
+     "vi": "Có, rất quan trọng."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Yes. When you are **polite**, people **feel respected** and **want to help** you.",
+     "vi": "Có. Khi mình lịch sự, người khác thấy được tôn trọng và muốn giúp mình."
+    },
+    {
+     "k": "b",
+     "label": "Trong công việc",
+     "en": "Yes, **especially** at work. A **polite** **email** gets a **faster reply**. When I ask the **dev team** for help, I write '**Could you** **please** check this **when you have time**?' and they're **happy to help**.",
+     "vi": "Có, nhất là trong công việc. Email lịch sự được trả lời nhanh hơn. Khi nhờ đội lập trình, tôi viết \"Khi nào rảnh anh/chị xem giúp em cái này được không?\" và họ vui vẻ giúp."
+    }
+   ],
+   "follow": "Do you think people are less polite online?",
+   "followVi": "Bạn có nghĩ trên mạng người ta kém lịch sự hơn không?",
+   "quickRead": "`polite` [pờ-LAIT] · `respected` [ris-PÉC-tịđ] · `reply` [ri-PLAI] · `could you` [CÚ-đgiu] · `please` [pliz] · `when you have time` [quen diu hév taim]",
+   "terms": [
+    {
+     "en": "reply",
+     "vi": "phản hồi"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "n": 51,
+   "set": "s2",
+   "part": "Politeness",
+   "en": "How did you learn to be polite as a child?",
+   "vi": "Hồi nhỏ bạn học lễ phép thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Từ bố mẹ",
+     "en": "From my **parents**.",
+     "vi": "Từ bố mẹ."
+    },
+    {
+     "k": "y",
+     "label": "Hai nguồn",
+     "en": "From my parents **at home** and my **teachers** **at school**.",
+     "vi": "Từ bố mẹ ở nhà và thầy cô ở trường."
+    },
+    {
+     "k": "b",
+     "label": "Học bằng cách nhìn",
+     "en": "**Mostly** by **watching** my parents. They **always** said **thank you** and **sorry**, even to **children**. I **didn't** **notice** it then, but now I **do the same** with my **team**.",
+     "vi": "Chủ yếu là nhìn bố mẹ. Bố mẹ lúc nào cũng nói cảm ơn và xin lỗi, kể cả với trẻ con. Hồi đó tôi không để ý, nhưng giờ tôi cũng làm vậy với team của mình."
+    }
+   ],
+   "follow": "Who taught you good manners?",
+   "followVi": "Ai dạy bạn cách cư xử?",
+   "quickRead": "`parents` [PE-rần-ts] · `teachers` [TI-chờz] · `watching` [QUÓ-ching] · `sorry` [SO-ri] · `notice` [NÂU-tịs] · `manners` [MÉ-nờz]",
+   "terms": []
+  },
+  {
+   "id": 152,
+   "n": 52,
+   "set": "s2",
+   "part": "Secondary School",
+   "en": "Is there anything you miss about your secondary school?",
+   "vi": "Bạn có nhớ gì về thời cấp hai, cấp ba không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Bạn bè",
+     "en": "I **miss** my **friends**.",
+     "vi": "Tôi nhớ bạn bè."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "I miss my friends and the **free time**. **Life** was **simple** then.",
+     "vi": "Tôi nhớ bạn bè và thời gian rảnh. Hồi đó cuộc sống đơn giản."
+    },
+    {
+     "k": "b",
+     "label": "So với bây giờ",
+     "en": "I miss **having** a **clear schedule**: the **bell** rang, and I **knew** what to do next. Now my **calendar** **changes** every hour. I also miss **eating snacks** with friends after class.",
+     "vi": "Tôi nhớ cái lịch rõ ràng: chuông reo là biết làm gì tiếp. Giờ lịch làm việc của tôi thay đổi từng giờ. Tôi cũng nhớ cảnh ăn vặt với bạn sau giờ học."
+    }
+   ],
+   "follow": "What do you miss about school?",
+   "followVi": "Bạn nhớ gì về thời đi học?",
+   "quickRead": "`miss` [mis] · `free time` [phri taim] · `simple` [SÍM-pồ] · `schedule` [SKÉ-giu-ồ] · `calendar` [CÁ-lần-đờ] · `snacks` [snácks]",
+   "terms": [
+    {
+     "en": "schedule",
+     "vi": "lịch"
+    },
+    {
+     "en": "calendar",
+     "vi": "lịch làm việc"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "n": 53,
+   "set": "s2",
+   "part": "Secondary School",
+   "en": "What was your favourite subject at secondary school?",
+   "vi": "Hồi đi học bạn thích môn nào nhất?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Toán",
+     "en": "**Maths**.",
+     "vi": "Toán."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Maths, because I liked **solving problems** **step by step**.",
+     "vi": "Toán, vì tôi thích giải bài từng bước một."
+    },
+    {
+     "k": "b",
+     "label": "Nối với nghề",
+     "en": "Maths. I loved **finding** the **logic** behind a problem. **Funny enough**, I still do that every day as a BA: I **break down** a **process** and **find** the **rules**.",
+     "vi": "Toán. Tôi thích tìm ra logic đằng sau một bài toán. Buồn cười là giờ làm BA ngày nào tôi cũng làm vậy: chia nhỏ một quy trình và tìm ra các quy tắc."
+    }
+   ],
+   "follow": "What was your favourite subject?",
+   "followVi": "Bạn thích môn nào nhất?",
+   "quickRead": "`maths` [máths] · `solving` [SÓL-ving] · `step by step` [step bai step] · `logic` [LÓ-gic] · `break down` [brêik đaun] · `process` [PRÂU-ses]",
+   "terms": [
+    {
+     "en": "break down",
+     "vi": "phân rã"
+    },
+    {
+     "en": "process",
+     "vi": "quy trình"
+    },
+    {
+     "en": "business rule",
+     "vi": "quy tắc nghiệp vụ"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "n": 54,
+   "set": "s2",
+   "part": "Secondary School",
+   "en": "Were there any subjects that you found difficult at secondary school?",
+   "vi": "Hồi đi học có môn nào bạn thấy khó không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Tiếng Anh",
+     "en": "Yes, **English**.",
+     "vi": "Có, tiếng Anh."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "English. I could **read** a little, but I was **afraid** to **speak**.",
+     "vi": "Tiếng Anh. Tôi đọc được chút ít, nhưng sợ nói."
+    },
+    {
+     "k": "b",
+     "label": "Bây giờ khác",
+     "en": "English was the **hardest** for me. We **studied grammar** a lot but **rarely spoke**. Now I'm **learning** it again **in a different way**: I **practise speaking** about **my own work**, and it **makes more sense**.",
+     "vi": "Tiếng Anh là môn khó nhất với tôi. Hồi đó học ngữ pháp nhiều mà hiếm khi được nói. Giờ tôi học lại theo cách khác: luyện nói về chính công việc của mình, và thấy dễ hiểu hơn hẳn."
+    }
+   ],
+   "follow": "Which subject was hard for you?",
+   "followVi": "Môn nào khó với bạn?",
+   "quickRead": "`English` [ÍNG-glish] · `afraid` [ờ-PHRÊIĐ] · `hardest` [HAA-địst] · `grammar` [GRÁ-mờ] · `practise` [PRÁC-tịs] · `makes sense` [mêiks sens]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "n": 55,
+   "set": "s2",
+   "part": "Secondary School",
+   "en": "Do you remember your first day at secondary school?",
+   "vi": "Bạn còn nhớ ngày đầu tiên vào cấp hai không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có, hơi sợ",
+     "en": "Yes. I was **nervous**.",
+     "vi": "Có. Tôi đã rất hồi hộp."
+    },
+    {
+     "k": "y",
+     "label": "Kể ngắn",
+     "en": "Yes. I didn't **know anyone**, so I **sat alone**. But after **lunch**, I **made** a new **friend**.",
+     "vi": "Có. Tôi không quen ai nên ngồi một mình. Nhưng sau bữa trưa thì có thêm một người bạn mới."
+    },
+    {
+     "k": "b",
+     "label": "Giống ngày đầu đi làm",
+     "en": "Yes, **a little**. The school was **big**, and I **got lost**. It **felt like** my **first day** at a new **job**: new people, new **rules**, and **too many names** to remember!",
+     "vi": "Nhớ chút chút. Trường to, tôi bị lạc. Cảm giác giống ngày đầu đi làm chỗ mới: người mới, quy định mới, và quá nhiều tên phải nhớ!"
+    }
+   ],
+   "follow": "How did you feel on your first day?",
+   "followVi": "Ngày đầu tiên bạn thấy thế nào?",
+   "quickRead": "`nervous` [NƠ-vợs] · `anyone` [É-ni-quăn] · `alone` [ờ-LÂUN] · `got lost` [got lost] · `first day` [phơst đêi] · `rules` [rulz]",
+   "terms": [
+    {
+     "en": "first day at a new job",
+     "vi": "ngày đầu đi làm"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "n": 56,
+   "set": "s2",
+   "part": "Paper",
+   "en": "Do you carry paper and pens with you when you go out?",
+   "vi": "Ra ngoài bạn có mang giấy bút không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, a **small notebook**.",
+     "vi": "Có, một cuốn sổ nhỏ."
+    },
+    {
+     "k": "y",
+     "label": "Vì sao",
+     "en": "Yes, I always **take** a **notebook** to **meetings**. **Writing** helps me **remember**.",
+     "vi": "Có, tôi luôn mang sổ vào họp. Viết tay giúp tôi nhớ."
+    },
+    {
+     "k": "b",
+     "label": "Giấy và máy",
+     "en": "Yes, a notebook and a pen. In **client meetings**, **typing** can **look rude**, so I **take notes** **by hand**. **Later**, I **type** the **key points** into our **tool**.",
+     "vi": "Có, một cuốn sổ và cây bút. Họp với khách mà gõ máy thì trông bất lịch sự, nên tôi ghi tay. Sau đó tôi gõ ý chính vào công cụ của team."
+    }
+   ],
+   "follow": "Do you take notes on paper or on your phone?",
+   "followVi": "Bạn ghi chép trên giấy hay trên điện thoại?",
+   "quickRead": "`notebook` [NÂUT-buc] · `meetings` [MI-tingz] · `remember` [ri-MÉM-bờ] · `typing` [TAI-ping] · `rude` [ruđ] · `key points` [ki points]",
+   "terms": [
+    {
+     "en": "take notes",
+     "vi": "ghi chép"
+    },
+    {
+     "en": "key points",
+     "vi": "ý chính"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "n": 57,
+   "set": "s2",
+   "part": "Paper",
+   "en": "Do people still keep handwritten letters today?",
+   "vi": "Ngày nay người ta còn giữ thư viết tay không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ít",
+     "en": "Not **many** people.",
+     "vi": "Không nhiều người."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Not many. People **send messages** now. It's **faster**.",
+     "vi": "Không nhiều. Giờ người ta nhắn tin. Nhanh hơn."
+    },
+    {
+     "k": "b",
+     "label": "Vẫn có giá trị",
+     "en": "**Fewer** people do, but **some** still **keep** **old letters** from their **family**. A **handwritten** letter **feels** more **personal**, because **someone** **spent time** on it.",
+     "vi": "Ít người hơn, nhưng vẫn có người giữ thư cũ của gia đình. Thư viết tay có cảm giác gần gũi hơn, vì ai đó đã bỏ thời gian ra viết."
+    }
+   ],
+   "follow": "Do you keep any old letters?",
+   "followVi": "Bạn có giữ lá thư cũ nào không?",
+   "quickRead": "`handwritten` [HÉNĐ-ri-tần] · `letters` [LÉ-tờz] · `messages` [MÉ-sị-dịz] · `fewer` [PHIU-ờ] · `personal` [PƠ-sờ-nồ] · `spent time` [spent taim]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "n": 58,
+   "set": "s2",
+   "part": "Paper",
+   "en": "Do you still write physical letters?",
+   "vi": "Bạn còn viết thư tay không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không",
+     "en": "No, I **don't**.",
+     "vi": "Không."
+    },
+    {
+     "k": "y",
+     "label": "Chỉ thiệp",
+     "en": "Not letters, but I **write cards** **for birthdays** and **Tết**.",
+     "vi": "Không viết thư, nhưng tôi viết thiệp sinh nhật và thiệp Tết."
+    },
+    {
+     "k": "b",
+     "label": "Cả ở chỗ làm",
+     "en": "**Rarely**. I write **emails** all day, so I don't write letters. But when a **colleague** **leaves** the company, our team writes a **goodbye card**. **Everyone** **adds** a few **lines**.",
+     "vi": "Hiếm khi. Cả ngày tôi viết email nên không viết thư. Nhưng khi có đồng nghiệp nghỉ việc, cả team viết thiệp chia tay, mỗi người viết vài dòng."
+    }
+   ],
+   "follow": "When did you last write something by hand?",
+   "followVi": "Lần cuối bạn viết tay là khi nào?",
+   "quickRead": "`physical` [PHÍ-zi-cồ] · `cards` [caađz] · `birthdays` [BƠTH-đêiz] · `colleague` [CÓ-lig] · `goodbye card` [guđ-BAI caađ] · `lines` [lainz]",
+   "terms": [
+    {
+     "en": "goodbye card",
+     "vi": "thiệp chia tay"
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "n": 59,
+   "set": "s2",
+   "part": "Paper",
+   "en": "What did you like to do with paper as a child?",
+   "vi": "Hồi nhỏ bạn thích làm gì với giấy?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Vẽ",
+     "en": "I liked to **draw**.",
+     "vi": "Tôi thích vẽ."
+    },
+    {
+     "k": "y",
+     "label": "Thêm",
+     "en": "I liked to draw and **fold paper planes**. I **threw** them **from** the **balcony**.",
+     "vi": "Tôi thích vẽ và gấp máy bay giấy, rồi phi từ ban công xuống."
+    },
+    {
+     "k": "b",
+     "label": "Nối với bây giờ",
+     "en": "I loved **drawing** and **making** paper **boats**. **Even now**, when I **think through** a **new feature**, I **start** on **paper**: a **quick sketch** is faster than any tool.",
+     "vi": "Tôi thích vẽ và gấp thuyền giấy. Đến giờ, khi nghĩ một tính năng mới, tôi vẫn bắt đầu trên giấy: phác nhanh thì nhanh hơn mọi công cụ."
+    }
+   ],
+   "follow": "Did you make paper planes as a kid?",
+   "followVi": "Hồi nhỏ bạn có gấp máy bay giấy không?",
+   "quickRead": "`draw` [đro] · `fold` [phâulđ] · `paper planes` [PÊI-pờ plêinz] · `balcony` [BÁL-cờ-ni] · `think through` [think thru] · `sketch` [skéch]",
+   "terms": [
+    {
+     "en": "think through",
+     "vi": "nghĩ kỹ từ đầu tới cuối"
+    },
+    {
+     "en": "sketch",
+     "vi": "bản phác"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "n": 60,
+   "set": "s2",
+   "part": "Paper",
+   "en": "Have you made any crafts with paper?",
+   "vi": "Bạn đã làm đồ thủ công bằng giấy bao giờ chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có, hồi nhỏ",
+     "en": "Yes, **at school**.",
+     "vi": "Có, ở trường."
+    },
+    {
+     "k": "y",
+     "label": "Ví dụ",
+     "en": "Yes. We made **lanterns** for the **Mid-Autumn Festival** at school.",
+     "vi": "Có. Bọn tôi làm lồng đèn Trung thu ở trường."
+    },
+    {
+     "k": "b",
+     "label": "Kể thêm",
+     "en": "Yes, when I was a child, I made paper **lanterns** for Mid-Autumn. They were **not perfect**, but I was **proud**. Now I only **cut** **sticky notes** for **workshops**!",
+     "vi": "Có, hồi nhỏ tôi làm lồng đèn giấy cho Trung thu. Không đẹp lắm nhưng tôi rất tự hào. Giờ thì tôi chỉ cắt giấy nhớ cho các buổi workshop!"
+    }
+   ],
+   "follow": "Are you good at making things by hand?",
+   "followVi": "Bạn có khéo tay không?",
+   "quickRead": "`crafts` [crafts] · `lanterns` [LÉN-tờnz] · `Mid-Autumn` [miđ O-tầm] · `perfect` [PƠ-phịct] · `proud` [prauđ] · `sticky notes` [STÍ-ki nâuts]",
+   "terms": [
+    {
+     "en": "sticky note",
+     "vi": "giấy nhớ"
+    },
+    {
+     "en": "workshop",
+     "vi": "buổi làm việc nhóm"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "n": 61,
+   "set": "s2",
+   "part": "Fruit and Vegetables",
+   "en": "Do people in your country like planting vegetables?",
+   "vi": "Người nước bạn có thích trồng rau không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **many people** do.",
+     "vi": "Có, nhiều người thích."
+    },
+    {
+     "k": "y",
+     "label": "Ở đâu",
+     "en": "Yes. In the **countryside**, many **families** **grow** their **own** vegetables.",
+     "vi": "Có. Ở quê nhiều nhà tự trồng rau."
+    },
+    {
+     "k": "b",
+     "label": "Thành phố cũng có",
+     "en": "Yes, **a lot**. Even in **big cities**, people grow **herbs** on their **balcony** or **rooftop**. They **want** **clean food** and they **know** **where it comes from**.",
+     "vi": "Có, nhiều lắm. Ở thành phố lớn người ta cũng trồng rau thơm ngoài ban công hay trên sân thượng. Họ muốn ăn sạch và biết rau từ đâu ra."
+    }
+   ],
+   "follow": "Do you grow anything at home?",
+   "followVi": "Bạn có trồng gì ở nhà không?",
+   "quickRead": "`planting` [PLÁN-ting] · `countryside` [CẮN-tri-saiđ] · `grow` [grâu] · `herbs` [ơbz] · `balcony` [BÁL-cờ-ni] · `rooftop` [RÚPH-top]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "n": 62,
+   "set": "s2",
+   "part": "Fruit and Vegetables",
+   "en": "Were there any kind of fruits and vegetables you disliked as a child?",
+   "vi": "Hồi nhỏ bạn có ghét loại rau quả nào không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **bitter melon**.",
+     "vi": "Có, mướp đắng."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Yes, bitter melon. It was **too bitter** for me.",
+     "vi": "Có, mướp đắng. Với tôi nó đắng quá."
+    },
+    {
+     "k": "b",
+     "label": "Giờ thì khác",
+     "en": "Yes, I **hated** bitter melon. My mom **cooked** it **in soup**, and I **left** it **on the plate**. **Now** I **actually** **like** it. **Tastes** **change** **as** we **grow up**.",
+     "vi": "Có, tôi ghét mướp đắng lắm. Mẹ nấu canh, tôi để lại trên đĩa. Giờ thì tôi lại thích. Khẩu vị thay đổi khi mình lớn lên."
+    }
+   ],
+   "follow": "What food did you hate as a kid?",
+   "followVi": "Hồi nhỏ bạn ghét món gì?",
+   "quickRead": "`bitter melon` [BÍ-tờ MÉ-lần] · `bitter` [BÍ-tờ] · `hated` [HÊI-tịđ] · `soup` [sup] · `actually` [ÁC-chu-ờ-li] · `tastes` [têists]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "n": 63,
+   "set": "s2",
+   "part": "Fruit and Vegetables",
+   "en": "What kind of fruits and vegetables do you dislike?",
+   "vi": "Bạn không thích loại rau quả nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không có",
+     "en": "I **like** **most** of them.",
+     "vi": "Tôi thích gần hết."
+    },
+    {
+     "k": "y",
+     "label": "Một thứ",
+     "en": "I don't like **durian**. The **smell** is **too strong** for me.",
+     "vi": "Tôi không thích sầu riêng. Mùi nặng quá."
+    },
+    {
+     "k": "b",
+     "label": "Thành thật",
+     "en": "I eat **almost everything**, but I **can't** eat **durian**. **Many** of my friends **love** it, so I'm **the odd one out**. When they **order** it, I **just** have **mango** instead.",
+     "vi": "Tôi ăn được gần hết, trừ sầu riêng. Bạn bè tôi nhiều người mê lắm, nên tôi là người lạc loài. Họ gọi sầu riêng thì tôi ăn xoài."
+    }
+   ],
+   "follow": "Is there any fruit you can't eat?",
+   "followVi": "Có loại quả nào bạn không ăn được không?",
+   "quickRead": "`most` [mâust] · `durian` [ĐIU-ri-ần] · `smell` [smeo] · `strong` [strong] · `odd one out` [ođ quăn aut] · `mango` [MÉNG-gâu]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "n": 64,
+   "set": "s2",
+   "part": "Fruit and Vegetables",
+   "en": "Where do you usually buy fruit and vegetables?",
+   "vi": "Bạn thường mua rau quả ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chợ",
+     "en": "At the **market**.",
+     "vi": "Ở chợ."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "At the **local market**. It's **fresh** and **cheap**.",
+     "vi": "Ở chợ gần nhà. Tươi và rẻ."
+    },
+    {
+     "k": "b",
+     "label": "Hai chỗ",
+     "en": "**On weekdays**, I **order** online **after work**, because I don't have time. On **weekends**, I go to the market. I like **talking** to the **sellers**, and I can **choose** **myself**.",
+     "vi": "Ngày thường tôi đặt online sau giờ làm, vì không có thời gian. Cuối tuần tôi ra chợ. Tôi thích nói chuyện với người bán, và được tự chọn."
+    }
+   ],
+   "follow": "Do you buy food online?",
+   "followVi": "Bạn có mua đồ ăn online không?",
+   "quickRead": "`market` [MAA-kịt] · `local` [LÂU-cồ] · `fresh` [phresh] · `weekdays` [QUÍC-đêiz] · `order` [O-đờ] · `sellers` [SÉ-lờz]",
+   "terms": [
+    {
+     "en": "order online",
+     "vi": "đặt hàng trực tuyến"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "n": 65,
+   "set": "s2",
+   "part": "Fruit and Vegetables",
+   "en": "How often do you eat fruit and vegetables?",
+   "vi": "Bạn ăn rau quả có thường xuyên không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Mỗi ngày",
+     "en": "**Every day**.",
+     "vi": "Ngày nào cũng ăn."
+    },
+    {
+     "k": "y",
+     "label": "Ăn thế nào",
+     "en": "Every day. **Vietnamese meals** **always** have **vegetables**.",
+     "vi": "Ngày nào cũng ăn. Bữa cơm Việt lúc nào cũng có rau."
+    },
+    {
+     "k": "b",
+     "label": "Thói quen ở chỗ làm",
+     "en": "**Every day**, **thanks to** Vietnamese food: **almost every meal** has vegetables. I also **keep** some fruit **on my desk**. It **stops** me **from eating** **snacks** during **long meetings**.",
+     "vi": "Ngày nào cũng ăn, nhờ món Việt: gần như bữa nào cũng có rau. Tôi còn để ít trái cây trên bàn làm việc, để khỏi ăn vặt trong những cuộc họp dài."
+    }
+   ],
+   "follow": "Do you eat enough vegetables?",
+   "followVi": "Bạn có ăn đủ rau không?",
+   "quickRead": "`every day` [É-vri đêi] · `meals` [miu-z] · `vegetables` [VÉ-giờ-tờ-bồz] · `thanks to` [thénks tu] · `desk` [đesk] · `snacks` [snácks]",
+   "terms": [
+    {
+     "en": "long meeting",
+     "vi": "họp dài"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "n": 66,
+   "set": "s2",
+   "part": "Rubbish and Recycling",
+   "en": "Did you recycle when you were a kid?",
+   "vi": "Hồi nhỏ bạn có tái chế không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không nhiều",
+     "en": "Not **really**.",
+     "vi": "Không hẳn."
+    },
+    {
+     "k": "y",
+     "label": "Một chút",
+     "en": "A little. We **kept** **old paper** and **bottles** and **sold** them.",
+     "vi": "Có chút. Nhà tôi giữ giấy cũ, chai lọ rồi bán."
+    },
+    {
+     "k": "b",
+     "label": "Kể thêm",
+     "en": "**In a way**, yes. My family **saved** old **newspapers** and **plastic bottles**, and a **woman** came to **buy** them. We didn't **call** it **recycling**, but it was.",
+     "vi": "Theo một cách nào đó là có. Nhà tôi để dành báo cũ và chai nhựa, rồi có cô đồng nát tới mua. Hồi đó không gọi là tái chế, nhưng đúng là tái chế."
+    }
+   ],
+   "follow": "Did your family recycle when you were young?",
+   "followVi": "Hồi bạn nhỏ nhà bạn có tái chế không?",
+   "quickRead": "`recycle` [ri-SAI-cồ] · `bottles` [BÓ-tồz] · `sold` [sâulđ] · `in a way` [in ờ quêi] · `newspapers` [NIUZ-pêi-pờz] · `plastic` [PLÁS-tic]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "n": 67,
+   "set": "s2",
+   "part": "Rubbish and Recycling",
+   "en": "Is waste sorting common in your country?",
+   "vi": "Ở nước bạn phân loại rác có phổ biến không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Chưa nhiều",
+     "en": "Not **very common**.",
+     "vi": "Chưa phổ biến lắm."
+    },
+    {
+     "k": "y",
+     "label": "Đang tăng",
+     "en": "Not yet, but it's **growing**. Some **buildings** now have **different bins**.",
+     "vi": "Chưa, nhưng đang tăng lên. Vài tòa nhà giờ đã có thùng rác riêng từng loại."
+    },
+    {
+     "k": "b",
+     "label": "Lý do",
+     "en": "It's **becoming** more common, **especially** in big cities. **The problem** is that **people** **sort** at home, **but** **sometimes** it **all goes** into **one truck**. So people **lose** **motivation**.",
+     "vi": "Đang phổ biến dần, nhất là ở thành phố lớn. Vấn đề là người ta phân loại ở nhà, nhưng đôi khi tất cả lại đổ chung một xe. Thế là người ta mất động lực."
+    }
+   ],
+   "follow": "Do people sort rubbish where you live?",
+   "followVi": "Chỗ bạn ở người ta có phân loại rác không?",
+   "quickRead": "`waste` [quêist] · `sorting` [SO-ting] · `common` [CÓ-mần] · `bins` [binz] · `truck` [trắc] · `motivation` [mâu-tị-VÊI-shần]",
+   "terms": [
+    {
+     "en": "motivation",
+     "vi": "động lực"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "n": 68,
+   "set": "s2",
+   "part": "Rubbish and Recycling",
+   "en": "How do you recycle things like paper and plastic?",
+   "vi": "Bạn tái chế giấy và nhựa thế nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Để riêng",
+     "en": "I **put** them in a **separate** bag.",
+     "vi": "Tôi để riêng vào một túi."
+    },
+    {
+     "k": "y",
+     "label": "Cụ thể",
+     "en": "I **keep** paper and plastic **in separate bags**, then I **give** them to the **collector**.",
+     "vi": "Tôi để giấy và nhựa vào túi riêng, rồi đưa cho người thu gom."
+    },
+    {
+     "k": "b",
+     "label": "Ít dùng hơn",
+     "en": "I **separate** them at home. But **the best way** is to **use less**: I **bring** my **own bottle**, and at work I **print** **less**, because **most** documents **are** **online** now.",
+     "vi": "Tôi phân loại ở nhà. Nhưng cách tốt nhất là dùng ít đi: tôi mang bình nước riêng, và ở chỗ làm tôi in ít hơn, vì giờ phần lớn tài liệu là online."
+    }
+   ],
+   "follow": "What do you do with plastic bottles?",
+   "followVi": "Bạn làm gì với chai nhựa?",
+   "quickRead": "`separate` [SÉ-pờ-rợt] · `collector` [cờ-LÉC-tờ] · `use less` [diuz les] · `own bottle` [âun BÓ-tồ] · `print` [print] · `online` [ON-lain]",
+   "terms": [
+    {
+     "en": "print",
+     "vi": "in"
+    },
+    {
+     "en": "online document",
+     "vi": "tài liệu trực tuyến"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "n": 69,
+   "set": "s2",
+   "part": "Rubbish and Recycling",
+   "en": "What do you do when you see rubbish on the street?",
+   "vi": "Thấy rác ngoài đường bạn làm gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Nhặt",
+     "en": "I **pick it up**.",
+     "vi": "Tôi nhặt lên."
+    },
+    {
+     "k": "y",
+     "label": "Tùy",
+     "en": "If it's **small**, I pick it up and **throw it** in a **bin**.",
+     "vi": "Nếu nhỏ, tôi nhặt lên và bỏ vào thùng rác."
+    },
+    {
+     "k": "b",
+     "label": "Thành thật",
+     "en": "**Honestly**, I don't **always** pick it up. But I **never** **throw** rubbish **on the street** **myself**. If there's no bin, I **keep** it **in my bag** **until** I find one.",
+     "vi": "Nói thật là không phải lúc nào tôi cũng nhặt. Nhưng tôi không bao giờ tự xả rác ra đường. Không có thùng rác thì tôi để trong túi cho tới khi tìm được."
+    }
+   ],
+   "follow": "Is your street clean?",
+   "followVi": "Đường nhà bạn có sạch không?",
+   "quickRead": "`rubbish` [RẮ-bish] · `pick it up` [pi-kịt ắp] · `throw` [thrâu] · `bin` [bin] · `never` [NÉ-vờ] · `until` [ăn-TIU]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "n": 70,
+   "set": "s2",
+   "part": "Advertisement",
+   "en": "Have you ever bought something because of an advertisement?",
+   "vi": "Bạn đã bao giờ mua đồ vì quảng cáo chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **sometimes**.",
+     "vi": "Có, thỉnh thoảng."
+    },
+    {
+     "k": "y",
+     "label": "Ví dụ",
+     "en": "Yes. I **saw** an **ad** for a **coffee shop** and I **tried** it. It was **good**.",
+     "vi": "Có. Tôi thấy quảng cáo một quán cà phê nên thử. Ngon."
+    },
+    {
+     "k": "b",
+     "label": "Nhìn bằng mắt Product",
+     "en": "Yes, **many times**! Last month, an ad **showed** a **free trial** of a **learning app**, and I **signed up**. As a **Product** person, I **noticed** how **easy** the **sign-up flow** was.",
+     "vi": "Có, nhiều lần! Tháng trước tôi thấy quảng cáo dùng thử miễn phí một app học, thế là đăng ký. Là người làm Product, tôi để ý luồng đăng ký dễ thế nào."
+    }
+   ],
+   "follow": "What was the last thing you bought from an ad?",
+   "followVi": "Thứ gần nhất bạn mua vì quảng cáo là gì?",
+   "quickRead": "`advertisement` [ờđ-VƠ-tịs-mần] · `ad` [áđ] · `free trial` [phri TRAI-ồ] · `signed up` [saind ắp] · `noticed` [NÂU-tịst] · `flow` [phlâu]",
+   "terms": [
+    {
+     "en": "free trial",
+     "vi": "dùng thử miễn phí"
+    },
+    {
+     "en": "sign up",
+     "vi": "đăng ký"
+    },
+    {
+     "en": "sign-up flow",
+     "vi": "luồng đăng ký"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "n": 71,
+   "set": "s2",
+   "part": "Advertisement",
+   "en": "Do you often see advertisements when you are on your phone or computer?",
+   "vi": "Bạn có hay thấy quảng cáo trên điện thoại, máy tính không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Rất nhiều",
+     "en": "Yes, **all the time**.",
+     "vi": "Có, suốt."
+    },
+    {
+     "k": "y",
+     "label": "Ở đâu",
+     "en": "Yes, **on social media** and **in videos**. There are **too many**.",
+     "vi": "Có, trên mạng xã hội và trong video. Nhiều quá."
+    },
+    {
+     "k": "b",
+     "label": "Biết vì sao",
+     "en": "**Constantly**. The ads **follow me**: I **search for** shoes once, and I see shoes **for a week**. I **understand** it's **based on** my **data**, but it **feels** a bit **creepy**.",
+     "vi": "Liên tục. Quảng cáo bám theo tôi: tìm giày một lần là cả tuần thấy giày. Tôi hiểu là dựa trên dữ liệu của mình, nhưng thấy hơi rợn."
+    }
+   ],
+   "follow": "Do ads on your phone annoy you?",
+   "followVi": "Quảng cáo trên điện thoại có làm bạn khó chịu không?",
+   "quickRead": "`all the time` [ol đờ taim] · `social media` [SÂU-shồ MI-đi-ờ] · `constantly` [CÓN-stần-li] · `search for` [sơch pho] · `based on` [bêist on] · `creepy` [CRI-pi]",
+   "terms": [
+    {
+     "en": "data",
+     "vi": "dữ liệu"
+    },
+    {
+     "en": "based on",
+     "vi": "dựa trên"
+    },
+    {
+     "en": "search",
+     "vi": "tìm kiếm"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "n": 72,
+   "set": "s2",
+   "part": "Advertisement",
+   "en": "What kind of advertising do you like?",
+   "vi": "Bạn thích kiểu quảng cáo nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Vui",
+     "en": "**Funny** ads.",
+     "vi": "Quảng cáo vui."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Funny and **short** ads. **Long** ads are **boring**.",
+     "vi": "Vui và ngắn. Quảng cáo dài thì chán."
+    },
+    {
+     "k": "b",
+     "label": "Như viết user story",
+     "en": "I like ads that **show** a **real problem** and **how** the product **solves** it **in a few seconds**. It's **like** a good **user story**: **who** the user is, **what** they need, and **why**.",
+     "vi": "Tôi thích quảng cáo cho thấy một vấn đề thật và sản phẩm giải quyết nó thế nào chỉ trong vài giây. Giống một user story tốt: người dùng là ai, cần gì, và vì sao."
+    }
+   ],
+   "follow": "Which ads do you remember?",
+   "followVi": "Bạn nhớ quảng cáo nào?",
+   "quickRead": "`funny` [PHẮ-ni] · `short` [shot] · `boring` [BO-ring] · `real problem` [ri-ồ PRÓ-blầm] · `solves` [sóovz] · `user story` [DIU-zờ STO-ri]",
+   "terms": [
+    {
+     "en": "solve a problem",
+     "vi": "giải quyết vấn đề"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "n": 73,
+   "set": "s2",
+   "part": "Advertisement",
+   "en": "Do you like advertisements?",
+   "vi": "Bạn có thích quảng cáo không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không lắm",
+     "en": "Not **really**.",
+     "vi": "Không hẳn."
+    },
+    {
+     "k": "y",
+     "label": "Tùy",
+     "en": "Not really. But **some** ads are **useful**, like **sales** at my **favourite** shop.",
+     "vi": "Không hẳn. Nhưng có quảng cáo có ích, như giảm giá ở cửa hàng tôi thích."
+    },
+    {
+     "k": "b",
+     "label": "Hai mặt",
+     "en": "**It depends**. I **don't like** ads that **stop** my video **every two minutes**. But a **good** ad can **tell** me about a **useful** product I **didn't know**. **Timing** **matters** a lot.",
+     "vi": "Tùy. Tôi không thích quảng cáo cứ hai phút lại chặn video. Nhưng quảng cáo hay có thể cho tôi biết một sản phẩm có ích mà tôi chưa biết. Thời điểm rất quan trọng."
+    }
+   ],
+   "follow": "Do you skip ads on YouTube?",
+   "followVi": "Bạn có bỏ qua quảng cáo trên YouTube không?",
+   "quickRead": "`useful` [DIÚS-phồ] · `sales` [sêiu-z] · `favourite` [PHÊI-vờ-rịt] · `every two minutes` [É-vri tu MÍ-nịts] · `timing` [TAI-ming] · `matters` [MÁ-tờz]",
+   "terms": [
+    {
+     "en": "timing",
+     "vi": "thời điểm"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "n": 74,
+   "set": "s2",
+   "part": "Advertisement",
+   "en": "Do you see a lot of advertising on trains or other transport?",
+   "vi": "Bạn có thấy nhiều quảng cáo trên tàu xe không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, on **buses**.",
+     "vi": "Có, trên xe buýt."
+    },
+    {
+     "k": "y",
+     "label": "Ở đâu",
+     "en": "Yes, on buses and **at bus stops**. Also on **big screens** in the **street**.",
+     "vi": "Có, trên xe buýt và ở trạm xe buýt. Cả màn hình lớn ngoài đường nữa."
+    },
+    {
+     "k": "b",
+     "label": "Để ý gì",
+     "en": "Yes, **quite a lot**: on buses, **metro** **stations**, and **taxis**. I **notice** that **most** of them are now **QR codes**, so you can **scan** and **go to** the app **right away**.",
+     "vi": "Có, khá nhiều: trên xe buýt, ga metro, taxi. Tôi để ý giờ phần lớn có mã QR, quét là vào app luôn."
+    }
+   ],
+   "follow": "Do you look at ads when you travel?",
+   "followVi": "Đi đường bạn có nhìn quảng cáo không?",
+   "quickRead": "`buses` [BẮ-sịz] · `bus stops` [bắs stops] · `screens` [scrinz] · `metro` [MÉ-trâu] · `QR codes` [kiu-aa câuđz] · `scan` [scan]",
+   "terms": [
+    {
+     "en": "scan",
+     "vi": "quét"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "n": 75,
+   "set": "s2",
+   "part": "Advertisement",
+   "en": "Is there an advertisement that made an impression on you when you were a child?",
+   "vi": "Hồi nhỏ có quảng cáo nào làm bạn ấn tượng không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, a **milk** ad.",
+     "vi": "Có, một quảng cáo sữa."
+    },
+    {
+     "k": "y",
+     "label": "Kể ngắn",
+     "en": "Yes, a milk ad with a **cute cow**. I **sang** the **song** **all the time**.",
+     "vi": "Có, quảng cáo sữa có con bò dễ thương. Tôi hát bài đó suốt."
+    },
+    {
+     "k": "b",
+     "label": "Vì sao còn nhớ",
+     "en": "Yes, a milk ad with a **catchy song**. I **still remember** the **song** today! Now I **understand** why: **simple** **words**, **repeated** **many times**. That's **also** how I **learn English** now.",
+     "vi": "Có, một quảng cáo sữa có bài hát rất bắt tai. Giờ tôi vẫn nhớ! Giờ tôi hiểu vì sao: từ đơn giản, lặp lại nhiều lần. Tôi học tiếng Anh bây giờ cũng theo cách đó."
+    }
+   ],
+   "follow": "Do you remember any ads from your childhood?",
+   "followVi": "Bạn có nhớ quảng cáo nào hồi nhỏ không?",
+   "quickRead": "`milk` [miu-k] · `cute` [kiut] · `cow` [cao] · `catchy` [CÁ-chi] · `repeated` [ri-PI-tịđ] · `childhood` [CHAIĐ-huđ]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "n": 76,
+   "set": "s2",
+   "part": "Shoes",
+   "en": "Which do you prefer, fashionable shoes or comfortable shoes?",
+   "vi": "Bạn thích giày thời trang hay giày thoải mái?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thoải mái",
+     "en": "**Comfortable** shoes.",
+     "vi": "Giày thoải mái."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Comfortable shoes. I **walk a lot**, so my **feet** **need** to **feel good**.",
+     "vi": "Giày thoải mái. Tôi đi bộ nhiều nên chân phải dễ chịu."
+    },
+    {
+     "k": "b",
+     "label": "Tùy dịp",
+     "en": "**Mostly** comfortable ones, like **sneakers**. But for **client meetings** or **demos**, I wear **nicer** shoes, because **first impressions** **matter**.",
+     "vi": "Phần lớn là giày thoải mái như giày thể thao. Nhưng họp khách hay demo thì tôi đi giày đẹp hơn, vì ấn tượng đầu tiên quan trọng."
+    }
+   ],
+   "follow": "What kind of shoes do you wear to work?",
+   "followVi": "Bạn đi giày gì đi làm?",
+   "quickRead": "`fashionable` [PHÉ-shờ-nờ-bồ] · `comfortable` [CẮM-phờ-tờ-bồ] · `feet` [phit] · `sneakers` [SNI-kờz] · `nicer` [NAI-sờ] · `first impressions` [phơst im-PRÉ-shầnz]",
+   "terms": [
+    {
+     "en": "first impression",
+     "vi": "ấn tượng đầu"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "n": 77,
+   "set": "s2",
+   "part": "Shoes",
+   "en": "How much money do you usually spend on shoes?",
+   "vi": "Bạn thường chi bao nhiêu tiền cho giày?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không nhiều",
+     "en": "Not **much**.",
+     "vi": "Không nhiều."
+    },
+    {
+     "k": "y",
+     "label": "Khoảng",
+     "en": "**About** **one million dong** a **pair**. I buy **one or two pairs** a year.",
+     "vi": "Khoảng một triệu một đôi. Một năm tôi mua một hai đôi."
+    },
+    {
+     "k": "b",
+     "label": "Đáng tiền",
+     "en": "I **don't** buy shoes **often**, so I **spend** a bit **more** on **good ones**. A **good pair** **lasts** **two or three years**, so **in the end** it's **cheaper**.",
+     "vi": "Tôi ít mua giày nên chịu chi hơn cho đôi tốt. Một đôi tốt đi được hai ba năm, tính ra lại rẻ hơn."
+    }
+   ],
+   "follow": "Do you spend a lot on shoes?",
+   "followVi": "Bạn có chi nhiều cho giày không?",
+   "quickRead": "`much` [mắch] · `million` [MÍ-li-ần] · `pair` [pe-ờ] · `spend` [spenđ] · `lasts` [lásts] · `in the end` [in đi enđ]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "n": 78,
+   "set": "s2",
+   "part": "Shoes",
+   "en": "Have you ever bought shoes online?",
+   "vi": "Bạn đã bao giờ mua giày online chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **a few times**.",
+     "vi": "Có, vài lần."
+    },
+    {
+     "k": "y",
+     "label": "Có vấn đề",
+     "en": "Yes, but **once** the **size** was **wrong**, so I **sent** them **back**.",
+     "vi": "Có, nhưng có lần sai cỡ nên phải gửi trả."
+    },
+    {
+     "k": "b",
+     "label": "Như kiểm thử",
+     "en": "Yes. Now I **check** **three things** first: the **size chart**, **real customer photos**, and the **return policy**. **It's like** testing a product: **check** the **important** **cases** **before** you **pay**.",
+     "vi": "Có. Giờ tôi kiểm ba thứ trước: bảng size, ảnh thật của khách, và chính sách đổi trả. Giống kiểm thử sản phẩm: xem các trường hợp quan trọng trước khi trả tiền."
+    }
+   ],
+   "follow": "Do you like shopping online?",
+   "followVi": "Bạn có thích mua sắm online không?",
+   "quickRead": "`a few times` [ờ phiu taimz] · `size` [saiz] · `sent back` [sent bác] · `size chart` [saiz chaat] · `return policy` [ri-TƠN PÓ-lị-si] · `cases` [KÊI-sịz]",
+   "terms": [
+    {
+     "en": "return policy",
+     "vi": "chính sách đổi trả"
+    },
+    {
+     "en": "test cases",
+     "vi": "trường hợp kiểm thử"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "n": 79,
+   "set": "s2",
+   "part": "Shoes",
+   "en": "Do you like buying shoes? How often?",
+   "vi": "Bạn có thích mua giày không? Bao lâu mua một lần?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không lắm",
+     "en": "Not really. **Once or twice** a year.",
+     "vi": "Không hẳn. Một hai lần một năm."
+    },
+    {
+     "k": "y",
+     "label": "Khi cần",
+     "en": "Not much. I only buy **new shoes** **when** my old ones **are broken**.",
+     "vi": "Không lắm. Tôi chỉ mua giày mới khi giày cũ hỏng."
+    },
+    {
+     "k": "b",
+     "label": "Lý do",
+     "en": "**Not really**. **Trying on** shoes **takes** **a long time**, and I'm **picky**. So I buy **about once a year**, **usually** **during** a **big sale**.",
+     "vi": "Không hẳn. Thử giày mất nhiều thời gian, mà tôi lại kén. Nên khoảng một năm tôi mua một lần, thường vào đợt giảm giá lớn."
+    }
+   ],
+   "follow": "How often do you buy new shoes?",
+   "followVi": "Bao lâu bạn mua giày mới một lần?",
+   "quickRead": "`once or twice` [quăns o tuais] · `broken` [BRÂU-kần] · `trying on` [TRAI-ing on] · `picky` [PÍ-ki] · `once a year` [quăns ờ dia] · `sale` [sêiu]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "n": 80,
+   "set": "s2",
+   "part": "Street market",
+   "en": "Do you like street markets?",
+   "vi": "Bạn có thích chợ đêm, chợ đường phố không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Thích",
+     "en": "Yes, I **love** them.",
+     "vi": "Có, tôi rất thích."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Yes. The **food** is **cheap** and **tasty**, and it's **fun** to **walk around**.",
+     "vi": "Có. Đồ ăn rẻ và ngon, đi dạo cũng vui."
+    },
+    {
+     "k": "b",
+     "label": "Không khí",
+     "en": "Yes, I do. I like the **energy**: people **talking**, **music**, the **smell** of **grilled food**. It's a **nice** **change** after a day **in front of** a **screen**.",
+     "vi": "Có. Tôi thích không khí ở đó: người nói chuyện, nhạc, mùi đồ nướng. Đổi gió hay sau một ngày ngồi trước màn hình."
+    }
+   ],
+   "follow": "Are there street markets where you live?",
+   "followVi": "Chỗ bạn ở có chợ đường phố không?",
+   "quickRead": "`street markets` [strit MAA-kịts] · `tasty` [TÊIS-ti] · `walk around` [quoc ờ-RAUNĐ] · `energy` [É-nờ-gi] · `grilled` [griu-đ] · `in front of` [in phrắnt ợv]",
+   "terms": [
+    {
+     "en": "screen",
+     "vi": "màn hình"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "n": 81,
+   "set": "s2",
+   "part": "Street market",
+   "en": "Have you ever been to a street market?",
+   "vi": "Bạn đã đi chợ đường phố bao giờ chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **many times**.",
+     "vi": "Có, nhiều lần rồi."
+    },
+    {
+     "k": "y",
+     "label": "Gần đây",
+     "en": "Yes. I went to a **night market** **last weekend** with my friends.",
+     "vi": "Có. Cuối tuần trước tôi đi chợ đêm với bạn."
+    },
+    {
+     "k": "b",
+     "label": "Kể thêm",
+     "en": "Yes, **lots of times**. **My favourite** is a **night market** **near** my place. **Every time** I go, I **try** **one new dish**. **Last time** it was **grilled squid**, and it was **amazing**.",
+     "vi": "Có, nhiều lần lắm. Tôi thích nhất một chợ đêm gần nhà. Mỗi lần đi tôi thử một món mới. Lần trước là mực nướng, ngon tuyệt."
+    }
+   ],
+   "follow": "What do you usually buy at a market?",
+   "followVi": "Đi chợ bạn hay mua gì?",
+   "quickRead": "`many times` [MÉ-ni taimz] · `night market` [nait MAA-kịt] · `favourite` [PHÊI-vờ-rịt] · `dish` [đish] · `grilled squid` [griu-đ squiđ] · `amazing` [ờ-MÊI-zing]",
+   "terms": [
+    {
+     "en": "",
+     "vi": "chủ đề đời sống"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "n": 82,
+   "set": "s2",
+   "part": "Street market",
+   "en": "What do you like about street markets?",
+   "vi": "Bạn thích gì ở chợ đường phố?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đồ ăn",
+     "en": "The **food**.",
+     "vi": "Đồ ăn."
+    },
+    {
+     "k": "y",
+     "label": "Hai thứ",
+     "en": "The **street food** and the **low prices**. I can **try** **many things**.",
+     "vi": "Đồ ăn đường phố và giá rẻ. Tôi được thử nhiều thứ."
+    },
+    {
+     "k": "b",
+     "label": "Con người",
+     "en": "I like that **it feels** **human**. You can **talk** to the **sellers**, **ask questions**, and **bargain** a little. **It's** **the opposite** of **online shopping**, where you just **click** **buy**.",
+     "vi": "Tôi thích vì nó có tình người. Mình nói chuyện được với người bán, hỏi han, mặc cả chút xíu. Ngược hẳn với mua online, chỉ bấm \"mua\" là xong."
+    }
+   ],
+   "follow": "Do you like bargaining?",
+   "followVi": "Bạn có thích mặc cả không?",
+   "quickRead": "`street food` [strit phuđ] · `low prices` [lâu PRAI-sịz] · `human` [HIU-mần] · `bargain` [BAA-gần] · `opposite` [Ó-pờ-zịt] · `click` [click]",
+   "terms": [
+    {
+     "en": "click",
+     "vi": "bấm"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "n": 83,
+   "set": "s2",
+   "part": "Street market",
+   "en": "Do you prefer shopping in street markets or in supermarkets?",
+   "vi": "Bạn thích mua sắm ở chợ đường phố hay siêu thị?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Siêu thị",
+     "en": "**Supermarkets**.",
+     "vi": "Siêu thị."
+    },
+    {
+     "k": "y",
+     "label": "Có lý do",
+     "en": "Supermarkets, because they're **clean** and the **prices** are **clear**.",
+     "vi": "Siêu thị, vì sạch sẽ và giá rõ ràng."
+    },
+    {
+     "k": "b",
+     "label": "Tùy mua gì",
+     "en": "It **depends on** **what** I buy. For **daily things** like **milk** and **rice**, I go to the supermarket: it's **fast** and I can **pay by card**. For **food** and **fun**, I **choose** street markets.",
+     "vi": "Tùy mua gì. Đồ dùng hằng ngày như sữa, gạo thì tôi ra siêu thị: nhanh, trả bằng thẻ được. Còn ăn uống, đi chơi thì tôi chọn chợ đường phố."
+    }
+   ],
+   "follow": "Where do you usually go shopping?",
+   "followVi": "Bạn hay đi mua sắm ở đâu?",
+   "quickRead": "`supermarkets` [SU-pờ-maa-kịts] · `clean` [clin] · `prices` [PRAI-sịz] · `depends on` [đi-PÉNĐZ on] · `daily` [ĐÊI-li] · `pay by card` [pêi bai caađ]",
+   "terms": [
+    {
+     "en": "pay by card",
+     "vi": "trả bằng thẻ"
+    }
+   ]
   }
  ],
  "topics": [
@@ -3472,6 +6869,556 @@ window.DATA = {
      "qr": "maybe we can [MÂY-bi wi ken] · ask the client [ásk đờ KLAI-ần] · before we decide [bì-PHO wi đì-SAIĐ]",
      "vi": "Có lẽ mình nên hỏi khách trước khi quyết định."
     }
+   ]
+  }
+ ],
+ "cueCards": [
+  {
+   "id": 1,
+   "title": "A Person You Met Once and Want to Know More About",
+   "task": "Describe a person you only met once recently and want to know more about",
+   "say": [
+    "Who he/she is",
+    "When you met him/her",
+    "Why you want to know more about him/her",
+    "And explain how you feel about him/her"
+   ],
+   "qs": [
+    "What should we not talk about when we meet a person for the first time?",
+    "What can we do to leave a good impression on people we meet for the first time?",
+    "What qualities make true friends?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "A Friend of Yours Who Is Creative",
+   "task": "Describe a friend of yours who is creative",
+   "say": [
+    "Who he/she is",
+    "How you met him/her",
+    "What materials he/she uses when making things by hand",
+    "And explain why you think he/ she is a creative person"
+   ],
+   "qs": [
+    "Does creativity come from nature or nurture?",
+    "Do you think creativity is important for everyone?",
+    "Do you think art classes are important for children?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "A Person You Know Who Has Healthy Habits and a Healthy Daily Routine",
+   "task": "Describe a person you know who has healthy habits and a healthy daily routine",
+   "say": [
+    "Who this person is",
+    "How you got to know each other",
+    "What he/she does to keep this lifestyle",
+    "And explain how you feel about him/her"
+   ],
+   "qs": [
+    "Does the government play an important role in promoting healthy lifestyles in a community?",
+    "What effect does stress have on health?",
+    "Which group pays more attention to health, young people or old people?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "A Person Who Taught You a New Skill",
+   "task": "Describe a person who taught you a new skill",
+   "say": [
+    "Who this person is",
+    "What skill they taught you",
+    "How they taught you",
+    "And explain how useful the skill has been"
+   ],
+   "qs": [
+    "Is it important for everyone to have a specialised skill?",
+    "Is it easier for children to learn new skills than adults?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "A Person Who Loves Learning History",
+   "task": "Describe a person you know who loves learning history",
+   "say": [
+    "Who this person is",
+    "What they like about history",
+    "How they learn it",
+    "And explain why you think they find it interesting"
+   ],
+   "qs": [
+    "Do you think people should learn ancient history before modern history?",
+    "Is it important to learn how people in the past lived their lives?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "A Person Good at Making Things by Hand",
+   "task": "Describe a person who is good at making things by hand",
+   "say": [
+    "Who this person is",
+    "What he/she makes",
+    "What materials or tools he/she uses",
+    "And explain why you think this person is skilled"
+   ],
+   "qs": [
+    "Does art, like music or theatre, have an impact on society?",
+    "What impact can artistic buildings have on society?"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "A Person You Know Who Loves Taking Photos",
+   "task": "Describe a person you know who really likes taking photos",
+   "say": [
+    "Who the person is",
+    "When and how you got to know them",
+    "Where they take photos",
+    "And explain how you feel about them"
+   ],
+   "qs": [
+    "When do people like taking photos?",
+    "What are the downsides of constantly taking photos while travelling?"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "A Very Organised Person You Know",
+   "task": "Describe a person you know who is very organised",
+   "say": [
+    "Who this person is",
+    "What this person does to stay organised",
+    "When you have noticed this quality",
+    "And explain why you admire it"
+   ],
+   "qs": [
+    "Is it important for managers to be well organised?",
+    "What can people do to become more organised?"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "A Happy Person You Know",
+   "task": "Describe a happy person you know",
+   "say": [
+    "Who this person is",
+    "What they are like",
+    "How they show their happiness",
+    "And explain why you think they are happy"
+   ],
+   "qs": [
+    "Do you think doing a job you enjoy is more important than other factors?",
+    "When do you think people are happiest?"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "A Person Who Did Something Difficult and Was Successful",
+   "task": "Describe a person you know who did something difficult and was successful",
+   "say": [
+    "Who this person is",
+    "What they did",
+    "Why it was difficult",
+    "And explain how you feel about their achievement"
+   ],
+   "qs": [
+    "Is it important to challenge yourself?",
+    "What types of challenges do people face today?"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "A Popular Person You Know",
+   "task": "Describe a popular person you know",
+   "say": [
+    "Who this person is",
+    "What kind of person they are",
+    "When you see them",
+    "And explain why you think they are popular"
+   ],
+   "qs": [
+    "Why do people want to be popular?",
+    "Is it easier to become popular nowadays?"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "A Successful Sportsperson You Admire",
+   "task": "Describe a successful sportsperson you admire",
+   "say": [
+    "Who he/she is",
+    "What you know about him/her",
+    "What he/she is like",
+    "What achievements they have made",
+    "And explain why you admire them"
+   ],
+   "qs": [
+    "Why are there so few top athletes?",
+    "Is it easy to identify children’s talents at an early age?"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "Someone Older Than You Whom You Admire",
+   "task": "Describe someone who is older than you that you admire",
+   "say": [
+    "Who this person is",
+    "How you knew this person",
+    "What kinds of things you like to do together",
+    "And explain how you feel about this person"
+   ],
+   "qs": [
+    "Why is there a generation gap between young and old?",
+    "Has the quality of life for older people improved compared to the past?"
+   ]
+  },
+  {
+   "id": 14,
+   "title": "A Way/Change That Helps You Save a Lot of Time",
+   "task": "Describe a way/change that helps you save a lot of time",
+   "say": [
+    "What it is",
+    "How you implement it",
+    "How difficult it is",
+    "And explain how you feel about it"
+   ],
+   "qs": [
+    "What can schools do to help students learn time management?",
+    "Is it necessary for children to learn time management?"
+   ]
+  },
+  {
+   "id": 15,
+   "title": "An Impressive Lesson or Course",
+   "task": "Describe a lesson or class that you found impressive",
+   "say": [
+    "What the lesson was about",
+    "Who taught it",
+    "When and where you had it",
+    "And explain why you found it impressive"
+   ],
+   "qs": [
+    "Do you think it is important for people to keep learning throughout their lives?",
+    "What are the benefits of learning from experience rather than from books?"
+   ]
+  },
+  {
+   "id": 16,
+   "title": "A Gift You Would Like to Buy for a Friend",
+   "task": "Describe a gift you would like to buy for a friend",
+   "say": [
+    "What the gift is",
+    "Who you would give it to",
+    "Why you want to buy this gift",
+    "And explain whether it would be difficult to buy this gift"
+   ],
+   "qs": [
+    "Is it easier to buy gifts for older or younger people?",
+    "What are the advantages of giving handmade gifts?"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "A Piece of Technology That You Didn’t Know How to Use",
+   "task": "Describe a piece of technology that you didn’t know how to use (e.g. a computer, a smartphone, etc.)",
+   "say": [
+    "What it was",
+    "Why you didn’t know how to use it",
+    "Whether you learned to use it at last",
+    "And explain how you felt about it"
+   ],
+   "qs": [
+    "Do you think AI will replace us in companies?",
+    "Do you think it is good to use technology in education?",
+    "Are there any disadvantages of using technology?"
+   ]
+  },
+  {
+   "id": 18,
+   "title": "A Book You Enjoyed Reading and That Made You Happy",
+   "task": "Describe a book you enjoyed reading and that made you happy",
+   "say": [
+    "What kind of book it was",
+    "What it was about",
+    "Why you read it",
+    "And explain why it made you happy"
+   ],
+   "qs": [
+    "How can parents help children develop a love of reading?",
+    "Why do some people prefer watching movies to reading books?",
+    "Do you think people today read less than before? Why?"
+   ]
+  },
+  {
+   "id": 19,
+   "title": "A Building You Like",
+   "task": "Describe a building you like",
+   "say": [
+    "Where it is",
+    "What it looks like",
+    "What it is used for",
+    "And explain why you like it"
+   ],
+   "qs": [
+    "What impact can artistic buildings have on society?",
+    "Do you think people’s sense of aesthetics is influenced by their culture?"
+   ]
+  },
+  {
+   "id": 20,
+   "title": "A Movie You Did Not Like",
+   "task": "Describe a movie you did not enjoy",
+   "say": [
+    "What the movie was",
+    "When and where you watched it",
+    "Why you did not like it",
+    "And explain how you felt after watching it"
+   ],
+   "qs": [
+    "What kinds of movies are most popular in your country?",
+    "Do you think watching movies is a good way to learn about a culture?"
+   ]
+  },
+  {
+   "id": 21,
+   "title": "An Enjoyable Evening with Friends",
+   "task": "Describe an enjoyable evening you had with your friends",
+   "say": [
+    "When and where it was",
+    "What you did",
+    "Who you spent the evening with",
+    "And explain why it was enjoyable"
+   ],
+   "qs": [
+    "What are the differences between young and old people’s leisure activities?",
+    "What can people do to bring family members closer together?"
+   ]
+  },
+  {
+   "id": 22,
+   "title": "A New Skill Learned as a Child",
+   "task": "Describe a new skill you learned when you were a child",
+   "say": [
+    "What the skill was",
+    "Who taught you this skill",
+    "How you learned it",
+    "And explain how you felt about learning it"
+   ],
+   "qs": [
+    "Can a child learn skills from another child?",
+    "Is it easier for children to learn new skills than adults?"
+   ]
+  },
+  {
+   "id": 23,
+   "title": "Something Lost in a Public Place",
+   "task": "Describe something you lost in a public place",
+   "say": [
+    "What it was",
+    "Where you lost it",
+    "What you did to find it",
+    "And explain how you felt"
+   ],
+   "qs": [
+    "Do you think that people are generally honest when they find lost things?",
+    "Is it important to teach children about honesty?"
+   ]
+  },
+  {
+   "id": 24,
+   "title": "An Impressive Party or Gathering",
+   "task": "Describe a party or gathering that made a strong impression on you",
+   "say": [
+    "What occasion it was",
+    "Who was there",
+    "What happened",
+    "And explain why it impressed you"
+   ],
+   "qs": [
+    "What are the differences between young people’s and older people’s leisure activities?",
+    "What can people do to bring family members closer together?"
+   ]
+  },
+  {
+   "id": 25,
+   "title": "A Time When You Had to Listen to Something Uninteresting",
+   "task": "Describe a time when someone talked about something you were not interested in but you kept listening",
+   "say": [
+    "Who the person was",
+    "What they talked about",
+    "Why you kept listening",
+    "And explain how you felt"
+   ],
+   "qs": [
+    "How can we tell if someone is listening carefully?",
+    "What kind of topics do young people like to talk about?"
+   ]
+  },
+  {
+   "id": 26,
+   "title": "Saving Money to Buy Something Special",
+   "task": "Describe a time when you saved money to buy something special",
+   "say": [
+    "What the special thing was",
+    "Why you wanted to buy it",
+    "How you saved money for it",
+    "And explain how you felt after buying it"
+   ],
+   "qs": [
+    "Is it easier to spend money or save money?",
+    "What kind of things do people usually save money for?"
+   ]
+  },
+  {
+   "id": 27,
+   "title": "A Famous Person You Saw Being Interviewed",
+   "task": "Describe a time you watched a famous person being interviewed",
+   "say": [
+    "Who the famous person was",
+    "What the interview was about",
+    "When and where you watched it",
+    "And explain how you felt about it"
+   ],
+   "qs": [
+    "Why do we need to attend interviews when applying for jobs?",
+    "What should people do to prepare for a job interview?"
+   ]
+  },
+  {
+   "id": 28,
+   "title": "A Time You Made an Important Decision and Were Happy with the Result",
+   "task": "Describe a time when you made an important decision and were happy with the result",
+   "say": [
+    "What the decision was",
+    "When you made it",
+    "How you made the decision",
+    "And explain why you were happy with the result"
+   ],
+   "qs": [
+    "Is it important to be independent when making decisions?",
+    "What are the advantages and disadvantages of making decisions quickly?"
+   ]
+  },
+  {
+   "id": 29,
+   "title": "A Time You Received Good Service in a Shop",
+   "task": "Describe a time when you received good service in a shop or store",
+   "say": [
+    "Where the shop is",
+    "When you went there",
+    "What service you received",
+    "And explain how you felt about it"
+   ],
+   "qs": [
+    "Can consumption drive economic growth?",
+    "What are the advantages and disadvantages of online shopping?"
+   ]
+  },
+  {
+   "id": 30,
+   "title": "An Activity You Do Regularly That Feels Like a Waste of Time",
+   "task": "Describe an activity you do regularly that you think is a waste of time",
+   "say": [
+    "What it is",
+    "When you usually do it",
+    "Why you do it",
+    "And explain why you think it is a waste of time"
+   ],
+   "qs": [
+    "Is it good to have a daily routine?",
+    "Why do some people refuse to follow rules?"
+   ]
+  },
+  {
+   "id": 31,
+   "title": "A Short Trip You Often Take But Do Not Like",
+   "task": "Describe a short trip you often take but do not like",
+   "say": [
+    "Where you go",
+    "When you go there",
+    "Why you go there",
+    "And explain why you do not like the trip"
+   ],
+   "qs": [
+    "Which is better for knowing a country: travelling or reading books about it?",
+    "Who prefers travelling abroad, the young or the old?"
+   ]
+  },
+  {
+   "id": 32,
+   "title": "A Time When You Helped Someone",
+   "task": "Describe a time when you helped someone",
+   "say": [
+    "Where you helped him/her",
+    "Why you helped",
+    "How you helped",
+    "And explain how you felt about it"
+   ],
+   "qs": [
+    "Should children be taught to be kind to others?",
+    "Should parents give children advice? Why?",
+    "Should parents help their kids with their homework?"
+   ]
+  },
+  {
+   "id": 33,
+   "title": "A Natural Place in Your City You Enjoy Visiting",
+   "task": "Describe a natural place in your city that you enjoy visiting",
+   "say": [
+    "Where it is",
+    "What it is like",
+    "How often you go there",
+    "And explain why you enjoy it"
+   ],
+   "qs": [
+    "Which is more important, protecting the environment or developing the economy?",
+    "Should cities have more natural spaces?"
+   ]
+  },
+  {
+   "id": 34,
+   "title": "A City You Have Been to and Would Like to Visit Again",
+   "task": "Describe a city you have been to and would like to visit again",
+   "say": [
+    "What city it is",
+    "When you went there",
+    "Why you went there",
+    "And explain why you would like to visit it again"
+   ],
+   "qs": [
+    "What are the advantages of living in a city?",
+    "How have cities changed over the past few decades?"
+   ]
+  },
+  {
+   "id": 35,
+   "title": "A Crowded Place You Visited",
+   "task": "Describe a crowded place you went to",
+   "say": [
+    "Where it was",
+    "When you went there",
+    "Who you went with",
+    "What you did there",
+    "And how you felt about it"
+   ],
+   "qs": [
+    "Do you think it is a good trend to have more and larger cities?",
+    "Why do people go to crowded places?"
+   ]
+  },
+  {
+   "id": 36,
+   "title": "A Noisy Place You Have Been To",
+   "task": "Describe a noisy place you have been to",
+   "say": [
+    "Where it was",
+    "When you went there",
+    "What you did there",
+    "And explain why you feel it is noisy"
+   ],
+   "qs": [
+    "How can people consider others’ feelings when chatting in public?",
+    "Which is exposed to more noise, the city or the countryside?"
    ]
   }
  ],
@@ -10623,6 +14570,354 @@ window.DATA = {
   [
    "ngập đầu việc",
    "a lot of work"
+  ],
+  [
+   "câu chuyện người dùng",
+   "user story"
+  ],
+  [
+   "đội lập trình",
+   "dev team"
+  ],
+  [
+   "trình diễn sản phẩm",
+   "demo"
+  ],
+  [
+   "đòi hỏi cao",
+   "demanding"
+  ],
+  [
+   "cộng tác",
+   "collaborate"
+  ],
+  [
+   "sự tập trung",
+   "concentration"
+  ],
+  [
+   "làm nửa ở nhà nửa văn phòng",
+   "hybrid"
+  ],
+  [
+   "đặc tả",
+   "spec"
+  ],
+  [
+   "chuẩn bị buổi demo",
+   "prepare a demo"
+  ],
+  [
+   "danh sách việc của sản phẩm",
+   "product backlog"
+  ],
+  [
+   "công cụ",
+   "tool"
+  ],
+  [
+   "buổi demo cho khách",
+   "client demo"
+  ],
+  [
+   "phương án dự phòng",
+   "backup"
+  ],
+  [
+   "phát wi-fi từ điện thoại",
+   "hotspot"
+  ],
+  [
+   "dẫn buổi demo",
+   "lead a demo"
+  ],
+  [
+   "lĩnh vực nghiệp vụ",
+   "domain"
+  ],
+  [
+   "chia nhỏ việc",
+   "break into small steps"
+  ],
+  [
+   "hỏi sớm",
+   "ask questions early"
+  ],
+  [
+   "kỹ năng dùng được ở nhiều việc",
+   "transferable skill"
+  ],
+  [
+   "làm tới nơi tới chốn",
+   "follow-through"
+  ],
+  [
+   "bản phác giao diện",
+   "wireframe"
+  ],
+  [
+   "sơ đồ luồng",
+   "flowchart"
+  ],
+  [
+   "xả hơi sau giờ làm",
+   "unwind"
+  ],
+  [
+   "cập nhật ticket/đầu việc",
+   "update a ticket"
+  ],
+  [
+   "chuyển qua lại giữa nhiều việc",
+   "context-switching"
+  ],
+  [
+   "câu hỏi của khách",
+   "client question"
+  ],
+  [
+   "đợt phát hành phần mềm",
+   "release"
+  ],
+  [
+   "lên kế hoạch tuần",
+   "plan my week"
+  ],
+  [
+   "chủ đề đời sống",
+   ""
+  ],
+  [
+   "lướt màn hình",
+   "scrolling"
+  ],
+  [
+   "bảng tính",
+   "spreadsheet"
+  ],
+  [
+   "tự động hóa",
+   "automate"
+  ],
+  [
+   "đề nghị thêm tính năng",
+   "feature request"
+  ],
+  [
+   "vấn đề cần giải quyết",
+   "problem to solve"
+  ],
+  [
+   "buổi họp khởi động dự án",
+   "kick-off meeting"
+  ],
+  [
+   "khung chat trong cuộc họp online",
+   "chat"
+  ],
+  [
+   "phòng tài chính",
+   "Finance"
+  ],
+  [
+   "danh bạ",
+   "contact list"
+  ],
+  [
+   "đồng nghiệp cũ",
+   "ex-colleague"
+  ],
+  [
+   "được thăng chức",
+   "get promoted"
+  ],
+  [
+   "tiệc tất niên",
+   "year-end party"
+  ],
+  [
+   "gọi video",
+   "video call"
+  ],
+  [
+   "ngành",
+   "field"
+  ],
+  [
+   "chuyến công tác",
+   "business trip"
+  ],
+  [
+   "buổi làm việc với khách",
+   "workshop"
+  ],
+  [
+   "như một dự án",
+   "like a project"
+  ],
+  [
+   "thứ bắt buộc phải có",
+   "must-have"
+  ],
+  [
+   "liệt kê",
+   "list"
+  ],
+  [
+   "đánh giá",
+   "review"
+  ],
+  [
+   "góc làm việc",
+   "work corner"
+  ],
+  [
+   "phòng làm việc ở nhà",
+   "home office"
+  ],
+  [
+   "làm việc từ xa",
+   "remote work"
+  ],
+  [
+   "yêu cầu thay đổi",
+   "change request"
+  ],
+  [
+   "dự phòng",
+   "spare"
+  ],
+  [
+   "dữ liệu cá nhân",
+   "personal data"
+  ],
+  [
+   "trên đám mây",
+   "in the cloud"
+  ],
+  [
+   "lịch sử phiên bản",
+   "version history"
+  ],
+  [
+   "nhóm chat của team",
+   "team chat"
+  ],
+  [
+   "thư mục",
+   "folder"
+  ],
+  [
+   "đặt tên file",
+   "name files"
+  ],
+  [
+   "cụm từ",
+   "phrase"
+  ],
+  [
+   "giữ cho đơn giản",
+   "keep it simple"
+  ],
+  [
+   "phân rã",
+   "break down"
+  ],
+  [
+   "quy tắc nghiệp vụ",
+   "business rule"
+  ],
+  [
+   "ngày đầu đi làm",
+   "first day at a new job"
+  ],
+  [
+   "ý chính",
+   "key points"
+  ],
+  [
+   "thiệp chia tay",
+   "goodbye card"
+  ],
+  [
+   "nghĩ kỹ từ đầu tới cuối",
+   "think through"
+  ],
+  [
+   "bản phác",
+   "sketch"
+  ],
+  [
+   "giấy nhớ",
+   "sticky note"
+  ],
+  [
+   "buổi làm việc nhóm",
+   "workshop"
+  ],
+  [
+   "đặt hàng trực tuyến",
+   "order online"
+  ],
+  [
+   "họp dài",
+   "long meeting"
+  ],
+  [
+   "động lực",
+   "motivation"
+  ],
+  [
+   "in",
+   "print"
+  ],
+  [
+   "tài liệu trực tuyến",
+   "online document"
+  ],
+  [
+   "dùng thử miễn phí",
+   "free trial"
+  ],
+  [
+   "đăng ký",
+   "sign up"
+  ],
+  [
+   "luồng đăng ký",
+   "sign-up flow"
+  ],
+  [
+   "dựa trên",
+   "based on"
+  ],
+  [
+   "giải quyết vấn đề",
+   "solve a problem"
+  ],
+  [
+   "thời điểm",
+   "timing"
+  ],
+  [
+   "quét",
+   "scan"
+  ],
+  [
+   "ấn tượng đầu",
+   "first impression"
+  ],
+  [
+   "chính sách đổi trả",
+   "return policy"
+  ],
+  [
+   "trường hợp kiểm thử",
+   "test cases"
+  ],
+  [
+   "trả bằng thẻ",
+   "pay by card"
   ]
  ],
  "fixRules": [
@@ -12496,6 +16791,580 @@ window.DATA = {
   [
    "q:40",
    "What's your favorite way to spend a day off?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:101",
+   "What do you do, work or study?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:102",
+   "Do you prefer studying alone or with others?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:103",
+   "Would you like to use a computer or tablet?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:104",
+   "In what conditions would you use a computer or tablet?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:105",
+   "When was the first time you used a computer or tablet?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:106",
+   "What would your life be like without computers or tablets?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:107",
+   "In what conditions would it be difficult for you to use a computer or tablet?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:108",
+   "Do you often get new opportunities?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:109",
+   "Do you like taking on new opportunities?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:110",
+   "Should people try as many different things as they can?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:111",
+   "Did you have any opportunities to take part in new activities as a child?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:112",
+   "When you feel tired, do you still go out with your friends?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:113",
+   "What do you do when you feel tired?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:114",
+   "When would you feel tired?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:115",
+   "Do you often feel tired?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:116",
+   "Do you think childhood is boring or adulthood is boring?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:117",
+   "What do you do when you feel bored?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:118",
+   "When would you feel bored?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:119",
+   "Do you often feel bored?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:120",
+   "Do you often forget people's names?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:121",
+   "How do you feel when people can't remember your name?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:122",
+   "How do you remember people's names?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:123",
+   "Is it easy for you to remember people's names?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:124",
+   "How important are friends to you?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:125",
+   "Do you prefer to spend time with one friend or with a group of friends?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:126",
+   "What do you usually do with your friends?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:127",
+   "Where do you often meet each other?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:128",
+   "Do you have a friend you have known for a long time?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:129",
+   "Do you like to travel?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:130",
+   "Where have you travelled to recently?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:131",
+   "Do you prefer domestic or international travel?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:132",
+   "What do you look for when you travel?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:133",
+   "Do you like where you live?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:134",
+   "What kind of home do you want in the future?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:136",
+   "Do you want to live in your hometown in the future?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:137",
+   "Do you like the area you live in?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:138",
+   "What would you change about the area you live in?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:139",
+   "Have you ever lost your keys?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:140",
+   "Will you post on social media if you lose your item?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:141",
+   "Have you ever lost things?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:142",
+   "Do you report to the police when finding something lost by others? Why?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:143",
+   "What will you do if you find something lost by others?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:144",
+   "Where do you usually keep things you need?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:145",
+   "Would you keep old things for a long time? Why?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:146",
+   "Have you ever collected anything as a hobby?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:147",
+   "Do you have a lot of possessions?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:148",
+   "What did you do to show your politeness as a child?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:149",
+   "On what occasions should we be polite?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:150",
+   "Do you think being polite is very important?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:151",
+   "How did you learn to be polite as a child?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:152",
+   "Is there anything you miss about your secondary school?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:153",
+   "What was your favourite subject at secondary school?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:154",
+   "Were there any subjects that you found difficult at secondary school?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:155",
+   "Do you remember your first day at secondary school?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:156",
+   "Do you carry paper and pens with you when you go out?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:157",
+   "Do people still keep handwritten letters today?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:158",
+   "Do you still write physical letters?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:159",
+   "What did you like to do with paper as a child?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:160",
+   "Have you made any crafts with paper?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:161",
+   "Do people in your country like planting vegetables?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:162",
+   "Were there any kind of fruits and vegetables you disliked as a child?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:163",
+   "What kind of fruits and vegetables do you dislike?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:164",
+   "Where do you usually buy fruit and vegetables?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:165",
+   "How often do you eat fruit and vegetables?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:166",
+   "Did you recycle when you were a kid?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:167",
+   "Is waste sorting common in your country?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:168",
+   "How do you recycle things like paper and plastic?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:169",
+   "What do you do when you see rubbish on the street?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:170",
+   "Have you ever bought something because of an advertisement?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:171",
+   "Do you often see advertisements when you are on your phone or computer?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:172",
+   "What kind of advertising do you like?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:173",
+   "Do you like advertisements?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:174",
+   "Do you see a lot of advertising on trains or other transport?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:175",
+   "Is there an advertisement that made an impression on you when you were a child?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:176",
+   "Which do you prefer, fashionable shoes or comfortable shoes?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:177",
+   "How much money do you usually spend on shoes?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:178",
+   "Have you ever bought shoes online?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:179",
+   "Do you like buying shoes? How often?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:180",
+   "Do you like street markets?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:181",
+   "Have you ever been to a street market?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:182",
+   "What do you like about street markets?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:183",
+   "Do you prefer shopping in street markets or in supermarkets?",
    "thẻ câu hỏi 3 mức",
    "3",
    1
