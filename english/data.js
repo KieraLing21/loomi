@@ -4054,6 +4054,43 @@ window.DATA = {
    ]
   },
   {
+   "id": 135,
+   "n": 35,
+   "set": "s2",
+   "part": "Hometown",
+   "en": "Where is your hometown?",
+   "vi": "Quê bạn ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Tên quê",
+     "en": "My hometown is **Quang Ngai**.",
+     "vi": "Quê tôi ở Quảng Ngãi."
+    },
+    {
+     "k": "y",
+     "label": "Ở đâu, có gì",
+     "en": "It's Quang Ngai, in **Central Vietnam**. It's **famous for** **Ly Son Island** and its **garlic**.",
+     "vi": "Ở Quảng Ngãi, miền Trung Việt Nam. Nổi tiếng với đảo Lý Sơn và tỏi Lý Sơn."
+    },
+    {
+     "k": "b",
+     "label": "Kể thêm",
+     "en": "I'm from Quang Ngai, in Central Vietnam. It's famous for Ly Son Island, **beautiful beaches**, and **simple food** like **don**, a **small river clam soup**. It's **quieter than** the city where I work now, so I **go back** to **recharge**.",
+     "vi": "Tôi quê Quảng Ngãi, miền Trung. Ở đó nổi tiếng với đảo Lý Sơn, biển đẹp, và những món dân dã như don, một món canh hến nhỏ của sông. Quê yên tĩnh hơn thành phố tôi đang làm việc, nên tôi về quê để nạp lại năng lượng."
+    }
+   ],
+   "follow": "Where are you from?",
+   "followVi": "Bạn quê ở đâu?",
+   "quickRead": "`Central` [SÉN-trồ] · `famous for` [PHÊI-mợs pho] · `garlic` [GAA-lic] · `beaches` [BI-chịz] · `clam` [clám] · `recharge` [ri-CHAAJ]",
+   "terms": [
+    {
+     "en": "recharge",
+     "vi": "nạp lại năng lượng"
+    }
+   ]
+  },
+  {
    "id": 136,
    "n": 36,
    "set": "s2",
@@ -14776,6 +14813,10 @@ window.DATA = {
    "home office"
   ],
   [
+   "nạp lại năng lượng",
+   "recharge"
+  ],
+  [
    "làm việc từ xa",
    "remote work"
   ],
@@ -17029,6 +17070,13 @@ window.DATA = {
   [
    "q:134",
    "What kind of home do you want in the future?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1
+  ],
+  [
+   "q:135",
+   "Where is your hometown?",
    "thẻ câu hỏi 3 mức",
    "3",
    1
