@@ -6309,6 +6309,1230 @@ window.DATA = {
    "topics": [
     "mua-sam"
    ]
+  },
+  {
+   "id": 201,
+   "n": 1,
+   "set": "s3",
+   "part": "",
+   "en": "What's your name?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "My name is **Mai**.",
+     "vi": "Tên tôi là Mai."
+    },
+    {
+     "k": "y",
+     "label": "Kèm tên gọi",
+     "en": "I'm Mai. You can **call me** Mai, it's **easy to say**.",
+     "vi": "Tôi là Mai. Bạn cứ gọi Mai, dễ đọc lắm."
+    },
+    {
+     "k": "b",
+     "label": "Đánh vần",
+     "en": "My name is Mai, **M-A-I**. In Vietnamese, it has **a tone mark**, but just Mai is fine.",
+     "vi": "Tên tôi là Mai, M-A-I. Tiếng Việt có dấu, nhưng gọi Mai là được."
+    }
+   ],
+   "follow": "And **how do you say** your name?",
+   "followVi": "Còn tên bạn đọc thế nào?",
+   "quickRead": "`call me` [kol mi] · `easy to say` [I-zi tu SÂY] · `a tone mark` [ờ TÂUN ma:k] · `how do you say` [hau đu ju SÂY]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "gioi-thieu"
+   ]
+  },
+  {
+   "id": 202,
+   "n": 2,
+   "set": "s3",
+   "part": "",
+   "en": "Where are you from?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "I'm from **Vietnam**.",
+     "vi": "Tôi đến từ Việt Nam."
+    },
+    {
+     "k": "y",
+     "label": "Kèm quê",
+     "en": "I'm from Vietnam. **My hometown** is a small city **in the south**.",
+     "vi": "Tôi người Việt Nam. Quê tôi là một thành phố nhỏ ở miền Nam."
+    },
+    {
+     "k": "b",
+     "label": "Kể thêm",
+     "en": "I'm from Vietnam. I **grew up** in a small town, but I **moved to** the city **for work**.",
+     "vi": "Tôi người Việt. Tôi lớn lên ở một thị trấn nhỏ nhưng chuyển lên thành phố để đi làm."
+    }
+   ],
+   "follow": "How about you? Where are you from?",
+   "followVi": "Còn bạn? Bạn đến từ đâu?",
+   "quickRead": "`Vietnam` [vi-ét-NAM] · `hometown` [HÂUM-taun] · `in the south` [in đờ SAUTH] · `grew up` [gru ẮP] · `moved to` [MUVĐ tu]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "gioi-thieu"
+   ]
+  },
+  {
+   "id": 203,
+   "n": 3,
+   "set": "s3",
+   "part": "",
+   "en": "Where do you live?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "I live in **Ho Chi Minh City**.",
+     "vi": "Tôi sống ở TP.HCM."
+    },
+    {
+     "k": "y",
+     "label": "Gần chỗ làm",
+     "en": "I live in Ho Chi Minh City, **about 20 minutes** from my office.",
+     "vi": "Tôi sống ở TP.HCM, cách văn phòng khoảng 20 phút."
+    },
+    {
+     "k": "b",
+     "label": "Thích nơi ở",
+     "en": "I live in an **apartment** in the city. It's a bit **noisy**, but it's **close to everything**.",
+     "vi": "Tôi ở căn hộ trong thành phố. Hơi ồn nhưng cái gì cũng gần."
+    }
+   ],
+   "follow": "Do you live **near** your office?",
+   "followVi": "Bạn có sống gần văn phòng không?",
+   "quickRead": "`Ho Chi Minh City` [hâu chi min SÍ-ti] · `about 20 minutes` [ờ-BAUT TUÉN-ti MÍ-nịts] · `apartment` [ờ-PA:T-mầnt] · `noisy` [NOI-zi] · `close to everything` [klâus tu É-vri-thing]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "nha-cua"
+   ]
+  },
+  {
+   "id": 204,
+   "n": 4,
+   "set": "s3",
+   "part": "",
+   "en": "What do you do for a living?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "I'm a **Business Analyst**.",
+     "vi": "Tôi là chuyên viên phân tích nghiệp vụ."
+    },
+    {
+     "k": "y",
+     "label": "Kèm lĩnh vực",
+     "en": "I'm a BA. I work on **software** for **vet clinics**.",
+     "vi": "Tôi là BA, làm phần mềm cho phòng khám thú y."
+    },
+    {
+     "k": "b",
+     "label": "Mô tả việc",
+     "en": "I'm a Business Analyst. I **talk to clients**, write **requirements**, and **demo new features** to them.",
+     "vi": "Tôi là BA. Tôi trao đổi với khách, viết yêu cầu và demo tính năng mới cho họ."
+    }
+   ],
+   "follow": "What about you? What's your job?",
+   "followVi": "Còn bạn? Bạn làm công việc gì?",
+   "quickRead": "`Business Analyst` [BÍZ-nịs É-nơ-list] · `software` [SÓPT-we-ờ] · `vet clinics` [vet KLÍ-niks] · `requirements` [rì-QUAI-ờ-mầnts]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "cong-viec-hang-ngay"
+   ]
+  },
+  {
+   "id": 205,
+   "n": 5,
+   "set": "s3",
+   "part": "",
+   "en": "Do you have any siblings?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, I have **one older brother**.",
+     "vi": "Có, tôi có một anh trai."
+    },
+    {
+     "k": "y",
+     "label": "Có, kể thêm",
+     "en": "Yes, I have **a younger sister**. She is **a student**.",
+     "vi": "Có, tôi có một em gái, đang đi học."
+    },
+    {
+     "k": "b",
+     "label": "Con một",
+     "en": "No, I'm **an only child**. But I have **many cousins**, so it was never **boring**.",
+     "vi": "Không, tôi là con một. Nhưng tôi có nhiều anh chị em họ nên không bao giờ chán."
+    }
+   ],
+   "follow": "Do you have any brothers or sisters?",
+   "followVi": "Bạn có anh chị em không?",
+   "quickRead": "`siblings` [SÍ-blingz] · `older brother` [ÂUL-đờ BRĂ-đờ] · `younger sister` [JĂNG-gờ SÍS-tờ] · `an only child` [ần ÂUN-li chaiồđ] · `cousins` [KĂ-zầnz]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "gia-dinh"
+   ]
+  },
+  {
+   "id": 206,
+   "n": 6,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite color?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Blue**.",
+     "vi": "Màu xanh dương."
+    },
+    {
+     "k": "y",
+     "label": "Kèm lý do",
+     "en": "I like blue. It makes me feel **calm**.",
+     "vi": "Tôi thích xanh dương, nhìn thấy bình tĩnh."
+    },
+    {
+     "k": "b",
+     "label": "Màu mặc",
+     "en": "I love **green**. **Most of my clothes** are green or white, I think they look **fresh**.",
+     "vi": "Tôi mê xanh lá. Đồ tôi mặc hầu hết là xanh lá hoặc trắng, nhìn tươi."
+    }
+   ],
+   "follow": "What color do you like?",
+   "followVi": "Bạn thích màu gì?",
+   "quickRead": "`blue` [blu] · `calm` [ka:m] · `green` [grin] · `most of my clothes` [mâust ọv mai KLÂUĐZ] · `fresh` [phresh]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 207,
+   "n": 7,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite drink?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Iced coffee**.",
+     "vi": "Cà phê đá."
+    },
+    {
+     "k": "y",
+     "label": "Thói quen",
+     "en": "Vietnamese iced coffee **with milk**. I drink it **every morning**.",
+     "vi": "Cà phê sữa đá, sáng nào tôi cũng uống."
+    },
+    {
+     "k": "b",
+     "label": "Đổi thói quen",
+     "en": "I used to drink a lot of coffee, but now I **prefer** **fresh juice**. It's **healthier**.",
+     "vi": "Trước tôi uống nhiều cà phê, giờ tôi thích nước ép hơn, tốt cho sức khỏe."
+    }
+   ],
+   "follow": "What do you usually drink at work?",
+   "followVi": "Đi làm bạn hay uống gì?",
+   "quickRead": "`iced coffee` [AIST KÓ-phi] · `with milk` [wiđ MIỒK] · `prefer` [prì-PHƠ] · `fresh juice` [phresh DJUS] · `healthier` [HÉL-thi-ờ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "an-uong"
+   ]
+  },
+  {
+   "id": 208,
+   "n": 8,
+   "set": "s3",
+   "part": "",
+   "en": "What time do you usually wake up?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**At six thirty**.",
+     "vi": "Lúc sáu rưỡi."
+    },
+    {
+     "k": "y",
+     "label": "Ngày làm việc",
+     "en": "On **weekdays**, I wake up at six thirty. On weekends, **a bit later**.",
+     "vi": "Ngày thường tôi dậy sáu rưỡi, cuối tuần muộn hơn chút."
+    },
+    {
+     "k": "b",
+     "label": "Thói quen sáng",
+     "en": "Around six. I like to **have time** for coffee and **check my emails** before work.",
+     "vi": "Khoảng sáu giờ. Tôi thích có thời gian uống cà phê và xem email trước giờ làm."
+    }
+   ],
+   "follow": "Are you **an early bird** too?",
+   "followVi": "Bạn cũng dậy sớm à?",
+   "quickRead": "`six thirty` [síks THƠ-ti] · `weekdays` [UÍK-đâyz] · `a bit later` [ờ bít LÂY-tờ] · `check my emails` [chek mai Í-mêilz] · `early bird` [Ơ-li bơđ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
+  },
+  {
+   "id": 209,
+   "n": 9,
+   "set": "s3",
+   "part": "",
+   "en": "Do you like to read? What kind of books?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, I like **business books**.",
+     "vi": "Có, tôi thích sách kinh doanh."
+    },
+    {
+     "k": "y",
+     "label": "Ít thời gian",
+     "en": "Yes, but I don't have **much time**. I read **on my phone** before bed.",
+     "vi": "Có, nhưng ít thời gian. Tôi đọc trên điện thoại trước khi ngủ."
+    },
+    {
+     "k": "b",
+     "label": "Thể loại",
+     "en": "I love **self-help** books. They give me **ideas** to work **better** and **manage my time**.",
+     "vi": "Tôi mê sách phát triển bản thân, cho tôi ý tưởng làm việc tốt hơn và quản lý thời gian."
+    }
+   ],
+   "follow": "What kind of books do you like?",
+   "followVi": "Bạn thích loại sách nào?",
+   "quickRead": "`business books` [BÍZ-nịs búks] · `much time` [măch TAIM] · `self-help` [self-HELP] · `manage my time` [MÉ-nịdj mai TAIM]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 210,
+   "n": 10,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite book?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Atomic Habits**.",
+     "vi": "Atomic Habits."
+    },
+    {
+     "k": "y",
+     "label": "Kèm lý do",
+     "en": "Atomic Habits. It's about **small habits**. It's **easy to read**.",
+     "vi": "Atomic Habits, nói về thói quen nhỏ, dễ đọc."
+    },
+    {
+     "k": "b",
+     "label": "Áp dụng",
+     "en": "Atomic Habits. After I read it, I **started** learning English **a little every day**.",
+     "vi": "Atomic Habits. Đọc xong tôi bắt đầu học tiếng Anh mỗi ngày một chút."
+    }
+   ],
+   "follow": "Have you read it?",
+   "followVi": "Bạn đọc cuốn đó chưa?",
+   "quickRead": "`Atomic Habits` [ờ-TÓ-mik HÉ-bịts] · `small habits` [smol HÉ-bịts] · `a little every day` [ờ LÍ-tồ É-vri đây]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 211,
+   "n": 11,
+   "set": "s3",
+   "part": "",
+   "en": "Do you like music? What kind?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, I like **pop music**.",
+     "vi": "Có, tôi thích nhạc pop."
+    },
+    {
+     "k": "y",
+     "label": "Lúc nào nghe",
+     "en": "Yes. I listen to music **when I work**, usually **soft songs**.",
+     "vi": "Có. Tôi nghe nhạc khi làm việc, thường là bài nhẹ nhàng."
+    },
+    {
+     "k": "b",
+     "label": "Nhạc giúp học",
+     "en": "I like **English songs**. They help me **learn new words** and **practice listening**.",
+     "vi": "Tôi thích nhạc tiếng Anh, giúp tôi học từ mới và luyện nghe."
+    }
+   ],
+   "follow": "What music do you listen to?",
+   "followVi": "Bạn nghe nhạc gì?",
+   "quickRead": "`pop music` [pop MJU-zik] · `soft songs` [soft SONGZ] · `learn new words` [lơn nju WƠĐZ] · `practice listening` [PRÉK-tịs LÍ-sầ-ning]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 212,
+   "n": 12,
+   "set": "s3",
+   "part": "",
+   "en": "Do you play any musical instruments?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không",
+     "en": "No, I don't.",
+     "vi": "Không."
+    },
+    {
+     "k": "y",
+     "label": "Từng học",
+     "en": "Not now. I **learned the piano** **when I was a kid**.",
+     "vi": "Giờ thì không. Hồi nhỏ tôi có học piano."
+    },
+    {
+     "k": "b",
+     "label": "Muốn học",
+     "en": "No, but I **want to learn** the **guitar**. Maybe **next year**, when I have more time.",
+     "vi": "Không, nhưng tôi muốn học guitar. Chắc năm sau, khi có nhiều thời gian hơn."
+    }
+   ],
+   "follow": "Can you play anything?",
+   "followVi": "Bạn chơi được nhạc cụ nào không?",
+   "quickRead": "`musical instruments` [MJU-zi-cồ IN-strừ-mầnts] · `learned the piano` [lơnđ đờ pi-É-nâu] · `when I was a kid` [wen ai woz ờ KIĐ] · `guitar` [ghi-TA:]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 213,
+   "n": 13,
+   "set": "s3",
+   "part": "",
+   "en": "Who is your favorite actor?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "I don't have one. I **don't watch** many movies.",
+     "vi": "Không có. Tôi ít xem phim."
+    },
+    {
+     "k": "y",
+     "label": "Có",
+     "en": "I like **Tom Hanks**. His movies are **warm** and **funny**.",
+     "vi": "Tôi thích Tom Hanks, phim của ông ấy ấm áp và vui."
+    },
+    {
+     "k": "b",
+     "label": "Kể phim",
+     "en": "Tom Hanks. I watched **The Terminal** **many times**. It's about **a man stuck** in an airport.",
+     "vi": "Tom Hanks. Tôi xem The Terminal nhiều lần, phim về một người bị kẹt ở sân bay."
+    }
+   ],
+   "follow": "Who do you like?",
+   "followVi": "Bạn thích ai?",
+   "quickRead": "`actor` [ÉK-tờ] · `Tom Hanks` [tom HÉNKS] · `warm` [wo:m] · `many times` [MÉ-ni taimz] · `stuck` [stăk]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 214,
+   "n": 14,
+   "set": "s3",
+   "part": "",
+   "en": "Do you like to travel?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, I **love** it.",
+     "vi": "Có, tôi rất thích."
+    },
+    {
+     "k": "y",
+     "label": "Không nhiều",
+     "en": "Yes, but I **don't travel much**. **Maybe** two trips a year.",
+     "vi": "Có, nhưng không đi nhiều. Chắc một năm hai chuyến."
+    },
+    {
+     "k": "b",
+     "label": "Kiểu du lịch",
+     "en": "I love **short trips**. I like **quiet places**, good food and **no plans**.",
+     "vi": "Tôi thích chuyến đi ngắn, chỗ yên tĩnh, đồ ăn ngon và không cần lịch trình."
+    }
+   ],
+   "follow": "Do you travel **a lot**?",
+   "followVi": "Bạn có đi nhiều không?",
+   "quickRead": "`love` [lăv] · `don't travel much` [đâunt TRÉ-vồ MĂCH] · `short trips` [sho:t TRÍPS] · `quiet places` [QUAI-ợt PLÂY-sịz]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "di-lai-du-lich"
+   ]
+  },
+  {
+   "id": 215,
+   "n": 15,
+   "set": "s3",
+   "part": "",
+   "en": "Where have you traveled to?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Trong nước",
+     "en": "**Da Nang** and **Da Lat**.",
+     "vi": "Đà Nẵng và Đà Lạt."
+    },
+    {
+     "k": "y",
+     "label": "Nước ngoài",
+     "en": "I **have been to** Thailand and Singapore. I liked **the food** in Thailand.",
+     "vi": "Tôi đã đi Thái Lan và Singapore. Tôi thích đồ ăn Thái."
+    },
+    {
+     "k": "b",
+     "label": "Chuyến nhớ nhất",
+     "en": "My **best trip** was to Japan. Everything was **clean**, and people were very **polite**.",
+     "vi": "Chuyến hay nhất là Nhật. Cái gì cũng sạch, người ta rất lịch sự."
+    }
+   ],
+   "follow": "What is **your favorite place** so far?",
+   "followVi": "Tới giờ bạn thích nơi nào nhất?",
+   "quickRead": "`Da Nang` [đa NANG] · `have been to` [hev BIN tu] · `Thailand` [TAI-lénđ] · `best trip` [best TRÍP] · `polite` [pờ-LAIT]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "di-lai-du-lich"
+   ]
+  },
+  {
+   "id": 216,
+   "n": 16,
+   "set": "s3",
+   "part": "",
+   "en": "Where would you like to visit?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Korea**.",
+     "vi": "Hàn Quốc."
+    },
+    {
+     "k": "y",
+     "label": "Kèm lý do",
+     "en": "I'd like to visit Korea **in autumn**. The leaves are **beautiful**.",
+     "vi": "Tôi muốn đi Hàn Quốc mùa thu, lá đẹp lắm."
+    },
+    {
+     "k": "b",
+     "label": "Kế hoạch",
+     "en": "I **would love to** visit Europe. I'm **saving money** for a trip **in two years**.",
+     "vi": "Tôi rất muốn đi châu Âu. Tôi đang để dành tiền cho chuyến đi hai năm nữa."
+    }
+   ],
+   "follow": "Is there **a place** you **really want** to see?",
+   "followVi": "Có nơi nào bạn rất muốn đến không?",
+   "quickRead": "`Korea` [kờ-RI-ờ] · `in autumn` [in Ó-tầm] · `would love to` [wuđ LĂV tu] · `saving money` [SÂY-ving MĂ-ni] · `in two years` [in tu JIAZ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "di-lai-du-lich"
+   ]
+  },
+  {
+   "id": 217,
+   "n": 17,
+   "set": "s3",
+   "part": "",
+   "en": "Do you speak any other languages?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "Vietnamese and **a little English**.",
+     "vi": "Tiếng Việt và chút tiếng Anh."
+    },
+    {
+     "k": "y",
+     "label": "Đang học",
+     "en": "Vietnamese, and I'm **learning English** **for my job**.",
+     "vi": "Tiếng Việt, và tôi đang học tiếng Anh cho công việc."
+    },
+    {
+     "k": "b",
+     "label": "Mục tiêu",
+     "en": "I speak Vietnamese. My English is **getting better**. I want to **demo** to clients **without a script**.",
+     "vi": "Tôi nói tiếng Việt. Tiếng Anh của tôi đang khá dần. Tôi muốn demo cho khách mà không cần kịch bản."
+    }
+   ],
+   "follow": "How many languages do you speak?",
+   "followVi": "Bạn nói được mấy thứ tiếng?",
+   "quickRead": "`a little English` [ờ LÍ-tồ ÍNG-glish] · `learning English` [LƠ-ning ÍNG-glish] · `getting better` [GHÉ-ting BÉ-tờ] · `without a script` [wi-ĐAUT ờ SKRÍPT]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "hoc-tap"
+   ]
+  },
+  {
+   "id": 218,
+   "n": 18,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite animal?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Cats**.",
+     "vi": "Mèo."
+    },
+    {
+     "k": "y",
+     "label": "Kèm lý do",
+     "en": "Dogs. They are **friendly** and **loyal**.",
+     "vi": "Chó, vì thân thiện và trung thành."
+    },
+    {
+     "k": "b",
+     "label": "Gắn công việc",
+     "en": "Cats. I work on software for **vet clinics**, so I see **cute pet photos** **every day**!",
+     "vi": "Mèo. Tôi làm phần mềm cho phòng khám thú y nên ngày nào cũng thấy ảnh thú cưng dễ thương!"
+    }
+   ],
+   "follow": "Are you **a cat person** or **a dog person**?",
+   "followVi": "Bạn mê mèo hay mê chó?",
+   "quickRead": "`cats` [kéts] · `loyal` [LOI-ồ] · `cute pet photos` [kjut pet PHÂU-tâuz] · `a cat person` [ờ KÉT pơ-sần]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 219,
+   "n": 19,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite ice cream flavor?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Chocolate**.",
+     "vi": "Sô-cô-la."
+    },
+    {
+     "k": "y",
+     "label": "Vị Việt",
+     "en": "**Coconut**. It's **sweet** but **not too sweet**.",
+     "vi": "Dừa, ngọt mà không quá ngọt."
+    },
+    {
+     "k": "b",
+     "label": "Không ăn nhiều",
+     "en": "I like **green tea** ice cream, but I **don't eat it often**. I'm **trying to** eat less sugar.",
+     "vi": "Tôi thích kem trà xanh nhưng không ăn thường xuyên, đang cố ăn ít đường."
+    }
+   ],
+   "follow": "What flavor do you like?",
+   "followVi": "Bạn thích vị gì?",
+   "quickRead": "`flavor` [PHLÂY-vờ] · `chocolate` [CHÓK-lợt] · `coconut` [KÂU-cờ-nắt] · `green tea` [grin TI] · `trying to` [TRAI-ing tu]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "an-uong"
+   ]
+  },
+  {
+   "id": 220,
+   "n": 20,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite holiday?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Tet**, the **Lunar New Year**.",
+     "vi": "Tết, Tết Nguyên Đán."
+    },
+    {
+     "k": "y",
+     "label": "Làm gì",
+     "en": "Tet. I **go back to** my hometown and **spend time** with my family.",
+     "vi": "Tết. Tôi về quê và ở bên gia đình."
+    },
+    {
+     "k": "b",
+     "label": "Giải thích",
+     "en": "Tet. It's like Christmas **and** New Year **together**. We **eat special food** and **give lucky money**.",
+     "vi": "Tết. Giống Giáng sinh và Năm mới gộp lại. Mọi người ăn món đặc biệt và lì xì."
+    }
+   ],
+   "follow": "What is **the biggest holiday** in your country?",
+   "followVi": "Ở nước bạn lễ lớn nhất là gì?",
+   "quickRead": "`Tet` [tét] · `Lunar New Year` [LU-nờ nju JIA] · `go back to` [gâu BÉK tu] · `lucky money` [LĂ-ki MĂ-ni] · `the biggest holiday` [đờ BÍ-gịst HÓ-lờ-đây]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 221,
+   "n": 21,
+   "set": "s3",
+   "part": "",
+   "en": "Do you prefer the beach or the mountains?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Biển",
+     "en": "**The beach**.",
+     "vi": "Biển."
+    },
+    {
+     "k": "y",
+     "label": "Núi",
+     "en": "The mountains. I like **cool weather** and **fresh air**.",
+     "vi": "Núi, tôi thích trời mát và không khí trong lành."
+    },
+    {
+     "k": "b",
+     "label": "Cả hai",
+     "en": "**It depends.** In summer, I prefer the beach. When I'm **stressed**, I go to the mountains for **peace and quiet**.",
+     "vi": "Tùy. Mùa hè tôi thích biển. Khi căng thẳng tôi lên núi tìm yên tĩnh."
+    }
+   ],
+   "follow": "Which one do you like more?",
+   "followVi": "Bạn thích bên nào hơn?",
+   "quickRead": "`the beach` [đờ BICH] · `fresh air` [phresh E-ờ] · `it depends` [ịt đì-PÉNĐZ] · `stressed` [strest] · `peace and quiet` [pis ần QUAI-ợt]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "di-lai-du-lich"
+   ]
+  },
+  {
+   "id": 222,
+   "n": 22,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite type of weather?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Cool and sunny**.",
+     "vi": "Mát và nắng."
+    },
+    {
+     "k": "y",
+     "label": "Không thích nóng",
+     "en": "I like **cool weather**. **Hot days** make me tired.",
+     "vi": "Tôi thích trời mát. Trời nóng làm tôi mệt."
+    },
+    {
+     "k": "b",
+     "label": "Thích mưa",
+     "en": "I love **rainy afternoons**. I stay home, **drink tea** and **listen to the rain**.",
+     "vi": "Tôi mê những chiều mưa. Ở nhà uống trà, nghe mưa."
+    }
+   ],
+   "follow": "What's the weather like **where you are**?",
+   "followVi": "Chỗ bạn thời tiết thế nào?",
+   "quickRead": "`cool and sunny` [kul ần SĂ-ni] · `hot days` [hot ĐÂYZ] · `rainy afternoons` [RÂY-ni áp-tờ-NUNZ] · `where you are` [we-ờ ju A:]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "thoi-tiet"
+   ]
+  },
+  {
+   "id": 223,
+   "n": 23,
+   "set": "s3",
+   "part": "",
+   "en": "Do you like video games?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không",
+     "en": "Not really.",
+     "vi": "Không hẳn."
+    },
+    {
+     "k": "y",
+     "label": "Thỉnh thoảng",
+     "en": "Sometimes. I play **simple games** **on my phone** **on the bus**.",
+     "vi": "Thỉnh thoảng. Tôi chơi game đơn giản trên điện thoại lúc đi xe buýt."
+    },
+    {
+     "k": "b",
+     "label": "Từng thích",
+     "en": "I **used to** play a lot **as a teenager**. Now I don't have time, but I still **watch** game videos.",
+     "vi": "Hồi thiếu niên tôi chơi nhiều. Giờ không có thời gian nhưng vẫn xem video game."
+    }
+   ],
+   "follow": "Do you play any games?",
+   "followVi": "Bạn có chơi game không?",
+   "quickRead": "`video games` [VÍ-đi-âu ghêimz] · `simple games` [SÍM-pồ ghêimz] · `used to` [JUS-tu] · `as a teenager` [ez ờ TIN-êi-djờ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 224,
+   "n": 24,
+   "set": "s3",
+   "part": "",
+   "en": "Do you like to dance?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không giỏi",
+     "en": "I like it, but **I'm not good at it**.",
+     "vi": "Thích nhưng nhảy không giỏi."
+    },
+    {
+     "k": "y",
+     "label": "Ở tiệc",
+     "en": "Only **at parties**, when my friends **pull me** to the dance floor!",
+     "vi": "Chỉ ở tiệc, khi bạn bè kéo ra sàn nhảy!"
+    },
+    {
+     "k": "b",
+     "label": "Tập thể dục",
+     "en": "Yes! I **joined** a **dance class** last year. It's **fun exercise** after work.",
+     "vi": "Có! Năm ngoái tôi vào một lớp nhảy. Tập thể dục vui sau giờ làm."
+    }
+   ],
+   "follow": "Do you dance?",
+   "followVi": "Bạn có nhảy không?",
+   "quickRead": "`not good at it` [not GU-đét ịt] · `at parties` [ét PA:-tiz] · `pull me` [pul mi] · `dance class` [đéns KLÁS] · `fun exercise` [phăn ÉK-sơ-saiz]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
+  },
+  {
+   "id": 225,
+   "n": 25,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite fruit?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "**Mango**.",
+     "vi": "Xoài."
+    },
+    {
+     "k": "y",
+     "label": "Kèm lý do",
+     "en": "Mango. It's **sweet** and **easy to find** in Vietnam.",
+     "vi": "Xoài, ngọt và ở Việt Nam dễ mua."
+    },
+    {
+     "k": "b",
+     "label": "Trái đặc biệt",
+     "en": "**Durian**! Many people **hate the smell**, but I **really love** it.",
+     "vi": "Sầu riêng! Nhiều người ghét mùi nhưng tôi mê lắm."
+    }
+   ],
+   "follow": "Have you **ever tried** durian?",
+   "followVi": "Bạn ăn sầu riêng bao giờ chưa?",
+   "quickRead": "`mango` [MÉNG-gâu] · `easy to find` [I-zi tu PHAINĐ] · `durian` [ĐUA-ri-ần] · `hate the smell` [hêit đờ SMEL] · `ever tried` [É-vờ traiđ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "an-uong"
+   ]
+  },
+  {
+   "id": 226,
+   "n": 26,
+   "set": "s3",
+   "part": "",
+   "en": "Do you prefer sweet or savory food?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Mặn",
+     "en": "**Savory**.",
+     "vi": "Mặn."
+    },
+    {
+     "k": "y",
+     "label": "Ngọt",
+     "en": "Sweet. I **always** want **dessert** **after lunch**.",
+     "vi": "Ngọt. Ăn trưa xong tôi luôn muốn tráng miệng."
+    },
+    {
+     "k": "b",
+     "label": "Tùy lúc",
+     "en": "**Savory for meals**, sweet **for snacks**. **In the afternoon**, I need **a small cake**.",
+     "vi": "Bữa chính thì mặn, ăn vặt thì ngọt. Buổi chiều tôi cần một cái bánh nhỏ."
+    }
+   ],
+   "follow": "Do you **have a sweet tooth**?",
+   "followVi": "Bạn có hảo ngọt không?",
+   "quickRead": "`savory` [SÂY-vờ-ri] · `dessert` [đì-ZƠT] · `for snacks` [pho SNÉKS] · `have a sweet tooth` [hev ờ swit TUTH]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "an-uong"
+   ]
+  },
+  {
+   "id": 227,
+   "n": 27,
+   "set": "s3",
+   "part": "",
+   "en": "What's your dream job?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "A **Product Manager**.",
+     "vi": "Quản lý sản phẩm."
+    },
+    {
+     "k": "y",
+     "label": "Kèm lý do",
+     "en": "Product Manager. I want to **decide** what to **build** and **why**.",
+     "vi": "Quản lý sản phẩm. Tôi muốn quyết định làm gì và vì sao."
+    },
+    {
+     "k": "b",
+     "label": "Làm quốc tế",
+     "en": "I want to work **with international teams** and **lead** product demos **in English** **with confidence**.",
+     "vi": "Tôi muốn làm với các team quốc tế và tự tin dẫn buổi demo bằng tiếng Anh."
+    }
+   ],
+   "follow": "What about you? Do you have a dream job?",
+   "followVi": "Còn bạn? Bạn có công việc mơ ước không?",
+   "quickRead": "`Product Manager` [PRÓ-đắkt MÉ-nơ-djờ] · `decide` [đì-SAIĐ] · `international teams` [in-tờ-NÉ-shầ-nồ timz] · `with confidence` [wiđ KÓN-phi-đầns]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "cong-viec-hang-ngay"
+   ]
+  },
+  {
+   "id": 228,
+   "n": 28,
+   "set": "s3",
+   "part": "",
+   "en": "How do you usually celebrate your birthday?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đơn giản",
+     "en": "**A small dinner** with my family.",
+     "vi": "Một bữa tối nhỏ với gia đình."
+    },
+    {
+     "k": "y",
+     "label": "Với bạn",
+     "en": "I go out with **close friends**. We **eat** and **sing karaoke**.",
+     "vi": "Tôi đi chơi với bạn thân, ăn uống và hát karaoke."
+    },
+    {
+     "k": "b",
+     "label": "Khác biệt",
+     "en": "**Nothing big.** I **take a day off**, sleep late, and **treat myself** to a nice meal.",
+     "vi": "Không có gì lớn. Tôi xin nghỉ một ngày, ngủ muộn và tự thưởng một bữa ngon."
+    }
+   ],
+   "follow": "When is your birthday?",
+   "followVi": "Sinh nhật bạn khi nào?",
+   "quickRead": "`celebrate` [SÉ-lờ-brêit] · `close friends` [klâus PHRENĐZ] · `sing karaoke` [sing ke-ri-ÂU-ki] · `take a day off` [têik ờ đây ÓF] · `treat myself` [trit mai-SELF]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "ban-be"
+   ]
+  },
+  {
+   "id": 229,
+   "n": 29,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite dish to cook?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không nấu",
+     "en": "I **don't cook much**, but I can make **fried rice**.",
+     "vi": "Tôi ít nấu, nhưng làm được cơm chiên."
+    },
+    {
+     "k": "y",
+     "label": "Món Việt",
+     "en": "**Chicken soup**. My mom **taught me**, and it's **easy**.",
+     "vi": "Canh gà. Mẹ dạy tôi, dễ làm."
+    },
+    {
+     "k": "b",
+     "label": "Cuối tuần",
+     "en": "On weekends, I cook **caramelized pork with eggs**. It **takes time**, but it **tastes like home**.",
+     "vi": "Cuối tuần tôi nấu thịt kho trứng. Mất thời gian nhưng ăn thấy vị nhà."
+    }
+   ],
+   "follow": "Do you like cooking?",
+   "followVi": "Bạn có thích nấu ăn không?",
+   "quickRead": "`fried rice` [phraiđ RAIS] · `chicken soup` [CHÍ-kin sup] · `taught me` [tót mi] · `caramelized pork` [KÉ-rờ-mờ-laizđ po:k] · `tastes like home` [têists laik HÂUM]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "an-uong"
+   ]
+  },
+  {
+   "id": 230,
+   "n": 30,
+   "set": "s3",
+   "part": "",
+   "en": "Do you have a best friend?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Có",
+     "en": "Yes, **since high school**.",
+     "vi": "Có, từ hồi cấp ba."
+    },
+    {
+     "k": "y",
+     "label": "Ở xa",
+     "en": "Yes, but she **lives abroad** now. We **video call** every month.",
+     "vi": "Có, nhưng bạn ấy giờ sống ở nước ngoài. Tháng nào tụi tôi cũng gọi video."
+    },
+    {
+     "k": "b",
+     "label": "Đồng nghiệp",
+     "en": "My best friend is **actually** my **old coworker**. We **started** our first job **together**.",
+     "vi": "Bạn thân của tôi thật ra là đồng nghiệp cũ. Tụi tôi bắt đầu công việc đầu tiên cùng nhau."
+    }
+   ],
+   "follow": "How did you meet your best friend?",
+   "followVi": "Bạn quen bạn thân thế nào?",
+   "quickRead": "`since high school` [sins HAI skul] · `lives abroad` [livz ờ-BRÓĐ] · `video call` [VÍ-đi-âu kol] · `actually` [ÉK-chu-ờ-li] · `old coworker` [âuld KÂU-wơ-kờ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "ban-be"
+   ]
+  },
+  {
+   "id": 231,
+   "n": 31,
+   "set": "s3",
+   "part": "",
+   "en": "What do you and your best friend like to do together?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "We **go to cafés** and **talk**.",
+     "vi": "Tụi tôi đi cà phê nói chuyện."
+    },
+    {
+     "k": "y",
+     "label": "Cuối tuần",
+     "en": "On weekends, we **try new restaurants** **around the city**.",
+     "vi": "Cuối tuần tụi tôi thử nhà hàng mới quanh thành phố."
+    },
+    {
+     "k": "b",
+     "label": "Kể chuyện",
+     "en": "We **plan a trip** every year. Last year we **went** to Phu Quoc and **swam every day**.",
+     "vi": "Năm nào tụi tôi cũng lên kế hoạch đi chơi. Năm ngoái đi Phú Quốc, ngày nào cũng bơi."
+    }
+   ],
+   "follow": "What do you usually do with your friends?",
+   "followVi": "Bạn hay làm gì với bạn bè?",
+   "quickRead": "`go to cafés` [gâu tu ké-PHÂYZ] · `try new restaurants` [trai nju RÉS-tờ-rầnts] · `plan a trip` [plén ờ TRÍP] · `swam` [swém]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "ban-be"
+   ]
+  },
+  {
+   "id": 232,
+   "n": 32,
+   "set": "s3",
+   "part": "",
+   "en": "What are your plans for the future?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn gọn",
+     "en": "I want to **improve my English**.",
+     "vi": "Tôi muốn giỏi tiếng Anh hơn."
+    },
+    {
+     "k": "y",
+     "label": "Công việc",
+     "en": "**In two years**, I want to **become** a Product Manager.",
+     "vi": "Hai năm nữa tôi muốn thành quản lý sản phẩm."
+    },
+    {
+     "k": "b",
+     "label": "Cụ thể",
+     "en": "**This year**, I want to demo **in English** **with confidence**. **After that**, I want to **lead bigger projects**.",
+     "vi": "Năm nay tôi muốn tự tin demo bằng tiếng Anh. Sau đó tôi muốn dẫn các dự án lớn hơn."
+    }
+   ],
+   "follow": "What are **your goals** for this year?",
+   "followVi": "Mục tiêu năm nay của bạn là gì?",
+   "quickRead": "`improve my English` [im-PRUV mai ÍNG-glish] · `become` [bì-KĂM] · `lead bigger projects` [liđ BÍ-gờ PRÓ-djekts] · `your goals` [jo GÂULZ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "hoc-tap"
+   ]
+  },
+  {
+   "id": 233,
+   "n": 33,
+   "set": "s3",
+   "part": "",
+   "en": "What's your favorite type of exercise?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Đi bộ",
+     "en": "**Walking**.",
+     "vi": "Đi bộ."
+    },
+    {
+     "k": "y",
+     "label": "Yoga",
+     "en": "**Yoga**. It helps my **back** after **sitting all day**.",
+     "vi": "Yoga, giúp lưng đỡ mỏi sau khi ngồi cả ngày."
+    },
+    {
+     "k": "b",
+     "label": "Bơi",
+     "en": "**Swimming**. I go to the pool **twice a week**. I feel **relaxed** and **sleep better**.",
+     "vi": "Bơi. Tôi đi bơi tuần hai lần, thấy thư giãn và ngủ ngon hơn."
+    }
+   ],
+   "follow": "How do you **stay active**?",
+   "followVi": "Bạn vận động bằng cách nào?",
+   "quickRead": "`walking` [WÓ-king] · `yoga` [JÂU-gờ] · `sitting all day` [SÍ-ting ol ĐÂY] · `twice a week` [tuais ờ WÍK] · `stay active` [stây ÉK-tiv]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ]
+  },
+  {
+   "id": 234,
+   "n": 34,
+   "set": "s3",
+   "part": "",
+   "en": "Do you play any sports?",
+   "vi": "",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Không",
+     "en": "Not really. I'm **too busy**.",
+     "vi": "Không hẳn, bận quá."
+    },
+    {
+     "k": "y",
+     "label": "Cầu lông",
+     "en": "I play **badminton** with my coworkers **on Thursday evenings**.",
+     "vi": "Tôi đánh cầu lông với đồng nghiệp tối thứ Năm."
+    },
+    {
+     "k": "b",
+     "label": "Muốn chơi",
+     "en": "Not now, but I **want to try** **pickleball**. **Everyone** at my office **is talking about** it!",
+     "vi": "Giờ thì không, nhưng tôi muốn thử pickleball. Cả văn phòng ai cũng nói về nó!"
+    }
+   ],
+   "follow": "Do you play any sports?",
+   "followVi": "Bạn có chơi môn thể thao nào không?",
+   "quickRead": "`too busy` [tu BÍ-zi] · `badminton` [BÉĐ-min-tần] · `on Thursday evenings` [on THƠZ-đây ÍV-ningz] · `pickleball` [PÍ-cồ-bol] · `is talking about` [iz TÓ-king ờ-BAUT]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "so-thich"
+   ]
   }
  ],
  "topics": [
@@ -6662,7 +7886,502 @@ window.DATA = {
      "quickRead": "`observe` [ờb-ZỚV] · `monitor` [MO-ni-tờ] · `production` [prờ-ĐẮK-shần] · `signals` [SÍG-nồz]",
      "vi": "Ta **theo dõi dữ liệu sử dụng thực tế** trên môi trường thật. **Tín hiệu và phản hồi** quay thẳng về **Intent** cho vòng tiếp theo."
     }
-   ]
+   ],
+   "topics": [
+    "cong-viec-hang-ngay",
+    "giai-thich-tinh-nang"
+   ],
+   "gd": 1
+  },
+  {
+   "id": "01-a-day-at-a-vet-clinic",
+   "title": "A day at a vet clinic",
+   "sections": [
+    {
+     "title": "1) Morning",
+     "en": "The clinic **opens** at eight. Reception **checks** the schedule and **welcomes** the first owners. Some pets are **nervous**, so staff speak **softly**.",
+     "quickRead": "`opens` [ÂU-pầnz] · `welcomes` [UÉL-cầmz] · `nervous` [NƠ-vợs] · `softly` [SÓPT-li]",
+     "vi": "Phòng khám mở cửa lúc tám giờ. Lễ tân xem lịch và đón những người chủ đầu tiên. Có bé lo sợ nên nhân viên nói nhẹ nhàng."
+    },
+    {
+     "title": "2) During the visit",
+     "en": "The vet **examines** the pet and writes a note. Sometimes the vet **prescribes** medicine or **orders** a lab test.",
+     "quickRead": "`examines` [ig-ZÉ-minz] · `prescribes` [prì-SKRAIBZ] · `orders` [O-đờz]",
+     "vi": "Bác sĩ khám cho bé và viết ghi chú. Đôi khi bác sĩ kê thuốc hoặc chỉ định xét nghiệm."
+    },
+    {
+     "title": "3) Paying and going home",
+     "en": "After the visit, the owner **pays** at the desk. Reception **books** the next visit if the pet needs a **revisit**.",
+     "quickRead": "`pays` [pâyz] · `books` [búks] · `revisit` [ri-VÍ-zịt]",
+     "vi": "Sau ca khám, chủ trả tiền ở quầy. Nếu bé cần tái khám, lễ tân đặt lịch lần sau."
+    },
+    {
+     "title": "4) Evening",
+     "en": "In the evening, staff **count the cash**, check the **stock**, and look at **tomorrow's** list. It is a busy day, but they love the animals.",
+     "quickRead": "`count the cash` [kaunt đờ KÉSH] · `stock` [stók] · `tomorrow's` [tờ-MÓ-râuz]",
+     "vi": "Buổi tối nhân viên đếm tiền, kiểm kho và xem danh sách ngày mai. Một ngày bận rộn, nhưng họ yêu động vật."
+    }
+   ],
+   "topics": [
+    "demo-lich-hen"
+   ],
+   "gd": 1,
+   "vi": "Một ngày ở phòng khám thú y"
+  },
+  {
+   "id": "02-what-does-a-ba-do",
+   "title": "What does a Business Analyst do?",
+   "sections": [
+    {
+     "title": "1) A bridge",
+     "en": "A Business Analyst, or BA, is **a bridge** between the client and the dev team. The BA **listens** to the client and **explains** their needs to the team.",
+     "quickRead": "`a bridge` [ờ BRÍDJ] · `listens` [LÍ-sầnz] · `explains` [ik-SPLÊINZ]",
+     "vi": "BA là cầu nối giữa khách và team dev. BA lắng nghe khách rồi giải thích nhu cầu của họ cho team."
+    },
+    {
+     "title": "2) Writing",
+     "en": "A BA **writes requirements**. Good requirements are short and clear. They say **what** the system should do, not **how** to code it.",
+     "quickRead": "`writes requirements` [raits rì-QUAI-ờ-mầnts] · `what` [wót] · `how` [hau]",
+     "vi": "BA viết yêu cầu. Yêu cầu tốt thì ngắn và rõ: nói hệ thống cần làm gì, không nói cách viết code."
+    },
+    {
+     "title": "3) Checking",
+     "en": "When the feature is ready, the BA **checks** it with the tester. If something is **missing**, the BA talks to the developer.",
+     "quickRead": "`checks` [chéks] · `missing` [MÍ-sing] · `developer` [đì-VÉ-lờ-pờ]",
+     "vi": "Khi tính năng xong, BA kiểm tra cùng tester. Thiếu gì thì BA trao đổi với lập trình viên."
+    },
+    {
+     "title": "4) Showing",
+     "en": "Finally, the BA often **demos** the new feature to the client and **collects feedback** for the next version.",
+     "quickRead": "`demos` [ĐÉ-mâuz] · `collects feedback` [cờ-LÉKTS PHIĐ-bék]",
+     "vi": "Cuối cùng, BA thường demo tính năng mới cho khách và thu góp ý cho phiên bản sau."
+    }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
+   ],
+   "gd": 1,
+   "vi": "Chuyên viên phân tích nghiệp vụ làm gì?"
+  },
+  {
+   "id": "03-release-notes",
+   "title": "Release notes",
+   "sections": [
+    {
+     "title": "1) What they are",
+     "en": "Release notes are a short **document** about a new version. They tell users **what is new** and **what was fixed**.",
+     "quickRead": "`document` [ĐÓ-kju-mầnt] · `what is new` [wót iz NJU] · `what was fixed` [wót woz PHÍKST]",
+     "vi": "Ghi chú phát hành là tài liệu ngắn về một phiên bản mới, cho người dùng biết có gì mới và đã sửa gì."
+    },
+    {
+     "title": "2) Who reads them",
+     "en": "Clients, managers and **support staff** read them. They want to know **how the changes affect** their daily work.",
+     "quickRead": "`support staff` [sờ-PO:T stáph] · `affect` [ờ-PHÉKT]",
+     "vi": "Khách, quản lý và nhân viên hỗ trợ đọc chúng. Họ muốn biết thay đổi ảnh hưởng thế nào tới công việc hằng ngày."
+    },
+    {
+     "title": "3) How to write them",
+     "en": "Use **simple words** and **short points**. Start with the **most important** change. Add a **screenshot** if it helps.",
+     "quickRead": "`simple words` [SÍM-pồ wơđz] · `most important` [mâust im-PO-tần] · `screenshot` [SKRIN-shot]",
+     "vi": "Dùng từ đơn giản và gạch đầu dòng ngắn. Bắt đầu bằng thay đổi quan trọng nhất. Thêm ảnh chụp nếu có ích."
+    },
+    {
+     "title": "4) A small example",
+     "en": "\"New: the calendar shows the status in words. Fixed: the Save button did not work on some pages.\"",
+     "quickRead": "`status` [STÂY-tợs] · `did not work` [đíđ not WƠK]",
+     "vi": "\"Mới: lịch hiện trạng thái bằng chữ. Đã sửa: nút Lưu không chạy ở một số trang.\""
+    }
+   ],
+   "topics": [
+    "su-co"
+   ],
+   "gd": 1,
+   "vi": "Ghi chú phát hành"
+  },
+  {
+   "id": "04-writing-a-short-work-email",
+   "title": "Writing a short work email",
+   "sections": [
+    {
+     "title": "1) Subject",
+     "en": "A good email starts with a **clear subject**, like \"Invoice screen ready for testing\". People should know the topic **before they open** it.",
+     "quickRead": "`clear subject` [klia SĂB-djịkt] · `before they open` [bì-PHO đây ÂU-pần]",
+     "vi": "Email tốt bắt đầu bằng tiêu đề rõ, như \"Màn hình hóa đơn sẵn sàng để test\". Người nhận biết chủ đề trước khi mở."
+    },
+    {
+     "title": "2) First line",
+     "en": "Say the **main point** in the first line. Don't write a long **introduction**.",
+     "quickRead": "`main point` [mêin POINT] · `introduction` [in-trờ-ĐẮK-shần]",
+     "vi": "Nói ý chính ngay dòng đầu. Đừng mở bài dài."
+    },
+    {
+     "title": "3) Action",
+     "en": "Tell the reader **what you need** and **by when**: \"Please test it by Friday.\"",
+     "quickRead": "`what you need` [wót ju NIĐ] · `by when` [bai WEN]",
+     "vi": "Nói rõ bạn cần gì và trước khi nào: \"Vui lòng test trước thứ Sáu.\""
+    },
+    {
+     "title": "4) Ending",
+     "en": "End **politely**: \"Thanks\" or \"Best regards\". Read it **one more time** before you click Send.",
+     "quickRead": "`politely` [pờ-LAIT-li] · `best regards` [best rì-GA:ĐZ] · `one more time` [wăn mo TAIM]",
+     "vi": "Kết thúc lịch sự: \"Thanks\" hoặc \"Best regards\". Đọc lại một lần trước khi bấm Gửi."
+    }
+   ],
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "vi": "Viết email công việc ngắn"
+  },
+  {
+   "id": "05-working-from-home",
+   "title": "Working from home: three tips",
+   "sections": [
+    {
+     "title": "1) A work corner",
+     "en": "Many people work from home **two or three days** a week. First, find a **quiet corner** only for work. Your brain learns: this place means **focus**.",
+     "quickRead": "`two or three days` [tu o thri ĐÂYZ] · `quiet corner` [QUAI-ợt KO-nờ] · `focus` [PHÂU-kợs]",
+     "vi": "Nhiều người làm ở nhà hai, ba ngày một tuần. Đầu tiên, tìm một góc yên tĩnh chỉ để làm việc. Não sẽ hiểu: chỗ này là để tập trung."
+    },
+    {
+     "title": "2) Clear hours",
+     "en": "Second, **set clear hours**. Start and stop **at the same time** every day, so work does not **take over** your evening.",
+     "quickRead": "`set clear hours` [sét klia AU-ờz] · `at the same time` [ét đờ sêim TAIM] · `take over` [têik ÂU-vờ]",
+     "vi": "Thứ hai, đặt giờ rõ ràng. Bắt đầu và nghỉ cùng giờ mỗi ngày, để công việc không chiếm buổi tối."
+    },
+    {
+     "title": "3) Stay in touch",
+     "en": "Third, **stay in touch** with your team. Send a short update in the morning and **answer messages** quickly.",
+     "quickRead": "`stay in touch` [stây in TĂCH] · `answer messages` [ÁN-sờ MÉ-sị-djịz]",
+     "vi": "Thứ ba, giữ liên lạc với team. Gửi cập nhật ngắn buổi sáng và trả lời tin nhắn nhanh."
+    },
+    {
+     "title": "4) Take breaks",
+     "en": "And don't forget to **take short breaks**. Stand up, drink water, and **rest your eyes**.",
+     "quickRead": "`take short breaks` [têik sho:t BRÊIKS] · `rest your eyes` [rest jo AIZ]",
+     "vi": "Và đừng quên nghỉ giải lao ngắn. Đứng dậy, uống nước, cho mắt nghỉ."
+    }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
+   ],
+   "gd": 1,
+   "vi": "Làm việc ở nhà: ba mẹo"
+  },
+  {
+   "id": "06-working-across-time-zones",
+   "title": "Working across time zones",
+   "sections": [
+    {
+     "title": "1) Different clocks",
+     "en": "Some teams have people in **different countries**. When it is 9 a.m. in Vietnam, it may be **late at night** for a teammate in another country.",
+     "quickRead": "`different countries` [ĐÍ-phrần KĂN-triz] · `late at night` [lêit ét NAIT]",
+     "vi": "Có team có người ở nhiều nước. Khi Việt Nam 9 giờ sáng, đồng đội ở nước khác có thể đã khuya."
+    },
+    {
+     "title": "2) Meeting times",
+     "en": "Choose **meeting times** that are **fair** for everyone. Sometimes you meet early, sometimes they meet late.",
+     "quickRead": "`meeting times` [MI-ting taimz] · `fair` [phe-ờ]",
+     "vi": "Chọn giờ họp công bằng cho mọi người. Lúc thì mình họp sớm, lúc thì họ họp muộn."
+    },
+    {
+     "title": "3) Write it down",
+     "en": "Because people are not online at the same time, **write things down**: decisions, questions and **next steps**.",
+     "quickRead": "`write things down` [rait thingz ĐAUN] · `next steps` [nékst STEPS]",
+     "vi": "Vì mọi người không online cùng lúc, hãy ghi lại: quyết định, câu hỏi và bước tiếp theo."
+    },
+    {
+     "title": "4) Say the time zone",
+     "en": "When you give a time, **add the time zone**: \"Let's meet at 3 p.m. **Vietnam time**.\" It **avoids confusion**.",
+     "quickRead": "`add the time zone` [éđ đờ TAIM zâun] · `Vietnam time` [vi-ét-NAM taim] · `avoids confusion` [ờ-VOIĐZ cần-PHJU-zhần]",
+     "vi": "Khi hẹn giờ, ghi kèm múi giờ: \"Họp lúc 3 giờ chiều giờ Việt Nam.\" Tránh nhầm lẫn."
+    }
+   ],
+   "topics": [
+    "cong-viec-hang-ngay"
+   ],
+   "gd": 1,
+   "vi": "Làm việc khác múi giờ"
+  },
+  {
+   "id": "07-why-clinics-send-reminders",
+   "title": "Why clinics send reminders",
+   "sections": [
+    {
+     "title": "1) Busy owners",
+     "en": "Pet owners are busy. They **easily forget** a vaccine date or a revisit. A short reminder helps them **remember**.",
+     "quickRead": "`easily forget` [I-zi-li phờ-GHÉT] · `remember` [rì-MÉM-bờ]",
+     "vi": "Chủ nuôi bận rộn, dễ quên ngày tiêm hay ngày tái khám. Một tin nhắc ngắn giúp họ nhớ."
+    },
+    {
+     "title": "2) Healthy pets",
+     "en": "Reminders keep pets **healthy**. A vaccine **on time** protects the pet, and a revisit **checks** that the treatment **worked**.",
+     "quickRead": "`healthy` [HÉL-thi] · `on time` [on TAIM] · `worked` [wơkt]",
+     "vi": "Nhắc lịch giúp thú cưng khỏe. Tiêm đúng hạn bảo vệ bé, tái khám kiểm tra việc điều trị có hiệu quả."
+    },
+    {
+     "title": "3) Good for the clinic",
+     "en": "Reminders are also good for the clinic. Owners **come back**, and the clinic has **regular visits**.",
+     "quickRead": "`come back` [căm BÉK] · `regular visits` [RÉ-gju-lờ VÍ-zịts]",
+     "vi": "Nhắc lịch cũng tốt cho phòng khám: chủ quay lại, phòng khám có lượt khám đều đặn."
+    },
+    {
+     "title": "4) The right message",
+     "en": "But the message must be **right**. A wrong reminder, for example **after a pet passes away**, can **upset** the owner.",
+     "quickRead": "`right` [rait] · `after a pet passes away` [ÁP-tờ ờ pet PÁ-sịz ờ-UÂY] · `upset` [ắp-SÉT]",
+     "vi": "Nhưng tin nhắn phải đúng. Nhắc sai, ví dụ sau khi bé đã mất, có thể làm chủ buồn lòng."
+    }
+   ],
+   "topics": [
+    "demo-nhac-viec"
+   ],
+   "gd": 1,
+   "vi": "Vì sao phòng khám gửi nhắc lịch"
+  },
+  {
+   "id": "08-how-a-purchase-order-works",
+   "title": "How a purchase order works",
+   "sections": [
+    {
+     "title": "1) Low stock",
+     "en": "When an item is **running low**, the clinic needs to **buy more** from a **supplier**.",
+     "quickRead": "`running low` [RĂ-ning LÂU] · `buy more` [bai MO] · `supplier` [sờ-PLAI-ờ]",
+     "vi": "Khi một món sắp hết, phòng khám cần mua thêm từ nhà cung cấp."
+    },
+    {
+     "title": "2) Creating and approving",
+     "en": "Staff create a **purchase order**, or PO. It lists the items, the **quantity** and the price. A manager **approves** it before it is sent.",
+     "quickRead": "`purchase order` [PƠ-chịs O-đờ] · `quantity` [QUÓN-tơ-ti] · `approves` [ờ-PRUVZ]",
+     "vi": "Nhân viên tạo đơn mua hàng (PO), ghi món, số lượng và giá. Quản lý duyệt trước khi gửi."
+    },
+    {
+     "title": "3) Receiving",
+     "en": "When the goods **arrive**, staff check them and enter the **lot number** and **expiry date**.",
+     "quickRead": "`arrive` [ờ-RAIV] · `lot number` [lot NĂM-bờ] · `expiry date` [ík-SPAI-ờ-ri đêit]",
+     "vi": "Khi hàng về, nhân viên kiểm tra và nhập số lô, hạn dùng."
+    },
+    {
+     "title": "4) Why it matters",
+     "en": "A clear PO process means the clinic **never runs out** of important items and **knows** what it paid.",
+     "quickRead": "`never runs out` [NÉ-vờ rănz AUT] · `knows` [nâuz]",
+     "vi": "Quy trình PO rõ ràng giúp phòng khám không bao giờ hết món quan trọng và biết rõ mình đã trả bao nhiêu."
+    }
+   ],
+   "topics": [
+    "demo-kho"
+   ],
+   "gd": 1,
+   "vi": "Đơn mua hàng hoạt động thế nào"
+  },
+  {
+   "id": "09-a-hotel-for-pets",
+   "title": "A hotel for pets",
+   "sections": [
+    {
+     "title": "1) Boarding",
+     "en": "When owners **go on holiday**, they can leave their pet at a clinic. This is called **boarding**.",
+     "quickRead": "`go on holiday` [gâu on HÓ-lờ-đây] · `boarding` [BO-đing]",
+     "vi": "Khi chủ đi du lịch, họ gửi thú cưng ở phòng khám. Việc này gọi là lưu trú."
+    },
+    {
+     "title": "2) Before the stay",
+     "en": "Staff **write down** the pet's food, medicine and **behaviour**. Owners also bring **belongings**, like a bed or a toy.",
+     "quickRead": "`write down` [rait ĐAUN] · `behaviour` [bì-HÂY-vi-ờ] · `belongings` [bì-LONG-ingz]",
+     "vi": "Nhân viên ghi lại thức ăn, thuốc và tính cách của bé. Chủ cũng mang đồ dùng như ổ nằm hay đồ chơi."
+    },
+    {
+     "title": "3) During the stay",
+     "en": "Every day, staff feed the pets, **clean the cages**, and send **photo updates** to the owners.",
+     "quickRead": "`clean the cages` [klin đờ KÊI-djịz] · `photo updates` [PHÂU-tâu ẮP-đêits]",
+     "vi": "Mỗi ngày nhân viên cho ăn, dọn chuồng và gửi ảnh cập nhật cho chủ."
+    },
+    {
+     "title": "4) Going home",
+     "en": "At **check-out**, the owner pays and takes the pet home. Most pets are very **happy to see** their family again.",
+     "quickRead": "`check-out` [CHÉK-aut] · `happy to see` [HÉ-pi tu SI]",
+     "vi": "Lúc trả bé, chủ thanh toán và đưa bé về. Hầu hết các bé rất vui khi gặp lại gia đình."
+    }
+   ],
+   "topics": [
+    "demo-luu-tru"
+   ],
+   "gd": 1,
+   "vi": "Khách sạn cho thú cưng"
+  },
+  {
+   "id": "10-taking-notes-in-meetings",
+   "title": "Taking notes in meetings",
+   "sections": [
+    {
+     "title": "1) Why notes",
+     "en": "After a meeting, people often **remember different things**. Good notes **keep everyone on the same page**.",
+     "quickRead": "`remember different things` [rì-MÉM-bờ ĐÍ-phrần thingz] · `on the same page` [on đờ sêim PÊIDJ]",
+     "vi": "Sau cuộc họp, mỗi người thường nhớ một kiểu. Ghi chép tốt giúp mọi người hiểu giống nhau."
+    },
+    {
+     "title": "2) What to write",
+     "en": "You don't need to write **every word**. Write the **decisions**, the **open questions**, and **who does what**.",
+     "quickRead": "`every word` [É-vri WƠĐ] · `decisions` [đì-SÍ-zhầnz] · `open questions` [ÂU-pần QUÉS-chầnz]",
+     "vi": "Không cần ghi từng chữ. Ghi các quyết định, câu hỏi còn mở và ai làm việc gì."
+    },
+    {
+     "title": "3) Add dates",
+     "en": "For each task, add a **name** and a **date**: \"Nam, update the report, by Friday.\"",
+     "quickRead": "`name` [nêim] · `date` [đêit]",
+     "vi": "Mỗi việc ghi kèm tên và ngày: \"Nam, cập nhật báo cáo, trước thứ Sáu.\""
+    },
+    {
+     "title": "4) Share them",
+     "en": "**Send the notes** on the same day. If something is wrong, people can **correct it** quickly.",
+     "quickRead": "`send the notes` [send đờ NÂUTS] · `correct it` [cờ-RÉK-tịt]",
+     "vi": "Gửi biên bản ngay trong ngày. Có gì sai thì mọi người sửa nhanh."
+    }
+   ],
+   "topics": [
+    "hop"
+   ],
+   "gd": 1,
+   "vi": "Ghi chép trong cuộc họp"
+  },
+  {
+   "id": "11-small-talk-at-work",
+   "title": "Small talk at work",
+   "sections": [
+    {
+     "title": "1) What it is",
+     "en": "Small talk is a **short, friendly chat** about easy topics, like the weather, food or the weekend.",
+     "quickRead": "`short, friendly chat` [sho:t PHRÉNĐ-li CHÉT] · `easy topics` [I-zi TÓ-piks]",
+     "vi": "Chuyện phiếm là trò chuyện ngắn, thân thiện về chủ đề dễ như thời tiết, đồ ăn hay cuối tuần."
+    },
+    {
+     "title": "2) Why it helps",
+     "en": "It **builds trust**. Before a demo or a meeting, two minutes of small talk can make people **relax**.",
+     "quickRead": "`builds trust` [biồđz TRĂST] · `relax` [rì-LÉKS]",
+     "vi": "Nó tạo sự tin tưởng. Trước buổi demo hay cuộc họp, hai phút trò chuyện giúp mọi người thoải mái."
+    },
+    {
+     "title": "3) Ask back",
+     "en": "The **secret** is to **ask back**. After you answer, ask the other person: \"How about you?\"",
+     "quickRead": "`secret` [SI-crịt] · `ask back` [ásk BÉK]",
+     "vi": "Bí quyết là hỏi lại. Trả lời xong thì hỏi người kia: \"Còn bạn thì sao?\""
+    },
+    {
+     "title": "4) Safe topics",
+     "en": "Choose **safe topics**. **Avoid** money, politics and very **personal** questions with people you don't know well.",
+     "quickRead": "`safe topics` [sêif TÓ-piks] · `avoid` [ờ-VOIĐ] · `personal` [PƠ-sờ-nồ]",
+     "vi": "Chọn chủ đề an toàn. Tránh tiền bạc, chính trị và câu hỏi quá riêng tư với người chưa thân."
+    }
+   ],
+   "topics": [
+    "gioi-thieu"
+   ],
+   "gd": 1,
+   "vi": "Chuyện phiếm ở chỗ làm"
+  },
+  {
+   "id": "12-saying-no-politely",
+   "title": "Saying no politely",
+   "sections": [
+    {
+     "title": "1) It's OK to say no",
+     "en": "Sometimes a client asks for **something extra**, and the team **has no time**. It is OK to say no, but say it **politely**.",
+     "quickRead": "`something extra` [SĂM-thing ÉK-strờ] · `has no time` [hez nâu TAIM] · `politely` [pờ-LAIT-li]",
+     "vi": "Đôi khi khách xin thêm việc mà team không còn thời gian. Từ chối được, nhưng phải lịch sự."
+    },
+    {
+     "title": "2) Thank first",
+     "en": "**Start with thanks**: \"Thank you for the idea.\" This shows you **listened**.",
+     "quickRead": "`start with thanks` [sta:t wiđ THÉNKS] · `listened` [LÍ-sầnđ]",
+     "vi": "Bắt đầu bằng lời cảm ơn: \"Cảm ơn anh/chị đã góp ý.\" Cho thấy bạn đã lắng nghe."
+    },
+    {
+     "title": "3) Give a reason",
+     "en": "Then **give a short reason**: \"We are **busy with** the release this month.\"",
+     "quickRead": "`give a short reason` [ghiv ờ sho:t RI-zần] · `busy with` [BÍ-zi wiđ]",
+     "vi": "Rồi nêu lý do ngắn: \"Tháng này team bận với bản phát hành.\""
+    },
+    {
+     "title": "4) Offer another way",
+     "en": "Finally, **offer another way**: \"We can **plan it** for next month.\" A good no **keeps the door open**.",
+     "quickRead": "`offer another way` [Ó-phờ ờ-NĂ-đờ wây] · `plan it` [PLÉ-nịt] · `keeps the door open` [kips đờ đo ÂU-pần]",
+     "vi": "Cuối cùng, đưa cách khác: \"Mình có thể lên kế hoạch cho tháng sau.\" Từ chối khéo là vẫn để ngỏ cơ hội."
+    }
+   ],
+   "topics": [
+    "hop"
+   ],
+   "gd": 1,
+   "vi": "Từ chối lịch sự"
+  },
+  {
+   "id": "13-learning-a-little-every-day",
+   "title": "Learning a little every day",
+   "sections": [
+    {
+     "title": "1) Small steps",
+     "en": "Learning a language is like going to the gym. **Twenty minutes** every day is better than **three hours** once a week.",
+     "quickRead": "`twenty minutes` [TUÉN-ti MÍ-nịts] · `three hours` [thri AU-ờz]",
+     "vi": "Học ngoại ngữ giống đi tập gym. Hai mươi phút mỗi ngày tốt hơn ba tiếng một lần mỗi tuần."
+    },
+    {
+     "title": "2) Use real life",
+     "en": "Learn words you **really use**: words from your job, your meetings and your messages.",
+     "quickRead": "`really use` [RIA-li JUZ]",
+     "vi": "Học từ mình thực sự dùng: từ trong công việc, cuộc họp và tin nhắn."
+    },
+    {
+     "title": "3) Speak out loud",
+     "en": "Don't only read. **Speak out loud**, even alone. Your mouth **needs practice** too.",
+     "quickRead": "`speak out loud` [spik aut LAUĐ] · `needs practice` [nidz PRÉK-tịs]",
+     "vi": "Đừng chỉ đọc. Hãy nói thành tiếng, kể cả khi một mình. Miệng cũng cần luyện."
+    },
+    {
+     "title": "4) Mistakes are OK",
+     "en": "Everyone **makes mistakes**. Each mistake shows you **what to practice** next.",
+     "quickRead": "`makes mistakes` [mêiks mis-TÊIKS] · `what to practice` [wót tu PRÉK-tịs]",
+     "vi": "Ai cũng mắc lỗi. Mỗi lỗi cho bạn biết cần luyện gì tiếp theo."
+    }
+   ],
+   "topics": [
+    "hoc-tap"
+   ],
+   "gd": 1,
+   "vi": "Học mỗi ngày một chút"
+  },
+  {
+   "id": "14-giving-feedback-kindly",
+   "title": "Giving feedback kindly",
+   "sections": [
+    {
+     "title": "1) Feedback helps",
+     "en": "At work, we often **give feedback** on a design, a document or a demo. Good feedback helps people **improve**.",
+     "quickRead": "`give feedback` [ghiv PHIĐ-bék] · `improve` [im-PRUV]",
+     "vi": "Ở chỗ làm, mình hay góp ý cho thiết kế, tài liệu hay buổi demo. Góp ý tốt giúp người khác tiến bộ."
+    },
+    {
+     "title": "2) Start with something good",
+     "en": "Start with something **positive**: \"The new screen is **much cleaner**.\"",
+     "quickRead": "`positive` [PÓ-zơ-tiv] · `much cleaner` [mặch KLI-nờ]",
+     "vi": "Bắt đầu bằng điều tích cực: \"Màn hình mới gọn hơn nhiều.\""
+    },
+    {
+     "title": "3) Be specific",
+     "en": "Then be **specific**. Don't say \"It's bad.\" Say \"The button is **too small** on a phone.\"",
+     "quickRead": "`specific` [spờ-SÍ-phik] · `too small` [tu SMOL]",
+     "vi": "Rồi nói cụ thể. Đừng nói \"Tệ quá.\" Hãy nói \"Nút quá nhỏ trên điện thoại.\""
+    },
+    {
+     "title": "4) Suggest, don't order",
+     "en": "**Suggest** an idea: \"**Maybe we could** make it bigger.\" People **accept** suggestions more easily than orders.",
+     "quickRead": "`suggest` [sờ-DJÉST] · `maybe we could` [MÂY-bi wi cuđ] · `accept` [ẹk-SÉPT]",
+     "vi": "Đề xuất ý: \"Có lẽ mình làm nó to hơn.\" Người ta dễ nhận lời đề xuất hơn mệnh lệnh."
+    }
+   ],
+   "topics": [
+    "hop"
+   ],
+   "gd": 1,
+   "vi": "Góp ý tử tế"
   }
  ],
  "napDone": [
@@ -17987,6 +19706,278 @@ window.DATA = {
    "mua-sam"
   ],
   [
+   "q:201",
+   "What's your name?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "gioi-thieu"
+  ],
+  [
+   "q:202",
+   "Where are you from?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "gioi-thieu"
+  ],
+  [
+   "q:203",
+   "Where do you live?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "nha-cua"
+  ],
+  [
+   "q:204",
+   "What do you do for a living?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "cong-viec-hang-ngay"
+  ],
+  [
+   "q:205",
+   "Do you have any siblings?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "gia-dinh"
+  ],
+  [
+   "q:206",
+   "What's your favorite color?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:207",
+   "What's your favorite drink?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "an-uong"
+  ],
+  [
+   "q:208",
+   "What time do you usually wake up?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "suc-khoe-mot-ngay"
+  ],
+  [
+   "q:209",
+   "Do you like to read? What kind of books?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:210",
+   "What's your favorite book?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:211",
+   "Do you like music? What kind?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:212",
+   "Do you play any musical instruments?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:213",
+   "Who is your favorite actor?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:214",
+   "Do you like to travel?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "di-lai-du-lich"
+  ],
+  [
+   "q:215",
+   "Where have you traveled to?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "di-lai-du-lich"
+  ],
+  [
+   "q:216",
+   "Where would you like to visit?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "di-lai-du-lich"
+  ],
+  [
+   "q:217",
+   "Do you speak any other languages?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "hoc-tap"
+  ],
+  [
+   "q:218",
+   "What's your favorite animal?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:219",
+   "What's your favorite ice cream flavor?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "an-uong"
+  ],
+  [
+   "q:220",
+   "What's your favorite holiday?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:221",
+   "Do you prefer the beach or the mountains?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "di-lai-du-lich"
+  ],
+  [
+   "q:222",
+   "What's your favorite type of weather?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "thoi-tiet"
+  ],
+  [
+   "q:223",
+   "Do you like video games?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:224",
+   "Do you like to dance?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "q:225",
+   "What's your favorite fruit?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "an-uong"
+  ],
+  [
+   "q:226",
+   "Do you prefer sweet or savory food?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "an-uong"
+  ],
+  [
+   "q:227",
+   "What's your dream job?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "cong-viec-hang-ngay"
+  ],
+  [
+   "q:228",
+   "How do you usually celebrate your birthday?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "ban-be"
+  ],
+  [
+   "q:229",
+   "What's your favorite dish to cook?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "an-uong"
+  ],
+  [
+   "q:230",
+   "Do you have a best friend?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "ban-be"
+  ],
+  [
+   "q:231",
+   "What do you and your best friend like to do together?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "ban-be"
+  ],
+  [
+   "q:232",
+   "What are your plans for the future?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "hoc-tap"
+  ],
+  [
+   "q:233",
+   "What's your favorite type of exercise?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "suc-khoe-mot-ngay"
+  ],
+  [
+   "q:234",
+   "Do you play any sports?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
    "t:1",
    "Introducing Yourself",
    "chủ đề xã giao",
@@ -18432,7 +20423,119 @@ window.DATA = {
    "bài đọc",
    "7",
    1,
-   ""
+   "cong-viec-hang-ngay giai-thich-tinh-nang"
+  ],
+  [
+   "r:01-a-day-at-a-vet-clinic",
+   "A day at a vet clinic",
+   "bài đọc",
+   "7",
+   1,
+   "demo-lich-hen"
+  ],
+  [
+   "r:02-what-does-a-ba-do",
+   "What does a Business Analyst do?",
+   "bài đọc",
+   "7",
+   1,
+   "cong-viec-hang-ngay"
+  ],
+  [
+   "r:03-release-notes",
+   "Release notes",
+   "bài đọc",
+   "7",
+   1,
+   "su-co"
+  ],
+  [
+   "r:04-writing-a-short-work-email",
+   "Writing a short work email",
+   "bài đọc",
+   "7",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "r:05-working-from-home",
+   "Working from home: three tips",
+   "bài đọc",
+   "7",
+   1,
+   "cong-viec-hang-ngay"
+  ],
+  [
+   "r:06-working-across-time-zones",
+   "Working across time zones",
+   "bài đọc",
+   "7",
+   1,
+   "cong-viec-hang-ngay"
+  ],
+  [
+   "r:07-why-clinics-send-reminders",
+   "Why clinics send reminders",
+   "bài đọc",
+   "7",
+   1,
+   "demo-nhac-viec"
+  ],
+  [
+   "r:08-how-a-purchase-order-works",
+   "How a purchase order works",
+   "bài đọc",
+   "7",
+   1,
+   "demo-kho"
+  ],
+  [
+   "r:09-a-hotel-for-pets",
+   "A hotel for pets",
+   "bài đọc",
+   "7",
+   1,
+   "demo-luu-tru"
+  ],
+  [
+   "r:10-taking-notes-in-meetings",
+   "Taking notes in meetings",
+   "bài đọc",
+   "7",
+   1,
+   "hop"
+  ],
+  [
+   "r:11-small-talk-at-work",
+   "Small talk at work",
+   "bài đọc",
+   "7",
+   1,
+   "gioi-thieu"
+  ],
+  [
+   "r:12-saying-no-politely",
+   "Saying no politely",
+   "bài đọc",
+   "7",
+   1,
+   "hop"
+  ],
+  [
+   "r:13-learning-a-little-every-day",
+   "Learning a little every day",
+   "bài đọc",
+   "7",
+   1,
+   "hoc-tap"
+  ],
+  [
+   "r:14-giving-feedback-kindly",
+   "Giving feedback kindly",
+   "bài đọc",
+   "7",
+   1,
+   "hop"
   ],
   [
    "n:Yes. You can refund part of the credit.",
@@ -18497,6 +20600,566 @@ window.DATA = {
    "4",
    1,
    ""
+  ],
+  [
+   "h:HT01",
+   "Sáng thứ Hai ở văn phòng",
+   "hội thoại",
+   "3",
+   1,
+   "so-thich cong-viec-hang-ngay"
+  ],
+  [
+   "h:HT02",
+   "Gặp ở máy pha cà phê",
+   "hội thoại",
+   "3",
+   1,
+   "an-uong cong-viec-hang-ngay"
+  ],
+  [
+   "h:HT03",
+   "Rủ ăn trưa",
+   "hội thoại",
+   "3",
+   1,
+   "an-uong"
+  ],
+  [
+   "h:HT04",
+   "Trời mưa",
+   "hội thoại",
+   "3",
+   1,
+   "thoi-tiet"
+  ],
+  [
+   "h:HT05",
+   "Sau kỳ nghỉ lễ",
+   "hội thoại",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "h:HT06",
+   "Đồng nghiệp mới",
+   "hội thoại",
+   "3",
+   1,
+   "gioi-thieu"
+  ],
+  [
+   "h:HT07",
+   "Chờ mọi người vào họp online",
+   "hội thoại",
+   "3",
+   1,
+   "hop"
+  ],
+  [
+   "h:HT08",
+   "Cuối ngày",
+   "hội thoại",
+   "3",
+   1,
+   "cong-viec-hang-ngay"
+  ],
+  [
+   "h:HT09",
+   "Sinh nhật đồng nghiệp",
+   "hội thoại",
+   "3",
+   1,
+   "ban-be"
+  ],
+  [
+   "h:HT10",
+   "Hỏi thăm khi đồng nghiệp ốm",
+   "hội thoại",
+   "3",
+   1,
+   "suc-khoe-mot-ngay"
+  ],
+  [
+   "h:HT11",
+   "Kế hoạch cuối tuần",
+   "hội thoại",
+   "3",
+   1,
+   "so-thich"
+  ],
+  [
+   "h:HT12",
+   "Làm ở nhà hay ở văn phòng",
+   "hội thoại",
+   "3",
+   1,
+   "cong-viec-hang-ngay"
+  ],
+  [
+   "h:HT13",
+   "Trò chuyện với khách trước buổi demo",
+   "hội thoại",
+   "3",
+   1,
+   "demo gioi-thieu"
+  ],
+  [
+   "h:HT14",
+   "Kể về chuyến đi",
+   "hội thoại",
+   "3",
+   1,
+   "di-lai-du-lich"
+  ],
+  [
+   "h:HT15",
+   "Kết thúc cuộc gọi",
+   "hội thoại",
+   "3",
+   1,
+   "chung"
+  ],
+  [
+   "h:HT16",
+   "Khách gọi hỏi về nhắc tái khám",
+   "hội thoại",
+   "2",
+   2,
+   "demo-nhac-viec khach-hoi"
+  ],
+  [
+   "h:HT17",
+   "Làm rõ yêu cầu báo cáo",
+   "hội thoại",
+   "2",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "h:HT18",
+   "Khách báo lỗi qua điện thoại",
+   "hội thoại",
+   "2",
+   2,
+   "su-co khach-hoi"
+  ],
+  [
+   "h:HT19",
+   "Xin đổi giờ họp",
+   "hội thoại",
+   "2",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "h:HT20",
+   "Dev hỏi về quy tắc",
+   "hội thoại",
+   "2",
+   2,
+   "giai-thich-tinh-nang"
+  ],
+  [
+   "h:HT21",
+   "Tester báo lỗi",
+   "hội thoại",
+   "2",
+   2,
+   "su-co"
+  ],
+  [
+   "h:HT22",
+   "Họp đầu ngày (stand-up)",
+   "hội thoại",
+   "2",
+   2,
+   "hop"
+  ],
+  [
+   "h:HT23",
+   "Khách góp ý sau demo",
+   "hội thoại",
+   "2",
+   2,
+   "demo khach-hoi"
+  ],
+  [
+   "h:HT24",
+   "Quản lý hỏi tiến độ",
+   "hội thoại",
+   "2",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "h:HT25",
+   "Hẹn buổi đào tạo",
+   "hội thoại",
+   "2",
+   2,
+   "khach-hoi bao-tien-do"
+  ],
+  [
+   "h:HT26",
+   "Khách hỏi giá",
+   "hội thoại",
+   "2",
+   2,
+   "khach-hoi"
+  ],
+  [
+   "h:HT27",
+   "Khách muốn thêm trường thông tin",
+   "hội thoại",
+   "2",
+   2,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "h:HT28",
+   "Nhắc hạn chót",
+   "hội thoại",
+   "2",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "h:HT29",
+   "Đón khách đến văn phòng",
+   "hội thoại",
+   "2",
+   2,
+   "gioi-thieu khach-hoi"
+  ],
+  [
+   "h:HT30",
+   "Bàn giao trước khi nghỉ phép",
+   "hội thoại",
+   "2",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "h:HT31",
+   "Khách thử nghiệm trước khi phát hành",
+   "hội thoại",
+   "5",
+   4,
+   "su-co khach-hoi"
+  ],
+  [
+   "h:HT32",
+   "Họp quyết định có phát hành không",
+   "hội thoại",
+   "5",
+   4,
+   "hop su-co"
+  ],
+  [
+   "h:HT33",
+   "Gặp riêng quản lý",
+   "hội thoại",
+   "5",
+   4,
+   "hop"
+  ],
+  [
+   "h:HT34",
+   "Khách hỏi về số liệu báo cáo",
+   "hội thoại",
+   "5",
+   4,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "h:HT35",
+   "Góp ý thiết kế màn hình",
+   "hội thoại",
+   "5",
+   4,
+   "hop giai-thich-tinh-nang"
+  ],
+  [
+   "h:HT36",
+   "Chốt lịch đào tạo chuỗi phòng khám",
+   "hội thoại",
+   "5",
+   4,
+   "bao-tien-do khach-hoi"
+  ],
+  [
+   "h:HT37",
+   "Dev hỏi lại yêu cầu báo cáo công nợ",
+   "hội thoại",
+   "5",
+   4,
+   "giai-thich-tinh-nang demo-hoa-don"
+  ],
+  [
+   "h:HT38",
+   "Họp giới thiệu thành viên mới",
+   "hội thoại",
+   "5",
+   4,
+   "hop gioi-thieu"
+  ],
+  [
+   "h:HT39",
+   "Khách muốn đổi phạm vi giữa chừng",
+   "hội thoại",
+   "5",
+   4,
+   "khach-hoi hop"
+  ],
+  [
+   "h:HT40",
+   "Kết thúc cuộc họp",
+   "hội thoại",
+   "5",
+   4,
+   "hop"
+  ],
+  [
+   "m:TN001",
+   "Xong một việc",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN002",
+   "Đang làm, chưa xong",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN003",
+   "Sẽ trễ hạn",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN004",
+   "Bị chặn, cần người khác giúp",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN005",
+   "Cập nhật cuối ngày",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN006",
+   "Đã gửi tài liệu",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN007",
+   "Đã sửa lỗi, nhờ test lại",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN008",
+   "Nhận việc",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN009",
+   "Sau buổi demo",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do demo"
+  ],
+  [
+   "m:TN010",
+   "Bàn giao trước khi nghỉ",
+   "tin nhắn mẫu",
+   "6",
+   1,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN011",
+   "Chưa rõ màn hình nào",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do khach-hoi"
+  ],
+  [
+   "m:TN012",
+   "Xin ví dụ",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do khach-hoi"
+  ],
+  [
+   "m:TN013",
+   "Hỏi ai dùng",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do khach-hoi"
+  ],
+  [
+   "m:TN014",
+   "Hỏi bắt buộc hay không",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do khach-hoi"
+  ],
+  [
+   "m:TN015",
+   "Hỏi hạn",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do khach-hoi"
+  ],
+  [
+   "m:TN016",
+   "Trùng lịch",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN017",
+   "Bị ốm",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN018",
+   "Chưa chuẩn bị xong",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN019",
+   "Đề nghị giờ khác vì múi giờ",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN020",
+   "Xác nhận giờ mới",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN021",
+   "Báo lỗi cho dev",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "su-co"
+  ],
+  [
+   "m:TN022",
+   "Báo khách đã biết lỗi",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "su-co"
+  ],
+  [
+   "m:TN023",
+   "Đưa cách xử lý tạm",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "su-co"
+  ],
+  [
+   "m:TN024",
+   "Đã sửa xong",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "su-co"
+  ],
+  [
+   "m:TN025",
+   "Hỏi thêm thông tin lỗi",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "su-co"
+  ],
+  [
+   "m:TN026",
+   "Nhắc lại yêu cầu",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN027",
+   "Gửi biên bản sau họp",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN028",
+   "Xác nhận phạm vi",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN029",
+   "Xác nhận đã nhận yêu cầu mới",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
+  ],
+  [
+   "m:TN030",
+   "Xin duyệt",
+   "tin nhắn mẫu",
+   "6",
+   2,
+   "bao-tien-do"
   ]
  ],
  "chuDe": [
@@ -49559,6 +52222,2288 @@ window.DATA = {
    "Chúc ngủ ngon, mai gặp lại."
   ]
  },
+ "dialogs": [
+  {
+   "id": "HT01",
+   "title": "Sáng thứ Hai ở văn phòng",
+   "topics": [
+    "so-thich",
+    "cong-viec-hang-ngay"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "A",
+     "en": "Good morning, Sam! How was your weekend?",
+     "vi": "Chào buổi sáng, Sam! Cuối tuần của bạn thế nào?"
+    },
+    {
+     "who": "B",
+     "en": "It was **relaxing**. I **stayed home** and watched a movie. How about you?",
+     "vi": "Thư giãn lắm. Mình ở nhà xem phim. Còn bạn?"
+    },
+    {
+     "who": "A",
+     "en": "I **visited** my parents. We had a big lunch together.",
+     "vi": "Mình về thăm bố mẹ. Cả nhà ăn một bữa trưa lớn."
+    },
+    {
+     "who": "B",
+     "en": "That sounds nice. Are you ready for this week?",
+     "vi": "Nghe vui đó. Bạn sẵn sàng cho tuần này chưa?"
+    },
+    {
+     "who": "A",
+     "en": "Not really. I have **three meetings** today!",
+     "vi": "Chưa hẳn. Hôm nay mình có ba cuộc họp!"
+    },
+    {
+     "who": "B",
+     "en": "Good luck. Let's get coffee later.",
+     "vi": "Chúc may mắn. Lát mình đi uống cà phê nhé."
+    }
+   ],
+   "qr": "`relaxing` [rì-LÁK-sing] · `stayed home` [STÂYĐ hâum] · `visited` [VÍ-zi-tịđ] · `three meetings` [thri MI-tingz]",
+   "dict": {
+    "q": [
+     "I ___ my parents.",
+     "I have ___ meetings today!"
+    ],
+    "ans": [
+     "visited",
+     "three"
+    ]
+   }
+  },
+  {
+   "id": "HT02",
+   "title": "Gặp ở máy pha cà phê",
+   "topics": [
+    "an-uong",
+    "cong-viec-hang-ngay"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Hi! Do you want some coffee too?",
+     "vi": "Chào! Bạn cũng uống cà phê không?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, please. I **need** it this morning.",
+     "vi": "Có, cho mình xin. Sáng nay mình cần nó lắm."
+    },
+    {
+     "who": "B",
+     "en": "Late night?",
+     "vi": "Tối qua thức khuya à?"
+    },
+    {
+     "who": "A",
+     "en": "A little. I **finished** a report **at midnight**.",
+     "vi": "Hơi hơi. Mình làm xong báo cáo lúc nửa đêm."
+    },
+    {
+     "who": "B",
+     "en": "Oh no. Take a **short break** today.",
+     "vi": "Ôi. Hôm nay nghỉ giải lao chút đi."
+    },
+    {
+     "who": "A",
+     "en": "I will. Thanks. And you, how is your day going?",
+     "vi": "Ừ. Cảm ơn nhé. Còn bạn, hôm nay thế nào?"
+    },
+    {
+     "who": "B",
+     "en": "So far, so good.",
+     "vi": "Tới giờ thì vẫn ổn."
+    }
+   ],
+   "qr": "`need` [niđ] · `finished` [PHÍ-nisht] · `at midnight` [ét MÍĐ-nait] · `short break` [sho:t BRÂYK]",
+   "dict": {
+    "q": [
+     "I finished a report at ___.",
+     "Take a short ___ today."
+    ],
+    "ans": [
+     "midnight",
+     "break"
+    ]
+   }
+  },
+  {
+   "id": "HT03",
+   "title": "Rủ ăn trưa",
+   "topics": [
+    "an-uong"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Are you **free for lunch**?",
+     "vi": "Trưa nay bạn rảnh không?"
+    },
+    {
+     "who": "A",
+     "en": "Yes! Where do you want to go?",
+     "vi": "Rảnh! Bạn muốn đi đâu?"
+    },
+    {
+     "who": "B",
+     "en": "There is a new **noodle** place **near the office**.",
+     "vi": "Gần văn phòng mới mở một quán mì."
+    },
+    {
+     "who": "A",
+     "en": "Great. I love noodles. What time?",
+     "vi": "Tuyệt. Mình mê mì lắm. Mấy giờ?"
+    },
+    {
+     "who": "B",
+     "en": "How about **twelve fifteen**?",
+     "vi": "12 giờ 15 nhé?"
+    },
+    {
+     "who": "A",
+     "en": "Perfect. See you then.",
+     "vi": "Được luôn. Hẹn gặp nhé."
+    }
+   ],
+   "qr": "`free for lunch` [phri pho lănch] · `noodle` [NU-đồ] · `near the office` [nia đi Ó-phịs] · `twelve fifteen` [twelv phíp-TIN]",
+   "dict": {
+    "q": [
+     "There is a new ___ place.",
+     "How about twelve ___?"
+    ],
+    "ans": [
+     "noodle",
+     "fifteen"
+    ]
+   }
+  },
+  {
+   "id": "HT04",
+   "title": "Trời mưa",
+   "topics": [
+    "thoi-tiet"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "A",
+     "en": "Wow, it's **raining hard** today.",
+     "vi": "Trời, hôm nay mưa to quá."
+    },
+    {
+     "who": "B",
+     "en": "Yes. I got **wet** on the way here.",
+     "vi": "Ừ. Mình bị ướt trên đường tới đây."
+    },
+    {
+     "who": "A",
+     "en": "Oh no. Do you want a **towel**?",
+     "vi": "Ôi. Bạn cần khăn không?"
+    },
+    {
+     "who": "B",
+     "en": "No, I'm OK. Is it often like this in **December**?",
+     "vi": "Không sao. Tháng 12 hay mưa thế này à?"
+    },
+    {
+     "who": "A",
+     "en": "Not often. Usually it's **cool and dry**.",
+     "vi": "Không hay lắm. Thường thì mát và khô."
+    },
+    {
+     "who": "B",
+     "en": "I hope it stops before lunch.",
+     "vi": "Mong là tạnh trước giờ trưa."
+    }
+   ],
+   "qr": "`raining hard` [RÂY-ning ha:đ] · `wet` [wet] · `towel` [TAU-ồ] · `December` [đì-SÉM-bờ] · `cool and dry` [kul ần ĐRAI]",
+   "dict": {
+    "q": [
+     "I got ___ on the way here.",
+     "Usually it's cool and ___."
+    ],
+    "ans": [
+     "wet",
+     "dry"
+    ]
+   }
+  },
+  {
+   "id": "HT05",
+   "title": "Sau kỳ nghỉ lễ",
+   "topics": [
+    "so-thich"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Welcome back! How was your **holiday**?",
+     "vi": "Chào mừng quay lại! Kỳ nghỉ thế nào?"
+    },
+    {
+     "who": "A",
+     "en": "It was great. I went to the **beach** with my family.",
+     "vi": "Tuyệt lắm. Mình đi biển với gia đình."
+    },
+    {
+     "who": "B",
+     "en": "Nice! How long did you stay?",
+     "vi": "Hay quá! Bạn ở mấy ngày?"
+    },
+    {
+     "who": "A",
+     "en": "**Four days**. The weather was **perfect**.",
+     "vi": "Bốn ngày. Thời tiết đẹp hoàn hảo."
+    },
+    {
+     "who": "B",
+     "en": "I'm **jealous**. I stayed in the city.",
+     "vi": "Ghen tị ghê. Mình ở lại thành phố."
+    },
+    {
+     "who": "A",
+     "en": "Did you **rest** well?",
+     "vi": "Bạn nghỉ ngơi được không?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, I slept a lot!",
+     "vi": "Có, mình ngủ cả ngày!"
+    }
+   ],
+   "qr": "`holiday` [HO-lờ-đây] · `beach` [bich] · `four days` [pho ĐÂYZ] · `perfect` [PƠ-phịkt] · `jealous` [DJÉ-lợs] · `rest` [rest]",
+   "dict": {
+    "q": [
+     "I went to the ___ with my family.",
+     "I'm ___."
+    ],
+    "ans": [
+     "beach",
+     "jealous"
+    ]
+   }
+  },
+  {
+   "id": "HT06",
+   "title": "Đồng nghiệp mới",
+   "topics": [
+    "gioi-thieu"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Hi, I'm Alex. I'm **new** here. I **joined** the QA team **this week**.",
+     "vi": "Chào, mình là Alex. Mình mới vào. Tuần này mình vào team QA."
+    },
+    {
+     "who": "A",
+     "en": "Nice to meet you, Alex! I'm the BA on the **billing project**.",
+     "vi": "Rất vui được gặp bạn, Alex! Mình là BA của dự án thanh toán."
+    },
+    {
+     "who": "B",
+     "en": "Oh, so we will **work together**.",
+     "vi": "Ồ, vậy mình sẽ làm chung."
+    },
+    {
+     "who": "A",
+     "en": "Yes! How do you like it here **so far**?",
+     "vi": "Đúng rồi! Tới giờ bạn thấy ở đây thế nào?"
+    },
+    {
+     "who": "B",
+     "en": "Everyone is very **friendly**.",
+     "vi": "Mọi người rất thân thiện."
+    },
+    {
+     "who": "A",
+     "en": "Great. If you have any questions, just ask me.",
+     "vi": "Tốt quá. Có gì thắc mắc cứ hỏi mình nhé."
+    }
+   ],
+   "qr": "`joined` [djoinđ] · `billing project` [BÍ-ling PRÓ-djekt] · `work together` [wơk tờ-GHÉ-đờ] · `so far` [sâu pha] · `friendly` [PHRÉNĐ-li]",
+   "dict": {
+    "q": [
+     "I ___ the QA team this week.",
+     "Everyone is very ___."
+    ],
+    "ans": [
+     "joined",
+     "friendly"
+    ]
+   }
+  },
+  {
+   "id": "HT07",
+   "title": "Chờ mọi người vào họp online",
+   "topics": [
+    "hop"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Hi! Can you **hear** me?",
+     "vi": "Chào! Bạn nghe mình được không?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, I can hear you **clearly**. Can you hear me?",
+     "vi": "Có, mình nghe rõ. Bạn nghe mình không?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. We're waiting for **two more** people.",
+     "vi": "Có. Mình đang chờ thêm hai người nữa."
+    },
+    {
+     "who": "A",
+     "en": "OK. How are things on your side?",
+     "vi": "Ừ. Bên bạn dạo này thế nào?"
+    },
+    {
+     "who": "B",
+     "en": "Busy, but good. It's very **hot** here today.",
+     "vi": "Bận nhưng ổn. Hôm nay ở đây nóng lắm."
+    },
+    {
+     "who": "A",
+     "en": "Here too! Oh, I think everyone is here now. Let's **start**.",
+     "vi": "Ở đây cũng vậy! À, mọi người vào đủ rồi. Bắt đầu thôi."
+    }
+   ],
+   "qr": "`hear` [hia] · `clearly` [KLIA-li] · `two more` [tu MO] · `hot` [hot] · `start` [sta:t]",
+   "dict": {
+    "q": [
+     "I can hear you ___.",
+     "We're waiting for two ___ people."
+    ],
+    "ans": [
+     "clearly",
+     "more"
+    ]
+   }
+  },
+  {
+   "id": "HT08",
+   "title": "Cuối ngày",
+   "topics": [
+    "cong-viec-hang-ngay"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Are you **going home** now?",
+     "vi": "Bạn về nhà à?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, finally! It was a **long day**.",
+     "vi": "Ừ, cuối cùng cũng xong! Một ngày dài."
+    },
+    {
+     "who": "B",
+     "en": "Same here. Any **plans** for tonight?",
+     "vi": "Mình cũng vậy. Tối nay có kế hoạch gì không?"
+    },
+    {
+     "who": "A",
+     "en": "Just dinner and **sleep**. And you?",
+     "vi": "Ăn tối rồi ngủ thôi. Còn bạn?"
+    },
+    {
+     "who": "B",
+     "en": "I have a **badminton** game with friends.",
+     "vi": "Mình đánh cầu lông với bạn bè."
+    },
+    {
+     "who": "A",
+     "en": "Have fun! See you tomorrow.",
+     "vi": "Chơi vui nhé! Mai gặp."
+    }
+   ],
+   "qr": "`going home` [GÂU-ing hâum] · `long day` [long ĐÂY] · `plans` [plenz] · `badminton` [BÉĐ-min-tần]",
+   "dict": {
+    "q": [
+     "It was a ___ day.",
+     "I have a ___ game with friends."
+    ],
+    "ans": [
+     "long",
+     "badminton"
+    ]
+   }
+  },
+  {
+   "id": "HT09",
+   "title": "Sinh nhật đồng nghiệp",
+   "topics": [
+    "ban-be"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "A",
+     "en": "Happy birthday, Mia! **Here is a small gift** from the team.",
+     "vi": "Chúc mừng sinh nhật, Mia! Đây là chút quà nhỏ của cả team."
+    },
+    {
+     "who": "B",
+     "en": "Oh, thank you so much! That's so **kind**.",
+     "vi": "Ôi, cảm ơn nhiều! Mọi người tốt quá."
+    },
+    {
+     "who": "A",
+     "en": "Do you have any plans **to celebrate**?",
+     "vi": "Bạn có định ăn mừng gì không?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, I'm having dinner with my family tonight.",
+     "vi": "Có, tối nay mình ăn tối với gia đình."
+    },
+    {
+     "who": "A",
+     "en": "That sounds lovely. **Enjoy your day**!",
+     "vi": "Nghe thật tuyệt. Chúc bạn một ngày vui!"
+    }
+   ],
+   "qr": "`here is a small gift` [hia iz ờ smol GHÍPT] · `kind` [kainđ] · `to celebrate` [tu SÉ-lờ-brâyt] · `enjoy your day` [in-DJOI jo ĐÂY]",
+   "dict": {
+    "q": [
+     "That's so ___.",
+     "Do you have any plans to ___?"
+    ],
+    "ans": [
+     "kind",
+     "celebrate"
+    ]
+   }
+  },
+  {
+   "id": "HT10",
+   "title": "Hỏi thăm khi đồng nghiệp ốm",
+   "topics": [
+    "suc-khoe-mot-ngay"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "A",
+     "en": "Hi Tom, **are you feeling better**?",
+     "vi": "Chào Tom, bạn khỏe hơn chưa?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, much better, thanks. I had a **bad cold** last week.",
+     "vi": "Khỏe hơn nhiều rồi, cảm ơn. Tuần trước mình bị cảm nặng."
+    },
+    {
+     "who": "A",
+     "en": "I'm sorry to hear that. Did you see a **doctor**?",
+     "vi": "Tiếc quá. Bạn có đi khám không?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, and I **rested** for two days.",
+     "vi": "Có, và mình nghỉ hai ngày."
+    },
+    {
+     "who": "A",
+     "en": "Good. **Take care of yourself**.",
+     "vi": "Vậy tốt. Giữ sức khỏe nhé."
+    },
+    {
+     "who": "B",
+     "en": "Thanks. It's nice to be back.",
+     "vi": "Cảm ơn. Đi làm lại thấy vui."
+    }
+   ],
+   "qr": "`are you feeling better` [a ju PHI-ling BÉ-tờ] · `bad cold` [béđ kâuld] · `doctor` [ĐÓK-tờ] · `rested` [RÉS-tịđ] · `take care of yourself` [têik KE-ờ ọv jo-SELF]",
+   "dict": {
+    "q": [
+     "I had a bad ___ last week.",
+     "Take care of ___."
+    ],
+    "ans": [
+     "cold",
+     "yourself"
+    ]
+   }
+  },
+  {
+   "id": "HT11",
+   "title": "Kế hoạch cuối tuần",
+   "topics": [
+    "so-thich"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "It's Friday! What are you doing this weekend?",
+     "vi": "Thứ Sáu rồi! Cuối tuần này bạn làm gì?"
+    },
+    {
+     "who": "A",
+     "en": "I'm going to a **coffee shop** to read. Maybe I'll **go for a walk** too.",
+     "vi": "Mình ra quán cà phê đọc sách. Có thể đi dạo nữa."
+    },
+    {
+     "who": "B",
+     "en": "Sounds **peaceful**.",
+     "vi": "Nghe bình yên ghê."
+    },
+    {
+     "who": "A",
+     "en": "What about your weekend?",
+     "vi": "Còn cuối tuần của bạn?"
+    },
+    {
+     "who": "B",
+     "en": "My friends and I **will go camping**.",
+     "vi": "Mình với mấy đứa bạn đi cắm trại."
+    },
+    {
+     "who": "A",
+     "en": "Wow, have a great time! **Take some photos**.",
+     "vi": "Wow, chơi vui nhé! Chụp vài tấm ảnh nha."
+    }
+   ],
+   "qr": "`coffee shop` [KÓ-phi shop] · `go for a walk` [gâu pho ờ WÓK] · `peaceful` [PÍS-phồ] · `go camping` [gâu KÉM-ping] · `take some photos` [têik sầm PHÂU-tâuz]",
+   "dict": {
+    "q": [
+     "Maybe I'll go for a ___ too.",
+     "My friends and I will go ___."
+    ],
+    "ans": [
+     "walk",
+     "camping"
+    ]
+   }
+  },
+  {
+   "id": "HT12",
+   "title": "Làm ở nhà hay ở văn phòng",
+   "topics": [
+    "cong-viec-hang-ngay"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Do you work from home **every day**?",
+     "vi": "Ngày nào bạn cũng làm ở nhà à?"
+    },
+    {
+     "who": "A",
+     "en": "No, I **work from home** two days a week. The other days, I'm in the office.",
+     "vi": "Không, mình làm ở nhà hai ngày một tuần. Mấy ngày còn lại mình lên văn phòng."
+    },
+    {
+     "who": "B",
+     "en": "Which one do you **prefer**?",
+     "vi": "Bạn thích bên nào hơn?"
+    },
+    {
+     "who": "A",
+     "en": "I like home for **focus**, but the office is good for **meetings**.",
+     "vi": "Ở nhà thì tập trung, còn văn phòng thì tiện họp."
+    },
+    {
+     "who": "B",
+     "en": "Makes sense. I feel the same.",
+     "vi": "Hợp lý. Mình cũng thấy vậy."
+    },
+    {
+     "who": "A",
+     "en": "How about you? Where do you work better?",
+     "vi": "Còn bạn? Bạn làm ở đâu hiệu quả hơn?"
+    }
+   ],
+   "qr": "`every day` [É-vri đây] · `work from home` [wơk phrầm HÂUM] · `prefer` [prì-PHƠ] · `focus` [PHÂU-kợs] · `meetings` [MI-tingz]",
+   "dict": {
+    "q": [
+     "Which one do you ___?",
+     "I like home for ___."
+    ],
+    "ans": [
+     "prefer",
+     "focus"
+    ]
+   }
+  },
+  {
+   "id": "HT13",
+   "title": "Trò chuyện với khách trước buổi demo",
+   "topics": [
+    "demo",
+    "gioi-thieu"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Good afternoon! Sorry, I'm **a few minutes late**.",
+     "vi": "Chào buổi chiều! Xin lỗi, tôi trễ vài phút."
+    },
+    {
+     "who": "A",
+     "en": "No problem at all. How is your day going?",
+     "vi": "Không sao cả. Hôm nay của anh/chị thế nào?"
+    },
+    {
+     "who": "B",
+     "en": "Very busy. We had a lot of **patients** this morning.",
+     "vi": "Bận lắm. Sáng nay nhiều ca khám."
+    },
+    {
+     "who": "A",
+     "en": "I understand. Thank you for **making time** for us today.",
+     "vi": "Tôi hiểu. Cảm ơn anh/chị đã dành thời gian cho chúng tôi hôm nay."
+    },
+    {
+     "who": "B",
+     "en": "Of course. I'm **excited** to see the new updates.",
+     "vi": "Tất nhiên. Tôi rất muốn xem các cập nhật mới."
+    },
+    {
+     "who": "A",
+     "en": "Great. **Shall we start**?",
+     "vi": "Tuyệt. Mình bắt đầu nhé?"
+    }
+   ],
+   "qr": "`a few minutes late` [ờ phju MÍ-nịts lêit] · `patients` [PÂY-shầnts] · `making time` [MÂY-king taim] · `excited` [ik-SAI-tịđ] · `shall we start` [shel wi STA:T]",
+   "dict": {
+    "q": [
+     "We had a lot of ___ this morning.",
+     "Thank you for making ___ for us today."
+    ],
+    "ans": [
+     "patients",
+     "time"
+    ]
+   }
+  },
+  {
+   "id": "HT14",
+   "title": "Kể về chuyến đi",
+   "topics": [
+    "di-lai-du-lich"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "I saw your photos. Is that **Da Lat**?",
+     "vi": "Mình thấy ảnh của bạn rồi. Đà Lạt phải không?"
+    },
+    {
+     "who": "A",
+     "en": "Yes! I went there for a **short trip**.",
+     "vi": "Đúng rồi! Mình đi đó một chuyến ngắn."
+    },
+    {
+     "who": "B",
+     "en": "Nice! How was it?",
+     "vi": "Hay quá! Thế nào?"
+    },
+    {
+     "who": "A",
+     "en": "**Cold** but beautiful. I drank a lot of **hot coffee**.",
+     "vi": "Lạnh nhưng đẹp. Mình uống bao nhiêu là cà phê nóng."
+    },
+    {
+     "who": "B",
+     "en": "I've never been there.",
+     "vi": "Mình chưa đến đó bao giờ."
+    },
+    {
+     "who": "A",
+     "en": "You should go. The **flowers** are amazing.",
+     "vi": "Bạn nên đi. Hoa đẹp lắm."
+    }
+   ],
+   "qr": "`Da Lat` [đa LÁT] · `short trip` [sho:t TRÍP] · `cold` [kâuld] · `hot coffee` [hot KÓ-phi] · `flowers` [PHLAU-ờz]",
+   "dict": {
+    "q": [
+     "I went there for a short ___.",
+     "The ___ are amazing."
+    ],
+    "ans": [
+     "trip",
+     "flowers"
+    ]
+   }
+  },
+  {
+   "id": "HT15",
+   "title": "Kết thúc cuộc gọi",
+   "topics": [
+    "chung"
+   ],
+   "gd": 1,
+   "lines": [
+    {
+     "who": "B",
+     "en": "OK, I think that's all for today.",
+     "vi": "Được rồi, hôm nay vậy là xong."
+    },
+    {
+     "who": "A",
+     "en": "Yes. Thank you for your time. It was **nice talking** to you.",
+     "vi": "Vâng. Cảm ơn anh/chị đã dành thời gian. Nói chuyện với anh/chị rất vui."
+    },
+    {
+     "who": "B",
+     "en": "You too. **Have a good evening**.",
+     "vi": "Tôi cũng vậy. Chúc buổi tối vui vẻ."
+    },
+    {
+     "who": "A",
+     "en": "Thanks, you too. **Talk to you next week**.",
+     "vi": "Cảm ơn, anh/chị cũng vậy. Hẹn nói chuyện tuần sau."
+    },
+    {
+     "who": "B",
+     "en": "Bye!",
+     "vi": "Tạm biệt!"
+    }
+   ],
+   "qr": "`nice talking` [nais TÓ-king] · `have a good evening` [hev ờ guđ ÍV-ning] · `talk to you next week` [tók tu ju nékst WÍK]",
+   "dict": {
+    "q": [
+     "It was nice ___ to you.",
+     "Talk to you next ___."
+    ],
+    "ans": [
+     "talking",
+     "week"
+    ]
+   }
+  },
+  {
+   "id": "HT16",
+   "title": "Khách gọi hỏi về nhắc tái khám",
+   "topics": [
+    "demo-nhac-viec",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Hi, I have a question about the **revisit reminders**.",
+     "vi": "Chào, tôi có câu hỏi về nhắc tái khám."
+    },
+    {
+     "who": "A",
+     "en": "Sure. **What would you like to know?**",
+     "vi": "Vâng. Anh muốn biết gì ạ?"
+    },
+    {
+     "who": "B",
+     "en": "If the vet **forgets** to set a day, does the owner get **nothing**?",
+     "vi": "Nếu bác sĩ quên đặt ngày thì chủ nuôi không nhận gì à?"
+    },
+    {
+     "who": "A",
+     "en": "No. **In that case**, reception gets a task to **ask the owner to book**.",
+     "vi": "Không ạ. Khi đó lễ tân nhận việc hỏi chủ nuôi đặt lịch."
+    },
+    {
+     "who": "B",
+     "en": "OK, good. And who **follows up** when there is a day?",
+     "vi": "Được. Còn có ngày thì ai theo dõi?"
+    },
+    {
+     "who": "A",
+     "en": "The **CS team**. The owner gets a reminder **two days before**.",
+     "vi": "Team CS. Chủ nuôi được nhắc trước hai ngày."
+    }
+   ],
+   "qr": "`what would you like to know` [wót wuđ ju laik tu NÂU] · `forgets` [phờ-GHÉTS] · `in that case` [in đét KÊIS] · `follows up` [PHÓ-lâuz ắp]",
+   "dict": {
+    "q": [
+     "If the vet ___ to set a day…",
+     "The owner gets a reminder two days ___."
+    ],
+    "ans": [
+     "forgets",
+     "before"
+    ]
+   }
+  },
+  {
+   "id": "HT17",
+   "title": "Làm rõ yêu cầu báo cáo",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "We need **a new report** for **vaccines**.",
+     "vi": "Chúng tôi cần một báo cáo mới về vắc-xin."
+    },
+    {
+     "who": "A",
+     "en": "**Do you mean** vaccines **given**, or vaccines **due soon**?",
+     "vi": "Ý anh là vắc-xin đã tiêm hay vắc-xin sắp đến hạn?"
+    },
+    {
+     "who": "B",
+     "en": "Due soon. **For next month.**",
+     "vi": "Sắp đến hạn. Cho tháng sau."
+    },
+    {
+     "who": "A",
+     "en": "**So, you want** a list of pets with vaccines due next month, **right?**",
+     "vi": "Vậy anh muốn danh sách các bé có lịch tiêm tháng sau, đúng không?"
+    },
+    {
+     "who": "B",
+     "en": "Exactly. With the **owner's phone number**.",
+     "vi": "Chính xác. Kèm số điện thoại của chủ."
+    },
+    {
+     "who": "A",
+     "en": "Got it. I'll **write the requirement** and send it to you **for review**.",
+     "vi": "Rõ rồi. Tôi sẽ viết yêu cầu và gửi anh xem lại."
+    }
+   ],
+   "qr": "`vaccines` [VÉK-sinz] · `given` [GHÍ-vần] · `due soon` [đju SUN] · `exactly` [ig-ZÉKT-li] · `for review` [pho rì-VJU]",
+   "dict": {
+    "q": [
+     "Do you mean vaccines given, or vaccines due ___?",
+     "With the owner's ___ number."
+    ],
+    "ans": [
+     "soon",
+     "phone"
+    ]
+   }
+  },
+  {
+   "id": "HT18",
+   "title": "Khách báo lỗi qua điện thoại",
+   "topics": [
+    "su-co",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Hello? The **payment screen** **froze** **this morning**.",
+     "vi": "Alô? Sáng nay màn hình thanh toán bị đứng."
+    },
+    {
+     "who": "A",
+     "en": "I'm sorry to hear that. **Is it working now?**",
+     "vi": "Tiếc quá ạ. Giờ chạy lại chưa ạ?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, after we **refreshed** the page.",
+     "vi": "Rồi, sau khi chúng tôi tải lại trang."
+    },
+    {
+     "who": "A",
+     "en": "OK. **About what time** did it happen?",
+     "vi": "Vâng. Khoảng mấy giờ thì bị ạ?"
+    },
+    {
+     "who": "B",
+     "en": "Around **nine**, when the clinic was **very busy**.",
+     "vi": "Khoảng chín giờ, lúc phòng khám rất đông."
+    },
+    {
+     "who": "A",
+     "en": "Thank you. I'll **report it to our dev team** and **update you** this afternoon.",
+     "vi": "Cảm ơn anh. Tôi sẽ báo team dev và cập nhật cho anh chiều nay."
+    }
+   ],
+   "qr": "`payment screen` [PÂY-mần skrin] · `froze` [phrâuz] · `refreshed` [rì-PHRÉSHT] · `about what time` [ờ-BAUT wót TAIM]",
+   "dict": {
+    "q": [
+     "The payment screen ___ this morning.",
+     "Yes, after we ___ the page."
+    ],
+    "ans": [
+     "froze",
+     "refreshed"
+    ]
+   }
+  },
+  {
+   "id": "HT19",
+   "title": "Xin đổi giờ họp",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "A",
+     "en": "Hi Ben, I have **a conflict** at **two o'clock**.",
+     "vi": "Chào Ben, lúc hai giờ mình bị trùng lịch."
+    },
+    {
+     "who": "B",
+     "en": "Oh, no problem. **When are you free?**",
+     "vi": "Ồ, không sao. Khi nào bạn rảnh?"
+    },
+    {
+     "who": "A",
+     "en": "Is **three thirty** OK **for you**?",
+     "vi": "Ba rưỡi được không?"
+    },
+    {
+     "who": "B",
+     "en": "Three thirty **works for me**.",
+     "vi": "Ba rưỡi được."
+    },
+    {
+     "who": "A",
+     "en": "Great, thanks. I'll **update the invite**.",
+     "vi": "Tuyệt, cảm ơn. Mình sẽ cập nhật lời mời họp."
+    }
+   ],
+   "qr": "`a conflict` [ờ KÓN-phlikt] · `two o'clock` [tu ờ-KLÓK] · `three thirty` [thri THƠ-ti] · `works for me` [wơks pho MI] · `update the invite` [ắp-ĐÊIT đi IN-vait]",
+   "dict": {
+    "q": [
+     "I have a ___ at two o'clock.",
+     "I'll update the ___."
+    ],
+    "ans": [
+     "conflict",
+     "invite"
+    ]
+   }
+  },
+  {
+   "id": "HT20",
+   "title": "Dev hỏi về quy tắc",
+   "topics": [
+    "giai-thich-tinh-nang"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Quick question about **the deposit rule**.",
+     "vi": "Hỏi nhanh về quy tắc tiền cọc."
+    },
+    {
+     "who": "A",
+     "en": "Sure, go ahead.",
+     "vi": "Ừ, bạn hỏi đi."
+    },
+    {
+     "who": "B",
+     "en": "Should a deposit **count as revenue**?",
+     "vi": "Tiền cọc có tính là doanh thu không?"
+    },
+    {
+     "who": "A",
+     "en": "No. A deposit is **client credit**. It's **cash in**, but **not revenue**.",
+     "vi": "Không. Tiền cọc là credit của khách. Là tiền thu vào nhưng không phải doanh thu."
+    },
+    {
+     "who": "B",
+     "en": "OK. So **the revenue report** **ignores** it?",
+     "vi": "Ừ. Vậy báo cáo doanh thu bỏ qua nó?"
+    },
+    {
+     "who": "A",
+     "en": "Right. **Let me check the requirement** to be sure, and I'll **send you the link**.",
+     "vi": "Đúng. Để mình xem lại yêu cầu cho chắc rồi gửi bạn đường dẫn."
+    }
+   ],
+   "qr": "`deposit rule` [đì-PO-zịt rul] · `count as revenue` [kaunt ez RÉ-vơ-nju] · `client credit` [KLAI-ần KRÉ-địt] · `ignores` [ig-NO:Z]",
+   "dict": {
+    "q": [
+     "Should a deposit count as ___?",
+     "A deposit is client ___."
+    ],
+    "ans": [
+     "revenue",
+     "credit"
+    ]
+   }
+  },
+  {
+   "id": "HT21",
+   "title": "Tester báo lỗi",
+   "topics": [
+    "su-co"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "I found **a bug** in **Stay Management**.",
+     "vi": "Mình tìm thấy một lỗi ở Quản lý lưu trú."
+    },
+    {
+     "who": "A",
+     "en": "Thanks. **What happens?**",
+     "vi": "Cảm ơn. Bị sao vậy?"
+    },
+    {
+     "who": "B",
+     "en": "When I click a pet, **the header shows** **the wrong cage**.",
+     "vi": "Bấm vào một bé thì đầu trang hiện sai chuồng."
+    },
+    {
+     "who": "A",
+     "en": "**Does it happen** for **every pet**?",
+     "vi": "Bé nào cũng bị à?"
+    },
+    {
+     "who": "B",
+     "en": "No, only pets that **moved cages** today.",
+     "vi": "Không, chỉ những bé đổi chuồng hôm nay."
+    },
+    {
+     "who": "A",
+     "en": "Good **catch**. Please **log it** with **the steps**, and I'll **check with the dev**.",
+     "vi": "Bắt lỗi hay đó. Bạn ghi lỗi kèm các bước nhé, mình sẽ hỏi dev."
+    }
+   ],
+   "qr": "`a bug` [ờ BẮG] · `the wrong cage` [đờ rong KÊIDJ] · `moved cages` [muvđ KÊI-djịz] · `catch` [kétch] · `log it` [LÓ-gịt]",
+   "dict": {
+    "q": [
+     "The header shows the wrong ___.",
+     "Only pets that moved ___ today."
+    ],
+    "ans": [
+     "cage",
+     "cages"
+    ]
+   }
+  },
+  {
+   "id": "HT22",
+   "title": "Họp đầu ngày (stand-up)",
+   "topics": [
+    "hop"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "OK, let's start. **Your update**?",
+     "vi": "Rồi, bắt đầu nhé. Bạn cập nhật đi?"
+    },
+    {
+     "who": "A",
+     "en": "**Yesterday**, I **finished** the boarding requirements. **Today**, I'm **reviewing** the test cases.",
+     "vi": "Hôm qua mình làm xong yêu cầu phần lưu trú. Hôm nay mình rà các test case."
+    },
+    {
+     "who": "B",
+     "en": "Any **problems**?",
+     "vi": "Có vấn đề gì không?"
+    },
+    {
+     "who": "A",
+     "en": "One. I'm **waiting for** the client's answer about **QR deposits**.",
+     "vi": "Một cái. Mình đang chờ khách trả lời về cọc qua QR."
+    },
+    {
+     "who": "B",
+     "en": "OK. I'll **remind them** in **our call** today.",
+     "vi": "Ừ. Mình sẽ nhắc họ trong cuộc gọi hôm nay."
+    },
+    {
+     "who": "A",
+     "en": "Thanks, that **helps a lot**.",
+     "vi": "Cảm ơn, đỡ cho mình nhiều."
+    }
+   ],
+   "qr": "`your update` [jo ẮP-đêit] · `reviewing` [rì-VJU-ing] · `waiting for` [UÂY-ting pho] · `remind them` [rì-MAIN-đem] · `helps a lot` [helps ờ LÓT]",
+   "dict": {
+    "q": [
+     "Today, I'm ___ the test cases.",
+     "I'm waiting for the client's answer about QR ___."
+    ],
+    "ans": [
+     "reviewing",
+     "deposits"
+    ]
+   }
+  },
+  {
+   "id": "HT23",
+   "title": "Khách góp ý sau demo",
+   "topics": [
+    "demo",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "**Overall**, the demo was **good**. But the Kanban board **looks busy**.",
+     "vi": "Nhìn chung buổi demo tốt. Nhưng bảng Kanban nhìn rối."
+    },
+    {
+     "who": "A",
+     "en": "Thank you. **Which part** looks busy?",
+     "vi": "Cảm ơn anh. Phần nào nhìn rối ạ?"
+    },
+    {
+     "who": "B",
+     "en": "**Too many columns.** Our staff only need Today and Overdue.",
+     "vi": "Nhiều cột quá. Nhân viên bên tôi chỉ cần Hôm nay và Quá hạn."
+    },
+    {
+     "who": "A",
+     "en": "**So, you want** to **hide** the other columns, **right?**",
+     "vi": "Vậy anh muốn ẩn các cột khác, đúng không ạ?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, maybe **as an option**.",
+     "vi": "Đúng, có thể là một tùy chọn."
+    },
+    {
+     "who": "A",
+     "en": "I see. I'll **note it down** and **discuss it** with the team.",
+     "vi": "Tôi hiểu. Tôi sẽ ghi lại và bàn với team."
+    }
+   ],
+   "qr": "`overall` [âu-vờ-RÓL] · `looks busy` [luks BÍ-zi] · `too many columns` [tu MÉ-ni KÓ-lầmz] · `as an option` [ez ần ÓP-shần]",
+   "dict": {
+    "q": [
+     "The Kanban board looks ___.",
+     "Yes, maybe as an ___."
+    ],
+    "ans": [
+     "busy",
+     "option"
+    ]
+   }
+  },
+  {
+   "id": "HT24",
+   "title": "Quản lý hỏi tiến độ",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "How is **the inventory project** going?",
+     "vi": "Dự án kho tới đâu rồi?"
+    },
+    {
+     "who": "A",
+     "en": "**Good.** I **have finished** **about 70%** of the requirements.",
+     "vi": "Ổn ạ. Em xong khoảng 70% phần yêu cầu."
+    },
+    {
+     "who": "B",
+     "en": "When can the dev team **start**?",
+     "vi": "Khi nào team dev bắt đầu được?"
+    },
+    {
+     "who": "A",
+     "en": "**It will be ready by** Thursday.",
+     "vi": "Thứ Năm sẽ sẵn sàng ạ."
+    },
+    {
+     "who": "B",
+     "en": "Great. **Let me know** if you need help.",
+     "vi": "Tốt. Cần giúp gì thì báo nhé."
+    },
+    {
+     "who": "A",
+     "en": "Will do. Thanks.",
+     "vi": "Vâng. Cảm ơn anh."
+    }
+   ],
+   "qr": "`inventory project` [IN-vần-tơ-ri PRÓ-djekt] · `about 70%` [ờ-BAUT SÉ-vần-ti pờ-SENT] · `ready by` [RÉ-đi bai] · `will do` [wiồ ĐU]",
+   "dict": {
+    "q": [
+     "I have finished about ___ of the requirements.",
+     "It will be ready by ___."
+    ],
+    "ans": [
+     "70%",
+     "Thursday"
+    ]
+   }
+  },
+  {
+   "id": "HT25",
+   "title": "Hẹn buổi đào tạo",
+   "topics": [
+    "khach-hoi",
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "We have **three new receptionists**. Can you **train them**?",
+     "vi": "Bên tôi có ba lễ tân mới. Chị đào tạo họ được không?"
+    },
+    {
+     "who": "A",
+     "en": "Sure. **Which features** do they need most?",
+     "vi": "Được ạ. Họ cần tính năng nào nhất?"
+    },
+    {
+     "who": "B",
+     "en": "**Collect Payment** and **booking**.",
+     "vi": "Thu tiền và đặt lịch."
+    },
+    {
+     "who": "A",
+     "en": "OK. **About one hour** is enough. **When are they free?**",
+     "vi": "Vâng. Khoảng một tiếng là đủ. Khi nào họ rảnh ạ?"
+    },
+    {
+     "who": "B",
+     "en": "**Wednesday morning**, before the clinic **opens**.",
+     "vi": "Sáng thứ Tư, trước giờ phòng khám mở cửa."
+    },
+    {
+     "who": "A",
+     "en": "Perfect. I'll send **an invite** for Wednesday **at eight**.",
+     "vi": "Tuyệt. Tôi sẽ gửi lời mời lúc tám giờ thứ Tư."
+    }
+   ],
+   "qr": "`three new receptionists` [thri nju rì-SÉP-shầ-nists] · `which features` [wích PHI-chờz] · `about one hour` [ờ-BAUT wăn AU-ờ] · `opens` [ÂU-pầnz]",
+   "dict": {
+    "q": [
+     "Which ___ do they need most?",
+     "Wednesday morning, before the clinic ___."
+    ],
+    "ans": [
+     "features",
+     "opens"
+    ]
+   }
+  },
+  {
+   "id": "HT26",
+   "title": "Khách hỏi giá",
+   "topics": [
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "How much is **the new Inventory module**?",
+     "vi": "Phân hệ Kho mới giá bao nhiêu?"
+    },
+    {
+     "who": "A",
+     "en": "**Good question.** I don't have **the price list** with me.",
+     "vi": "Câu hỏi hay ạ. Tôi không mang theo bảng giá."
+    },
+    {
+     "who": "B",
+     "en": "OK. **Can you find out**?",
+     "vi": "Ừ. Chị tìm giúp được không?"
+    },
+    {
+     "who": "A",
+     "en": "Yes. I'll ask **our sales team** today.",
+     "vi": "Vâng. Hôm nay tôi hỏi đội kinh doanh."
+    },
+    {
+     "who": "B",
+     "en": "Please send it **before Friday**. We have **a budget meeting**.",
+     "vi": "Gửi trước thứ Sáu nhé. Bên tôi có họp ngân sách."
+    },
+    {
+     "who": "A",
+     "en": "**No problem.** You'll have it **by Thursday**.",
+     "vi": "Không vấn đề gì. Thứ Năm anh sẽ có."
+    }
+   ],
+   "qr": "`the price list` [đờ PRAIS list] · `can you find out` [ken ju phainđ AUT] · `a budget meeting` [ờ BĂ-djịt MI-ting] · `by Thursday` [bai THƠZ-đây]",
+   "dict": {
+    "q": [
+     "I don't have the price ___ with me.",
+     "We have a ___ meeting."
+    ],
+    "ans": [
+     "list",
+     "budget"
+    ]
+   }
+  },
+  {
+   "id": "HT27",
+   "title": "Khách muốn thêm trường thông tin",
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Can we add **the pet's microchip number** to the booking?",
+     "vi": "Thêm số chip của bé vào phiếu đặt chỗ được không?"
+    },
+    {
+     "who": "A",
+     "en": "**Just to confirm**, you mean in the **Boarding booking**?",
+     "vi": "Để xác nhận, ý anh là phiếu đặt chỗ Lưu trú ạ?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. Staff **check it** at check-in.",
+     "vi": "Đúng. Nhân viên kiểm tra lúc nhận bé."
+    },
+    {
+     "who": "A",
+     "en": "I see. **Is it required**, or **optional**?",
+     "vi": "Tôi hiểu. Bắt buộc hay không bắt buộc ạ?"
+    },
+    {
+     "who": "B",
+     "en": "**Optional** is fine.",
+     "vi": "Không bắt buộc cũng được."
+    },
+    {
+     "who": "A",
+     "en": "OK. I'll **add it to the list** for **the next sprint review**.",
+     "vi": "Vâng. Tôi sẽ đưa vào danh sách cho buổi sprint review tới."
+    }
+   ],
+   "qr": "`microchip number` [MAI-crâu-chip NĂM-bờ] · `just to confirm` [djắst tu cần-PHƠM] · `required` [rì-QUAI-ờđ] · `optional` [ÓP-shầ-nồ]",
+   "dict": {
+    "q": [
+     "Staff check it at check-___.",
+     "Is it required, or ___?"
+    ],
+    "ans": [
+     "in",
+     "optional"
+    ]
+   }
+  },
+  {
+   "id": "HT28",
+   "title": "Nhắc hạn chót",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Hi, **just a reminder**: the release notes are **due tomorrow**.",
+     "vi": "Chào, nhắc nhẹ: ghi chú phát hành hạn là ngày mai."
+    },
+    {
+     "who": "A",
+     "en": "Thanks. I'm **working on** them now.",
+     "vi": "Cảm ơn. Mình đang làm."
+    },
+    {
+     "who": "B",
+     "en": "**Do you need anything** from me?",
+     "vi": "Bạn cần gì từ mình không?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, **the final list** of **bug fixes**, please.",
+     "vi": "Có, danh sách cuối các lỗi đã sửa."
+    },
+    {
+     "who": "B",
+     "en": "I'll send it **in an hour**.",
+     "vi": "Một tiếng nữa mình gửi."
+    },
+    {
+     "who": "A",
+     "en": "Great. Then I can **finish** them **tonight**.",
+     "vi": "Tuyệt. Vậy tối nay mình làm xong."
+    }
+   ],
+   "qr": "`just a reminder` [djắst ờ rì-MAIN-đờ] · `due tomorrow` [đju tờ-MÓ-râu] · `the final list` [đờ PHAI-nồ list] · `bug fixes` [bắg PHÍK-sịz]",
+   "dict": {
+    "q": [
+     "The release notes are due ___.",
+     "The final list of bug ___, please."
+    ],
+    "ans": [
+     "tomorrow",
+     "fixes"
+    ]
+   }
+  },
+  {
+   "id": "HT29",
+   "title": "Đón khách đến văn phòng",
+   "topics": [
+    "gioi-thieu",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Hi, I'm here for **the ten o'clock meeting**.",
+     "vi": "Chào, tôi đến dự cuộc họp mười giờ."
+    },
+    {
+     "who": "A",
+     "en": "Welcome! **Did you find us easily?**",
+     "vi": "Chào mừng anh! Anh tìm đường dễ không ạ?"
+    },
+    {
+     "who": "B",
+     "en": "Yes, but **the traffic** was **terrible**.",
+     "vi": "Dễ, nhưng kẹt xe kinh khủng."
+    },
+    {
+     "who": "A",
+     "en": "**I'm sorry.** **Can I get you** some water or coffee?",
+     "vi": "Tiếc quá. Anh dùng nước hay cà phê ạ?"
+    },
+    {
+     "who": "B",
+     "en": "Water, please.",
+     "vi": "Cho tôi nước."
+    },
+    {
+     "who": "A",
+     "en": "Sure. **Please follow me.** The meeting room is **on the left**.",
+     "vi": "Vâng. Mời anh đi theo tôi. Phòng họp ở bên trái."
+    }
+   ],
+   "qr": "`ten o'clock meeting` [ten ờ-KLÓK MI-ting] · `find us easily` [phainđ ắs I-zi-li] · `terrible` [TÉ-rờ-bồ] · `can I get you` [ken ai GHÉT ju] · `follow me` [PHÓ-lâu mi]",
+   "dict": {
+    "q": [
+     "The traffic was ___.",
+     "The meeting room is on the ___."
+    ],
+    "ans": [
+     "terrible",
+     "left"
+    ]
+   }
+  },
+  {
+   "id": "HT30",
+   "title": "Bàn giao trước khi nghỉ phép",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "lines": [
+    {
+     "who": "A",
+     "en": "I'll be **on leave** next week.",
+     "vi": "Tuần sau mình nghỉ phép."
+    },
+    {
+     "who": "B",
+     "en": "OK. **Who should I contact**?",
+     "vi": "Ừ. Vậy mình liên hệ ai?"
+    },
+    {
+     "who": "A",
+     "en": "**Nam** will **cover** for me. He knows the boarding project.",
+     "vi": "Nam sẽ làm thay mình. Anh ấy nắm dự án lưu trú."
+    },
+    {
+     "who": "B",
+     "en": "Good. **Anything urgent**?",
+     "vi": "Tốt. Có gì gấp không?"
+    },
+    {
+     "who": "A",
+     "en": "One thing: the client **will reply** about the QR deposit. Please **forward it** to Nam.",
+     "vi": "Một việc: khách sẽ trả lời về cọc QR. Bạn chuyển cho Nam giúp nhé."
+    },
+    {
+     "who": "B",
+     "en": "Got it. **Enjoy your holiday!**",
+     "vi": "Rõ rồi. Nghỉ vui nhé!"
+    }
+   ],
+   "qr": "`on leave` [on LIV] · `who should I contact` [hu shuđ ai KÓN-tékt] · `cover` [KĂ-vờ] · `anything urgent` [É-ni-thing Ơ-djần] · `forward it` [PHO-wờ-địt]",
+   "dict": {
+    "q": [
+     "Nam will ___ for me.",
+     "Please ___ it to Nam."
+    ],
+    "ans": [
+     "cover",
+     "forward"
+    ]
+   }
+  },
+  {
+   "id": "HT31",
+   "title": "Khách thử nghiệm trước khi phát hành",
+   "topics": [
+    "su-co",
+    "khach-hoi"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "We tested the new calendar **for three days**. **Mostly fine.**"
+    },
+    {
+     "who": "A",
+     "en": "Great to hear. **Did you find any problems?**"
+    },
+    {
+     "who": "B",
+     "en": "One. **Cancelled** appointments **still show** in the Waiting room."
+    },
+    {
+     "who": "C",
+     "en": "I can **reproduce** that. I'll **log it** today."
+    },
+    {
+     "who": "A",
+     "en": "Thanks. **So we fix this** before the release, and **everything else is OK**?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. **Then we're happy** to go live."
+    }
+   ],
+   "dict": {
+    "q": [
+     "We tested the new calendar for ___ days.",
+     "Then we're happy to go ___."
+    ],
+    "ans": [
+     "three",
+     "live"
+    ]
+   }
+  },
+  {
+   "id": "HT32",
+   "title": "Họp quyết định có phát hành không",
+   "topics": [
+    "hop",
+    "su-co"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "**Are we ready** to release tomorrow?"
+    },
+    {
+     "who": "C",
+     "en": "**All tests passed** **except one**. It's **a small text issue**."
+    },
+    {
+     "who": "A",
+     "en": "**I think** we can release. The text issue **doesn't block** users."
+    },
+    {
+     "who": "B",
+     "en": "**Agreed.** **Who will tell** the clients?"
+    },
+    {
+     "who": "A",
+     "en": "I will. I'll send **the release notes** **at eight tomorrow**."
+    }
+   ],
+   "dict": {
+    "q": [
+     "All tests passed except ___.",
+     "I'll send the release ___ at eight tomorrow."
+    ],
+    "ans": [
+     "one",
+     "notes"
+    ]
+   }
+  },
+  {
+   "id": "HT33",
+   "title": "Gặp riêng quản lý",
+   "topics": [
+    "hop"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "How are you **finding** the new project?"
+    },
+    {
+     "who": "A",
+     "en": "**Interesting**, but **busy**. The client **changes things often**."
+    },
+    {
+     "who": "B",
+     "en": "**What would help** you?"
+    },
+    {
+     "who": "A",
+     "en": "**Maybe** a weekly call with the client, **so we agree on changes** early."
+    },
+    {
+     "who": "B",
+     "en": "Good idea. **Let's try it** for a month."
+    }
+   ],
+   "dict": {
+    "q": [
+     "The client changes things ___.",
+     "Let's try it for a ___."
+    ],
+    "ans": [
+     "often",
+     "month"
+    ]
+   }
+  },
+  {
+   "id": "HT34",
+   "title": "Khách hỏi về số liệu báo cáo",
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "**Yesterday's revenue** looks **lower** than we expected."
+    },
+    {
+     "who": "A",
+     "en": "**Do you mean** the Daily Revenue report?"
+    },
+    {
+     "who": "B",
+     "en": "Yes. **We collected** a lot of deposits."
+    },
+    {
+     "who": "A",
+     "en": "**That explains it.** Deposits are **client credit**, so they are **not in revenue**. You can see them in **the Daily Cash report**."
+    },
+    {
+     "who": "B",
+     "en": "Ah, I see. **That makes sense.**"
+    }
+   ],
+   "dict": {
+    "q": [
+     "Yesterday's revenue looks ___ than we expected.",
+     "Deposits are client ___."
+    ],
+    "ans": [
+     "lower",
+     "credit"
+    ]
+   }
+  },
+  {
+   "id": "HT35",
+   "title": "Góp ý thiết kế màn hình",
+   "topics": [
+    "hop",
+    "giai-thich-tinh-nang"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Here is **the new header** for Stay Management."
+    },
+    {
+     "who": "C",
+     "en": "**The cage number** is **too small**."
+    },
+    {
+     "who": "A",
+     "en": "**I agree.** Staff **look for the cage** **all the time**. **Can we make it bold**?"
+    },
+    {
+     "who": "B",
+     "en": "Sure. **What about** the weight?"
+    },
+    {
+     "who": "A",
+     "en": "**The weight is fine.** **Let's keep it.**"
+    }
+   ],
+   "dict": {
+    "q": [
+     "The cage number is too ___.",
+     "Can we make it ___?"
+    ],
+    "ans": [
+     "small",
+     "bold"
+    ]
+   }
+  },
+  {
+   "id": "HT36",
+   "title": "Chốt lịch đào tạo chuỗi phòng khám",
+   "topics": [
+    "bao-tien-do",
+    "khach-hoi"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "**Our first branch** starts on the fifteenth."
+    },
+    {
+     "who": "A",
+     "en": "**Then** training should be **around the eighth**. **Does that work?**"
+    },
+    {
+     "who": "B",
+     "en": "The eighth is **a holiday** for us. **How about the ninth**?"
+    },
+    {
+     "who": "A",
+     "en": "The ninth is fine. **Morning or afternoon**?"
+    },
+    {
+     "who": "B",
+     "en": "**Afternoon, please.** Mornings are **too busy**."
+    }
+   ],
+   "dict": {
+    "q": [
+     "The eighth is a ___ for us.",
+     "Mornings are too ___."
+    ],
+    "ans": [
+     "holiday",
+     "busy"
+    ]
+   }
+  },
+  {
+   "id": "HT37",
+   "title": "Dev hỏi lại yêu cầu báo cáo công nợ",
+   "topics": [
+    "giai-thich-tinh-nang",
+    "demo-hoa-don"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "C",
+     "en": "**In the debt report**, should we **include** walk-in clients?"
+    },
+    {
+     "who": "A",
+     "en": "**Good question.** Walk-in clients **can't keep credit**, but **can they have debt**?"
+    },
+    {
+     "who": "C",
+     "en": "**I'm not sure.**"
+    },
+    {
+     "who": "A",
+     "en": "**Let me check with the client** and **get back to you** **this afternoon**."
+    },
+    {
+     "who": "C",
+     "en": "Thanks. I'll **work on** the other columns **meanwhile**."
+    }
+   ],
+   "dict": {
+    "q": [
+     "Should we ___ walk-in clients?",
+     "I'll work on the other columns ___."
+    ],
+    "ans": [
+     "include",
+     "meanwhile"
+    ]
+   }
+  },
+  {
+   "id": "HT38",
+   "title": "Họp giới thiệu thành viên mới",
+   "topics": [
+    "hop",
+    "gioi-thieu"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "Everyone, **please welcome** Lisa. She **joins** as a tester."
+    },
+    {
+     "who": "C",
+     "en": "Hi everyone. **I'm happy to be here.**"
+    },
+    {
+     "who": "A",
+     "en": "Welcome, Lisa! I'm the BA. **I'll send you** the requirements **for the boarding module**."
+    },
+    {
+     "who": "C",
+     "en": "Thanks! **Is there a good place to start?**"
+    },
+    {
+     "who": "A",
+     "en": "**Start with** the release notes. They **give a quick overview**."
+    }
+   ],
+   "dict": {
+    "q": [
+     "She joins as a ___.",
+     "They give a quick ___."
+    ],
+    "ans": [
+     "tester",
+     "overview"
+    ]
+   }
+  },
+  {
+   "id": "HT39",
+   "title": "Khách muốn đổi phạm vi giữa chừng",
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "**Can we also add** birthday messages **in this release**?"
+    },
+    {
+     "who": "A",
+     "en": "**I understand.** **But** this release is **almost finished**."
+    },
+    {
+     "who": "B",
+     "en": "It's **just a small thing**."
+    },
+    {
+     "who": "A",
+     "en": "**It needs testing too.** **I suggest we** add it to **the next release**, **in about four weeks**."
+    },
+    {
+     "who": "B",
+     "en": "OK, **fair enough**."
+    }
+   ],
+   "dict": {
+    "q": [
+     "This release is almost ___.",
+     "Add it to the next release, in about ___ weeks."
+    ],
+    "ans": [
+     "finished",
+     "four"
+    ]
+   }
+  },
+  {
+   "id": "HT40",
+   "title": "Kết thúc cuộc họp",
+   "topics": [
+    "hop"
+   ],
+   "gd": 4,
+   "lines": [
+    {
+     "who": "B",
+     "en": "**We're almost out of time.** **Any last questions?**"
+    },
+    {
+     "who": "C",
+     "en": "**No, all clear.**"
+    },
+    {
+     "who": "A",
+     "en": "**Just one thing**: I'll **send the notes** **in an hour**. **Please check** your action items."
+    },
+    {
+     "who": "B",
+     "en": "Thanks, everyone. **Same time next week.**"
+    }
+   ],
+   "dict": {
+    "q": [
+     "We're almost out of ___.",
+     "Please check your action ___."
+    ],
+    "ans": [
+     "time",
+     "items"
+    ]
+   }
+  }
+ ],
+ "messages": [
+  {
+   "id": "TN001",
+   "title": "Xong một việc",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "Hi team, I **have finished** the invoice screen. Please **take a look** when you are free.",
+   "email": "Hi [name],\nI have finished the invoice screen. You can **test** it on the test site now.\nPlease **let me know** if you have any questions.\nThanks,\n[your name]",
+   "vi": "Chào team, mình làm xong màn hình hóa đơn rồi. Khi rảnh mọi người xem giúp nhé. · *Email:* Chào [tên], tôi đã làm xong màn hình hóa đơn. Bạn có thể test trên trang test ngay bây giờ. Có câu hỏi gì thì báo tôi nhé. Cảm ơn, [tên bạn]."
+  },
+  {
+   "id": "TN002",
+   "title": "Đang làm, chưa xong",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "I'm **working on** the reminder flow. It **will be ready by** Friday.",
+   "email": "Hi [name],\nHere is a quick **update**. I'm working on the reminder flow, and it is about **70% done**.\nIt will be ready by Friday.\nBest,\n[your name]",
+   "vi": "Mình đang làm luồng nhắc lịch. Thứ Sáu sẽ xong. · *Email:* Chào [tên], cập nhật nhanh: tôi đang làm luồng nhắc lịch, xong khoảng 70%. Thứ Sáu sẽ xong."
+  },
+  {
+   "id": "TN003",
+   "title": "Sẽ trễ hạn",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "Sorry, the report **will be late**. I **need one more day**. I will send it **tomorrow morning**.",
+   "email": "Hi [name],\nI'm sorry, but the report will be late.\nI need one more day to **check** the data.\nI will send it to you tomorrow morning.\nThanks for your **patience**,\n[your name]",
+   "vi": "Xin lỗi, báo cáo sẽ trễ. Mình cần thêm một ngày. Sáng mai mình gửi. · *Email:* … Tôi cần thêm một ngày để kiểm tra dữ liệu. Sáng mai tôi gửi bạn. Cảm ơn bạn đã kiên nhẫn."
+  },
+  {
+   "id": "TN004",
+   "title": "Bị chặn, cần người khác giúp",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "I'm **blocked** on the payment flow. I **need** the new rules **from** the client. Could you help me **ask** them?",
+   "email": "Hi [name],\nI'm blocked on the payment flow.\nI need the new **refund** rules from the client before I can **continue**.\nCould you help me ask them this week?\nThank you,\n[your name]",
+   "vi": "Mình đang bị kẹt ở luồng thanh toán. Mình cần quy tắc mới từ khách. Bạn hỏi khách giúp mình được không? · *Email:* … Tôi cần quy tắc hoàn tiền mới từ khách trước khi làm tiếp. Bạn hỏi giúp tôi trong tuần này được không?"
+  },
+  {
+   "id": "TN005",
+   "title": "Cập nhật cuối ngày",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "**Today**, I finished the **calendar** **filter**. **Tomorrow**, I will work on the **export** button.",
+   "email": "Hi team,\nHere is my update for today.\nDone: the calendar filter.\n**Next**: the export button.\n**No blockers** for now.\n[your name]",
+   "vi": "Hôm nay mình làm xong bộ lọc lịch. Mai mình làm nút xuất file. · *Email:* Cập nhật hôm nay. Xong: bộ lọc lịch. Tiếp theo: nút xuất file. Hiện không bị kẹt gì."
+  },
+  {
+   "id": "TN006",
+   "title": "Đã gửi tài liệu",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "I **sent** the **release notes** to the client this morning.",
+   "email": "Hi [name],\nI sent the release notes for **version** 2.3 to the client this morning.\nI **attached** a copy here for you.\nBest,\n[your name]",
+   "vi": "Sáng nay mình đã gửi ghi chú phát hành cho khách. · *Email:* … Tôi đã gửi ghi chú phát hành bản 2.3 cho khách sáng nay. Tôi đính kèm một bản ở đây cho bạn."
+  },
+  {
+   "id": "TN007",
+   "title": "Đã sửa lỗi, nhờ test lại",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "The bug on the Save button **is fixed**. Could you **test it again**, please?",
+   "email": "Hi [name],\nThe bug on the Save button is fixed now.\nCould you test it again on the test site?\nIf it still **happens**, please send me a **screenshot**.\nThanks,\n[your name]",
+   "vi": "Lỗi ở nút Lưu đã sửa xong. Bạn test lại giúp mình nhé? · *Email:* … Nếu vẫn còn lỗi, bạn gửi tôi ảnh chụp màn hình nhé."
+  },
+  {
+   "id": "TN008",
+   "title": "Nhận việc",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "**Got it.** I will **check** it and **update** you **by 3 pm**.",
+   "email": "Hi [name],\nThanks for the **request**. I got it.\nI will check the **issue** and update you by 3 pm today.\nBest,\n[your name]",
+   "vi": "Đã rõ. Mình sẽ kiểm tra và báo bạn trước 3 giờ chiều. · *Email:* Cảm ơn yêu cầu của bạn, tôi đã nhận. Tôi sẽ kiểm tra vấn đề và báo bạn trước 3 giờ chiều nay."
+  },
+  {
+   "id": "TN009",
+   "title": "Sau buổi demo",
+   "topics": [
+    "bao-tien-do",
+    "demo"
+   ],
+   "gd": 1,
+   "slack": "The demo **went well**. The client **liked** the new calendar. They **asked for** two small changes.",
+   "email": "Hi team,\nThe demo today went well. The client liked the new calendar.\nThey asked for two small changes: a **bigger** font and one more filter.\nI will **note** them in the **ticket** today.\n[your name]",
+   "vi": "Buổi demo ổn. Khách thích lịch mới. Khách xin hai chỗ sửa nhỏ. · *Email:* … Khách xin hai chỗ sửa nhỏ: chữ to hơn và thêm một bộ lọc. Hôm nay tôi sẽ ghi vào ticket."
+  },
+  {
+   "id": "TN010",
+   "title": "Bàn giao trước khi nghỉ",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 1,
+   "slack": "I will be **off** tomorrow. The invoice task is **80% done**. [name] will **follow up** with the client.",
+   "email": "Hi team,\nI will be off tomorrow, Friday.\nThe invoice task is 80% done. The **notes** are in the ticket.\n[name] will follow up with the client **while I'm away**.\nThanks,\n[your name]",
+   "vi": "Mai mình nghỉ. Việc hóa đơn xong 80%. [tên] sẽ theo dõi với khách. · *Email:* … Ghi chú nằm trong ticket. [tên] sẽ theo dõi với khách trong lúc tôi vắng."
+  },
+  {
+   "id": "TN011",
+   "title": "Chưa rõ màn hình nào",
+   "topics": [
+    "bao-tien-do",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "slack": "Hi [name], **quick question**: do you mean **the invoice list** or **the invoice detail** page?",
+   "email": "Hi [name],\nThanks for your message. I want to **make sure** I understand.\nDo you mean the invoice list or the invoice detail page?\nBest, [your name]",
+   "vi": "Hỏi nhanh: ý bạn là danh sách hóa đơn hay trang chi tiết hóa đơn? · *Email:* Cảm ơn tin nhắn của bạn. Tôi muốn chắc là mình hiểu đúng…"
+  },
+  {
+   "id": "TN012",
+   "title": "Xin ví dụ",
+   "topics": [
+    "bao-tien-do",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "slack": "Could you **give me an example**? It **helps me write** the requirement.",
+   "email": "Hi [name],\nCould you give me **one real example** of this case?\nWith an example, I can write the requirement **more clearly**.\nThanks, [your name]",
+   "vi": "Bạn cho mình một ví dụ được không? Nó giúp mình viết yêu cầu. · *Email:* … Có ví dụ thì tôi viết yêu cầu rõ hơn."
+  },
+  {
+   "id": "TN013",
+   "title": "Hỏi ai dùng",
+   "topics": [
+    "bao-tien-do",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "slack": "**Who will use** this report most? **Managers** or **reception**?",
+   "email": "Hi [name],\nBefore I start, could you tell me who will use this report most?\n**The answer changes** which columns we show.\nBest, [your name]",
+   "vi": "Ai sẽ dùng báo cáo này nhiều nhất? Quản lý hay lễ tân? · *Email:* … Câu trả lời sẽ quyết định mình hiện những cột nào."
+  },
+  {
+   "id": "TN014",
+   "title": "Hỏi bắt buộc hay không",
+   "topics": [
+    "bao-tien-do",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "slack": "Is this field **required**, or can staff **leave it empty**?",
+   "email": "Hi [name],\nOne small question about the new field.\nIs it required, or can staff leave it empty?\nThanks, [your name]",
+   "vi": "Trường này bắt buộc hay nhân viên được bỏ trống? · *Email:* Một câu hỏi nhỏ về trường mới…"
+  },
+  {
+   "id": "TN015",
+   "title": "Hỏi hạn",
+   "topics": [
+    "bao-tien-do",
+    "khach-hoi"
+   ],
+   "gd": 2,
+   "slack": "**When do you need** this? Is next Wednesday **OK**?",
+   "email": "Hi [name],\nWhen do you need this feature?\nIf next Wednesday is OK, I'll **plan it** with the team.\nBest, [your name]",
+   "vi": "Khi nào bạn cần cái này? Thứ Tư tuần sau được không? · *Email:* … Nếu thứ Tư tuần sau được, tôi sẽ lên kế hoạch với team."
+  },
+  {
+   "id": "TN016",
+   "title": "Trùng lịch",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "Sorry, I have **a conflict** at 2 p.m. Could we **meet at 4** instead?",
+   "email": "Hi [name],\nI'm sorry, I have a conflict at 2 p.m. today.\nCould we meet at 4 p.m. instead? If not, **any time tomorrow morning** works for me.\nThanks, [your name]",
+   "vi": "Xin lỗi, 2 giờ chiều mình bị trùng lịch. Mình họp lúc 4 giờ được không? · *Email:* … Nếu không, sáng mai giờ nào cũng được."
+  },
+  {
+   "id": "TN017",
+   "title": "Bị ốm",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "I'm **not feeling well** today. Can we **reschedule** our call to [date]?",
+   "email": "Hi [name],\nI'm not feeling well today, so I need to reschedule our call.\nWould [date] **at the same time** work for you?\nSorry for **the short notice**, [your name]",
+   "vi": "Hôm nay mình không khỏe. Mình dời cuộc gọi sang [ngày] được không? · *Email:* … Xin lỗi vì báo gấp."
+  },
+  {
+   "id": "TN018",
+   "title": "Chưa chuẩn bị xong",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "The demo **is not ready yet**. Could we **push it** to Friday?",
+   "email": "Hi [name],\nOur team needs **two more days** to finish the demo.\nCould we push it to Friday? I want to show you **a working version**.\nBest, [your name]",
+   "vi": "Demo chưa sẵn sàng. Mình lùi sang thứ Sáu được không? · *Email:* … Tôi muốn cho anh/chị xem bản chạy được."
+  },
+  {
+   "id": "TN019",
+   "title": "Đề nghị giờ khác vì múi giờ",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "3 p.m. is **very late** for your team. **How about** 10 a.m. Vietnam time?",
+   "email": "Hi [name],\nI noticed 3 p.m. is very late **in your time zone**.\nHow about 10 a.m. Vietnam time? **Please let me know** what works best.\nThanks, [your name]",
+   "vi": "3 giờ chiều là quá muộn với team bạn. 10 giờ sáng giờ Việt Nam thì sao? · *Email:* … Tôi thấy 3 giờ chiều là rất muộn theo múi giờ của anh/chị…"
+  },
+  {
+   "id": "TN020",
+   "title": "Xác nhận giờ mới",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "**Thanks for moving it.** See you **on Thursday at 9**.",
+   "email": "Hi [name],\nThank you for moving the meeting.\n**I've updated the invite**: Thursday at 9 a.m.\nSee you then, [your name]",
+   "vi": "Cảm ơn đã dời lịch. Hẹn gặp thứ Năm lúc 9 giờ. · *Email:* … Tôi đã cập nhật lời mời: thứ Năm 9 giờ sáng."
+  },
+  {
+   "id": "TN021",
+   "title": "Báo lỗi cho dev",
+   "topics": [
+    "su-co"
+   ],
+   "gd": 2,
+   "slack": "**Bug** on **Stay Management**: the header **shows the wrong cage** after a pet **changes cages**. **Steps** are in the ticket.",
+   "email": "Hi team,\nI found a bug on Stay Management.\n**Expected**: the header shows the new cage. **Actual**: it shows the old cage.\nThe steps and a screenshot are in the ticket.\n[your name]",
+   "vi": "Lỗi ở Quản lý lưu trú: đầu trang hiện sai chuồng sau khi bé đổi chuồng. Các bước có trong ticket. · *Email:* … Mong đợi: đầu trang hiện chuồng mới. Thực tế: hiện chuồng cũ."
+  },
+  {
+   "id": "TN022",
+   "title": "Báo khách đã biết lỗi",
+   "topics": [
+    "su-co"
+   ],
+   "gd": 2,
+   "slack": "Hi [name], **we know about** the printing problem. Our team **is fixing** it now.",
+   "email": "Hi [name],\nThank you for reporting the printing problem. **We can see it too.**\nOur team is fixing it now. I'll update you **before 5 p.m.**\nBest, [your name]",
+   "vi": "Chào [tên], bên mình đã biết lỗi in. Team đang sửa. · *Email:* … Chúng tôi cũng thấy lỗi đó. Trước 5 giờ chiều tôi sẽ cập nhật."
+  },
+  {
+   "id": "TN023",
+   "title": "Đưa cách xử lý tạm",
+   "topics": [
+    "su-co"
+   ],
+   "gd": 2,
+   "slack": "**For now**, please **refresh the page** and try again. **It works** in most cases.",
+   "email": "Hi [name],\nWhile we fix the problem, here is **a workaround**:\nrefresh the page and click Save again.\nI'll let you know when **the fix is live**.\nBest, [your name]",
+   "vi": "Tạm thời bạn tải lại trang rồi thử lại. Đa số trường hợp là được. · *Email:* Trong lúc sửa, đây là cách xử lý tạm… Tôi sẽ báo khi bản sửa được đưa lên."
+  },
+  {
+   "id": "TN024",
+   "title": "Đã sửa xong",
+   "topics": [
+    "su-co"
+   ],
+   "gd": 2,
+   "slack": "**Good news**: the reminder bug **is fixed**. Clients **won't get** **the same message twice** anymore.",
+   "email": "Hi [name],\nGood news: we fixed the reminder bug **this morning**.\nClients won't get the same reminder twice anymore.\nThank you for **your patience**, [your name]",
+   "vi": "Tin vui: lỗi nhắc lịch đã sửa. Khách sẽ không nhận một tin hai lần nữa. · *Email:* … Cảm ơn anh/chị đã kiên nhẫn."
+  },
+  {
+   "id": "TN025",
+   "title": "Hỏi thêm thông tin lỗi",
+   "topics": [
+    "su-co"
+   ],
+   "gd": 2,
+   "slack": "Thanks for reporting. **Which browser** do you use? And **what time** did it happen?",
+   "email": "Hi [name],\nThanks for reporting this. To **find the cause**, could you tell me:\n1. which browser you use, 2. what time it happened, 3. **what you clicked**?\nBest, [your name]",
+   "vi": "Cảm ơn đã báo. Bạn dùng trình duyệt nào? Lỗi xảy ra lúc mấy giờ? · *Email:* … Để tìm nguyên nhân, anh/chị cho tôi biết: trình duyệt, giờ xảy ra, đã bấm gì?"
+  },
+  {
+   "id": "TN026",
+   "title": "Nhắc lại yêu cầu",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "**Just to confirm**: you want a **warning** when staff **book a vet** on a day off, **right?**",
+   "email": "Hi [name],\nJust to confirm what we discussed today:\nwhen staff book a vet on a day off, the system **shows a warning** and **asks for a reason**.\nPlease reply if **anything is missing**.\nBest, [your name]",
+   "vi": "Để xác nhận: bạn muốn có cảnh báo khi nhân viên đặt bác sĩ vào ngày nghỉ, đúng không? · *Email:* Xác nhận những gì đã bàn hôm nay… Nếu thiếu gì anh/chị trả lời giúp."
+  },
+  {
+   "id": "TN027",
+   "title": "Gửi biên bản sau họp",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "Here are **the notes** from today: 3 decisions, 2 **open questions**. **Please check.**",
+   "email": "Hi all,\nThanks for the meeting. Here is **a summary**:\n**Decisions**: … · **Open questions**: … · **Next steps**: …\nPlease let me know **by tomorrow** if anything is wrong.\n[your name]",
+   "vi": "Đây là biên bản hôm nay: 3 quyết định, 2 câu hỏi còn mở. Mọi người xem giúp. · *Email:* … Quyết định / Câu hỏi còn mở / Bước tiếp theo. Có gì sai báo tôi trước ngày mai."
+  },
+  {
+   "id": "TN028",
+   "title": "Xác nhận phạm vi",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "**So this sprint**, we do the filter **only**. The export button **comes later**. **Correct?**",
+   "email": "Hi [name],\nTo make the scope clear: this sprint, we will **deliver** the filter only.\nThe export button will be **in the next sprint**.\nIs that correct?\nThanks, [your name]",
+   "vi": "Vậy sprint này mình chỉ làm bộ lọc. Nút xuất làm sau. Đúng không? · *Email:* Cho rõ phạm vi: sprint này giao bộ lọc thôi, nút xuất ở sprint sau. Vậy đúng không?"
+  },
+  {
+   "id": "TN029",
+   "title": "Xác nhận đã nhận yêu cầu mới",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "**Got your request** for the microchip field. I'll **add it to the backlog** and **update you** on Monday.",
+   "email": "Hi [name],\nThank you for the new request: **a microchip field** in the boarding booking.\nI've added it to our backlog. I'll tell you **the plan** on Monday.\nBest, [your name]",
+   "vi": "Đã nhận yêu cầu thêm trường số chip. Mình sẽ đưa vào backlog và báo bạn thứ Hai. · *Email:* … Tôi đã đưa vào backlog. Thứ Hai tôi báo kế hoạch."
+  },
+  {
+   "id": "TN030",
+   "title": "Xin duyệt",
+   "topics": [
+    "bao-tien-do"
+   ],
+   "gd": 2,
+   "slack": "**The requirement is ready.** Could you **review and approve** it **by Thursday**?",
+   "email": "Hi [name],\nThe requirement for the vaccine report is ready.\nCould you review it and **approve** by Thursday? Then the dev team can **start on Monday**.\nThanks, [your name]",
+   "vi": "Yêu cầu đã xong. Bạn xem và duyệt trước thứ Năm được không? · *Email:* … Duyệt xong thì team dev bắt đầu được từ thứ Hai."
+  }
+ ],
  "listenPairs": [
   {
    "g": 1,

@@ -476,9 +476,11 @@
       topics: CD.filter((c) => c.nhom === nhom).map((c) => {
         const words = tw.filter((w) => (" " + w[2] + " ").includes(" " + c.id + " ")).map((w) => ({ en: w[0], vi: w[1] }));
         const qs = QA.filter((q) => (q.topics || []).includes(c.id)).map((q) => q.id);
+        const has = (x) => (x.topics || []).includes(c.id);
+        const nghe = (D.dialogs || []).filter(has).map((x) => x.id), doc = READS.filter(has).map((x) => x.id), viet = (D.messages || []).filter(has).map((x) => x.id);
         const mau = [...PATS.filter((x) => (x.topics || []).includes(c.id)), ...PATS.filter((x) => (x.topics || []).includes("chung"))].map((x) => x.g); // mẫu riêng của chủ đề trước, rồi mẫu chung
-        return { id: c.id, name: c.name, gd: c.gd, items: { tu: words.length ? words : null, mau: mau.length ? mau : null, np: null, nghe: null, noi: qs.length ? qs : null, doc: null, viet: null } };
-      }).filter((t) => t.items.tu || t.items.noi),
+        return { id: c.id, name: c.name, gd: c.gd, items: { tu: words.length ? words : null, mau: mau.length ? mau : null, np: null, nghe: nghe.length ? nghe : null, noi: qs.length ? qs : null, doc: doc.length ? doc : null, viet: viet.length ? viet : null } };
+      }).filter((t) => t.items.tu || t.items.noi || t.items.nghe || t.items.doc || t.items.viet),
     })).filter((g) => g.topics.length);
     return BANK;
   }
@@ -511,13 +513,14 @@
   function planLuot(type) {
     const n = type === "ngan" ? 3 : 4, nw = type === "ngan" ? 3 : 5;
     const all = topicsFlat(); if (!all.length) return { topic: { id: "", name: "Câu hỏi giao tiếp" }, tw: [], pats: [], qs: QA.slice(0, n).map((q) => q.id) };
-    const fresh = QA.find((q) => !S.srs["q:" + q.id]);
+    const fresh = QA.find((q) => !S.srs["q:" + q.id] && (q.gd || 1) <= stageOf(luotCount()));
     // Chủ đề (công thức lượt III.6d mục 3): có câu hỏi; không lặp chủ đề lượt trước; ưu tiên chủ đề còn nhiều câu chưa học
-    const last = S.cur && S.cur.topic ? S.cur.topic.id : "", withQ = all.filter((t) => t.items.noi && t.id !== last);
-    const leftQ = (t) => t.items.noi.filter((id) => !S.srs["q:" + id]).length;
+    const gdNow = stageOf(luotCount()), qOk = (id) => { const q = qOf(id); return q && (q.gd || 1) <= gdNow; }; // câu hỏi giai đoạn sau chưa vào lượt
+    const last = S.cur && S.cur.topic ? S.cur.topic.id : "", withQ = all.filter((t) => t.items.noi && t.items.noi.some(qOk) && t.id !== last);
+    const leftQ = (t) => t.items.noi.filter((id) => qOk(id) && !S.srs["q:" + id]).length;
     const fT = fresh && withQ.find((t) => inTopic(fresh.id, t));
     const tp = fT || withQ.slice().sort((x, y) => leftQ(y) - leftQ(x))[0] || all.find((t) => t.items.noi) || all[0];
-    const inT = tp.items.noi || [], due = dueKeys("q:").map((k) => +k.slice(2)).filter((id) => qOf(id));
+    const inT = (tp.items.noi || []).filter(qOk), due = dueKeys("q:").map((k) => +k.slice(2)).filter((id) => qOf(id));
     let qs = inT.filter((id) => !S.srs["q:" + id]);
     qs = [...qs, ...due.filter((id) => inT.includes(id) && !qs.includes(id))].slice(0, n);
     if (qs.length < n) qs.push(...shuffle(inT.filter((id) => !qs.includes(id))).slice(0, n - qs.length));
@@ -622,7 +625,7 @@
       topicBank().map((g) => `<div class="col" style="gap:8px"><div class="lab" style="margin-top:6px">${esc(g.name)} · ${g.topics.length} chủ đề</div>${g.topics.map((t) =>
         `<div class="card tight col" style="gap:8px"><div class="row" style="justify-content:space-between"><b>${esc(t.name)}</b>${t.id === cur ? pill("hoc", "đang học") : ""}</div>
           <div class="wrap">${PARTS7.map(([k, lab]) => chip(k, lab, t.items[k])).join("")}</div></div>`).join("")}</div>`).join("") +
-      `<div class="xs muted center">Chủ đề theo danh sách 18 chủ đề. Ngữ pháp, Nghe, Đọc, Viết theo chủ đề: Loomi đang soạn.</div>`;
+      `<div class="xs muted center">Nghe = hội thoại, Đọc = bài đọc, Viết = tin nhắn mẫu của chủ đề. Ngữ pháp theo chủ đề: Loomi đang soạn.</div>`;
   }
   const LV2 = { // các màn mới của lượt theo chủ đề
     wq(L, sc) { // ① bước 1: nghe rồi chọn nghĩa
@@ -3240,6 +3243,9 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026123002", items: [
+      ["Kho theo chủ đề có thêm Nghe (40 hội thoại), Đọc (15 bài đọc), Viết (30 tin nhắn mẫu) và 34 câu hỏi Đề 2–4 cho giai đoạn 2", "tiendo/kho"],
+    ] },
     { v: "2026123001", items: [
       ["Bỏ nghe chậm 0.75: mọi nút nghe chỉ còn một nút Nghe; chưa rõ thì nghe lại", ""],
       ["Màn học gọn hơn, mỗi màn một việc: bỏ màn giới thiệu lượt; mục bạn đã nạp tách thành Nghe và hiểu → Nói; màn Nghe câu hỏi chỉ còn nghe và Hiện chữ; bản Mở rộng gập lại", ""],
