@@ -2199,7 +2199,7 @@
     const ach = [
       stepsDone ? `Nói được ${stepsDone} bước demo` : "Mở đầu buổi demo đang chờ bạn",
       `Thuộc ${WORDS.filter(mastered).length} từ trong sổ lỗi`,
-      qDone ? `Trả lời được ${qDone} câu hỏi` : "Lượt Phản xạ đầu tiên: 6 câu dễ",
+      qDone ? `Trả lời được ${qDone} câu hỏi` : "Lượt Phản xạ đầu tiên: 4 câu dễ cùng chủ đề",
     ];
     const newDone = S.nap.filter((n) => NAPDONE.has(n.id) && !S.seenDone.includes(n.id)).length;
     const planMode = !(S.cur && !S.cur.done && S.cur.type !== "q1") && nextType() === "px" && QA.length;
@@ -2217,7 +2217,9 @@
       const T = TYPES[S.cur.type];
       h += `<div class="hero"><div class="row" style="justify-content:space-between"><span class="k">Đang học dở · lượt #${S.cur.num}</span><button class="sw" data-act="ldrop">Bỏ lượt này</button></div>
         <div class="t">${esc(T.name)}</div><div class="s">${S.cur.topic ? `Chủ đề: ${esc(S.cur.topic.name)} · ` : ""}Đang ở màn ${S.cur.i + 1}/${S.cur.screens.length}</div>
-        <button class="go" data-go="luot">Học tiếp ${ic("arrow", 20, 2.4)}</button></div>`;
+        ${S.cur.v2 ? "" : `<div class="s" style="margin-top:6px">Lượt này soạn theo bản cũ (bắt đầu ${esc(fmtDay(String(S.cur.started || "").slice(0, 10)).slice(0, 5))}), chưa có ① Từ → ② Mẫu câu theo chủ đề.</div>`}
+        <button class="go" data-go="luot">Học tiếp ${ic("arrow", 20, 2.4)}</button>
+        ${S.cur.v2 ? "" : `<button class="go" style="margin-top:8px" data-act="lnew">Bỏ, học lượt mới ${ic("arrow", 20, 2.4)}</button>`}</div>`;
     } else if (["px", "demo", "nghe", "viet"].includes(nextType()) && QA.length) {
       h += heroPlan(nextType());
     } else {
@@ -3198,12 +3200,13 @@
     const out = [`# Loomi English · Tóm tắt ${fmtDay(day)}`];
     if (d.detailed) out.push(`Thời gian: ${d.from}–${d.to} · ${d.count} thao tác`);
     else out.push("Dựng lại từ tiến độ đã lưu (trước khi app ghi lịch sử), có thể thiếu.");
+    out.push(`App: ${verLabel() || "chưa rõ phiên bản"}${appVer() ? ` (${appVer()})` : ""}`);
     const L = d.ev.filter((e) => e[2] === "l" && e[3] === "x");
     const n = L.reduce((a, e) => a + (e[4] === "ngan" ? 0.5 : 1), 0);
     out.push("", `## Lượt: ${n} (app tự đếm: xong một bài = 1 lượt, lượt ngắn = ½)`);
     if (!L.length) out.push("- (chưa xong lượt nào)");
-    L.forEach((e) => { const b = d.ev.filter((x) => x[2] === "l" && x[3] === "b" && x[5] === e[5]).map((x) => x[1])[0]; out.push(`- #${e[5]} ${TYPES[e[4]] ? TYPES[e[4]].name : e[4]}${b ? ` (${b}–${e[1]})` : ` (xong ${e[1]})`}`); });
-    const pk = d.ev.filter((e) => e[2] === "k");
+    L.forEach((e) => { const b = d.ev.filter((x) => x[2] === "l" && x[3] === "b" && x[5] === e[5]).map((x) => x[1])[0]; const v2 = d.ev.some((x) => x[2] === "k" && x[3] === e[5] && typeof x[5] === "string" && x[5].startsWith("Từ vựng")); out.push(`- #${e[5]} ${TYPES[e[4]] ? TYPES[e[4]].name : e[4]}${b ? ` (${b}–${e[1]})` : ` (xong ${e[1]})`}${e[4] === "q1" || v2 ? "" : " · soạn theo cấu trúc cũ"}`); });
+    const pk = d.ev.filter((e) => e[2] === "k" && typeof e[5] === "string" && e[5].startsWith("Từ vựng")); // loại k còn dùng cho Sửa trên máy, Bí từ
     if (pk.length) {
       out.push("", "## Phiếu lượt (lượt theo chủ đề)");
       pk.forEach((e) => out.push(`- #${e[3]} · Chủ đề: ${e[4]} · ${e[5]} · Lấy ngoài chủ đề: ${e[6]} · Phần thiếu: ${e[7]}${e[8] ? ` · Từ ①: ${e[8]}` : ""}`));
@@ -3377,6 +3380,9 @@
         ${hasGH() ? `<button class="li" data-act="ghbackup"><span class="grow"><b style="display:block;font-weight:600">${ghBusy ? "Đang sao lưu…" : "Sao lưu vào repo riêng ngay"}</b><span class="xs muted">${ghCfg().autoBackup === false ? "Tự sao lưu đang tắt" : "App tự sao lưu mỗi 7 ngày khi mở app"}</span></span>${ic("chev", 18)}</button>` : ""}
         <button class="li" data-act="export"><span class="grow" style="font-weight:600">Xuất file sao lưu</span>${ic("chev", 18)}</button>
         <button class="li" data-act="import"><span class="grow" style="font-weight:600">Nhập lại từ file sao lưu</span>${ic("chev", 18)}</button></div>
+      <div class="lab">Bắt đầu lại</div><div class="card list">
+        <button class="li" data-act="resetall"><span class="grow"><b style="display:block;font-weight:600">Bắt đầu lại từ lượt 1</b><span class="xs muted">${S.resetAt ? `Lần reset trước: ${fmtDay(S.resetAt.slice(0, 10))} · ` : ""}Xóa tiến độ, giữ cài đặt và mục đã nạp</span></span>${ic("chev", 18)}</button>
+        ${localStorage.getItem(KEY + ".truoc-reset") ? `<button class="li" data-act="undoreset"><span class="grow" style="font-weight:600">Lấy lại tiến độ trước khi reset</span>${ic("chev", 18)}</button>` : ""}</div>
       <div class="lab">Hướng dẫn</div><div class="card list"><button class="li" data-act="gopen"><span class="grow" style="font-weight:600">Xem lại cách dùng Loomi</span>${ic("chev", 18)}</button>
         <button class="li" data-act="napguideopen2"><span class="grow" style="font-weight:600">Nạp được xử lý thế nào</span>${ic("chev", 18)}</button></div>
       <div class="card list"><button class="li" data-go="tiendo/moi"><span class="grow" style="font-weight:600">Có gì mới</span>${ic("chev", 18)}</button></div>
@@ -3388,6 +3394,11 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026123004", items: [
+      ["Bắt đầu lại từ lượt 1: Cài đặt → Bắt đầu lại; xóa tiến độ, giữ cài đặt và mục đã nạp, bản cũ cất để lấy lại", "tiendo/caidat"],
+      ["Lượt học dở từ bản cũ: Hôm nay báo và cho chọn học tiếp hoặc bỏ để học lượt mới theo chủ đề", ""],
+      ["Tóm tắt ghi số phiên bản app và đánh dấu lượt soạn theo cấu trúc cũ; sửa dòng Phiếu lượt bị ghi nhầm", "tiendo"],
+    ] },
     { v: "2026123003", items: [
       ["Mẫu câu có mẹo ngữ pháp cho cả 8 nhóm, kèm câu sai → đúng; luyện thêm câu khác cùng mẹo (chọn từ điền chỗ trống)", ""],
       ["Phản xạ có thêm 20 câu khách hỏi quanh demo (chủ đề Khách hỏi); xen kẽ chủ đề Giao tiếp và Công việc", ""],
@@ -3629,6 +3640,26 @@
     markBackup();
   }
   function markBackup() { S.backupAt = today(); save(); toast("Đã xuất · gửi file sang máy tính cho Claude"); render(); }
+  // Bắt đầu lại từ lượt 1 (người dùng chọn 2026-12-30): xóa tiến độ, giữ cài đặt và nội dung của bạn; bản cũ cất ở khóa .truoc-reset để lấy lại
+  const KEEP_ON_RESET = ["settings", "nap", "napEval", "seenDone", "myDict", "fixBook", "ruleBad", "ruleOff", "guide", "seenNew", "backupAt"];
+  function resetAll() {
+    const warn = S.backupAt === today() ? "" : "\n\nHôm nay bạn chưa sao lưu: nên bấm Xuất file sao lưu trước.";
+    if (!confirm(`Bắt đầu lại từ lượt 1?\n\nXóa: số lượt, vòng lượt, thẻ đã học và lịch ôn, điểm, lịch sử (${S.log.length} thao tác), lượt đang dở.\nGiữ: cài đặt, giọng đọc, mục bạn đã nạp, từ điển Bí từ, kết nối Claude và GitHub.\nBản cũ vẫn được cất trên máy để lấy lại.${warn}`)) return;
+    if (!confirm("Chắc chắn bắt đầu lại từ lượt 1?")) return;
+    try { localStorage.setItem(KEY + ".truoc-reset", JSON.stringify({ at: new Date().toISOString(), data: S })); } catch (e) { toast("Không cất được bản cũ, chưa reset"); return; }
+    const keep = {}; KEEP_ON_RESET.forEach((k) => { if (S[k] !== undefined) keep[k] = S[k]; });
+    S = { ...JSON.parse(JSON.stringify(DEFAULT)), ...keep, resetAt: new Date().toISOString() };
+    normalize(); migrateSrs(); PREV = null; PREVL = null; BANK = null;
+    save(); toast("Đã bắt đầu lại từ lượt 1"); go("");
+  }
+  function undoReset() {
+    let b; try { b = JSON.parse(localStorage.getItem(KEY + ".truoc-reset")); } catch (e) { b = null; }
+    if (!b || !b.data) { toast("Không có bản trước khi reset"); return; }
+    if (!confirm(`Lấy lại tiến độ trước khi reset (${fmtDay(String(b.at).slice(0, 10))}, ${(b.data.log || []).length} thao tác)?\n\nTiến độ từ lúc reset đến giờ (${S.log.length} thao tác) sẽ được cất ở khóa dự phòng.`)) return;
+    try { localStorage.setItem(KEY + ".truoc-khi-nhap", JSON.stringify(S)); } catch (e) { /* bỏ qua */ }
+    S = b.data; normalize(); migrateSrs(); PREV = null; PREVL = null;
+    save(); applyMode(); toast("Đã lấy lại tiến độ cũ"); render();
+  }
   function importBackup(file) {
     file.text().then((txt) => {
       let b;
@@ -3723,6 +3754,7 @@
       case "sheet": openSheet(); break;
       case "sheetclose": closeSheet(); break;
       case "lstart": startLesson(t.dataset.t, { q: +t.dataset.q }); break;
+      case "lnew": if (confirm("Bỏ lượt soạn theo bản cũ và bắt đầu lượt mới? Lượt cũ sẽ không được tính.")) { S.cur = null; PREV = null; PREVL = null; startLesson(nextType()); } break;
       case "ldrop": if (confirm("Bỏ lượt đang học dở? Lượt này sẽ không được tính.")) { S.cur = null; save(); render(); } break;
       case "lexit": stopSpeak(); stopTimers(); save(); go(L && L.type === "q1" ? `them/hoi/${L.qs[0]}` : ""); break;
       case "lnext": {
@@ -3962,6 +3994,8 @@
       case "copysum": copyText(curSummary).then((ok) => { if (ok) markSent(route.parts[1]); toast(ok ? "Đã copy · dán vào chat với Claude" : "Không copy được, hãy bấm Gửi"); }); break;
       case "sharesum": navigator.share({ title: "Loomi English · Tóm tắt", text: curSummary }).then(() => markSent(route.parts[1])).catch(() => {}); break;
       case "export": exportAll(); break;
+      case "resetall": resetAll(); break;
+      case "undoreset": undoReset(); break;
       case "import": { const inp = $("#importfile"); if (inp) inp.click(); break; }
       case "napchip": t.parentElement.querySelectorAll(".chip").forEach((c) => c.classList.toggle("on", c === t)); break;
       case "napsave": {
