@@ -49453,6 +49453,112 @@ window.DATA = {
    ]
   }
  },
+ "colloEx": {
+  "every day": [
+   "I check my email **every day**.",
+   "Tôi xem email mỗi ngày."
+  ],
+  "a long day": [
+   "It was **a long day**, so I went to bed early.",
+   "Hôm nay là một ngày dài, nên tôi đi ngủ sớm."
+  ],
+  "day off": [
+   "I have a **day off** on Friday.",
+   "Tôi được nghỉ một ngày vào thứ Sáu."
+  ],
+  "feel sleepy": [
+   "I **feel sleepy** after lunch.",
+   "Tôi thấy buồn ngủ sau bữa trưa."
+  ],
+  "a bit sleepy": [
+   "I'm **a bit sleepy** this morning.",
+   "Sáng nay tôi hơi buồn ngủ."
+  ],
+  "feel exhausted": [
+   "I **feel exhausted** after the long meeting.",
+   "Tôi thấy kiệt sức sau buổi họp dài."
+  ],
+  "exhausted after work": [
+   "She is always **exhausted after work**.",
+   "Cô ấy lúc nào cũng kiệt sức sau giờ làm."
+  ],
+  "in the evening": [
+   "I study English **in the evening**.",
+   "Tôi học tiếng Anh vào buổi tối."
+  ],
+  "this evening": [
+   "Are you free **this evening**?",
+   "Tối nay bạn rảnh không?"
+  ],
+  "good evening": [
+   "**Good evening**, everyone.",
+   "Chào buổi tối mọi người."
+  ],
+  "in the morning": [
+   "I drink coffee **in the morning**.",
+   "Tôi uống cà phê vào buổi sáng."
+  ],
+  "this morning": [
+   "I sent the report **this morning**.",
+   "Sáng nay tôi đã gửi báo cáo."
+  ],
+  "good morning": [
+   "**Good morning**! How are you?",
+   "Chào buổi sáng! Bạn khỏe không?"
+  ],
+  "my father": [
+   "**My father** works in a bank.",
+   "Bố tôi làm ở ngân hàng."
+  ],
+  "my mom": [
+   "I call **my mom** every weekend.",
+   "Tôi gọi cho mẹ mỗi cuối tuần."
+  ],
+  "free time": [
+   "I read books in my **free time**.",
+   "Tôi đọc sách lúc rảnh."
+  ],
+  "feel sad": [
+   "I **feel sad** when it rains.",
+   "Tôi thấy buồn khi trời mưa."
+  ],
+  "small change": [
+   "It's a **small change**, only one button.",
+   "Chỉ là thay đổi nhỏ, một nút thôi."
+  ],
+  "small issue": [
+   "There is a **small issue** with the login page.",
+   "Trang đăng nhập có một lỗi nhỏ."
+  ],
+  "i'm free": [
+   "**I'm free** after 4 p.m.",
+   "Tôi rảnh sau 4 giờ chiều."
+  ],
+  "free of charge": [
+   "The update is **free of charge**.",
+   "Bản cập nhật miễn phí."
+  ],
+  "a sad story": [
+   "It's **a sad story** about a lost dog.",
+   "Đó là một câu chuyện buồn về chú chó đi lạc."
+  ],
+  "always cheerful": [
+   "My manager is **always cheerful**.",
+   "Quản lý của tôi lúc nào cũng vui vẻ."
+  ],
+  "at night": [
+   "I don't work **at night**.",
+   "Tôi không làm việc vào ban đêm."
+  ],
+  "last night": [
+   "I slept well **last night**.",
+   "Tối qua tôi ngủ ngon."
+  ],
+  "good night": [
+   "**Good night**, see you tomorrow.",
+   "Chúc ngủ ngon, mai gặp lại."
+  ]
+ },
  "listenPairs": [
   {
    "g": 1,

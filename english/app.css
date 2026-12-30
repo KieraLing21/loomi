@@ -213,7 +213,8 @@ html[data-mode="dark"] .bars7 i.d { background: #6E6F76; }
 /* ---------- Lượt học (toàn màn hình) ---------- */
 .ltop { display: flex; flex-direction: column; gap: 12px; }
 .ltop .r1 { display: flex; justify-content: space-between; align-items: center; }
-.ltop .r1 span { font-size: 13px; color: var(--muted); font-weight: 600; }
+.ltop .r1 { gap: 12px; }
+.ltop .r1 > span { font-size: 13px; color: var(--muted); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .ltop .r2 { display: flex; align-items: center; gap: 12px; }
 .segs { flex: 1; display: flex; gap: 4px; }
 .segs i { flex: 1; height: 8px; border-radius: 8px; background: var(--surf2); }
@@ -402,3 +403,36 @@ html[data-mode="dark"] .updbar { background: var(--surf2); box-shadow: inset 0 0
 .recbtn.sm { width: 44px; height: 44px; flex: none; }
 .recbtn.sm.wait { opacity: .6; animation: none; }
 .sbtn.vion { background: var(--vap); color: #fff; }
+
+/* Lượt theo chủ đề (UI đợt B, mockup duyệt 2026-12-29) */
+.luotcard { background: var(--surf); border: var(--card-bd); border-radius: var(--r-card); padding: 18px; box-shadow: 0 8px 26px -18px rgba(35,35,42,.35); display: flex; flex-direction: column; gap: 14px; }
+.luotcard .tn { font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
+.stepn { display: flex; align-items: center; gap: 12px; background: var(--surf2); border-radius: 14px; padding: 10px 12px; }
+.stepn.on { background: var(--hl); }
+.stepn .sn { width: 28px; height: 28px; border-radius: 9px; background: var(--line); font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.stepn.on .sn { background: var(--gold); color: var(--on-gold); }
+.pill.sk { background: var(--vap-bg); color: var(--vap); }
+.xenvao { display: flex; align-items: center; gap: 10px; background: var(--surf); border-radius: 16px; padding: 12px 14px; box-shadow: 0 0 0 1px var(--line); color: var(--acc); }
+.wopt { border: 0; border-radius: 16px; padding: 12px 10px; min-height: 64px; background: var(--surf); box-shadow: 0 0 0 1px var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-align: center; color: var(--text); }
+.wopt b { font-size: 16px; font-weight: 700; }
+.wopt span { font-size: 13px; color: var(--t0i); }
+.wopt.ok { background: var(--on-bg); box-shadow: 0 0 0 2px var(--on-s); }
+.wopt.ok span, .wopt.ok b { color: var(--on); }
+.wopt.bad { background: var(--vap-bg); box-shadow: 0 0 0 2px var(--vap-s); }
+.wopt.bad b { color: var(--vap); }
+.fchip { min-height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: var(--surf2); font-weight: 700; color: var(--text); }
+.fchip.ok { background: var(--on-bg); color: var(--on); box-shadow: inset 0 0 0 2px var(--on-s); }
+.fchip.bad { color: var(--muted); text-decoration: line-through; }
+.blank { display: inline-block; min-width: 90px; text-decoration: none; border-bottom: 2.5px solid var(--gold); padding: 0 4px; margin: 0 2px; }
+.blank.ok { background: var(--on-bg); color: var(--on); border-radius: 8px 8px 0 0; border-color: var(--on-s); }
+.blank.bad { background: var(--vap-bg); color: var(--vap); border-radius: 8px 8px 0 0; border-color: var(--vap-s); }
+.kchip { display: inline-flex; align-items: center; border-radius: 8px; padding: 3px 8px; font-size: 12px; font-weight: 700; background: var(--on-bg); color: var(--on); }
+.kchip.low { background: var(--vap-bg); color: var(--vap); }
+.kchip.soon { background: transparent; color: var(--muted); font-weight: 600; padding: 2px 8px; border: 1px dashed var(--muted); }
+.btn[disabled] { opacity: .45; }
+.ltop .r1 > :first-child { flex-shrink: 0; }
+/* Thẻ lật cụm đi kèm (màn ① từ cùng nhóm, góp ý 2026-12-29) */
+.ccard { width: 100%; border: 0; border-radius: 16px; padding: 12px 14px; min-height: 56px; background: var(--surf); box-shadow: 0 0 0 1px var(--line); display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; color: var(--text); font: inherit; }
+.ccard b { font-size: 18px; font-weight: 800; }
+.ccard.back { background: var(--on-bg); box-shadow: none; align-items: flex-start; }
+.ccard .cex { font-size: 17px; font-weight: 600; line-height: 1.4; }
