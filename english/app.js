@@ -353,6 +353,13 @@
     const num = Math.floor(luotCount()) + 1;
     const L = { type, num, mode: "long", i: 0, ans: {}, screens: [], started: new Date().toISOString(), units: 0, planned: nextType() };
     const add = (k, x = {}) => L.screens.push({ k, ...x });
+    const front = (P) => { // ① Từ → ② Mẫu câu đầu lượt (u = 0: thanh tiến độ của ③ giữ nguyên)
+      L.v2 = 1; L.topic = P.topic; L.tw = P.tw; L.pats = P.pats; L.qs = L.qs || []; L.qbase = 0;
+      const pre = [];
+      P.tw.forEach((w, k) => { pre.push({ k: "wq", w: k, u: 0 }); (w.rel || []).forEach((_, j) => pre.push({ k: "wrel", w: k, r: j, u: 0 })); });
+      P.pats.forEach((p, k) => { pre.push({ k: "pfill", p: k, u: 0 }); pre.push({ k: "pprac", p: k, u: 0 }); });
+      L.screens.unshift(...pre);
+    };
     if (type === "px" || type === "ngan") { // lượt theo chủ đề: ① Học từ → ② Mẫu câu → ③ Nghe + Phản xạ
       const P = nextPlan(type); PREV = null;
       L.v2 = 1; L.topic = P.topic; L.tw = P.tw; L.pats = P.pats; L.qs = P.qs;
@@ -397,6 +404,21 @@
       add("run", { u: L.steps.length });
       if (kit && kit.qa.length) { L.kq = kitPick(kc, "qa", 1)[0]; add("dqa", { u: L.steps.length }); }
       L.units = L.steps.length + 1;
+      front(planOther("demo", DEMO_TOPIC[L.steps[0].cid] || "demo", L.steps.map((s) => findStep(s.cid, s.i).en.join(" ")).join(" ")));
+    } else if (type === "nghe" && (D.dialogs || []).length) { // ③ Nghe hội thoại của chủ đề + Viết: nghe chép 3 câu của bài
+      const gdNow = stageOf(luotCount()), last = S.cur && S.cur.topic ? S.cur.topic.id : "";
+      const DL = (D.dialogs || []).filter((d) => (d.gd || 1) <= gdNow);
+      const dl = DL.find((d) => !S.srs["h:" + d.id] && !d.topics.includes(last)) || DL.find((d) => !S.srs["h:" + d.id]) || shuffle(DL.slice())[0] || D.dialogs[0];
+      L.dlg = dl.id; L.qs = [];
+      const cand = dl.lines.map((x) => plain(x.en)).filter((t) => { const n = t.split(/\s+/).length; return n >= 4 && n <= 16; });
+      const ansW = ((dl.dict || {}).ans || []).map((x) => x.toLowerCase());
+      L.dict = [...cand.filter((t) => ansW.some((w) => t.toLowerCase().includes(w))), ...cand].filter((t, k, arr) => arr.indexOf(t) === k).slice(0, 3);
+      L.words = [];
+      add("hlisten", { u: 0 });
+      L.dict.forEach((t, k) => { add("dict", { d: k, u: 1 + k }); add("dres", { d: k, u: 1 + k }); });
+      add("luyenam", { u: L.dict.length }); // Luyện âm (Phần I, 2b): ngay sau kết quả chép, tối đa 1 nhóm lỗi; chép đúng hết thì bỏ qua
+      L.units = 1 + L.dict.length;
+      front(planOther("nghe", dl.topics[0] || "chung", dl.lines.map((x) => x.en).join(" ")));
     } else if (type === "nghe") {
       const seen = QA.filter((q) => S.srs["q:" + q.id]);
       const qs = [...shuffle(seen), ...QA.filter((q) => !S.srs["q:" + q.id])].slice(0, 8);
@@ -409,6 +431,19 @@
       L.qs.forEach((id, u) => { add("nlisten", { q: id, u }); add("ncheck", { q: id, u }); });
       L.dict.forEach((t, k) => { add("dict", { d: k, u: L.qs.length + k }); add("dres", { d: k, u: L.qs.length + k }); });
       L.units = L.qs.length + L.dict.length;
+    } else if (type === "viet" && READS.some((r) => (r.qs || []).length)) { // ③ Đọc bài cùng chủ đề + Viết tin nhắn mẫu cùng chủ đề
+      const gdNow = stageOf(luotCount()), last = S.cur && S.cur.topic ? S.cur.topic.id : "";
+      const RD = READS.filter((r) => (r.gd || 1) <= gdNow && (r.qs || []).length);
+      const rd = RD.find((r) => !S.srs["r:" + r.id] && !(r.topics || []).includes(last)) || RD.find((r) => !S.srs["r:" + r.id]) || RD[0] || READS.find((r) => (r.qs || []).length);
+      const tid = (rd.topics || [])[0] || "chung";
+      const MS = (D.messages || []).filter((m) => (m.gd || 1) <= gdNow);
+      const ms = MS.find((m) => !S.srs["m:" + m.id] && m.topics.includes(tid)) || MS.find((m) => !S.srs["m:" + m.id]) || MS[0];
+      L.rd = rd.id; L.msg = ms ? ms.id : null; L.msgOut = !!(ms && !ms.topics.includes(tid)); L.qs = [];
+      L.prompt = ms ? [ms.title, "Viết bằng tiếng Anh, dùng từ và mẫu câu vừa học"] : PROMPTS[doneLuot().filter((e) => e[4] === "viet").length % PROMPTS.length];
+      L.words = tryWordsFor(3).map((w) => w.term);
+      add("rread", { u: 0 }); add("rq", { u: 1 }); add("write", { u: 2 }); add("vfix", { u: 3 }); add("read", { u: 4 });
+      L.units = 5;
+      front(planOther("viet", tid, rd.sections.map((x) => x.en).join(" ")));
     } else if (type === "viet") {
       const done = doneLuot().filter((e) => e[4] === "viet").length;
       L.prompt = PROMPTS[done % PROMPTS.length];
@@ -445,7 +480,8 @@
      Đợt B (B1 + B3, 2026-12-29): topicBank() đọc D.chuDe, D.topicWords, q.topics, p.topics; planLuot() chọn chủ đề theo công thức lượt III.6d.
      Còn chờ dữ liệu: mẹo ngữ pháp (p.tip), câu khác mẫu (p.alt), Nghe/Đọc/Viết theo chủ đề; thiếu thì các màn tự ẩn phần đó. */
   const PARTS7 = [["tu", "Từ"], ["mau", "Mẫu câu"], ["np", "Ngữ pháp"], ["nghe", "Nghe"], ["noi", "Nói"], ["doc", "Đọc"], ["viet", "Viết"]];
-  const SKILLS_OF = { px: ["Từ vựng", "Mẫu câu", "Ngữ pháp", "Nghe", "Nói"], ngan: ["Từ vựng", "Nghe", "Nói"], demo: ["Nói", "Mẫu câu", "Từ vựng"], nghe: ["Nghe", "Từ vựng"], viet: ["Đọc", "Viết", "Từ vựng"] };
+  const SKILLS_OF = { px: ["Từ vựng", "Mẫu câu", "Ngữ pháp", "Nghe", "Nói"], ngan: ["Từ vựng", "Nghe", "Nói"], demo: ["Từ vựng", "Mẫu câu", "Nói", "Nghe"], nghe: ["Từ vựng", "Mẫu câu", "Nghe", "Viết"], viet: ["Từ vựng", "Mẫu câu", "Đọc", "Viết"] };
+  const NEXT_LAB = { wrel: "Tiếp: từ cùng nhóm", wq: "Từ tiếp", word: "Tiếp: từ cũ đến hạn", pfill: "Tiếp: mẫu câu", prep: "Tiếp: chuẩn bị demo", learn: "Tiếp: demo", hlisten: "Tiếp: nghe hội thoại", rread: "Tiếp: đọc bài", listen: "Tiếp: Phản xạ" };
   const FUNCW = /^(a|an|the|and|but|or|so|because|if|then|very|really|too|also|just|not|no|yes|i|you|he|she|it|we|they|my|your|our|is|am|are|was|were|be|do|does|did|have|has|had|can|will|would|to|of|in|on|at|for|with|from|by|about|this|that|these|those|there|here)$/;
   let EN_VI = null;
   function enVi(en) { // nghĩa tiếng Việt của từ / cụm tiếng Anh: từ ngành của các câu trước, rồi từ điển Bí từ
@@ -508,18 +544,22 @@
     if (v && v.toLowerCase() !== blank.toLowerCase()) opts.push(v);
     shuffle(others).forEach((c) => { if (opts.length < 4 && !opts.some((o) => o.toLowerCase() === c.toLowerCase())) opts.push(c); });
     return { g, name: p.name, formula: p.formula, en: ex.en, vi: ex.vi, blank, before: ex.en.slice(0, at), after: ex.en.slice(at + blank.length), opts: shuffle(opts),
-      ex2: ex2 !== ex ? { en: ex2.en, vi: ex2.vi } : null, tip: p.tip || null, alt: p.alt || null };
+      ex2: ex2 !== ex ? { en: ex2.en, vi: ex2.vi } : null, tip: p.tip || null, alt: p.alt ? { ...p.alt, opts: shuffle(p.alt.opts.slice()) } : null };
   }
   function planLuot(type) {
     const n = type === "ngan" ? 3 : 4, nw = type === "ngan" ? 3 : 5;
     const all = topicsFlat(); if (!all.length) return { topic: { id: "", name: "Câu hỏi giao tiếp" }, tw: [], pats: [], qs: QA.slice(0, n).map((q) => q.id) };
-    const fresh = QA.find((q) => !S.srs["q:" + q.id] && (q.gd || 1) <= stageOf(luotCount()));
     // Chủ đề (công thức lượt III.6d mục 3): có câu hỏi; không lặp chủ đề lượt trước; ưu tiên chủ đề còn nhiều câu chưa học
     const gdNow = stageOf(luotCount()), qOk = (id) => { const q = qOf(id); return q && (q.gd || 1) <= gdNow; }; // câu hỏi giai đoạn sau chưa vào lượt
     const last = S.cur && S.cur.topic ? S.cur.topic.id : "", withQ = all.filter((t) => t.items.noi && t.items.noi.some(qOk) && t.id !== last);
     const leftQ = (t) => t.items.noi.filter((id) => qOk(id) && !S.srs["q:" + id]).length;
-    const fT = fresh && withQ.find((t) => inTopic(fresh.id, t));
-    const tp = fT || withQ.slice().sort((x, y) => leftQ(y) - leftQ(x))[0] || all.find((t) => t.items.noi) || all[0];
+    // xen kẽ Giao tiếp, Hằng ngày với Công việc (III.6d mục 3): GĐ1 nghiêng xã giao (3 lượt có 1 lượt Công việc), từ GĐ2 một nửa
+    const nL = Math.floor(luotCount()), wantWork = gdNow === 1 ? nL % 3 === 2 : nL % 2 === 1;
+    const isWork = (t) => topicBank().some((g) => g.name === "Công việc" && g.topics.includes(t));
+    let cand = withQ.filter((t) => isWork(t) === wantWork && leftQ(t)); if (!cand.length) cand = withQ.filter((t) => leftQ(t)); if (!cand.length) cand = withQ;
+    const fresh = QA.find((q) => !S.srs["q:" + q.id] && qOk(q.id) && cand.some((t) => inTopic(q.id, t)));
+    const fT = fresh && cand.find((t) => inTopic(fresh.id, t));
+    const tp = fT || cand.slice().sort((x, y) => leftQ(y) - leftQ(x))[0] || all.find((t) => t.items.noi) || all[0];
     const inT = (tp.items.noi || []).filter(qOk), due = dueKeys("q:").map((k) => +k.slice(2)).filter((id) => qOf(id));
     let qs = inT.filter((id) => !S.srs["q:" + id]);
     qs = [...qs, ...due.filter((id) => inT.includes(id) && !qs.includes(id))].slice(0, n);
@@ -529,8 +569,19 @@
     // ① từ: từ của các câu sắp hỏi trước, rồi từ khác của chủ đề; chưa học trước
     const seen = new Set(), pool = [];
     [...(tp.items.tu || []), ...qs.flatMap((id) => qWords(qOf(id)))].forEach((w) => { const k = w.en.toLowerCase(); if (!seen.has(k)) { seen.add(k); pool.push(w); } });
+    const twp = buildTw(pool, nw, type !== "ngan");
+    // ② mẫu câu: nhóm của chủ đề trước, rồi nhóm hợp với câu sắp hỏi; 1 khung; lượt ngắn không có
+    const gs = [];
+    if (type === "px") {
+      const ok = stageGroups();
+      (tp.items.mau || []).forEach((g) => { if (ok.includes(g) && !gs.includes(g)) gs.push(g); }); // mẫu của chủ đề (thuộc giai đoạn) trước
+      qs.forEach((id) => patsFor(qOf(id)).forEach((p) => { if (!gs.includes(p.g)) gs.push(p.g); }));
+    }
+    return { topic: { id: tp.id, name: tp.name }, tw: twp, pats: gs.slice(0, 1).map(planPat).filter(Boolean), qs }; // 1 khung mỗi lượt (công thức III.6d ②)
+  }
+  function buildTw(pool, nw, withRel) { // ① thẻ từ: ≤ nw từ mới (chưa học trước), có cả đồng nghĩa và trái nghĩa nếu được; ≤ 3 thẻ cùng nhóm cả lượt
     const info0 = D.wordInfo || {}, hasKind = (w, k) => ((info0[w.en.toLowerCase()] || {}).rel || []).some((r) => r.kind === k);
-    const tw = [...pool.filter((w) => !S.srs["t:" + w.en]), ...pool.filter((w) => S.srs["t:" + w.en])].slice(0, nw);
+    let tw = [...pool.filter((w) => !S.srs["t:" + w.en]), ...pool.filter((w) => S.srs["t:" + w.en])].slice(0, nw);
     ["dong-nghia", "trai-nghia"].forEach((k) => { // lượt có cả từ đồng nghĩa và trái nghĩa nếu chủ đề có (công thức lượt III.6d ①)
       if (tw.length < 2 || tw.some((w) => hasKind(w, k))) return;
       const sw = pool.find((w) => !tw.includes(w) && !S.srs["t:" + w.en] && hasKind(w, k));
@@ -544,22 +595,36 @@
       const wi = info[w.en.toLowerCase()] || {};
       return { en: w.en, vi: w.vi, ipa: wi.ipa || "", pos: wi.pos || "", opts: shuffle([{ en: w.en, vi: w.vi }, ...alt.map((x) => ({ en: x.en, vi: x.vi }))]), rel: (wi.rel || []).slice(0, 4) };
     });
-    // ② mẫu câu: nhóm hợp với câu sắp hỏi (cách chọn mẫu đang có), tối đa 2; lượt ngắn không có
-    const gs = [];
-    if (type === "px") {
-      const ok = stageGroups();
-      (tp.items.mau || []).forEach((g) => { if (ok.includes(g) && !gs.includes(g)) gs.push(g); }); // mẫu của chủ đề (thuộc giai đoạn) trước
-      qs.forEach((id) => patsFor(qOf(id)).forEach((p) => { if (!gs.includes(p.g)) gs.push(p.g); }));
-    }
     // ≤ 3 thẻ cùng nhóm cho cả lượt: lần lượt đồng nghĩa, trái nghĩa, rồi loại nào cũng được
     const twEn = new Set(twp.map((w) => w.en.toLowerCase())), relAll = twp.map((w) => w.rel.filter((r) => !twEn.has(r.en.toLowerCase()))), pick = twp.map(() => []); // bỏ thẻ là từ mới của chính lượt này
-    let budget = type === "ngan" ? 0 : 3;
+    let budget = withRel ? 3 : 0;
     for (const k of ["dong-nghia", "trai-nghia", ""]) for (let i = 0; i < twp.length && budget; i++) {
       const r = relAll[i].find((x) => (!k || x.kind === k) && !pick[i].includes(x));
       if (r) { pick[i].push(r); budget--; }
     }
     twp.forEach((w, i) => { w.rel = pick[i]; });
-    return { topic: { id: tp.id, name: tp.name }, tw: twp, pats: gs.slice(0, 2).map(planPat).filter(Boolean), qs };
+    return twp;
+  }
+  // Bước 3 (2026-12-30): lượt Demo, Nghe, Viết & đọc cũng theo khung ① Từ → ② Mẫu câu → ③ hai kỹ năng, cùng một chủ đề
+  const DEMO_TOPIC = { c0: "demo", c1: "demo-lich-hen", c2: "demo-hoa-don", c3: "demo-luu-tru", c4: "demo-kho", c5: "demo-nhac-viec" };
+  function topicById(id) {
+    const t = topicsFlat().find((x) => x.id === id); if (t) return t;
+    const c = (D.chuDe || []).find((x) => x.id === id) || { id: id || "chung", name: id === "demo" ? "Demo" : "Chung" };
+    const tu = (D.topicWords || []).filter((w) => (" " + w[2] + " ").includes(" " + c.id + " ")).map((w) => ({ en: w[0], vi: w[1] }));
+    return { id: c.id, name: c.name, items: { tu, mau: PATS.filter((x) => (x.topics || []).some((k) => k === c.id || k === "chung")).map((x) => x.g) } };
+  }
+  function wordPool(tp, text) { // từ của chủ đề có trong bài ở ③ trước, rồi từ in đậm của bài có nghĩa, rồi từ khác của chủ đề
+    const low = " " + plain(text || "").toLowerCase() + " ", seen = new Set(), pool = [];
+    const add = (w) => { const k = String(w.en || "").toLowerCase(); if (!w.vi || !k || seen.has(k) || FUNCW.test(k) || k.split(" ").length > 3) return; seen.add(k); pool.push(w); };
+    const tu = tp.items.tu || [];
+    tu.filter((w) => low.includes(w.en.toLowerCase())).forEach(add);
+    bolds(text || "").forEach((x) => add({ en: x, vi: enVi(x) }));
+    tu.forEach(add);
+    return pool;
+  }
+  function planOther(type, topicId, text) {
+    const tp = topicById(topicId), ok = stageGroups(), g = (tp.items.mau || []).find((x) => ok.includes(x)) || ok[0];
+    return { topic: { id: tp.id, name: tp.name }, tw: buildTw(wordPool(tp, text), 5, true), pats: [planPat(g)].filter(Boolean) };
   }
   let PREV = null; // phiếu lượt đã báo ở Hôm nay: bấm Bắt đầu thì dùng đúng phiếu đó
   function nextPlan(type) {
@@ -568,21 +633,39 @@
     return PREV.plan;
   }
   const typeAfter = () => CYCLES[stageOf(luotCount() + 1)][((S.cyc || 0) + 1) % 6];
+  let PREVL = null; // lượt Demo, Nghe, Viết & đọc đã báo ở Hôm nay: bấm Bắt đầu thì dùng đúng lượt đó
+  function nextLesson(type) {
+    const key = [type, today(), luotCount(), Object.keys(S.srs).length, S.cyc || 0].join("|");
+    if (!PREVL || PREVL.key !== key) PREVL = { key, L: buildLesson(type) };
+    return PREVL.L;
+  }
   function heroPlan(nt) { // Hôm nay: lượt theo chủ đề (mockup màn 1)
-    const P = nextPlan(nt), T = TYPES[nt], old = tryWordsFor(2).map((w) => w.term);
+    const isPx = nt === "px" || nt === "ngan";
+    const P = isPx ? nextPlan(nt) : nextLesson(nt), T = TYPES[nt], old = tryWordsFor(2).map((w) => w.term);
     const nx = typeAfter(), skills = (SKILLS_OF[nt] || []).filter((x) => x !== "Ngữ pháp" || P.pats.some((p) => p.tip)).filter((x) => x !== "Mẫu câu" || P.pats.length);
     const tws = P.tw.map((w) => w.en);
     const rows = [["Học từ", `${P.tw.length} từ: ${tws.slice(0, 3).join(", ")}${tws.length > 3 ? "…" : ""}`, "~5'"]];
-    if (P.pats.length) rows.push(["Mẫu câu + ngữ pháp", `${P.pats.length} khung · ${P.pats.map((p) => p.tip ? `mẹo "${p.tip.rule}"` : p.name).join(" · ")}`, "~5'"]);
-    rows.push(["Nghe + Phản xạ", `${P.qs.length} câu hỏi · câu cuối nói dài`, "~10'"]);
+    if (P.pats.length) rows.push(["Mẫu câu + ngữ pháp", `${P.pats.length} khung · ${P.pats.map((p) => p.name + (p.tip ? " · có mẹo" : "")).join(" · ")}`, "~5'"]);
+    if (nt === "demo") rows.push(["Demo theo nấc", `${P.steps.length} bước · chạy thử cuối lượt`, "~10'"]);
+    else if (nt === "nghe" && P.dlg) rows.push(["Nghe + nghe chép", `Hội thoại “${((D.dialogs || []).find((x) => x.id === P.dlg) || {}).title || P.dlg}” · chép ${P.dict.length} câu`, "~10'"]);
+    else if (nt === "viet" && P.rd) rows.push(["Đọc + viết", `Bài “${(READS.find((x) => x.id === P.rd) || {}).title || ""}”${P.msg ? ` · tin nhắn “${((D.messages || []).find((x) => x.id === P.msg) || {}).title || ""}”` : ""}`, "~10'"]);
+    else rows.push(["Nghe + Phản xạ", `${P.qs.length} câu hỏi · câu cuối nói dài`, "~10'"]);
     return `<div class="luotcard">
-        <div class="row" style="justify-content:space-between;align-items:flex-start"><div class="col" style="gap:4px"><span class="lab">Chủ đề lượt này</span><span class="tn">${esc(P.topic.name)}</span><span class="small muted">${esc(T.name)} · ~${T.min}' · từ, mẫu câu, câu hỏi cùng chủ đề</span></div><button class="link" style="white-space:nowrap" data-act="sheet">Đổi bài</button></div>
+        <div class="row" style="justify-content:space-between;align-items:flex-start"><div class="col" style="gap:4px"><span class="lab">Chủ đề lượt này</span><span class="tn">${esc(P.topic.name)}</span><span class="small muted">${esc(T.name)} · ~${T.min}' · từ, mẫu câu, ${{ demo: "bước demo", nghe: "hội thoại", viet: "bài đọc, tin nhắn" }[nt] || "câu hỏi"} cùng chủ đề</span></div><button class="link" style="white-space:nowrap" data-act="sheet">Đổi bài</button></div>
         <div class="col" style="gap:8px">${rows.map(([t, d, m], k) => `<div class="stepn ${k ? "" : "on"}"><span class="sn">${k + 1}</span><span class="grow"><b>${esc(t)}</b><span class="small muted" style="display:block">${esc(d)}</span></span><span class="small muted">${m}</span></div>`).join("")}</div>
         <div class="col" style="gap:6px"><span class="lab">Lượt này có</span><div class="wrap">${skills.map((x) => `<span class="pill ${/Nghe|Nói|Đọc|Viết/.test(x) ? "sk" : "on"}">${esc(x)}</span>`).join("")}</div></div>
         <div class="small" style="color:var(--t0i)">Lượt sau: <b>${esc((SKILLS_OF[nx] || []).filter((x) => x !== "Từ vựng").join(" + ") || TYPES[nx].name)}</b> (lượt ${esc(TYPES[nx].name)}). Bốn kỹ năng chia đều qua vòng 6 lượt.</div></div>
       ${old.length && nt === "px" ? `<div class="xenvao">${ic("repeat", 18)}<span class="small" style="color:var(--t0i)">Xen vào: ${old.length} từ cũ đến hạn ôn (${esc(old.join(", "))})</span></div>` : ""}
       <button class="btn primary big" data-act="lstart" data-t="${nt}">Bắt đầu ${ic("arrow", 19, 2.4)}</button>
       ${nt === "px" ? `<button class="link" style="align-self:center;min-height:44px" data-act="lstart" data-t="ngan">Lượt ngắn 10' (3 từ → 3 câu)</button>` : ""}`;
+  }
+  function phieuSkills(L) { // 4 kỹ năng của phiếu lượt theo loại lượt (công thức III.6d bảng 2)
+    const n = (L.dict || []).length, qn = (L.qs || []).length;
+    const dl = L.dlg && (D.dialogs || []).find((x) => x.id === L.dlg), rd = L.rd && READS.find((x) => x.id === L.rd);
+    if (L.type === "demo") return [["Nghe", `câu mẫu ${L.steps.length} bước`], ["Nói", `${L.steps.length} bước theo nấc · chạy thử`], ["Đọc", "lượt Viết & đọc"], ["Viết", "lượt Viết & đọc"]];
+    if (L.type === "nghe" && dl) return [["Nghe", `hội thoại ${dl.id}`], ["Nói", `nói lại ${n} câu`], ["Đọc", "lượt Viết & đọc"], ["Viết", `nghe chép ${n} câu`]];
+    if (L.type === "viet" && rd) return [["Nghe", "lượt Nghe"], ["Nói", "đọc to bài viết"], ["Đọc", `bài “${rd.title}”`], ["Viết", L.msg ? `tin nhắn ${L.msg}` : "1 bài"]];
+    return [["Nghe", `${qn} câu hỏi`], ["Nói", `${qn} câu${L.type === "px" ? " · 1 câu dài" : ""}`], ["Đọc", "lượt Viết & đọc"], ["Viết", "lượt Viết & đọc"]];
   }
   // Phiếu lượt: lượt này lấy mục nào ở phần nào (Tổng kết + tóm tắt gửi Claude)
   function phieuOf(L) {
@@ -591,12 +674,10 @@
       ["Từ vựng", `${(L.tw || []).length} mới${(L.words || []).length ? ` · ${L.words.length} ôn` : ""}`],
       ["Mẫu câu", (L.pats || []).length ? String(L.pats.length) : "không có"],
       ["Ngữ pháp", tips ? `${tips} mẹo` : (L.pats || []).length ? "chưa có mẹo" : "không có"],
-      ["Nghe", `${L.qs.length} câu hỏi`],
-      ["Nói", `${L.qs.length} câu${L.type === "px" ? " · 1 câu dài" : ""}`],
-      ["Đọc", "lượt Viết & đọc"], ["Viết", "lượt Viết & đọc"],
+      ...phieuSkills(L),
     ];
     const tp = L.topic && topicsFlat().find((t) => t.id === L.topic.id), outP = (L.pats || []).filter((p) => !(tp && (tp.items.mau || []).includes(p.g))).length;
-    const outside = [outP ? `${outP} mẫu câu chủ đề khác` : "", outQ ? `${outQ} câu ôn chủ đề khác` : ""].filter(Boolean);
+    const outside = [outP ? `${outP} mẫu câu chủ đề khác` : "", outQ ? `${outQ} câu ôn chủ đề khác` : "", L.msgOut ? "tin nhắn mẫu chủ đề khác" : ""].filter(Boolean);
     const missing = [(L.pats || []).length && !tips ? "mẹo ngữ pháp" : "", !(L.tw || []).some((w) => (w.rel || []).length) ? "thẻ từ cùng nhóm" : ""].filter(Boolean);
     return { rows, outside, missing };
   }
@@ -631,7 +712,7 @@
     wq(L, sc) { // ① bước 1: nghe rồi chọn nghĩa
       const w = L.tw[sc.w], a = ansOf("t:" + w.en), picked = a.pick != null;
       const nx = L.screens[L.i + 1] || {};
-      const next = nx.k === "wrel" ? "Tiếp: từ cùng nhóm" : nx.k === "wq" ? "Từ tiếp" : nx.k === "word" ? "Tiếp: từ cũ đến hạn" : nx.k === "pfill" ? "Tiếp: mẫu câu" : "Tiếp: Phản xạ";
+      const next = NEXT_LAB[nx.k] || "Học tiếp";
       return lframe(L.topic.name, `<div class="row" style="justify-content:space-between;margin-top:6px"><span class="kind">① Nghe và chọn nghĩa</span><span class="small muted">Từ ${sc.w + 1} / ${L.tw.length}</span></div>
         <div class="card col center" style="align-items:center;gap:6px;padding:22px 18px">
           <div class="bigword">${esc(w.en)}</div>
@@ -669,6 +750,32 @@
         ${r.diff ? `<div class="card tight col" style="gap:6px"><div class="xs muted" style="font-weight:700">KHÁC ${esc(w.en.toUpperCase())} THẾ NÀO</div><div>${md(r.diff)}</div>${r.note ? `<div class="small muted">${md(r.note)}</div>` : ""}</div>` : ""}
         ${cards ? `<div class="col" style="gap:8px"><div class="xs muted" style="font-weight:700">HAY ĐI VỚI · CHẠM ĐỂ LẬT</div>${cards}</div>` : ""}`, foot);
     },
+    hlisten(L) { // ③ lượt Nghe: nghe cả hội thoại của chủ đề, chưa nhìn chữ; tự chấm mức hiểu
+      const d = (D.dialogs || []).find((x) => x.id === L.dlg), a = ansOf("h");
+      return lframe(L.topic.name, `<div class="row" style="justify-content:space-between;margin-top:6px"><span class="kind">③ Nghe hội thoại</span><span class="small muted">${esc(d.id)}</span></div>
+        <div class="card col center" style="align-items:center;gap:10px;padding:20px 18px"><div style="font-size:18px;font-weight:700">${esc(d.title)}</div>
+          <button class="play xl" data-act="saydlg" aria-label="Nghe cả bài">${ic("play", 40, 1)}</button><div class="small muted">${a.show ? "Nghe lại cả bài" : "Nghe cả bài, chưa nhìn chữ"}</div></div>
+        ${a.show ? `<div class="card col" style="gap:12px">${d.lines.map((x) => `<div class="row" style="gap:8px;align-items:flex-start"><span class="pill ${x.who.startsWith("A") ? "on" : "hoc"}">${esc(x.who)}</span><div class="grow"><div style="font-size:17px;font-weight:600;line-height:1.4">${md(x.en)}</div>${x.vi ? `<div class="small muted">${esc(x.vi)}</div>` : ""}</div><button class="mplay" data-act="saytxt" data-txt="${esc(plain(x.en))}" data-r="1" aria-label="Nghe câu">${ic("vol", 16)}</button></div>`).join("")}</div>` : `<button class="btn soft" data-act="hshow">${ic("eye", 18)} Hiện chữ và nghĩa</button>`}
+        <div class="h3">Bạn nghe hiểu ở mức nào?</div>
+        ${gradesHtml([["Không hiểu", "Nghe lại sau", "vap", 0], ["Hiểu một phần", "Gặp lại vài ngày", "hoc", 1], ["Hiểu hết", "Giãn lịch", "on", 2]], "hgrade", "", a.g)}`,
+        `<button class="btn primary big" data-act="lnext" ${a.g != null ? "" : "disabled"}>Tiếp: nghe chép ${ic("arrow", 19, 2.4)}</button>`);
+    },
+    rread(L) { // ③ lượt Viết & đọc: đọc bài cùng chủ đề
+      const r = READS.find((x) => x.id === L.rd), a = ansOf("r");
+      return lframe(L.topic.name, `<div class="row" style="justify-content:space-between;margin-top:6px"><span class="kind">③ Đọc bài</span><span class="small muted">${r.sections.length} đoạn</span></div>
+        <div><div style="font-size:22px;font-weight:700;line-height:1.25">${esc(r.title)}</div>${r.vi ? `<div class="small muted">${esc(r.vi)}</div>` : ""}</div>
+        ${r.sections.map((x) => `<div class="card col" style="gap:6px"><div class="row"><b class="grow small muted">${esc(x.title)}</b><button class="mplay" data-act="saytxt" data-txt="${esc(plain(x.en))}" data-r="1" aria-label="Nghe đoạn">${ic("vol", 16)}</button></div><div style="font-size:17px;line-height:1.5">${md(x.en)}</div>${a.vi && x.vi ? `<div class="small muted">${esc(x.vi)}</div>` : ""}</div>`).join("")}
+        <button class="btn ghost" data-act="rvi">${a.vi ? "Ẩn" : "Hiện"} nghĩa tiếng Việt</button>`,
+        `<button class="btn primary big" data-act="lnext">Tiếp: câu hỏi ${ic("arrow", 19, 2.4)}</button>`);
+    },
+    rq(L) { // ③ câu hỏi đọc hiểu: tự trả lời trong đầu rồi xem đáp án; tự chấm mức hiểu
+      const r = READS.find((x) => x.id === L.rd), a = ansOf("r"), sh = a.sh || {};
+      return lframe(L.topic.name, `<div class="row" style="justify-content:space-between;margin-top:6px"><span class="kind">③ Câu hỏi đọc hiểu</span><span class="small muted">${r.qs.length} câu</span></div>
+        ${r.qs.map((q, k) => `<div class="card col" style="gap:6px"><div style="font-size:17px;font-weight:700">${k + 1}. ${esc(q.q)}</div>${sh[k] ? `<div class="row" style="gap:8px"><span class="grow" style="color:var(--on);font-weight:600">${esc(q.a)}</span><button class="mplay" data-act="saytxt" data-txt="${esc(q.a)}" data-r="1" aria-label="Nghe">${ic("vol", 16)}</button></div>` : `<button class="link" data-act="rshow" data-k="${k}">Xem đáp án</button>`}</div>`).join("")}
+        <div class="h3">Bạn hiểu bài ở mức nào?</div>
+        ${gradesHtml([["Chưa hiểu", "Đọc lại sau", "vap", 0], ["Hiểu một phần", "Gặp lại vài ngày", "hoc", 1], ["Hiểu hết", "Giãn lịch", "on", 2]], "rgrade", "", a.g)}`,
+        `<button class="btn primary big" data-act="lnext" ${a.g != null ? "" : "disabled"}>Tiếp: viết ${ic("arrow", 19, 2.4)}</button>`);
+    },
     pfill(L, sc) { // ② bước 1: nghe câu, điền chỗ trống
       const p = L.pats[sc.p], a = ansOf("p" + sc.p), picked = a.pick != null;
       const fill = picked ? `<u class="blank ${a.ok ? "ok" : "bad"}">${esc(p.blank)}</u>` : `<u class="blank">&nbsp;</u>`;
@@ -699,7 +806,7 @@
           ${fx ? (fx.fixed.trim() === own.trim() && !fx.hints.length ? `<div class="small" style="color:var(--on)">${ic("check", 15, 2.6)} Loomi chưa thấy lỗi nào. Nói to câu này một lần.</div>`
             : `<div class="fixline" style="border:0;padding:0"><div class="small">${diffHtml(own, fx.fixed).b}</div></div>${fx.hints.map((h) => `<div class="xs muted">${esc(h.why || "")}</div>`).join("")}`) : ""}
 </div>`;
-      return lframe(L.topic.name, body, `<button class="btn primary big" data-act="lnext">${nx.k === "pfill" ? "Tiếp: khung sau" : "Tiếp: Phản xạ"} ${ic("arrow", 19, 2.4)}</button>`);
+      return lframe(L.topic.name, body, `<button class="btn primary big" data-act="lnext">${nx.k === "pfill" ? "Tiếp: khung sau" : NEXT_LAB[nx.k] || "Học tiếp"} ${ic("arrow", 19, 2.4)}</button>`);
     },
   };
   function sumV2(L) { // Tổng kết + phiếu lượt (mockup màn 5)
@@ -711,15 +818,23 @@
     const mins = Math.max(1, Math.round((Date.now() - new Date(L.started).getTime()) / 60000));
     const rows = [["① Từ", `${okW}/${L.tw.length}`, "nhớ"]];
     if (L.pats.length) rows.push(["② Mẫu câu", `${okP}/${L.pats.length}`, "điền đúng"]);
-    rows.push([`${L.pats.length ? "③" : "②"} Phản xạ`, avg != null ? f10(avg) : `${answered}/${L.qs.length}`, avg != null ? "điểm TB" : "câu đã trả lời"]);
+    if (L.type === "demo") rows.push(["③ Demo", String(L.steps.length), "bước đã nói"]);
+    else if (L.type === "nghe" && L.dlg) { const d = (L.dict || []).map((_, k) => L.ans["d" + k] || {}).filter((x) => x.total); rows.push(["③ Nghe chép", d.length ? Math.round((d.reduce((n, x) => n + x.ok, 0) / d.reduce((n, x) => n + x.total, 0)) * 100) + "%" : "–", "chép đúng"]); }
+    else if (L.type === "viet" && L.rd) rows.push(["③ Viết", String(splitSent((L.ans.v || {}).text || "").length), "câu đã viết"]);
+    else rows.push([`${L.pats.length ? "③" : "②"} Phản xạ`, avg != null ? f10(avg) : `${answered}/${L.qs.length}`, avg != null ? "điểm TB" : "câu đã trả lời"]);
     const review = [];
     L.tw.forEach((w) => { if ((L.ans["t:" + w.en] || {}).pick != null && !(L.ans["t:" + w.en] || {}).ok) review.push(["vap", w.en]); });
     L.words.forEach((w) => { if (stOf("w:" + w) === "vap") review.push(["vap", w]); });
     L.qs.forEach((id) => { if (stOf("q:" + id) === "vap") review.push(["vap", `Câu: ${qOf(id).en}`]); });
+    (L.steps || []).forEach((st) => { if (stOf(`s:${st.cid}:${st.i}`) === "vap") review.push(["vap", shortTitle(findStep(st.cid, st.i).title)]); });
+    if (L.dlg && (L.ans.h || {}).g === 0) review.push(["vap", `Hội thoại ${L.dlg}`]);
+    if (L.rd && (L.ans.r || {}).g === 0) review.push(["vap", "Bài đọc vừa học"]);
+    const va = L.ans.v || {}, vExtra = L.type !== "viet" ? "" : (va.text && !va.napped) ? `<button class="card tight row" style="width:100%;text-align:left" data-act="vnap"><span class="iconbox t1">${ic("inbox", 19)}</span><span class="grow small">Muốn bài này thành bài học? <b>Gửi vào Nạp bài</b></span>${ic("chev", 18)}</button>` : va.napped ? `<div class="card tight small">Đã thêm vào Nạp bài, chờ gửi cho Claude.</div>` : "";
     const nx = CYCLES[stageOf(luotCount())][(S.cyc || 0) % 6];
     return lframe("Hoàn thành", `<div class="center"><div class="done-ic">${ic("check", 40, 3)}</div><div class="small muted" style="margin-top:6px">Lượt #${L.num} · ${esc(L.topic.name)} · ${mins}'</div><div class="h1" style="font-size:28px">${L.type === "ngan" ? "Xong ½ lượt!" : "Xong lượt"}</div></div>
       <div class="g3">${rows.map(([t, n, l], k) => `<div class="stat t${k}"><div class="xs muted" style="font-weight:700">${esc(t)}</div><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("")}</div>
       ${lessonScore(L)}
+      ${vExtra}
       ${phieuHtml(L)}
       <div class="card tight row"><span class="iconbox t1">${ic(TYPES[nx].icon, 19)}</span><span class="grow small"><b style="display:block">Lượt sau · ${esc(TYPES[nx].name)}</b><span class="muted">${esc((SKILLS_OF[nx] || []).join(", "))}${L.tw.length ? ` · dùng lại từ hôm nay: ${esc(L.tw.slice(0, 3).map((w) => w.en).join(", "))}` : ""}</span></span></div>
       ${dukKet([""], "Đúc kết lượt này", L)}
@@ -729,7 +844,8 @@
 
   function startLesson(type, opts) {
     stopSpeak();
-    S.cur = buildLesson(type, opts);
+    S.cur = ["demo", "nghe", "viet"].includes(type) && !(opts && opts.q) ? { ...JSON.parse(JSON.stringify(nextLesson(type))), started: new Date().toISOString() } : buildLesson(type, opts);
+    PREVL = null;
     if (type !== "q1") logEvent("l", "b", type, S.cur.num);
     save(); closeSheet(); go("luot");
   }
@@ -740,7 +856,7 @@
     if (recCur) recStop();
     let i = L.i + delta;
     // bỏ qua: bước nấc ở chế độ Nhanh; bước Đánh giá khi chưa trả lời gì
-    const skip = (x) => x && ((x.long && L.mode === "nhanh") || (x.k === "eval" && !((L.ans[x.u] || {}).text || "").trim()));
+    const skip = (x) => x && ((x.long && L.mode === "nhanh") || (x.k === "eval" && !((L.ans[x.u] || {}).text || "").trim()) || (x.k === "luyenam" && !laGroup(L)));
     while (skip(L.screens[i])) i += delta > 0 ? 1 : -1;
     L.i = Math.max(0, Math.min(L.screens.length - 1, i));
     const sc = curScreen();
@@ -1483,7 +1599,7 @@
     fix(L, sc) {
       const q = qOf(sc.q), a = ansOf(sc.u);
       const nhanh = L.mode === "nhanh";
-      const g = levelOf(q, "g"), y = levelOf(q, "y"), b = levelOf(q, "b");
+      const g = levelOf(q, "g"), y = levelOf(q, "y"), b = q.levels.find((l) => l.k === "b") || { en: "", vi: "" }; // câu khách hỏi chỉ có 2 mức
       const empty = !(a.text || "").trim(), ai = a.aiBusy ? null : a.ai;
       const hasEval = L.screens.some((x) => x.k === "eval");
       let body = `<div class="lab">${empty ? "Bước 3 · Gợi ý trả lời" : `Bước ${hasEval ? 4 : 3} · Học theo mẫu`}</div>`;
@@ -1576,7 +1692,7 @@
     },
     dict(L, sc) {
       const a = ansOf("d" + sc.d);
-      return lframe(`Chép ${sc.d + 1}/${L.dict.length}`, `<div class="col" style="gap:6px;margin-top:6px"><div class="lab">Phần 2 · Nghe chép câu demo</div><div class="muted">Nghe rồi gõ lại đúng từng chữ. Nghe bao nhiêu lần cũng được.</div></div>
+      return lframe(`Chép ${sc.d + 1}/${L.dict.length}`, `<div class="col" style="gap:6px;margin-top:6px"><div class="lab">${L.dlg ? "③ Nghe chép câu trong hội thoại" : "Phần 2 · Nghe chép câu demo"}</div><div class="muted">Nghe rồi gõ lại đúng từng chữ. Nghe bao nhiêu lần cũng được.</div></div>
         <div class="row"><button class="play lg" data-act="saydict" data-d="${sc.d}" aria-label="Nghe câu">${ic("play", 24, 1)}</button>${speedSeg()}</div>
         <label><span class="fl">Bạn nghe được</span><textarea class="fi big" id="ldict" data-d="${sc.d}" rows="4" autocapitalize="off" spellcheck="false">${esc(a.text || "")}</textarea></label>`,
         `<button class="btn primary big" data-act="dcheck" data-d="${sc.d}">Kiểm tra ${ic("check", 19, 2.4)}</button><button class="btn ghost" data-act="lnext2">Bỏ qua câu này</button>`);
@@ -1591,16 +1707,35 @@
         ${missed.length ? `<div class="card tight"><div class="small muted" style="font-weight:700;margin-bottom:6px">Hay lỡ ở đây</div><div class="wrap">${missed.slice(0, 6).map((w) => pill("vap", w)).join("")}</div>
           ${missed.some((w) => /ed$/i.test(w)) ? `<div class="small" style="margin-top:8px">Âm cuối <b>-ed</b> nghe nhẹ, dễ mất.</div>` : ""}</div>` : `<div class="card tight small">Chép đúng hết, giỏi lắm.</div>`}
         <div class="lab">Nói lại câu vừa nghe</div>${recUI(`nd:${L.num}:${sc.d}`, { target, step: "noi-duoi", id: `câu chép ${sc.d + 1}`, label: "Bấm rồi nói lại câu này", hint: " " })}`,
-        `<button class="btn primary big" data-act="lnext">${sc.d + 1 < L.dict.length ? "Câu tiếp" : "Xem tổng kết"} ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="saydict" data-d="${sc.d}">Nghe lại câu này</button>`);
+        `<button class="btn primary big" data-act="lnext">${sc.d + 1 < L.dict.length ? "Câu tiếp" : laGroup(L) ? "Tiếp: luyện âm" : "Xem tổng kết"} ${ic("arrow", 19, 2.4)}</button><button class="btn ghost" data-act="saydict" data-d="${sc.d}">Nghe lại câu này</button>`);
+    },
+    luyenam(L) { // Luyện âm 4 bước: cách đọc → nghe cặp từ, thử tai → đọc → ghi nhận
+      const la = laGroup(L) || { g: 1, words: [] }, lp = (D.listenPairs || []).find((x) => x.g === la.g) || { pairs: [], title: "" };
+      const eg = (D.errorGroups || []).find((x) => x.id === la.g) || {}, a = ansOf("la"), q = a.q || {}, r = a.r || {};
+      const pairs = lp.pairs.slice(0, 3), say = (w) => w.replace(/\s*\(.*?\)\s*/g, "").trim();
+      const okN = Object.values(r).filter(Boolean).length;
+      return lframe(L.topic ? L.topic.name : "Luyện âm", `<div class="row" style="justify-content:space-between;margin-top:6px"><span class="kind">Luyện âm · ${esc(lp.title || eg.title || "")}</span><span class="small muted">bạn lỡ: ${esc(la.words.slice(0, 3).join(", "))}</span></div>
+        <div class="card col" style="gap:6px"><div class="xs muted" style="font-weight:700">1 · CÁCH ĐỌC</div><div>${md(eg.fix || lp.fix || "")}</div></div>
+        <div class="card col" style="gap:10px"><div class="xs muted" style="font-weight:700">2 · NGHE CẶP TỪ · THỬ TAI ${okN}/${pairs.length}</div>
+          ${pairs.map((pr, k) => `<div class="col" style="gap:6px"><div class="row" style="gap:8px">${pr.map((w) => `<button class="sbtn" data-act="saytxt" data-txt="${esc(say(w))}" data-r="1">${ic("vol", 14)}${esc(w)}</button>`).join("")}</div>
+            ${q[k] == null ? `<button class="link" data-act="latest" data-k="${k}">Thử tai: nghe một từ rồi chọn</button>`
+              : r[k] == null ? `<div class="row" style="gap:8px"><span class="small muted">Bạn vừa nghe từ nào?</span>${pr.map((w, i) => `<button class="fchip" data-act="lapick" data-k="${k}" data-i="${i}">${esc(say(w))}</button>`).join("")}</div>`
+              : `<div class="small" style="font-weight:700;color:var(${r[k] ? "--on" : "--vap"})">${r[k] ? "Đúng" : `Chưa đúng: đó là “${esc(say(pr[q[k]]))}”`}</div>`}</div>`).join("")}</div>
+        <div class="xs muted" style="font-weight:700">3 · ĐỌC CÁC TỪ TRÊN</div>
+        ${recUI("la:" + L.num, { target: pairs.flat().map(say).join(" "), step: "luyen-am", id: lp.title || "", label: "Bấm rồi đọc lần lượt các từ trên", hint: " " })}`,
+        `<button class="btn primary big" data-act="ladone">Xong luyện âm ${ic("arrow", 19, 2.4)}</button>`);
     },
     write(L) {
       const a = ansOf("v");
       const txt = a.text || "";
       const used = L.words.map((w) => ({ w, ok: new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i").test(txt) }));
       const nS = txt.split(/[.!?]+/).filter((s) => s.trim()).length, nW = txt.split(/\s+/).filter(Boolean).length;
-      return lframe("Viết", `<div class="col" style="gap:4px;margin-top:6px"><div class="lab">Đề hôm nay</div><div style="font-size:22px;font-weight:700;line-height:1.3">${esc(L.prompt[0])}</div><div class="small muted">${esc(L.prompt[1])}</div></div>
+      const ms = L.msg && (D.messages || []).find((x) => x.id === L.msg);
+      return lframe(ms ? L.topic.name : "Viết", (ms ? `<div class="col" style="gap:6px;margin-top:6px"><span class="kind">③ Viết tin nhắn Slack</span><div style="font-size:21px;font-weight:700;line-height:1.3">${esc(ms.title)}</div>
+          <div class="card tight col" style="gap:4px"><div class="xs muted" style="font-weight:700">Ý CẦN VIẾT BẰNG TIẾNG ANH</div><div>${esc(String(ms.vi).split(" · *Email:*")[0])}</div></div></div>`
+        : `<div class="col" style="gap:4px;margin-top:6px"><div class="lab">Đề hôm nay</div><div style="font-size:22px;font-weight:700;line-height:1.3">${esc(L.prompt[0])}</div><div class="small muted">${esc(L.prompt[1])}</div></div>`) + `
         <div class="wrap" id="vwords"><span class="small muted">Dùng ${L.words.length} từ:</span>${used.map((u) => pill(u.ok ? "on" : "cho", u.w + (u.ok ? " ✓" : ""))).join("")}</div>
-        <textarea class="fi big" id="lviet" rows="7" style="min-height:190px" placeholder="Viết 3–5 câu. Bí từ thì chen tiếng Việt.">${esc(txt)}</textarea>
+        <textarea class="fi big" id="lviet" rows="7" style="min-height:190px" placeholder="${L.msg ? "Viết tin nhắn 1–3 câu. Bí từ thì chen tiếng Việt." : "Viết 3–5 câu. Bí từ thì chen tiếng Việt."}">${esc(txt)}</textarea>
         <div class="row small muted" style="justify-content:space-between"><span id="vcount">${nS} câu · ${nW} từ</span><span>Bí từ? Chen tiếng Việt</span></div>`,
         `<button class="btn primary big" data-act="vsend">${hasAI() ? "Claude sửa bài" : "Xem lại bài"} ${ic("arrow", 19, 2.4)}</button>`);
     },
@@ -1619,6 +1754,8 @@
           ${fx.length ? `<div class="card" style="padding:2px 16px">${fx.map((x) => `<div class="fixline">${x.mine !== x.fixed ? `<div class="small muted">${diffHtml(x.mine, x.fixed).a}</div>` : ""}<div style="font-size:17px;font-weight:600;margin-top:2px">${x.mine !== x.fixed ? diffHtml(x.mine, x.fixed).b : esc(x.fixed)}</div>${x.why.map((w) => `<div class="xs muted" style="margin-top:4px">${whyHtml(w)}</div>`).join("")}</div>`).join("")}</div>` : `<div class="card small muted">Chưa viết gì</div>`}
           ${hasAI() ? `<button class="btn soft" data-act="vai">${ic("chat", 18)} Chấm kỹ hơn với Claude</button>` : ""}`;
       }
+      const ms = L.msg && (D.messages || []).find((x) => x.id === L.msg);
+      if (ms) body += `<div class="card col" style="gap:6px"><div class="row"><span class="xs muted grow" style="font-weight:700">TIN NHẮN MẪU ĐỂ SO</span><button class="mplay" data-act="saytxt" data-txt="${esc(plain(ms.slack))}" data-r="1" aria-label="Nghe">${ic("vol", 16)}</button></div><div style="font-size:17px;line-height:1.45">${md(ms.slack)}</div></div>`;
       return lframe("Bản sửa", body, `<button class="btn primary big" data-act="lnext">Đọc to bài đã sửa ${ic("read", 19, 2.4)}</button>`);
     },
     read(L) {
@@ -1729,6 +1866,12 @@
       <div class="card" style="padding:18px">${what}<div class="row" style="margin-top:16px;gap:8px"><button class="sbtn" data-act="saytxt" data-txt="${esc(target)}" data-r="1">${ic("vol", 16)}Nghe mẫu</button></div></div>`;
   }
   const vLocal = (t) => splitSent(t).map((mine) => { const lf = localFix(mine); return { mine, fixed: lf.fixed, why: lf.edits.map((e) => e.why).filter(Boolean) }; }); // bài viết: sửa trên máy từng câu (audit 2026-12-30)
+  function laGroup(L) { // nhóm lỗi phát âm của chữ chép sai trong lượt Nghe: -ed (5) · th (3) · cụm phụ âm cuối (4) · âm cuối (1)
+    const miss = (L.dict || []).flatMap((t, k) => { const a = L.ans["d" + k]; return a && a.text != null ? diffWords(t, a.text).marks.filter((m) => !m.ok).map((m) => m.w.replace(/[^\w'-]/g, "").toLowerCase()) : []; }).filter(Boolean);
+    const rules = [[5, (w) => /ed$/.test(w)], [3, (w) => /th/.test(w)], [4, (w) => /(st|ts|ks|nd|nt|ps|sk|ld|rt)s?$/.test(w)], [1, (w) => /([tdkpgsfvz]|sh|ch)$/.test(w)]];
+    for (const [g, f] of rules) { const ws = miss.filter(f); if (ws.length && (D.listenPairs || []).some((x) => x.g === g)) return { g, words: [...new Set(ws)] }; }
+    return null;
+  }
   const splitSent = (t) => (String(t || "").match(/[^.!?]+[.!?]*/g) || []).map((s) => s.trim()).filter(Boolean);
   const normW = (w) => w.toLowerCase().replace(/[^a-z0-9']/g, "");
   function lcs(a, b) {
@@ -2075,8 +2218,8 @@
       h += `<div class="hero"><div class="row" style="justify-content:space-between"><span class="k">Đang học dở · lượt #${S.cur.num}</span><button class="sw" data-act="ldrop">Bỏ lượt này</button></div>
         <div class="t">${esc(T.name)}</div><div class="s">${S.cur.topic ? `Chủ đề: ${esc(S.cur.topic.name)} · ` : ""}Đang ở màn ${S.cur.i + 1}/${S.cur.screens.length}</div>
         <button class="go" data-go="luot">Học tiếp ${ic("arrow", 20, 2.4)}</button></div>`;
-    } else if (nextType() === "px" && QA.length) {
-      h += heroPlan("px");
+    } else if (["px", "demo", "nghe", "viet"].includes(nextType()) && QA.length) {
+      h += heroPlan(nextType());
     } else {
       const nt = nextType(), T = TYPES[nt];
       h += `<div class="hero"><div class="row" style="justify-content:space-between"><span class="k">Bài hôm nay · ${T.min} phút</span><button class="sw" data-act="sheet">Đổi bài</button></div>
@@ -2474,7 +2617,7 @@
   }
   function napText(items) {
     const out = [`# Loomi English · Nạp · ${fmtDay(today())} · ${items.length} mục`,
-      "> Claude: xử lý theo quy trình Nạp. Khi duyệt xong vào da-nap/, ghi dòng 'Mã mục nạp: <mã>' để app báo Đã thành bài."];
+      "> Claude: xử lý theo quy trình Nạp. Khi duyệt xong vào hoc-english/nap/from-lessons_tu-buoi-hoc/, ghi dòng 'Mã mục nạp: <mã>' để app báo Đã thành bài."];
     items.forEach((n, k) => {
       const ty = napType(n.type);
       out.push("", `## ${k + 1}. ${ty.t}${n.topic ? ` — ${n.topic}` : ""}`, `- Mã: ${n.id}`, `- Lúc: ${fmtTime(n.t)}`);
@@ -2557,7 +2700,7 @@
         properties: {
           en: { type: "string", description: "Mục học đã chuẩn hóa và làm sạch" }, doc_nhanh: S_STR, vi: S_STR,
           cau_mau: { type: "string", description: "Câu mẫu ngắn trong ngữ cảnh công việc, rỗng nếu không cần" },
-          loai: { type: "string", enum: ["từ", "cụm", "câu", "hội thoại", "mẹo ngữ pháp", "cách học"] },
+          loai: { type: "string", enum: ["từ", "cụm", "câu", "hội thoại", "mẹo ngữ pháp", "bài nghe", "bài đọc", "tin nhắn / bài viết", "cách học"] },
           so_voi_kho: { type: "string", enum: ["mới", "trùng", "gần giống", "liên quan"] },
           ma_kho: { type: "string", description: "Mã mục kho liên quan, rỗng nếu mới" },
           dau_ra: { type: "array", items: { type: "integer" }, description: "Số đầu ra 1–7" },
@@ -2628,7 +2771,7 @@
   // Mục đã duyệt trong app, tới lượt học: "ngay" hoặc tới khoảng lượt của "giai đoạn sau". Mới trước, rồi mục đến hạn ôn.
   function napTemp() {
     const out = [], c = luotCount() + 1, seen = new Set();
-    // Mục đã vào kho (da-nap/, build.py) trước; mục duyệt trong app cùng chữ thì không lặp
+    // Mục đã vào kho (from-lessons_tu-buoi-hoc/, build.py) trước; mục duyệt trong app cùng chữ thì không lặp
     (D.napLessons || []).forEach((m) => { const key = "n:" + m.en; if (seen.has(key)) return; seen.add(key);
       out.push({ key, en: m.en, vi: m.vi, qr: m.qr, ipa: m.ipa || "", ex: m.ex, q: m.q, kind: m.kind, when: m.when, g: m.g, rule: m.rule, official: true, ready: c >= (m.from || 0), xep: { kieu: "ngay" } }); });
     Object.entries(S.napEval).forEach(([id, ev]) => {
@@ -2689,7 +2832,7 @@
   }
   function napDoneText(ids) {
     const out = [`# Loomi English · Nạp đã duyệt · ${fmtDay(today())} · ${ids.length} mục nạp`,
-      "> Claude Code: các mục dưới đây đã được Claude đánh giá và người học duyệt ngay trong app (co-che-duyet.md mục 2d, bước 6). Lưu bản gốc vào inbox/, ghi bản nháp đã duyệt vào cho-duyet/ (đánh dấu \"duyệt trong app\"), quét làm sạch lần nữa, đưa vào da-nap/ kèm dòng 'Mã mục nạp: <mã>', rồi build. Giữ đúng chữ tiếng Anh của mục đã duyệt: tiến độ trên iPhone gắn theo chữ."];
+      "> Claude Code: các mục dưới đây đã được Claude đánh giá và người học duyệt ngay trong app (co-che-duyet.md mục 2d, bước 6). Lưu bản gốc vào inbox/, ghi bản nháp đã duyệt vào cho-duyet/ (đánh dấu \"duyệt trong app\"), quét làm sạch lần nữa, đưa vào hoc-english/nap/from-lessons_tu-buoi-hoc/ kèm dòng 'Mã mục nạp: <mã>', rồi build. Giữ đúng chữ tiếng Anh của mục đã duyệt: tiến độ trên iPhone gắn theo chữ."];
     ids.forEach((id, i) => {
       const n = S.nap.find((x) => x.id === id), ev = S.napEval[id], r = ev.result, ty = napType(n.type), g = r.danh_gia_lai;
       out.push("", `## ${i + 1}. ${ty.t}${n.topic ? ` — ${n.topic}` : ""}`, `- Mã: ${n.id}`, `- Lúc nạp: ${fmtTime(n.t)} · Đánh giá: ${fmtTime(ev.at.slice(0, 19))} · Model: ${ev.model}`);
@@ -3090,6 +3233,8 @@
       const miss = [...new Set(dic.flatMap((e) => (Array.isArray(e[5]) ? e[5] : [])))];
       if (miss.length) out.push(`- Nghe sót: ${miss.join(", ")}`);
     }
+    const lam = d.ev.filter((e) => e[2] === "y");
+    if (lam.length) { out.push("", "## Luyện âm"); lam.forEach((e) => out.push(`- ${e[3]}: thử tai đúng ${e[4]}/${e[5]}${Array.isArray(e[6]) && e[6].length ? ` · chữ lỡ: ${e[6].join(", ")}` : ""}`)); }
     const run = d.ev.filter((e) => e[2] === "c");
     if (run.length) out.push(`- Chạy thử demo: ${run.map((e) => `${Math.floor(e[3] / 60)}:${String(e[3] % 60).padStart(2, "0")} (${["vấp", "tạm ổn", "trôi chảy"][e[4]]})`).join(", ")}`);
     out.push("", `## Demo: ${d.steps.length} bước`);
@@ -3243,6 +3388,16 @@
      deploy.py tự điền v = số bản được deploy, GitHub Actions commit lại vào loomi-src.
      Mỗi dòng: [chữ ngắn, đường dẫn trong app]; {today} = hôm nay, {lastnap} = mục nạp mới nhất. */
   const WHATS_NEW = [
+    { v: "2026123003", items: [
+      ["Mẫu câu có mẹo ngữ pháp cho cả 8 nhóm, kèm câu sai → đúng; luyện thêm câu khác cùng mẹo (chọn từ điền chỗ trống)", ""],
+      ["Phản xạ có thêm 20 câu khách hỏi quanh demo (chủ đề Khách hỏi); xen kẽ chủ đề Giao tiếp và Công việc", ""],
+      ["Hôm nay báo trước chủ đề và 3 bậc cho mọi loại lượt; bấm Bắt đầu học đúng lượt đã báo", ""],
+      ["Lượt Nghe: chép sai chữ có âm khó thì có màn Luyện âm: cách đọc, nghe cặp từ và thử tai, đọc lại; tóm tắt có dòng Luyện âm", ""],
+      ["Lượt Demo, Nghe, Viết & đọc cũng học theo một chủ đề: ① 5 từ (kèm thẻ đồng nghĩa, trái nghĩa) → ② 1 mẫu câu → ③ hai kỹ năng", ""],
+      ["Lượt Nghe: nghe cả hội thoại của chủ đề, bấm mới hiện chữ và nghĩa, tự chấm mức hiểu, rồi nghe chép 3 câu trong bài", ""],
+      ["Lượt Viết & đọc: đọc bài cùng chủ đề, trả lời 3 câu hỏi, viết tin nhắn Slack theo ý tiếng Việt rồi so với tin nhắn mẫu", ""],
+      ["Mỗi lượt 1 khung mẫu câu (trước đây lượt Phản xạ có thể 2)", ""],
+    ] },
     { v: "2026123002", items: [
       ["Kho theo chủ đề có thêm Nghe (40 hội thoại), Đọc (15 bài đọc), Viết (30 tin nhắn mẫu) và 34 câu hỏi Đề 2–4 cho giai đoạn 2", "tiendo/kho"],
     ] },
@@ -3688,6 +3843,16 @@
         if (x.pick == null) { x.pick = +t.dataset.i; x.ok = w.opts[x.pick].en === w.en; grade("t:" + w.en, x.ok ? 2 : 0); }
         speak(w.opts[x.pick].en); save(); render(); break;
       }
+      case "latest": { const la = laGroup(L) || { g: 1 }, lp = (D.listenPairs || []).find((x) => x.g === la.g), pr = lp ? lp.pairs[+t.dataset.k] : null; if (!pr) break;
+        const x = ansOf("la"), i = Math.floor(Math.random() * pr.length); x.q = { ...(x.q || {}), [t.dataset.k]: i }; speak(pr[i].replace(/\s*\(.*?\)\s*/g, ""), { rate: 1 }); save(); render(); break; }
+      case "lapick": { const x = ansOf("la"), k = t.dataset.k; x.r = { ...(x.r || {}), [k]: +t.dataset.i === (x.q || {})[k] }; save(); render(); break; }
+      case "ladone": { const la = laGroup(L), x = ansOf("la"); if (la && !x.logged) { const lp = (D.listenPairs || []).find((y) => y.g === la.g) || {}; logEvent("y", lp.title || la.g, Object.values(x.r || {}).filter(Boolean).length, Math.min(3, (lp.pairs || []).length), la.words.slice(0, 5)); x.logged = 1; } save(); lgo(1); break; }
+      case "saydlg": { const d = (D.dialogs || []).find((x) => x.id === L.dlg); if (d) speak(d.lines.map((x) => plain(x.en)).join(" "), { rate: 1 }); break; }
+      case "hshow": { ansOf("h").show = 1; save(); render(); break; }
+      case "hgrade": { const x = ansOf("h"); x.g = +t.dataset.g; grade("h:" + L.dlg, x.g); save(); render(); break; }
+      case "rvi": { const x = ansOf("r"); x.vi = !x.vi; save(); render(); break; }
+      case "rshow": { const x = ansOf("r"); x.sh = { ...(x.sh || {}), [t.dataset.k]: 1 }; save(); render(); break; }
+      case "rgrade": { const x = ansOf("r"); x.g = +t.dataset.g; grade("r:" + L.rd, x.g); save(); render(); break; }
       case "cflip": { const w = L.tw[sc.w], x = ansOf(`t:${w.en}:r${sc.r}`); x.flip = { ...(x.flip || {}), [t.dataset.k]: 1 }; speak(t.dataset.txt); save(); render(); break; }
       case "relcheck": { // ① thẻ cùng nhóm: so câu gõ với đáp án (bỏ hoa thường, dấu câu)
         const w = L.tw[sc.w], r = w.rel[sc.r], x = ansOf(`t:${w.en}:r${sc.r}`), el = $("#relin");
@@ -3735,6 +3900,7 @@
       case "vsend": {
         const x = ansOf("v"); x.text = ($("#lviet") || {}).value || x.text || "";
         if (!x.text.trim()) { toast("Viết vài câu trước đã"); break; }
+        if (L.msg) grade("m:" + L.msg, 1); // tin nhắn mẫu: đã lấy khi viết xong (C7)
         lgo(1); if (hasAI() && !x.ai) runAiViet();
         break;
       }

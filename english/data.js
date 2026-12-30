@@ -7533,6 +7533,1857 @@ window.DATA = {
    "topics": [
     "so-thich"
    ]
+  },
+  {
+   "id": 311,
+   "n": "Q1.1",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Can staff move a visit after it is finalized?",
+   "vi": "Nhân viên dời được ca khám đã hoàn tất không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "No. Finalized visits are **locked**.",
+     "vi": "Không, ca đã hoàn tất bị khóa."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "No. Finalized visits are now locked, so staff **cannot drag or move** them anymore.",
+     "vi": "Ca đã hoàn tất giờ bị khóa, không kéo hay dời được nữa."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`move` [muv] · `finalized` [PHAI-nơ-laizđ] · `locked` [lókt]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-lich-hen"
+   ]
+  },
+  {
+   "id": 312,
+   "n": "Q1.2",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "What does this AI badge on the note mean?",
+   "vi": "Nhãn AI trên ghi chú nghĩa là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "It means: **review before signing**.",
+     "vi": "Nghĩa là: xem lại trước khi ký."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "The badge says **'AI draft — review before signing'**. It **stays visible** until the vet signs the note.",
+     "vi": "Nhãn ghi \"Bản nháp AI — xem lại trước khi ký\", hiện cho tới khi bác sĩ ký."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`AI badge` [ây-AI bédj] · `review` [rì-VJU] · `stays visible` [stâyz VÍ-zơ-bồ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-lich-hen"
+   ]
+  },
+  {
+   "id": 313,
+   "n": "Q1.3",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Does the dental chart add charges to the bill?",
+   "vi": "Sơ đồ răng có cộng tiền vào hóa đơn không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "No, **no prices** on the chart.",
+     "vi": "Không, sơ đồ không có giá."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "No. When the vet marks a tooth, there are no prices, and **the total does not change**. It is for **clinical observations** only.",
+     "vi": "Đánh dấu răng không có giá, tổng tiền không đổi. Chỉ để ghi nhận lâm sàng."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`dental chart` [ĐÉN-tồ cha:t] · `bill` [biồ] · `clinical observations` [KLÍ-ni-cồ ob-zơ-VÂY-shầnz]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-lich-hen"
+   ]
+  },
+  {
+   "id": 314,
+   "n": "Q1.4",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "What if reception selects No for the revisit?",
+   "vi": "Lễ tân chọn Không ở câu tái khám thì sao?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "The system **creates a reminder** for reception.",
+     "vi": "Hệ thống tạo nhắc cho lễ tân."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Then the system creates a reminder for reception **one day before the due date**, so they **call the client**.",
+     "vi": "Hệ thống tạo nhắc cho lễ tân một ngày trước hạn để gọi khách."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`selects` [sì-LÉKTS] · `one day before` [wăn đây bì-PHO] · `call the client` [kol đờ KLAI-ần]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-lich-hen"
+   ]
+  },
+  {
+   "id": 321,
+   "n": "Q2.1",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Can a walk-in client keep credit?",
+   "vi": "Khách vãng lai giữ credit được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "No. They can **take change**, but **not keep credit**.",
+     "vi": "Không, chỉ nhận tiền thối, không giữ credit."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "No. Walk-in sales use the system **Walk-in client**. They can take cash change, but they cannot keep credit.",
+     "vi": "Bán lẻ dùng khách vãng lai của hệ thống: nhận tiền thối được, giữ credit thì không."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`walk-in client` [WÓK-in KLAI-ần] · `take change` [têik CHÂYNDJ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-hoa-don"
+   ]
+  },
+  {
+   "id": 322,
+   "n": "Q2.2",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Can a client get their unused credit back?",
+   "vi": "Khách lấy lại credit chưa dùng được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Yes, with **Refund credit**.",
+     "vi": "Được, bằng Hoàn credit."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Yes. Staff click **Refund credit**, return **part of it or the full amount**, choose the **refund method**, and enter a **reason**.",
+     "vi": "Nhân viên bấm Hoàn credit, trả một phần hoặc toàn bộ, chọn cách hoàn và nhập lý do."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`unused credit` [ăn-JUZĐ KRÉ-địt] · `full amount` [phul ờ-MAUNT] · `refund method` [RI-phănđ MÉ-thờđ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-hoa-don"
+   ]
+  },
+  {
+   "id": 323,
+   "n": "Q2.3",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Does Adjust Balance change our sales revenue?",
+   "vi": "Điều chỉnh số dư có làm đổi doanh thu bán hàng không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "No, it **does not affect** sales revenue.",
+     "vi": "Không ảnh hưởng doanh thu."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "No. It creates an **ADJ record**, and it does not affect sales revenue. It is for things like **goodwill** or an **opening balance**.",
+     "vi": "Nó tạo bản ghi ADJ, không ảnh hưởng doanh thu, dùng cho thiện chí hoặc số dư đầu kỳ."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`adjust balance` [ờ-DJẮST BÉ-lầns] · `does not affect` [đăz not ờ-PHÉKT] · `goodwill` [guđ-WIỒ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-hoa-don"
+   ]
+  },
+  {
+   "id": 324,
+   "n": "Q2.4",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "How do we know a statement was already sent?",
+   "vi": "Sao biết sao kê đã gửi rồi?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Look at **Last sent**.",
+     "vi": "Xem dòng Gửi lần cuối."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "The Statement window shows **Last sent**, with the **date**, the **channel** and the **staff member**, so we don't send **duplicates**.",
+     "vi": "Cửa sổ Sao kê hiện Gửi lần cuối kèm ngày, kênh và nhân viên, để không gửi trùng."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`statement` [STÂYT-mầnt] · `already sent` [ol-RÉ-đi sent] · `duplicates` [ĐJU-pli-cợts]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-hoa-don"
+   ]
+  },
+  {
+   "id": 331,
+   "n": "Q3.1",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Where are Bookings and Stay Management now?",
+   "vi": "Đặt chỗ và Quản lý lưu trú giờ nằm đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "In the **left sidebar**, under Boarding.",
+     "vi": "Ở menu trái, dưới Boarding."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Before, they were tabs in one page. Now Boarding has **3 sub-items** in the left sidebar: Bookings, Stay Management and **Settings**.",
+     "vi": "Trước là tab trong một trang. Giờ Boarding có 3 mục con ở menu trái."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`bookings` [BÚ-kingz] · `left sidebar` [left SAIĐ-ba] · `settings` [SÉ-tingz]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-luu-tru"
+   ]
+  },
+  {
+   "id": 332,
+   "n": "Q3.2",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "What can staff see in the pet header?",
+   "vi": "Đầu trang của bé hiện gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Weight**, **behaviour**, **cage** and **check-out time**.",
+     "vi": "Cân nặng, tính cách, chuồng, giờ trả."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "When they click a pet, the header shows the pet's weight, behaviour, cage and check-out time, **all in one place**.",
+     "vi": "Bấm chọn bé là đầu trang hiện đủ cân nặng, tính cách, chuồng và giờ trả."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`pet header` [pet HÉ-đờ] · `weight` [uêit] · `cage` [kêidj] · `all in one place` [ol in wăn PLÂYS]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-luu-tru"
+   ]
+  },
+  {
+   "id": 333,
+   "n": "Q3.3",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Where do staff record the owner's belongings?",
+   "vi": "Ghi đồ chủ gửi kèm ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "In the **Belongings and services** tab.",
+     "vi": "Ở tab Đồ gửi kèm & dịch vụ."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "They open the pet's stay and use the Belongings and services tab. **Things the owner brings** and **services** are managed there.",
+     "vi": "Mở lượt lưu trú, dùng tab Đồ gửi kèm & dịch vụ để quản lý đồ chủ mang theo và dịch vụ."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`record` [rì-KO:Đ] · `belongings` [bì-LONG-ingz] · `services` [SƠ-vi-sịz]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-luu-tru"
+   ]
+  },
+  {
+   "id": 334,
+   "n": "Q3.4",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Why did you move the pet list to the top?",
+   "vi": "Sao chuyển danh sách bé lên trên?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Because the detail area was **too narrow**.",
+     "vi": "Vì phần chi tiết quá chật."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Before, the list was on the left, so the details were too narrow. Now the list is a **horizontal bar** at the top, and the details use **the full screen**.",
+     "vi": "Trước danh sách nằm bên trái nên chi tiết chật. Giờ là dải ngang ở trên, chi tiết dùng cả màn hình."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`to the top` [tu đờ TÓP] · `too narrow` [tu NÉ-râu] · `full screen` [phul SKRIN]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-luu-tru"
+   ]
+  },
+  {
+   "id": 341,
+   "n": "Q4.1",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Can we create many purchase orders at once?",
+   "vi": "Tạo nhiều đơn mua hàng một lần được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Yes, **in one batch**.",
+     "vi": "Được, tạo hàng loạt."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Yes. In Suggested orders, all items are **pre-selected**, so staff can create purchase orders in one batch.",
+     "vi": "Trong Đề xuất đặt hàng, mọi món đã chọn sẵn, nên tạo đơn một lần."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`at once` [ét WĂNS] · `in one batch` [in wăn BÉTCH] · `pre-selected` [pri-sì-LÉK-tịđ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-kho"
+   ]
+  },
+  {
+   "id": 342,
+   "n": "Q4.2",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "What must staff enter when the goods arrive?",
+   "vi": "Hàng về thì nhân viên phải nhập gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Lot number**, **expiry date** and **unit cost**.",
+     "vi": "Số lô, hạn dùng, giá vốn."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "When they click **Receive delivery**, they must enter the lot number, the expiry date and the unit cost. **These fields are required.**",
+     "vi": "Bấm Nhận hàng thì bắt buộc nhập số lô, hạn dùng và giá vốn."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`goods arrive` [guđz ờ-RAIV] · `expiry date` [ík-SPAI-ờ-ri đêit] · `required` [rì-QUAI-ờđ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-kho"
+   ]
+  },
+  {
+   "id": 343,
+   "n": "Q4.3",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "How can I check stock after each sale?",
+   "vi": "Xem tồn kho sau mỗi lần bán ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Open **Movements**.",
+     "vi": "Mở Biến động kho."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Go to **Inventory, Transfer, Movements**. Each line shows **On hand after**, so you can see the stock after every sale.",
+     "vi": "Vào Kho → Chuyển kho → Biến động. Mỗi dòng có Tồn sau."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`check stock` [chék STÓK] · `each sale` [ich SÂYL] · `movements` [MUV-mầnts]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-kho"
+   ]
+  },
+  {
+   "id": 344,
+   "n": "Q4.4",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Where can I find items to reorder?",
+   "vi": "Tìm món cần đặt lại ở đâu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "In **Purchasing, Suggested orders**.",
+     "vi": "Ở Mua hàng → Đề xuất đặt hàng."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Go to Purchasing, Suggested orders. Items **below the minimum** appear there **automatically**.",
+     "vi": "Món dưới mức tối thiểu tự hiện ở đó."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`items to reorder` [AI-tầmz tu ri-O-đờ] · `automatically` [o-tơ-MÉ-tik-li]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-kho"
+   ]
+  },
+  {
+   "id": 351,
+   "n": "Q5.1",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "Can I see only my team's tasks?",
+   "vi": "Chỉ xem việc của team tôi được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Yes, **open the filter**.",
+     "vi": "Được, mở bộ lọc."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Yes. Open the filter and choose **My team**. You can also choose **Mine**, **Created by me** or **Everyone**.",
+     "vi": "Mở bộ lọc chọn Team tôi; còn có Của tôi, Tôi tạo, Mọi người."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`only my team's` [ÂUN-li mai TIMZ] · `open the filter` [ÂU-pần đờ PHÍU-tờ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-nhac-viec"
+   ]
+  },
+  {
+   "id": 352,
+   "n": "Q5.2",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "How many views are there?",
+   "vi": "Có mấy kiểu xem?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Four**: List, Kanban, Calendar and Activity.",
+     "vi": "Bốn: Danh sách, Kanban, Lịch, Hoạt động."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "There are four views. The buttons are **on the right**: List, Kanban, Calendar and Activity.",
+     "vi": "Bốn nút ở bên phải: Danh sách, Kanban, Lịch, Hoạt động."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`views` [vjuz] · `Kanban` [KAN-ban] · `Activity` [ék-TÍ-vi-ti]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-nhac-viec"
+   ]
+  },
+  {
+   "id": 353,
+   "n": "Q5.3",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "What if I give a task to the wrong person?",
+   "vi": "Giao nhầm người thì sao?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Click **Undo**.",
+     "vi": "Bấm Hoàn tác."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "When you **drag a card** to another person, the task is **handed over**, and there is an Undo button right away.",
+     "vi": "Kéo thẻ sang người khác là giao lại, và có nút Hoàn tác ngay."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`wrong person` [rong PƠ-sần] · `undo` [ăn-ĐU] · `handed over` [HÉN-địđ ÂU-vờ]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-nhac-viec"
+   ]
+  },
+  {
+   "id": 354,
+   "n": "Q5.4",
+   "set": "s4",
+   "part": "Khách hỏi quanh demo",
+   "en": "When does the owner get a vaccination reminder?",
+   "vi": "Khi nào chủ nhận nhắc tiêm phòng?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Seven days before** the next due date.",
+     "vi": "Bảy ngày trước hạn tiêm kế tiếp."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "When staff record a vaccine with a **next due date**, the system **automatically** creates a reminder seven days before.",
+     "vi": "Ghi mũi tiêm có ngày tiêm kế tiếp thì hệ thống tự tạo nhắc trước bảy ngày."
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`vaccination reminder` [vék-si-NÂY-shần rì-MAIN-đờ] · `seven days before` [SÉ-vần đâyz bì-PHO]",
+   "terms": [],
+   "gd": 1,
+   "topics": [
+    "khach-hoi",
+    "demo-nhac-viec"
+   ]
+  },
+  {
+   "id": 401,
+   "n": "N01",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "How much does the new module cost?",
+   "vi": "Phân hệ mới giá bao nhiêu?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "I'm not sure about the price. **Our sales team** will send it to you.",
+     "vi": "Tôi chưa chắc về giá. Đội kinh doanh sẽ gửi anh/chị."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Good question. I don't have the **price list** with me. I'll ask our sales team to **email you the details** today.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`module` [MÓ-djuồ] · `sales team` [SÂYLZ tim] · `price list` [PRAIS list]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 402,
+   "n": "N02",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Is this update free for us?",
+   "vi": "Bản cập nhật này có miễn phí không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Let me **check your contract** and get back to you.",
+     "vi": "Để tôi xem hợp đồng rồi báo lại."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "It depends on your **contract**. I'll check with our **account manager** and tell you **by Friday**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`update free` [ẮP-đêit phri] · `contract` [KÓN-trékt] · `account manager` [ờ-KAUNT MÉ-nơ-djờ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 403,
+   "n": "N03",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Do we pay per user or per clinic?",
+   "vi": "Tính tiền theo người dùng hay theo phòng khám?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "I'll **confirm** that with our sales team.",
+     "vi": "Tôi sẽ xác nhận với đội kinh doanh."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "I don't want to give you **wrong information**. Let me confirm with our sales team and send it to you **in writing**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`per user` [pơ JU-zờ] · `confirm` [cần-PHƠM] · `in writing` [in RAI-ting]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 404,
+   "n": "N04",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Is there a discount for many branches?",
+   "vi": "Nhiều chi nhánh có giảm giá không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Maybe. I'll ask our sales team.",
+     "vi": "Có thể. Tôi sẽ hỏi đội kinh doanh."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "That's a fair question. How many branches do you have **now**? I'll pass this to our sales team.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`discount` [ĐÍS-kaunt] · `many branches` [MÉ-ni BRÉN-chịz] · `fair` [phe-ờ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 405,
+   "n": "N05",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we try it before we decide?",
+   "vi": "Dùng thử trước khi quyết định được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Let me check if we can **set up a trial**.",
+     "vi": "Để tôi xem có lập bản dùng thử được không."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Good idea. Let me check if we can set up a **test version** for your team, and I'll tell you **next week**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`try it` [TRAI-ịt] · `set up a trial` [sét ắp ờ TRAI-ồ] · `test version` [test VƠ-zhần]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 406,
+   "n": "N06",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "When is the next release?",
+   "vi": "Khi nào có bản phát hành tiếp theo?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "We are **planning** it now. I'll send you **the date**.",
+     "vi": "Đang lên kế hoạch. Tôi sẽ gửi ngày."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Our team is planning the next release now. When the date is **fixed**, I'll send you the **release notes**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`next release` [nékst rì-LÍS] · `planning` [PLÉ-ning] · `fixed` [phíkst]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "bao-tien-do"
+   ]
+  },
+  {
+   "id": 407,
+   "n": "N07",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Will the system stop during the update?",
+   "vi": "Lúc cập nhật hệ thống có dừng không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Let me check and tell you the **exact time**.",
+     "vi": "Để tôi kiểm tra và báo giờ chính xác."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "I'll check with our dev team. We will **inform you before** any update, so your staff can **prepare**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`stop` [stop] · `exact time` [ig-ZÉKT taim] · `inform you before` [in-PHOM ju bì-PHO]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "bao-tien-do"
+   ]
+  },
+  {
+   "id": 408,
+   "n": "N08",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can you finish this before our busy season?",
+   "vi": "Làm xong trước mùa cao điểm được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Which date** do you need it by?",
+     "vi": "Anh/chị cần trước ngày nào?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "When does your busy season **start**? If you tell me the date, I can check **our plan** with the team.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`busy season` [BÍ-zi SI-zần] · `which date` [wích ĐÂYT]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "bao-tien-do"
+   ]
+  },
+  {
+   "id": 409,
+   "n": "N09",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "How do we know what changed in each update?",
+   "vi": "Sao biết mỗi bản cập nhật đổi gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "We send **release notes**.",
+     "vi": "Chúng tôi gửi ghi chú phát hành."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "For each update, we send release notes. They show **what is new** and **what we fixed**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`what changed` [wót CHÂYNDJĐ] · `what we fixed` [wót wi PHÍKST]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "bao-tien-do"
+   ]
+  },
+  {
+   "id": 410,
+   "n": "N10",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we meet again next Tuesday?",
+   "vi": "Thứ Ba tới gặp lại được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Sure. **What time works** for you?",
+     "vi": "Được. Giờ nào tiện cho anh/chị?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Of course. Is **the morning** OK? I'll send you a **calendar invite**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`meet again` [mit ờ-GHEN] · `what time works` [wót taim WƠKS] · `calendar invite` [KÉ-lần-đờ IN-vait]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "bao-tien-do"
+   ]
+  },
+  {
+   "id": 411,
+   "n": "N11",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "The invoice does not print.",
+   "vi": "Hóa đơn không in được.",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Which **printer** do you use?",
+     "vi": "Anh/chị dùng máy in nào?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Sorry about that. Does it happen **every time** or only **sometimes**? Could you send me a **screenshot**?",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`does not print` [đăz not PRINT] · `printer` [PRÍN-tờ] · `screenshot` [SKRIN-shot]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "su-co"
+   ]
+  },
+  {
+   "id": 412,
+   "n": "N12",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Some staff can't log in this morning.",
+   "vi": "Sáng nay vài nhân viên không đăng nhập được.",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**How many** staff? Do they see an **error message**?",
+     "vi": "Mấy người? Có thấy thông báo lỗi không?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "I'm sorry. Do they all **work at the same branch**? Please send me the error message, and I'll **report it to our dev team** right away.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`can't log in` [kent LOG in] · `error message` [É-rờ MÉ-sịdj] · `right away` [rait ờ-UÂY]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "su-co"
+   ]
+  },
+  {
+   "id": 413,
+   "n": "N13",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "The numbers in this report look wrong.",
+   "vi": "Số trong báo cáo này có vẻ sai.",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Which report** and **which date**?",
+     "vi": "Báo cáo nào, ngày nào?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Thank you for telling me. Which report, and which date? I'll **compare** it with the data and **get back to you today**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`look wrong` [luk RONG] · `which report` [wích rì-PO:T] · `compare` [cầm-PE-ờ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "su-co"
+   ]
+  },
+  {
+   "id": 414,
+   "n": "N14",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "We clicked Save, but nothing happened.",
+   "vi": "Bấm Lưu mà không có gì xảy ra.",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Could you **show me the steps**?",
+     "vi": "Anh/chị cho tôi xem các bước được không?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Could you share your screen and show me the steps? I'll **try it on my side** too.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`nothing happened` [NĂ-thing HÉ-pầnđ] · `show me the steps` [shâu mi đờ STEPS] · `on my side` [on mai SAIĐ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "su-co"
+   ]
+  },
+  {
+   "id": 415,
+   "n": "N15",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "A client got the same reminder twice.",
+   "vi": "Một khách nhận cùng một nhắc hai lần.",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Sorry about that. **Which pet** was it?",
+     "vi": "Xin lỗi. Bé nào vậy?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "I'm sorry. Can you send me the pet's name? I'll check the **sent date** in the Reminders tab and find **the reason**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`same reminder twice` [sêim rì-MAIN-đờ TUÂIS] · `sent date` [SENT đêit]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "su-co"
+   ]
+  },
+  {
+   "id": 416,
+   "n": "N16",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Who do we call if the system is down at night?",
+   "vi": "Ban đêm hệ thống sập thì gọi ai?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Please contact our **support team**.",
+     "vi": "Anh/chị liên hệ đội hỗ trợ."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Please contact our support team. I'll send you **the contact details** after this meeting.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`is down at night` [iz đaun ét NAIT] · `support team` [sờ-PO:T tim] · `contact details` [KÓN-tékt ĐI-têilz]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "su-co"
+   ]
+  },
+  {
+   "id": 417,
+   "n": "N17",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Is our data safe?",
+   "vi": "Dữ liệu của chúng tôi có an toàn không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Data **security** is very important to us.",
+     "vi": "Bảo mật dữ liệu rất quan trọng với chúng tôi."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Data security is very important to us. I'll ask our **tech team** to **explain the details** to you.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`data safe` [ĐÂY-tờ sêif] · `security` [sì-KJU-rờ-ti] · `tech team` [ték tim]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 418,
+   "n": "N18",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we see last year's numbers?",
+   "vi": "Xem số liệu năm ngoái được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Which numbers** do you need?",
+     "vi": "Anh/chị cần số liệu nào?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Do you mean **revenue** or **number of visits**? Tell me, and I'll check which report shows it.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`last year's` [last JIA-z] · `revenue` [RÉ-vơ-nju] · `number of visits` [NĂM-bờ ọv VÍ-zịts]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 419,
+   "n": "N19",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we import our price list from a file?",
+   "vi": "Nhập bảng giá từ file được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Please **send me the file**. I'll check it.",
+     "vi": "Anh/chị gửi tôi file, tôi kiểm tra."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Could you send me the file first? I'll check **the format** with our dev team and tell you **the next steps**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`import` [im-PO:T] · `from a file` [phrầm ờ PHAIỒ] · `format` [PHO-mét]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 420,
+   "n": "N20",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we back up our data ourselves?",
+   "vi": "Chúng tôi tự sao lưu dữ liệu được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Let me **check** and get back to you.",
+     "vi": "Để tôi kiểm tra rồi báo lại."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "That's a good point. Let me check with our tech team **how backups work**, and I'll email you.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`back up` [BÉK ắp] · `ourselves` [au-ờ-SÉLVZ] · `backups` [BÉK-ắps]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 421,
+   "n": "N21",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Will you train our new staff?",
+   "vi": "Các anh/chị có đào tạo nhân viên mới không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Sure. **How many people**?",
+     "vi": "Có. Bao nhiêu người?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Sure. How many new staff do you have, and **when are they free**? We can **plan a short session**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`train` [trêin] · `how many people` [hau MÉ-ni PI-pồ] · `short session` [sho:t SÉ-shần]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 422,
+   "n": "N22",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Do you have a user guide?",
+   "vi": "Có hướng dẫn sử dụng không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "I'll **send you** the latest guide.",
+     "vi": "Tôi sẽ gửi bản mới nhất."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "I'll check and send you the **latest version** after the meeting. If something is **not clear**, just ask me.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`user guide` [JU-zờ gaiđ] · `latest version` [LÂY-tịst VƠ-zhần] · `not clear` [not KLIA]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 423,
+   "n": "N23",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can you record this demo for our team?",
+   "vi": "Ghi hình buổi demo cho team được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Sure. **Is it OK** if I share the video by email?",
+     "vi": "Được. Tôi gửi video qua email có được không?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Of course. I'll start **recording** now. **Is everyone OK** with that?",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`record this demo` [rì-KO:Đ đis ĐÉ-mâu] · `recording` [rì-KO-đing] · `video` [VÍ-đi-âu]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 424,
+   "n": "N24",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Our receptionists are not good with computers.",
+   "vi": "Lễ tân bên tôi không rành máy tính.",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "No problem. We can **go slowly**.",
+     "vi": "Không sao. Mình đi chậm thôi."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "No problem. We can do a **short training** just for them, **step by step**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`not good with computers` [not guđ wiđ cầm-PJU-tờz] · `go slowly` [gâu SLÂU-li] · `step by step` [step bai STEP]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi"
+   ]
+  },
+  {
+   "id": 425,
+   "n": "N25",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can the system send birthday messages to owners?",
+   "vi": "Hệ thống gửi tin chúc mừng sinh nhật cho chủ được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "That's a nice idea. Let me **note it down**.",
+     "vi": "Ý hay. Để tôi ghi lại."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "That's a nice idea. I'll note it down and **discuss it with our team**. I'll **update you** next week.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`birthday messages` [BƠTH-đây MÉ-sị-djịz] · `note it down` [NÂU-tịt đaun] · `discuss` [đi-SKẮS]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 426,
+   "n": "N26",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we change the colors on the calendar?",
+   "vi": "Đổi màu trên lịch được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Do you mean the **status colors**?",
+     "vi": "Ý anh/chị là màu trạng thái?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Do you mean the status colors? **Why** do you want to change them? It helps me **understand your need**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`change the colors` [chêindj đờ KĂ-lờz] · `status colors` [STÂY-tợs KĂ-lờz] · `understand your need` [ăn-đờ-STÉNĐ jo NIĐ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 427,
+   "n": "N27",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Our old software had this feature. Why don't you?",
+   "vi": "Phần mềm cũ có tính năng này. Sao bên anh/chị không có?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Thanks for telling us. **How did it work** there?",
+     "vi": "Cảm ơn đã cho biết. Bên đó nó chạy thế nào?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Thanks for telling us. Could you show me **how you used it**? Then I can explain it to our team **clearly**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`old software` [âuld SÓPT-we-ờ] · `how did it work` [hau ĐÍ-địt WƠK] · `how you used it` [hau ju JUZ-địt]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 428,
+   "n": "N28",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we get this report every Monday by email?",
+   "vi": "Thứ Hai nào cũng nhận báo cáo này qua email được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "So you want a **weekly report** by email, right?",
+     "vi": "Vậy anh/chị muốn báo cáo hằng tuần qua email, đúng không?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "So you want this report **automatically**, every Monday, by email, right? **Who should receive it**?",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`every Monday` [É-vri MĂN-đây] · `weekly report` [UÍK-li rì-PO:T] · `who should receive it` [hu shuđ rì-SÍ-vịt]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 429,
+   "n": "N29",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Is this feature only for big clinics?",
+   "vi": "Tính năng này chỉ cho phòng khám lớn à?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Which part** do you mean?",
+     "vi": "Ý anh/chị là phần nào?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Which part do you mean? Let me **explain it again** with **an example** from a small clinic.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`only for big clinics` [ÂUN-li pho big KLÍ-niks] · `explain it again` [ik-SPLÂY-nịt ờ-GHEN] · `an example` [ần ig-ZÉM-pồ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 430,
+   "n": "N30",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can it connect to our accounting software?",
+   "vi": "Kết nối với phần mềm kế toán được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Which software** do you use?",
+     "vi": "Anh/chị dùng phần mềm nào?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Which accounting software do you use? I'll **check with our dev team** and tell you **what is possible**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`connect to` [cờ-NÉKT tu] · `accounting software` [ờ-KAUN-ting SÓPT-we-ờ] · `what is possible` [wót iz PÓ-sơ-bồ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 431,
+   "n": "N31",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can clients book online by themselves?",
+   "vi": "Khách tự đặt lịch online được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Do you mean an **online booking page**?",
+     "vi": "Ý anh/chị là trang đặt lịch online?"
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Do you mean a page where owners **pick a time** themselves? Let me **check our plan** for that.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`book online` [búk on-LAIN] · `booking page` [BÚ-king pêidj] · `pick a time` [pík ờ TAIM]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 432,
+   "n": "N32",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we send reminders through Zalo?",
+   "vi": "Gửi nhắc qua Zalo được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Yes. Reminders can go **via Zalo**.",
+     "vi": "Được. Nhắc gửi qua Zalo được."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Yes. Reminders can use **every channel** the owner uses with the clinic, like Zalo, WhatsApp, SMS or email.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`through Zalo` [thru ZA-lâu] · `via` [VAI-ờ] · `every channel` [É-vri CHÉ-nồ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "giai-thich-tinh-nang"
+   ]
+  },
+  {
+   "id": 433,
+   "n": "N33",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "How fast do you answer support requests?",
+   "vi": "Bên anh/chị trả lời yêu cầu hỗ trợ nhanh cỡ nào?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "I'll check **our support time** and tell you.",
+     "vi": "Tôi sẽ xem thời gian hỗ trợ rồi báo."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "I'll check our **support hours** and **response time**, and send them to you by email.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`support requests` [sờ-PO:T rì-QUÉSTS] · `support hours` [sờ-PO:T AU-ờz] · `response time` [rì-SPÓNS taim]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
+  },
+  {
+   "id": 434,
+   "n": "N34",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can you send me the slides?",
+   "vi": "Gửi tôi slide được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Of course. I'll **email them today**.",
+     "vi": "Tất nhiên. Hôm nay tôi gửi email."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Of course. I'll email them today, **together with** the meeting notes.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`slides` [slaiđz] · `email them today` [Í-mêil đem tờ-ĐÂY] · `together with` [tờ-GHÉ-đờ wiđ]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
+  },
+  {
+   "id": 435,
+   "n": "N35",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Is this the final version?",
+   "vi": "Đây là bản cuối chưa?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "**Not yet.** This is the **test version**.",
+     "vi": "Chưa. Đây là bản test."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Not yet. This is the test version. **After your feedback**, we will **finish it** and release it.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`final version` [PHAI-nồ VƠ-zhần] · `not yet` [not JÉT] · `after your feedback` [ÁP-tờ jo PHIĐ-bék]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
+  },
+  {
+   "id": 436,
+   "n": "N36",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "What should we prepare before the update?",
+   "vi": "Trước khi cập nhật cần chuẩn bị gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Good question. I'll send you a **short checklist**.",
+     "vi": "Câu hỏi hay. Tôi sẽ gửi danh sách kiểm tra ngắn."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Good question. I'll **prepare a short checklist** with our team and send it to you **two days before**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`prepare` [prì-PE-ờ] · `short checklist` [sho:t CHÉK-list] · `two days before` [tu đâyz bì-PHO]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
+  },
+  {
+   "id": 437,
+   "n": "N37",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we give feedback after we try it?",
+   "vi": "Dùng thử xong góp ý được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Of course. Please **send it to me**.",
+     "vi": "Tất nhiên. Anh/chị gửi cho tôi nhé."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Of course. Please send it to me **by email or chat**. **Screenshots** are very helpful.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`give feedback` [ghiv PHIĐ-bék] · `by email or chat` [bai Í-mêil o CHÉT]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
+  },
+  {
+   "id": 438,
+   "n": "N38",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "What is the most important change today?",
+   "vi": "Thay đổi quan trọng nhất hôm nay là gì?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "I think it's the **revisit reminders**.",
+     "vi": "Tôi nghĩ là nhắc tái khám."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "I think it's the revisit reminders. Now the **CS team follows them up**, so **owners are not forgotten**.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`the most important` [đờ mâust im-PO-tần] · `revisit reminders` [ri-VÍ-zịt rì-MAIN-đờz] · `not forgotten` [not phờ-GÓ-tần]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
+  },
+  {
+   "id": 439,
+   "n": "N39",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Can we see the demo again next month?",
+   "vi": "Tháng sau xem demo lại được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Sure. We can **show the new updates** then.",
+     "vi": "Được. Lúc đó mình xem các cập nhật mới."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Sure. Next month we can show the new updates **and answer more questions**. I'll **book a time** with you.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`again next month` [ờ-GHEN nékst MĂNTH] · `book a time` [búk ờ TAIM]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
+  },
+  {
+   "id": 440,
+   "n": "N40",
+   "set": "s5",
+   "part": "Khách hỏi ngoài kịch bản",
+   "en": "Sorry, I missed the first part. Can you sum it up?",
+   "vi": "Xin lỗi, tôi lỡ phần đầu. Tóm tắt lại được không?",
+   "levels": [
+    {
+     "k": "g",
+     "label": "Ngắn",
+     "en": "Sure. **In short**, we showed three changes.",
+     "vi": "Được. Tóm lại, chúng tôi trình bày ba thay đổi."
+    },
+    {
+     "k": "y",
+     "label": "Mở rộng",
+     "en": "Sure. In short, **first**, ... **second**, ... and **third**, ... I'll also send you the notes.",
+     "vi": ""
+    }
+   ],
+   "follow": "",
+   "followVi": "",
+   "quickRead": "`missed the first part` [mist đờ phơst PA:T] · `sum it up` [SĂ-mịt ắp] · `in short` [in SHO:T]",
+   "terms": [],
+   "gd": 2,
+   "topics": [
+    "khach-hoi",
+    "hop"
+   ]
   }
  ],
  "topics": [
@@ -7926,6 +9777,20 @@ window.DATA = {
     "demo-lich-hen"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "What time does the clinic open?",
+     "a": "At eight."
+    },
+    {
+     "q": "What does reception do if a pet needs a revisit?",
+     "a": "They book the next visit."
+    },
+    {
+     "q": "What do staff check in the evening?",
+     "a": "The cash, the stock and tomorrow's list."
+    }
+   ],
    "vi": "Một ngày ở phòng khám thú y"
   },
   {
@@ -7961,6 +9826,20 @@ window.DATA = {
     "cong-viec-hang-ngay"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "Who is the BA a bridge between?",
+     "a": "The client and the dev team."
+    },
+    {
+     "q": "What do good requirements say?",
+     "a": "What the system should do."
+    },
+    {
+     "q": "What does the BA collect after a demo?",
+     "a": "Feedback."
+    }
+   ],
    "vi": "Chuyên viên phân tích nghiệp vụ làm gì?"
   },
   {
@@ -7996,6 +9875,20 @@ window.DATA = {
     "su-co"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "What do release notes tell users?",
+     "a": "What is new and what was fixed."
+    },
+    {
+     "q": "Which change should come first?",
+     "a": "The most important one."
+    },
+    {
+     "q": "What can you add if it helps?",
+     "a": "A screenshot."
+    }
+   ],
    "vi": "Ghi chú phát hành"
   },
   {
@@ -8031,6 +9924,20 @@ window.DATA = {
     "bao-tien-do"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "What should a good subject do?",
+     "a": "Tell the topic before people open the email."
+    },
+    {
+     "q": "Where do you say the main point?",
+     "a": "In the first line."
+    },
+    {
+     "q": "What do you do before clicking Send?",
+     "a": "Read it one more time."
+    }
+   ],
    "vi": "Viết email công việc ngắn"
   },
   {
@@ -8066,6 +9973,20 @@ window.DATA = {
     "cong-viec-hang-ngay"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "Where should you work at home?",
+     "a": "In a quiet corner only for work."
+    },
+    {
+     "q": "Why set clear hours?",
+     "a": "So work does not take over your evening."
+    },
+    {
+     "q": "What can you send in the morning?",
+     "a": "A short update."
+    }
+   ],
    "vi": "Làm việc ở nhà: ba mẹo"
   },
   {
@@ -8101,6 +10022,20 @@ window.DATA = {
     "cong-viec-hang-ngay"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "Why write things down?",
+     "a": "Because people are not online at the same time."
+    },
+    {
+     "q": "What should meeting times be?",
+     "a": "Fair for everyone."
+    },
+    {
+     "q": "What do you add when you give a time?",
+     "a": "The time zone."
+    }
+   ],
    "vi": "Làm việc khác múi giờ"
   },
   {
@@ -8136,6 +10071,20 @@ window.DATA = {
     "demo-nhac-viec"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "Why do owners need reminders?",
+     "a": "They are busy and easily forget."
+    },
+    {
+     "q": "How are reminders good for the clinic?",
+     "a": "Owners come back."
+    },
+    {
+     "q": "When can a reminder upset an owner?",
+     "a": "When it is wrong, for example after a pet passes away."
+    }
+   ],
    "vi": "Vì sao phòng khám gửi nhắc lịch"
   },
   {
@@ -8171,6 +10120,20 @@ window.DATA = {
     "demo-kho"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "What does a PO list?",
+     "a": "The items, the quantity and the price."
+    },
+    {
+     "q": "Who approves a PO?",
+     "a": "A manager."
+    },
+    {
+     "q": "What do staff enter when goods arrive?",
+     "a": "The lot number and expiry date."
+    }
+   ],
    "vi": "Đơn mua hàng hoạt động thế nào"
   },
   {
@@ -8206,6 +10169,20 @@ window.DATA = {
     "demo-luu-tru"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "What is boarding?",
+     "a": "Leaving a pet at a clinic when owners go away."
+    },
+    {
+     "q": "What do owners bring?",
+     "a": "Belongings, like a bed or a toy."
+    },
+    {
+     "q": "What do staff send every day?",
+     "a": "Photo updates."
+    }
+   ],
    "vi": "Khách sạn cho thú cưng"
   },
   {
@@ -8241,6 +10218,20 @@ window.DATA = {
     "hop"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "What three things should you write?",
+     "a": "Decisions, open questions and who does what."
+    },
+    {
+     "q": "What do you add to each task?",
+     "a": "A name and a date."
+    },
+    {
+     "q": "When should you send the notes?",
+     "a": "On the same day."
+    }
+   ],
    "vi": "Ghi chép trong cuộc họp"
   },
   {
@@ -8276,6 +10267,20 @@ window.DATA = {
     "gioi-thieu"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "Give two easy small talk topics.",
+     "a": "The weather, food or the weekend."
+    },
+    {
+     "q": "What is the secret of small talk?",
+     "a": "To ask back."
+    },
+    {
+     "q": "What topics should you avoid?",
+     "a": "Money, politics and very personal questions."
+    }
+   ],
    "vi": "Chuyện phiếm ở chỗ làm"
   },
   {
@@ -8311,6 +10316,20 @@ window.DATA = {
     "hop"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "How do you start a polite no?",
+     "a": "With thanks."
+    },
+    {
+     "q": "What comes after thanks?",
+     "a": "A short reason."
+    },
+    {
+     "q": "What does a good no do?",
+     "a": "It keeps the door open."
+    }
+   ],
    "vi": "Từ chối lịch sự"
   },
   {
@@ -8346,6 +10365,20 @@ window.DATA = {
     "hoc-tap"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "What is better than three hours once a week?",
+     "a": "Twenty minutes every day."
+    },
+    {
+     "q": "Which words should you learn?",
+     "a": "Words you really use."
+    },
+    {
+     "q": "What does each mistake show you?",
+     "a": "What to practice next."
+    }
+   ],
    "vi": "Học mỗi ngày một chút"
   },
   {
@@ -8381,6 +10414,20 @@ window.DATA = {
     "hop"
    ],
    "gd": 1,
+   "qs": [
+    {
+     "q": "How should you start feedback?",
+     "a": "With something positive."
+    },
+    {
+     "q": "Give an example of specific feedback.",
+     "a": "The button is too small on a phone."
+    },
+    {
+     "q": "Why suggest instead of order?",
+     "a": "People accept suggestions more easily."
+    }
+   ],
    "vi": "Góp ý tử tế"
   }
  ],
@@ -8755,6 +10802,28 @@ window.DATA = {
      "vi": "Hôm qua tôi đã test trang hóa đơn. Hôm nay tôi đang sửa hai lỗi."
     }
    ],
+   "tip": {
+    "rule": "`Before / Yesterday` → động từ thêm **-ed** (hoặc dạng bất quy tắc: write → **wrote**, go → **went**). `Now, you can` → động từ giữ nguyên. `Next week, we will` → động từ giữ nguyên.",
+    "ex": [
+     [
+      "Yesterday, I test the invoice page.",
+      "Yesterday, I tested the invoice page."
+     ],
+     [
+      "Next week, we will added a report.",
+      "Next week, we will add a report."
+     ]
+    ]
+   },
+   "alt": {
+    "en": "Before, staff ___ every visit on paper.",
+    "ans": "wrote",
+    "opts": [
+     "wrote",
+     "write",
+     "will write"
+    ]
+   },
    "topics": [
     "chung"
    ],
@@ -8791,6 +10860,28 @@ window.DATA = {
      "vi": "Như bạn thấy, trạng thái bây giờ là Đã đến."
     }
    ],
+   "tip": {
+    "rule": "Sau `When I click …` dùng hiện tại: `the system **shows**` (thêm **-s** vì *the system* là một cái). Nói `Let me show you **how it works**`, không nói `how does it work`.",
+    "ex": [
+     [
+      "When I click Save, the system show a warning.",
+      "When I click Save, the system shows a warning."
+     ],
+     [
+      "Let me show you how does it work.",
+      "Let me show you how it works."
+     ]
+    ]
+   },
+   "alt": {
+    "en": "When I click Collect payment, the system ___ the total.",
+    "ans": "shows",
+    "opts": [
+     "shows",
+     "show",
+     "showed"
+    ]
+   },
    "topics": [
     "demo"
    ],
@@ -8827,6 +10918,28 @@ window.DATA = {
      "vi": "Bạn gõ vào khung chat giúp tôi được không?"
     }
    ],
+   "tip": {
+    "rule": "Chưa nghe rõ thì nói ngay `Sorry, I didn't catch that.`: sau **didn't** động từ giữ nguyên (*catch*, không phải *caught*). Hẹn trả lời: `get back **to** you by` + ngày.",
+    "ex": [
+     [
+      "Sorry, I didn't caught that.",
+      "Sorry, I didn't catch that."
+     ],
+     [
+      "I will get back you tomorrow.",
+      "I will get back to you by tomorrow."
+     ]
+    ]
+   },
+   "alt": {
+    "en": "Let me check and get back ___ you by Friday.",
+    "ans": "to",
+    "opts": [
+     "to",
+     "for",
+     "at"
+    ]
+   },
    "topics": [
     "chung"
    ],
@@ -8863,6 +10976,28 @@ window.DATA = {
      "vi": "Chúc bạn một ngày tốt lành. Nói chuyện sau nhé."
     }
    ],
+   "tip": {
+    "rule": "Đáp ngắn xong thì **hỏi lại** bằng `How about you?`. Khen bằng `That **sounds** + tính từ` (*sounds* có **-s**).",
+    "ex": [
+     [
+      "That sound great!",
+      "That sounds great!"
+     ],
+     [
+      "How was you weekend?",
+      "How was your weekend?"
+     ]
+    ]
+   },
+   "alt": {
+    "en": "My weekend was quiet. ___ about you?",
+    "ans": "How",
+    "opts": [
+     "How",
+     "Who",
+     "Where"
+    ]
+   },
    "topics": [
     "chung"
    ],
@@ -8904,6 +11039,28 @@ window.DATA = {
      "vi": "Ai sẽ dùng tính năng này nhiều nhất?"
     }
    ],
+   "tip": {
+    "rule": "sau khi khách nói xong, **nhắc lại bằng lời của mình** rồi thêm `right?` ở cuối. Sai thì khách sửa ngay, không mất công làm lại.",
+    "ex": [
+     [
+      "You mean the invoice screen?",
+      "Do you mean the invoice screen?"
+     ],
+     [
+      "So, you want a warning, is it right?",
+      "So, you want a warning, right?"
+     ]
+    ]
+   },
+   "alt": {
+    "en": "___ you mean the list or the detail page?",
+    "ans": "Do",
+    "opts": [
+     "Do",
+     "Are",
+     "Does"
+    ]
+   },
    "topics": [
     "khach-hoi",
     "bao-tien-do"
@@ -8946,6 +11103,28 @@ window.DATA = {
      "vi": "Có một vấn đề: trang test chạy chậm nên test lâu hơn."
     }
    ],
+   "tip": {
+    "rule": "Xong rồi → `I **have finished**` (have + V-ed). Đang làm → `I'm working on`. Sẽ xong → `It will be ready by` + ngày. Chờ ai → `waiting **for**`.",
+    "ex": [
+     [
+      "I am finish the test cases.",
+      "I have finished the test cases."
+     ],
+     [
+      "I'm waiting the client's answer.",
+      "I'm waiting for the client's answer."
+     ]
+    ]
+   },
+   "alt": {
+    "en": "I'm still waiting ___ the client's answer.",
+    "ans": "for",
+    "opts": [
+     "for",
+     "to",
+     "on"
+    ]
+   },
    "topics": [
     "bao-tien-do"
    ],
@@ -8987,6 +11166,28 @@ window.DATA = {
      "vi": "Nghĩa là nhân viên không cần kiểm tra bằng tay."
     }
    ],
+   "tip": {
+    "rule": "sau `If` dùng hiện tại (`If the vet **is** off`), vế sau dùng `will` (`the system **will** show`). Đừng nói `If the vet will be off`.",
+    "ex": [
+     [
+      "If the vet will be off, the system shows a warning.",
+      "If the vet is off, the system will show a warning."
+     ],
+     [
+      "Every change need a record.",
+      "Every change needs a record."
+     ]
+    ]
+   },
+   "alt": {
+    "en": "If the stock ___ low, the system will create a task.",
+    "ans": "is",
+    "opts": [
+     "is",
+     "will be",
+     "be"
+    ]
+   },
    "topics": [
     "giai-thich-tinh-nang"
    ],
@@ -9028,6 +11229,28 @@ window.DATA = {
      "vi": "Có lẽ mình nên hỏi khách trước khi quyết định."
     }
    ],
+   "tip": {
+    "rule": "muốn chưa đồng ý mà vẫn lịch sự: **công nhận trước** (`I see your point`), rồi `but`, rồi lý do. Kết bằng câu mời người khác nói.",
+    "ex": [
+     [
+      "I am agree with Ben.",
+      "I agree with Ben."
+     ],
+     [
+      "I suggest we to move it.",
+      "I suggest we move it."
+     ]
+    ]
+   },
+   "alt": {
+    "en": "I see your point, ___ I'm worried about the deadline.",
+    "ans": "but",
+    "opts": [
+     "but",
+     "so",
+     "because"
+    ]
+   },
    "topics": [
     "hop"
    ],
@@ -19976,6 +22199,486 @@ window.DATA = {
    "3",
    1,
    "so-thich"
+  ],
+  [
+   "q:311",
+   "Can staff move a visit after it is finalized?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-lich-hen"
+  ],
+  [
+   "q:312",
+   "What does this AI badge on the note mean?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-lich-hen"
+  ],
+  [
+   "q:313",
+   "Does the dental chart add charges to the bill?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-lich-hen"
+  ],
+  [
+   "q:314",
+   "What if reception selects No for the revisit?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-lich-hen"
+  ],
+  [
+   "q:321",
+   "Can a walk-in client keep credit?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-hoa-don"
+  ],
+  [
+   "q:322",
+   "Can a client get their unused credit back?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-hoa-don"
+  ],
+  [
+   "q:323",
+   "Does Adjust Balance change our sales revenue?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-hoa-don"
+  ],
+  [
+   "q:324",
+   "How do we know a statement was already sent?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-hoa-don"
+  ],
+  [
+   "q:331",
+   "Where are Bookings and Stay Management now?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-luu-tru"
+  ],
+  [
+   "q:332",
+   "What can staff see in the pet header?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-luu-tru"
+  ],
+  [
+   "q:333",
+   "Where do staff record the owner's belongings?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-luu-tru"
+  ],
+  [
+   "q:334",
+   "Why did you move the pet list to the top?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-luu-tru"
+  ],
+  [
+   "q:341",
+   "Can we create many purchase orders at once?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-kho"
+  ],
+  [
+   "q:342",
+   "What must staff enter when the goods arrive?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-kho"
+  ],
+  [
+   "q:343",
+   "How can I check stock after each sale?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-kho"
+  ],
+  [
+   "q:344",
+   "Where can I find items to reorder?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-kho"
+  ],
+  [
+   "q:351",
+   "Can I see only my team's tasks?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-nhac-viec"
+  ],
+  [
+   "q:352",
+   "How many views are there?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-nhac-viec"
+  ],
+  [
+   "q:353",
+   "What if I give a task to the wrong person?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-nhac-viec"
+  ],
+  [
+   "q:354",
+   "When does the owner get a vaccination reminder?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi demo-nhac-viec"
+  ],
+  [
+   "q:401",
+   "How much does the new module cost?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:402",
+   "Is this update free for us?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:403",
+   "Do we pay per user or per clinic?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:404",
+   "Is there a discount for many branches?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:405",
+   "Can we try it before we decide?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:406",
+   "When is the next release?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi bao-tien-do"
+  ],
+  [
+   "q:407",
+   "Will the system stop during the update?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi bao-tien-do"
+  ],
+  [
+   "q:408",
+   "Can you finish this before our busy season?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi bao-tien-do"
+  ],
+  [
+   "q:409",
+   "How do we know what changed in each update?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi bao-tien-do"
+  ],
+  [
+   "q:410",
+   "Can we meet again next Tuesday?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi bao-tien-do"
+  ],
+  [
+   "q:411",
+   "The invoice does not print.",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi su-co"
+  ],
+  [
+   "q:412",
+   "Some staff can't log in this morning.",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi su-co"
+  ],
+  [
+   "q:413",
+   "The numbers in this report look wrong.",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi su-co"
+  ],
+  [
+   "q:414",
+   "We clicked Save, but nothing happened.",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi su-co"
+  ],
+  [
+   "q:415",
+   "A client got the same reminder twice.",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi su-co"
+  ],
+  [
+   "q:416",
+   "Who do we call if the system is down at night?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi su-co"
+  ],
+  [
+   "q:417",
+   "Is our data safe?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:418",
+   "Can we see last year's numbers?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:419",
+   "Can we import our price list from a file?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:420",
+   "Can we back up our data ourselves?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:421",
+   "Will you train our new staff?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:422",
+   "Do you have a user guide?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:423",
+   "Can you record this demo for our team?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:424",
+   "Our receptionists are not good with computers.",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi"
+  ],
+  [
+   "q:425",
+   "Can the system send birthday messages to owners?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:426",
+   "Can we change the colors on the calendar?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:427",
+   "Our old software had this feature. Why don't you?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:428",
+   "Can we get this report every Monday by email?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:429",
+   "Is this feature only for big clinics?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:430",
+   "Can it connect to our accounting software?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:431",
+   "Can clients book online by themselves?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:432",
+   "Can we send reminders through Zalo?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi giai-thich-tinh-nang"
+  ],
+  [
+   "q:433",
+   "How fast do you answer support requests?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
+  ],
+  [
+   "q:434",
+   "Can you send me the slides?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
+  ],
+  [
+   "q:435",
+   "Is this the final version?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
+  ],
+  [
+   "q:436",
+   "What should we prepare before the update?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
+  ],
+  [
+   "q:437",
+   "Can we give feedback after we try it?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
+  ],
+  [
+   "q:438",
+   "What is the most important change today?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
+  ],
+  [
+   "q:439",
+   "Can we see the demo again next month?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
+  ],
+  [
+   "q:440",
+   "Sorry, I missed the first part. Can you sum it up?",
+   "thẻ câu hỏi 3 mức",
+   "3",
+   1,
+   "khach-hoi hop"
   ],
   [
    "t:1",
